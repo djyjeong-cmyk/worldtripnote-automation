@@ -1,0 +1,808 @@
+{
+ "slug": "hotels-near-incheon-airport",
+ "title": "Best Hotels Near Incheon Airport: Transit, Shuttle and Budget Picks",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "incheon",
+ "agoda_city": "incheon-kr",
+ "keyword": "hotels near incheon airport",
+ "checked": "2026-12-12",
+ "excerpt": "The best hotels near Incheon Airport for layovers, late arrivals and early flights: transit hotels, free-shuttle hotels and budget stays near Unseo Station.",
+ "summary": [
+  "On a layover without entering Korea? Book a transit hotel inside Terminal 1 or Terminal 2.",
+  "For a late arrival or early flight, Grand Hyatt Incheon, Hyatt Regency and Nest Hotel run free airport shuttles.",
+  "On a budget, Golden Tulip and the guesthouses around Unseo Station are one stop from the airport by train."
+ ],
+ "cta": {
+  "label": "Compare hotels near Incheon Airport",
+  "search": "Incheon International Airport",
+  "button": "See airport hotels",
+  "note": "Prices change daily; check your dates."
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/295025788.jpg?k=23404bef0acde91b7bb74a4d722d858ff79e3c5b3a80558c600ee7b3c4b6c909",
+  "alt": "Paradise City resort near Incheon Airport at dusk, with its outdoor pool lit up",
+  "credit": "Photo: Paradise City",
+  "query": "Paradise City"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>The best hotel near Incheon Airport depends on one question: will you go through immigration?</strong> If you are only changing planes, a transit hotel inside the terminal lets you sleep without entering Korea. If you are arriving late or leaving early, a hotel with a free airport shuttle saves you a long night ride into Seoul and back."
+  },
+  {
+   "t": "p",
+   "text": "Incheon Airport sits on Yeongjong Island, about an hour from central Seoul. The island has four kinds of places to stay: transit hotels behind security, big hotels a few minutes from Terminal 1, resorts and newer hotels near the coast, and cheaper hotels and guesthouses around Unseo Station on the Airport Railroad. This guide picks the best in each group, explains how you get from your gate to your bed, and shows a live price map for your dates."
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "How we chose",
+   "text": "We looked at how each hotel connects to the terminals (inside the airport, free shuttle or train), guest reviews on major booking sites, and the price level. Hotels can't pay to be listed. We don't quote fixed prices because they change daily; the maps below show live rates. Shuttle times change, so confirm them with the hotel before you book."
+  },
+  {
+   "t": "picks",
+   "title": "Short on time? Our top picks near Incheon Airport",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "Best overall",
+     "hotel": "Grand Hyatt Incheon"
+    },
+    {
+     "icon": "✈️",
+     "label": "Best for a layover (no immigration)",
+     "hotel": "Terminal 2 Transit Hotel Incheon Airport"
+    },
+    {
+     "icon": "✨",
+     "label": "Best newer luxury hotel",
+     "hotel": "Hyatt Regency Incheon Paradise City"
+    },
+    {
+     "icon": "🌊",
+     "label": "Best views",
+     "hotel": "Nest Hotel Incheon"
+    },
+    {
+     "icon": "💳",
+     "label": "Best value with a free shuttle",
+     "hotel": "ibis Styles Ambassador Incheon Airport"
+    },
+    {
+     "icon": "🚆",
+     "label": "Best next to a train station",
+     "hotel": "Golden Tulip Incheon Airport Hotel"
+    },
+    {
+     "icon": "🏠",
+     "label": "Best budget stay",
+     "hotel": "Treehouse Unseo Guesthouse"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Incheon Airport hotels at a glance"
+  },
+  {
+   "t": "p",
+   "text": "Every hotel in this guide in one table. Tap a name to check live prices, or scroll down for the full review of each one."
+  },
+  {
+   "t": "hotel-table",
+   "caption": "Ratings from Booking.com guest reviews (Dec 2026). Walk times are estimated from map distance; shuttle times change, so check with the hotel. Price level per night: $ under about $80 (₩110,000), $$ about $80-150 (₩110,000-210,000), $$$ about $150-250 (₩210,000-350,000), $$$$ above $250 (₩350,000)."
+  },
+  {
+   "t": "map",
+   "name": "Incheon Airport",
+   "hotels": "all",
+   "zoom": 12,
+   "height": 560,
+   "lead": "All the hotels in this guide on one map, with photos, guest ratings and live prices:"
+  },
+  {
+   "t": "h2",
+   "text": "Which kind of airport hotel do you need?"
+  },
+  {
+   "t": "p",
+   "text": "Start with your flight times. A transit hotel only works if you stay airside between two international flights. Every other hotel on the island means passing immigration and customs, so plan for that time on arrival and on the way back."
+  },
+  {
+   "t": "compare",
+   "title": "Four ways to stay near Incheon Airport",
+   "items": [
+    {
+     "name": "Inside the terminal",
+     "label": "Best for layovers",
+     "best": true,
+     "search": "Incheon International Airport",
+     "specs": {
+      "Where": "Airside, Terminal 1 or 2",
+      "Getting there": "Walk from your gate",
+      "Who can stay": "Transit passengers only"
+     },
+     "pros": [
+      "No immigration, no luggage pickup",
+      "Walk back to your gate"
+     ],
+     "cons": [
+      "Small rooms",
+      "Only for international-to-international transfers"
+     ],
+     "button": "See transit hotels"
+    },
+    {
+     "name": "Airport hotel zone",
+     "label": "Best for late arrivals",
+     "search": "Incheon International Airport",
+     "specs": {
+      "Where": "Next to Terminal 1",
+      "Getting there": "Free hotel shuttle",
+      "Feel": "Big hotels, casino resort"
+     },
+     "pros": [
+      "Minutes from Terminal 1",
+      "Restaurants on site"
+     ],
+     "cons": [
+      "Little to do outside the hotels"
+     ],
+     "button": "See hotels by Terminal 1"
+    },
+    {
+     "name": "Resorts and coast",
+     "label": "Best for a short break",
+     "search": "Yeongjong-do, Incheon",
+     "specs": {
+      "Where": "West and north of the airport",
+      "Getting there": "Free hotel shuttle",
+      "Feel": "Sea views, quiet"
+     },
+     "pros": [
+      "Sea views and newer rooms",
+      "Pools and spas at the bigger resorts"
+     ],
+     "cons": [
+      "You rely on the shuttle"
+     ],
+     "button": "See coastal hotels"
+    },
+    {
+     "name": "Unseo",
+     "label": "Best for budget stays",
+     "search": "Unseo-dong, Incheon",
+     "specs": {
+      "Where": "Town one stop from the airport",
+      "Getting there": "Airport Railroad or bus",
+      "Feel": "Local restaurants, cafes"
+     },
+     "pros": [
+      "Cheapest rooms",
+      "Places to eat on foot"
+     ],
+     "cons": [
+      "Getting there from the terminal takes a little longer"
+     ],
+     "button": "See Unseo hotels"
+    }
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Incheon International Airport Terminal 2|인천국제공항 제2여객터미널",
+   "alt": "Inside Incheon International Airport Terminal 2"
+  },
+  {
+   "t": "h2",
+   "text": "Getting from the terminal to your hotel"
+  },
+  {
+   "t": "p",
+   "text": "Most hotels near Incheon Airport are not within walking distance of the terminals. The good news is that the island is well connected, and many hotels run their own free buses."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Hotel shuttles:</strong> most of the bigger hotels run free shuttles from Terminal 1 and Terminal 2. Each hotel has its own pick-up spot and timetable, and some ask you to reserve a seat in advance. Check the last shuttle time if you land late at night.",
+    "<strong>Airport Railroad (AREX):</strong> all-stop trains run from both terminals to Airport Cargo Terminal, Unseo and Yeongjong before crossing to the mainland. Unseo is the stop for the budget hotels in this guide. The express train to Seoul Station runs non-stop.",
+    "<strong>Taxi:</strong> taxis wait outside the arrivals halls and are the simplest choice after midnight. A short ride on the island is much cheaper than a taxi into Seoul.",
+    "<strong>Transit hotels:</strong> follow the transfer signs after you land; you stay airside, so there is no immigration or customs."
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "warn",
+   "title": "Before you book a transit hotel",
+   "text": "Transit hotels are only for passengers flying in and out on international flights without entering Korea, usually within 24 hours. The hotel asks for your arrival and departure flights. Check with your airline that your bags are checked through to your final destination, because you can't collect them airside."
+  },
+  {
+   "t": "h2",
+   "text": "Best transit hotels inside Incheon Airport"
+  },
+  {
+   "t": "p",
+   "text": "Incheon has a transit hotel in each terminal. Both are airside, past security, so you can sleep, shower and walk back to your gate. They sell rooms for short stays and overnights, and you don't need a visa or K-ETA because you never enter Korea."
+  },
+  {
+   "t": "hotel",
+   "badge": "Transit hotel",
+   "name": "Terminal 2 Transit Hotel Incheon Airport",
+   "access": "Airside in Terminal 2 (transit only)",
+   "area": "Terminal 2 duty-free area, near Gate 252",
+   "reasons": [
+    "Inside Terminal 2 behind security, so you never pass immigration",
+    "Location score of 9.5 from Booking.com guests",
+    "For layovers on Korean Air and other Terminal 2 airlines"
+   ],
+   "booking": "terminal2-transit",
+   "lat": 37.46621,
+   "lng": 126.43449,
+   "price": "$$",
+   "rating": "8.3",
+   "highlight": "Airside, no immigration",
+   "hcid": 2908862,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/127491711.jpg?k=6117debe2016b21e8ca5148939032b105141df7e13ef318e1233e7d85c935705",
+   "photo_alt": "A twin room at Terminal 2 Transit Hotel Incheon Airport",
+   "photo_crop": [
+    0.025,
+    0.1,
+    0.055,
+    0.01
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Terminal 2 Transit Hotel Incheon Airport is the one to book if your flights use Terminal 2, which is where Korean Air and its SkyTeam partners fly from. It sits in the airside duty-free area near Gate 252. Rooms are compact, quiet and simply furnished, with their own bathrooms."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> guests give the location 9.5 and praise clean rooms and comfortable beds and pillows. People with layovers of 10 to 20 hours say it is the easiest way to get real sleep. The downsides are size and a few missing extras: rooms are tight for two people with luggage, some guests wanted a kettle, and a few mentioned small maintenance issues."
+  },
+  {
+   "t": "take",
+   "text": "if you're changing planes at Terminal 2 and have more than six hours, this is the easiest sleep you'll get. Pack an overnight bag in your carry-on, because your checked bags stay with the airline."
+  },
+  {
+   "t": "hotel",
+   "badge": "Transit hotel",
+   "name": "Incheon Airport Transit Hotel Terminal 1",
+   "access": "Airside in Terminal 1 (transit only)",
+   "area": "Terminal 1 duty-free area",
+   "reasons": [
+    "Inside Terminal 1 behind security, for transfers between international flights",
+    "Restaurant and 24-hour front desk",
+    "For transfers between flights that both use Terminal 1"
+   ],
+   "booking": "incheon-airport-transit",
+   "lat": 37.44686,
+   "lng": 126.45408,
+   "price": "$$",
+   "rating": "7.6",
+   "highlight": "Airside, near Terminal 1 gates",
+   "hcid": 377324,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/475897127.jpg?k=67c11018f09859052fa2856a204da748677b581643dd4025818bd31a66a71e24",
+   "photo_alt": "A double room at Incheon Airport Transit Hotel Terminal 1"
+  },
+  {
+   "t": "p",
+   "text": "Incheon Airport Transit Hotel Terminal 1 is the airside hotel for Terminal 1, the airport's larger terminal. Like the Terminal 2 hotel, it only takes guests who stay airside between two international flights, and it needs your flight details when you book."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> its rating (7.6) is lower than the Terminal 2 hotel, mostly because guests score value for money at 7.4. What people like is simple: clean rooms, comfortable beds, helpful staff and being able to walk to the gate. The main complaints are small rooms and the price for a short stay."
+  },
+  {
+   "t": "take",
+   "text": "book it for the convenience, not the room. If your layover is long enough to go through immigration and you're allowed to enter Korea, a hotel by Terminal 1 gives you more space for similar money."
+  },
+  {
+   "t": "map",
+   "name": "Incheon Airport terminals",
+   "hotels": "section",
+   "zoom": 13
+  },
+  {
+   "t": "h2",
+   "text": "Best hotels next to Terminal 1"
+  },
+  {
+   "t": "p",
+   "text": "Just south of Terminal 1 is a cluster of big hotels around the Paradise City casino resort. They are the closest full-service hotels to the airport, and all of them run free shuttles. This is where I'd look first for a late arrival, an early flight or a family stopover."
+  },
+  {
+   "t": "img",
+   "query": "Paradise City Incheon|파라다이스시티",
+   "alt": "The carousel at Wonderbox, the indoor theme park inside Paradise City near Incheon Airport"
+  },
+  {
+   "t": "hotel",
+   "badge": "Luxury",
+   "name": "Grand Hyatt Incheon",
+   "access": "Free shuttle from T1 and T2",
+   "area": "Airport hotel zone, by Terminal 1",
+   "reasons": [
+    "About a three-minute drive from Terminal 1, with a free shuttle from both terminals",
+    "Indoor pool, fitness center and bar",
+    "More than 3,300 Booking.com reviews with an 8.7 average"
+   ],
+   "booking": "hyatt-regency-incheon",
+   "lat": 37.44074,
+   "lng": 126.45811,
+   "price": "$$$",
+   "rating": "8.7",
+   "highlight": "Indoor pool, free shuttle",
+   "hcid": 410817,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/864422799.jpg?k=184b74a25a0151e7e5aecfb5b04bf9f5dc0b40bb2b7e14f567ab999f4384f2f9",
+   "photo_alt": "A guest room with a king bed at Grand Hyatt Incheon"
+  },
+  {
+   "t": "p",
+   "text": "Grand Hyatt Incheon is our best overall pick because it does the airport job well. It's a five-star hotel a few minutes from Terminal 1, with a free shuttle from both terminals, an indoor pool and several restaurants."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> staff score 9.2 and comfort 9.2, and reviewers keep naming individual staff who helped them with transport and late check-ins. Rooms are big for an airport hotel. The weak points are age and timing: some bathrooms still have older tubs instead of walk-in showers, and the shuttle from Terminal 2 stops in the late evening, so a taxi may be needed after a very late landing."
+  },
+  {
+   "t": "take",
+   "text": "this is the airport hotel I'd book for a first night in Korea after a long-haul flight. Check the last shuttle time if you land after 10 pm."
+  },
+  {
+   "t": "hotel",
+   "badge": "Luxury",
+   "name": "Hyatt Regency Incheon Paradise City",
+   "access": "Free airport shuttle",
+   "area": "Paradise City complex, by Terminal 1",
+   "reasons": [
+    "Newer rooms next to the Paradise City resort",
+    "Indoor pool, sauna, hot tub and fitness center",
+    "Free airport shuttle; Booking.com guests rate comfort 9.3"
+   ],
+   "booking": "hyatt-regency-incheon-paradise-city",
+   "lat": 37.43977,
+   "lng": 126.45627,
+   "price": "$$$",
+   "rating": "8.8",
+   "highlight": "Newest rooms, indoor pool",
+   "hcid": 15853864,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/829683221.jpg?k=956121dba1ff5a53b82005fb28b334bd6274ee40c8185a45f90aae049d56cca6",
+   "photo_alt": "A bright guest room with a view at Hyatt Regency Incheon Paradise City"
+  },
+  {
+   "t": "p",
+   "text": "Hyatt Regency Incheon Paradise City is the newest big hotel in the airport zone, next to the Paradise City resort. Rooms are modern and light, with baths, and the hotel has an indoor pool, sauna and hot tub. A free shuttle runs to the airport, and some guests walk to Terminal 1 in about 20 minutes."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> it has some of the strongest subscores in this guide: staff 9.3, comfort 9.3 and cleanliness 9.2. Reviewers mention fresh rooms, soft bedding and friendly concierge staff. The downsides are a limited restaurant menu and shuttle times that don't always suit Terminal 2 arrivals, so check the timetable before you land."
+  },
+  {
+   "t": "take",
+   "text": "if you want the newest room near Terminal 1 and don't need the full casino resort, I'd pick this over the Grand Hyatt. It has a smaller review count, so compare both for your dates."
+  },
+  {
+   "t": "hotel",
+   "badge": "Luxury",
+   "name": "Paradise City",
+   "access": "Free airport shuttle",
+   "area": "Paradise City resort, by Terminal 1",
+   "reasons": [
+    "Resort with an indoor and outdoor pool open all year, spa and casino",
+    "Highest rating of the airport-zone hotels (9.1)",
+    "Free airport shuttle and free parking"
+   ],
+   "booking": "paradise-city",
+   "lat": 37.43691,
+   "lng": 126.45784,
+   "price": "$$$$",
+   "rating": "9.1",
+   "highlight": "Resort pools, spa, art",
+   "hcid": 2238042,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/201895743.jpg?k=dd27afc1c6bde000970822d2677d21bca13a512e1fd61518722b975b9097d132",
+   "photo_alt": "A deluxe twin room at Paradise City near Incheon Airport"
+  },
+  {
+   "t": "p",
+   "text": "Paradise City is a full resort rather than an airport hotel. Its main hotel has an indoor and outdoor pool open all year, the Cimer spa, a casino, shopping and a large art collection in the public spaces. A free shuttle connects it to the airport."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> guests rate it 9.1 overall, with cleanliness and comfort both at 9.5. They talk about the art, the many restaurants and using the spa before a flight. The complaints are small: restaurants open late in the morning for early flyers, and value scores lower (8.5) because it costs more than the other airport hotels."
+  },
+  {
+   "t": "take",
+   "text": "book it if you want to turn a stopover into a mini holiday, especially with kids or as a couple. For a quick sleep before a 7 am flight, it's more hotel than you need."
+  },
+  {
+   "t": "hotel",
+   "badge": "Mid-range",
+   "name": "Best Western Premier Incheon Airport Hotel",
+   "access": "Free shuttle from the airport",
+   "area": "Airport hotel zone, by Terminal 1",
+   "reasons": [
+    "A three-minute bus ride from the airport on the free hotel shuttle",
+    "Free parking, fitness center and restaurant",
+    "Larger rooms than most mid-range hotels on the island"
+   ],
+   "booking": "best-western-premier-incheon-airport",
+   "lat": 37.43909,
+   "lng": 126.45985,
+   "price": "$$",
+   "rating": "8.0",
+   "highlight": "Value next to Terminal 1",
+   "hcid": 239286,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/230204793.jpg?k=65603d8c313d9a9bef0e7d209105cbc84636c0c51342e6182c5ab67f44f73f2f",
+   "photo_alt": "A twin room at Best Western Premier Incheon Airport Hotel"
+  },
+  {
+   "t": "p",
+   "text": "Best Western Premier Incheon Airport Hotel is the budget-friendly way to stay in the Terminal 1 hotel zone. It shares the location of the big names around it, runs a free shuttle and has its own restaurant, but usually costs less."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> location scores 8.9 and staff 8.8. Reviewers like the short ride to the airport, roomy rooms and breakfast, and many say they come back for every early flight. Rooms are older than at the Hyatts, and a few guests found one bed in twin rooms less comfortable."
+  },
+  {
+   "t": "take",
+   "text": "a solid, no-surprises pick for one night before a morning flight, when you want to be close to Terminal 1 without paying five-star prices."
+  },
+  {
+   "t": "map",
+   "name": "Terminal 1 hotel zone",
+   "hotels": "section",
+   "zoom": 15
+  },
+  {
+   "t": "h2",
+   "text": "Best resort and seaside hotels near the airport"
+  },
+  {
+   "t": "p",
+   "text": "The west and north sides of Yeongjong Island face the sea. The hotels here are newer, calmer and often have better views than the hotels by the terminals. You rely on their free shuttles, so they suit a planned stopover more than a midnight arrival."
+  },
+  {
+   "t": "img",
+   "query": "Inspire Entertainment Resort|인스파이어 리조트",
+   "alt": "Inspire Entertainment Resort on Yeongjong Island, near Incheon Airport Terminal 2"
+  },
+  {
+   "t": "hotel",
+   "badge": "Luxury",
+   "name": "INSPIRE Entertainment Resort",
+   "access": "Free shuttle to T1 and T2",
+   "area": "West of Terminal 2",
+   "reasons": [
+    "Big resort with an indoor pool, spa and sauna, and a concert arena",
+    "Free shuttle to both terminals on a published timetable",
+    "Lake-view rooms; Booking.com guests rate comfort 9.1"
+   ],
+   "booking": "inseupaieo-enteoteinmeonteu-rijoteu",
+   "lat": 37.46996,
+   "lng": 126.38253,
+   "price": "$$$$",
+   "rating": "8.5",
+   "highlight": "Pool, spa, arena",
+   "hcid": 10695596,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/517061523.jpg?k=012df9393a1bd31b0c668988c3166e1bca322432df8396abdc7dd25368d729eb",
+   "photo_alt": "A guest room with a sea view at INSPIRE Entertainment Resort"
+  },
+  {
+   "t": "p",
+   "text": "INSPIRE Entertainment Resort is the newest big resort on the island, west of Terminal 2. It has an indoor pool, a spa, shopping and the Inspire Arena, which hosts K-pop concerts. A free shuttle runs to both terminals on a fixed timetable."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> comfort scores 9.1 and cleanliness 9.0, and reviewers say there is so much to do that the resort feels like a holiday on its own. The negatives are value (7.8), early check-out times and shops that close early. It's also the farthest hotel in this guide from Terminal 1."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you're in Korea for a concert at Inspire Arena, or want a resort night at the start or end of your trip. For a short layover, it's too far from the terminals."
+  },
+  {
+   "t": "hotel",
+   "badge": "Mid-range",
+   "name": "Nest Hotel Incheon",
+   "access": "Free shuttle from the airport",
+   "area": "West coast, facing the sea",
+   "reasons": [
+    "Design hotel on the coast with sea views",
+    "Free airport shuttle and free parking",
+    "Rated 9.1, with cleanliness and comfort both at 9.6"
+   ],
+   "booking": "nest-incheon",
+   "lat": 37.42698,
+   "lng": 126.42888,
+   "price": "$$",
+   "rating": "9.1",
+   "highlight": "Sea views, design rooms",
+   "hcid": 1122824,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/76771656.jpg?k=cb18bc0a2f169594df6936bc58410d82acef7fa319d637f6a595cc0c019034b3",
+   "photo_alt": "A minimalist room with large windows at Nest Hotel Incheon"
+  },
+  {
+   "t": "p",
+   "text": "Nest Hotel Incheon is a design hotel on the island's west coast, with floor-to-ceiling windows in many rooms looking out to sea. It runs a free shuttle to the airport, has several places to eat and drink, and has a pool that costs extra."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> cleanliness and comfort score 9.6, the highest in this guide alongside the Unseo guesthouses. Reviewers love the room layout, the quiet and the views. The trade-offs are that there's not much nearby, breakfast is expensive, and a few guests couldn't adjust the central heating."
+  },
+  {
+   "t": "take",
+   "text": "my favorite pick if you have an afternoon and evening to spare before a flight. Book a sea-view room, eat at the hotel and watch the sunset instead of the departure board."
+  },
+  {
+   "t": "hotel",
+   "badge": "Value",
+   "name": "ibis Styles Ambassador Incheon Airport",
+   "access": "Free airport shuttle",
+   "area": "North of Terminal 2",
+   "reasons": [
+    "Free airport shuttle from the terminals",
+    "Bar, fitness center and buffet restaurant",
+    "More than 5,600 Booking.com reviews with an 8.7 average"
+   ],
+   "booking": "ibis-styles-ambassador-incheon-airport",
+   "lat": 37.48119,
+   "lng": 126.42015,
+   "price": "$$",
+   "rating": "8.7",
+   "highlight": "Free shuttle, great value",
+   "hcid": 9147313,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/885740698.jpg?k=81a03addc3fba6e8bf363b38a33ab60f7c1b1a94ca04140bf45451b257cda753",
+   "photo_alt": "A double room at ibis Styles Ambassador Incheon Airport"
+  },
+  {
+   "t": "p",
+   "text": "ibis Styles Ambassador Incheon Airport is the most-reviewed hotel in this guide, and it earns that popularity with simple things done well. It's a modern mid-range hotel north of Terminal 2 with a free airport shuttle, a bar and a buffet restaurant."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> cleanliness and comfort both score 9.3, which is high for its price. Guests mention big rooms, comfortable beds, updated rooms and the free shuttle. The negatives are a lukewarm breakfast for some, confusing check-in rules, and plane noise, which shouldn't surprise anyone at an airport."
+  },
+  {
+   "t": "take",
+   "text": "the best value hotel near Incheon Airport for most people. If you only need a clean, quiet room and a free ride to your flight, start here."
+  },
+  {
+   "t": "hotel",
+   "badge": "Mid-range",
+   "name": "Hotel ORA Incheon",
+   "access": "Free airport shuttle",
+   "area": "South-west of Terminal 2",
+   "reasons": [
+    "Free airport shuttle and a takeaway breakfast option",
+    "Family rooms and a restaurant on site",
+    "Clean, minimalist rooms; Booking.com guests rate cleanliness 9.0"
+   ],
+   "booking": "ora-incheon",
+   "lat": 37.45407,
+   "lng": 126.41793,
+   "price": "$$",
+   "rating": "8.2",
+   "highlight": "Quiet, family rooms",
+   "hcid": 14661122,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/740170765.jpg?k=c6f883e19f9fadd257db5a3e2027f4442e646edc2f15c095404280c8fcbe8306",
+   "photo_alt": "A minimalist double room at Hotel ORA Incheon"
+  },
+  {
+   "t": "p",
+   "text": "Hotel ORA Incheon is a newer hotel on the quiet south-west side of the island. Rooms are clean and minimalist, many with tall windows, and it has family rooms, a restaurant and a free airport shuttle."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> cleanliness scores 9.0, and guests like the calm rooms and the breakfast sandwiches for early departures. The most common complaint is the location: nothing is within walking distance, and a few guests found the shuttle confusing when their flight changed late at night."
+  },
+  {
+   "t": "take",
+   "text": "good for families who need a family room and a free shuttle. Eat before you arrive or at the hotel, because there's nothing around it."
+  },
+  {
+   "t": "map",
+   "name": "Yeongjong Island coast",
+   "hotels": "section",
+   "zoom": 12
+  },
+  {
+   "t": "h2",
+   "text": "Best budget hotels and guesthouses in Unseo"
+  },
+  {
+   "t": "p",
+   "text": "Unseo is the island's small town, one stop from the airport cargo area on the Airport Railroad. It has restaurants, cafes and convenience stores, and the cheapest rooms near the airport. Take an all-stop AREX train from either terminal to Unseo Station, then walk."
+  },
+  {
+   "t": "img",
+   "query": "Unseo Station|운서역",
+   "alt": "Unseo Station on the Airport Railroad, Yeongjong Island"
+  },
+  {
+   "t": "hotel",
+   "badge": "Mid-range",
+   "name": "Golden Tulip Incheon Airport Hotel",
+   "area": "Next to Unseo Station",
+   "reasons": [
+    "A three-minute walk to Unseo Station on the Airport Railroad",
+    "Free airport shuttle (book online in advance)",
+    "Fitness center, restaurant, bar and family rooms"
+   ],
+   "booking": "golden-tulip-incheon-airport",
+   "lat": 37.49271,
+   "lng": 126.49221,
+   "price": "$$",
+   "rating": "8.2",
+   "highlight": "By Unseo Station, shuttle",
+   "hcid": 2026258,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/186759453.jpg?k=055d904444986e6cc1e48682515b1bfbdd0a032fdb42a4506b3a32aab54e10ae",
+   "photo_alt": "A guest room with a sofa at Golden Tulip Incheon Airport Hotel"
+  },
+  {
+   "t": "p",
+   "text": "Golden Tulip Incheon Airport Hotel is a mid-range hotel right next to Unseo Station, with a free airport shuttle that you reserve online. It has a fitness center, a restaurant, a bar and a rooftop garden, and many rooms have a sofa."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> location scores 9.0, and guests like having both the train and the shuttle, plus places to eat outside the door. Beds are large and pillows comfortable, though some found the mattress firm. A few mentioned train noise and limited temperature control."
+  },
+  {
+   "t": "take",
+   "text": "the best choice if you want options: take the shuttle to your flight, or hop on the train into Seoul the next morning without a taxi."
+  },
+  {
+   "t": "hotel",
+   "badge": "Value",
+   "name": "The Time Hotel Incheon Airport",
+   "area": "Unseo town centre",
+   "reasons": [
+    "Apartment-style rooms with a kitchenette and washing machine",
+    "Rated 9.1; cleanliness and comfort both 9.5",
+    "Free parking and family rooms"
+   ],
+   "booking": "deotaimhotel",
+   "lat": 37.49004,
+   "lng": 126.49911,
+   "price": "$",
+   "rating": "9.1",
+   "highlight": "Kitchenette, washer",
+   "hcid": 12034385,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/933573771.jpg?k=f2068d1741294b63aa0e4127d0f079d3958df7136c6d4f273cee9f4f47af8982",
+   "photo_alt": "A bright room with a large bed at The Time Hotel Incheon Airport"
+  },
+  {
+   "t": "p",
+   "text": "The Time Hotel Incheon Airport is an aparthotel in central Unseo. Rooms come with a kitchenette, a washing machine and a dining area, and some have balconies. It's handy at the end of a long trip, when you want to do laundry and repack before flying home."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> guests give cleanliness and comfort 9.5 and value 9.4. They mention spacious rooms with room for big suitcases, a good shower and a smart design. The downside is distance from the station with luggage, and one reviewer noted a step at the room entrance."
+  },
+  {
+   "t": "take",
+   "text": "I'd book this at the end of a long trip: wash your clothes, repack, and take the train or a short taxi to the airport in the morning."
+  },
+  {
+   "t": "hotel",
+   "badge": "Budget",
+   "name": "Treehouse Unseo Guesthouse",
+   "area": "Unseo, residential street",
+   "reasons": [
+    "Rated 9.3 by Booking.com guests, the highest score in this guide",
+    "Private bathrooms, a shared kitchen, a lounge and free parking",
+    "Staff, cleanliness and comfort all score 9.6 from guests"
+   ],
+   "booking": "hamoni-geseuteu-hauseu",
+   "lat": 37.48937,
+   "lng": 126.49313,
+   "price": "$",
+   "rating": "9.3",
+   "highlight": "Top-rated, cheap",
+   "hcid": 3031884,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/385393826.jpg?k=6978d37d6cc1f301a3ee1f7f1af52434f965ca7ffcc36084af007bee38e6b7cc",
+   "photo_alt": "A twin room at Treehouse Unseo Guesthouse"
+  },
+  {
+   "t": "p",
+   "text": "Treehouse Unseo Guesthouse is a small guesthouse in a residential part of Unseo. Rooms have private bathrooms, and there's a shared kitchen and lounge. It also suits concert-goers heading to Inspire Arena."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> at 9.3 it's the top-rated place in this guide, with staff and cleanliness at 9.6. Reviewers praise a spotless, modern building and a host who replies quickly. There's no elevator, check-in is by door code sent in advance, and the walk from the station is a little long with heavy bags."
+  },
+  {
+   "t": "take",
+   "text": "the best cheap sleep near Incheon Airport if you travel light. With big suitcases, pay a little more for Golden Tulip next to the station."
+  },
+  {
+   "t": "hotel",
+   "badge": "Budget",
+   "name": "Incheon Airport Guesthouse L",
+   "area": "Unseo, near restaurants",
+   "reasons": [
+    "About a ten-minute walk from Unseo Station, near restaurants",
+    "Family rooms, kitchen and paid airport shuttle",
+    "Rated 9.1; staff score 9.5"
+   ],
+   "booking": "inceongonghang-geseuteuhauseu-el",
+   "lat": 37.48817,
+   "lng": 126.49328,
+   "price": "$",
+   "rating": "9.1",
+   "highlight": "Family rooms, shuttle",
+   "hcid": 12864955,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/740294206.jpg?k=6b3407fa0f903392949c26f67889463b56254f1fb742ca3ddb39d73fb6f1597a",
+   "photo_alt": "A family room with several beds at Incheon Airport Guesthouse L"
+  },
+  {
+   "t": "p",
+   "text": "Incheon Airport Guesthouse L is a bright guesthouse in Unseo with family rooms, a kitchen and a terrace. It offers a paid airport shuttle, which helps if you don't want to drag bags to the station."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> staff score 9.5 and cleanliness 9.6, and guests like the warm interior and the restaurants nearby. Walls are thin, breakfast is basic, and the entrance is hard to spot from the street the first time."
+  },
+  {
+   "t": "take",
+   "text": "a smart pick for families on a budget who need one room for everyone. Message the host with your arrival time so the shuttle can meet you."
+  },
+  {
+   "t": "p",
+   "text": "Can't decide? Grand Hyatt Incheon is the safest all-round choice, ibis Styles Ambassador Incheon Airport is the best value with a free shuttle, and Terminal 2 Transit Hotel Incheon Airport is the answer if you never leave the airport."
+  },
+  {
+   "t": "map",
+   "name": "Unseo",
+   "hotels": "section",
+   "zoom": 15
+  },
+  {
+   "t": "h2",
+   "text": "Tips for booking a hotel near Incheon Airport"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Match the hotel to your flight times.</strong> Landing after 11 pm? Pick a hotel with a late shuttle or plan on a taxi. Flying before 8 am? Ask when the first shuttle leaves.",
+    "<strong>Know your terminal.</strong> Check your ticket: Korean Air and its SkyTeam partners use Terminal 2, and many other airlines use Terminal 1. The two terminals are several kilometres apart, linked by a free shuttle bus and the train.",
+    "<strong>Allow time for the airport.</strong> Get to the terminal two and a half to three hours before an international flight, longer in holiday periods.",
+    "<strong>Transit hotels need flight details.</strong> Have both flight numbers ready and make sure your bags are checked through.",
+    "<strong>Visiting Seoul too?</strong> For a full trip, stay in the city and come back to the airport area only for your last night. See our guide to <a href=\"/hotels-in-myeongdong/\">hotels in Myeongdong</a>.",
+    "<strong>Book a free-cancellation rate.</strong> Flights change. A flexible rate lets you move your night if your schedule does."
+   ]
+  },
+  {
+   "t": "faq",
+   "title": "Hotels near Incheon Airport FAQ",
+   "items": [
+    {
+     "q": "Is there a hotel inside Incheon Airport?",
+     "a": "Yes. Each terminal has a transit hotel airside: Incheon Airport Transit Hotel Terminal 1 and Terminal 2 Transit Hotel Incheon Airport. They are only for passengers who stay airside between two international flights. Everyone else needs a hotel outside the terminal, and most of them run free shuttles."
+    },
+    {
+     "q": "Can I stay in a transit hotel without a visa?",
+     "a": "You don't pass immigration when you use a transit hotel, so you don't need a visa or K-ETA to enter Korea. You need a confirmed onward international flight, usually within 24 hours, and your checked bags must go through to your final destination."
+    },
+    {
+     "q": "Which hotels near Incheon Airport have a free shuttle?",
+     "a": "Grand Hyatt Incheon, Hyatt Regency Incheon Paradise City, Paradise City, Best Western Premier Incheon Airport Hotel, INSPIRE Entertainment Resort, Nest Hotel Incheon, ibis Styles Ambassador Incheon Airport, Hotel ORA Incheon and Golden Tulip Incheon Airport Hotel all list a free airport shuttle. Golden Tulip asks you to reserve it online. Always check the timetable for your arrival time."
+    },
+    {
+     "q": "Is it worth staying near the airport or in Seoul?",
+     "a": "Stay near the airport if you land late at night, leave before about 9 am, or have a layover of one night. For a trip of several days, stay in Seoul: the city is about an hour away by train, and you'll save that trip every day."
+    },
+    {
+     "q": "How do I get from Incheon Airport to Unseo?",
+     "a": "Take an all-stop Airport Railroad (AREX) train from Terminal 1 or Terminal 2 to Unseo Station; the express train to Seoul doesn't stop there. Taxis are also quick and inexpensive for this short ride."
+    },
+    {
+     "q": "What is the cheapest place to stay near Incheon Airport?",
+     "a": "The guesthouses and small hotels in Unseo are the cheapest. Treehouse Unseo Guesthouse, Incheon Airport Guesthouse L and The Time Hotel Incheon Airport are budget picks with very high guest ratings."
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

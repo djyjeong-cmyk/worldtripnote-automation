@@ -1,0 +1,9 @@
+.env
+*.env
+**/auth.json
+__pycache__/
+output/wtn-daily/
+output/worldtripnote-build/*/img/
+output/worldtripnote-build/*/post.html
+output/worldtripnote-build/*/picks.jpg
+.DS_Store

@@ -1,0 +1,284 @@
+{
+ "featured": {
+  "file": "hotels-in-myeongdong-featured-430818518.webp",
+  "query": "Westin Josun",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/430818518.jpg?k=d664a3e098c2f9a5804edfb3822eda94c58437527b61e274d1b00b9bb85bf964",
+  "alt": "The Westin Josun Seoul at dusk, with N Seoul Tower behind the Myeongdong skyline",
+  "credit": "Photo: The Westin Josun Seoul",
+  "source": "chosen",
+  "title": "The Westin Josun Seoul at dusk, with N Seoul Tower behind the Myeongdong skyline"
+ },
+ "img-myeongdong-cathedral": {
+  "file": "hotels-in-myeongdong-img1.webp",
+  "url": "https://tong.visitkorea.or.kr/cms/resource_photo/36/4135036_image2_1.jpg",
+  "alt": "Myeongdong Cathedral above the streets of central Seoul",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+  "link": "",
+  "license": "KOGL Type1",
+  "modifiable": true,
+  "source": "kto-tour",
+  "title": "서울 명동성당"
+ },
+ "img-seoul-station": {
+  "file": "hotels-in-myeongdong-img3.webp",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/00/3344100.jpg",
+  "alt": "Seoul Station, where the AREX airport train meets Line 4",
+  "credit": "Photo: Korea Tourism Organization / 안영관",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "서울역"
+ },
+ "img-deoksugung": {
+  "file": "hotels-in-myeongdong-img5.webp",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/51/2643851.jpg",
+  "alt": "Autumn trees along the Deoksugung stone-wall road near City Hall",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "덕수궁"
+ },
+ "img-myeongdong": {
+  "file": "hotels-in-myeongdong-img6.webp",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/01/2546301.jpg",
+  "alt": "Cosmetics shops and signs along a Myeongdong street",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "명동거리"
+ },
+ "img-myeongdong-night-market": {
+  "file": "hotels-in-myeongdong-img7.webp",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Myeongdong_night_market_seoul_3.jpg/1920px-Myeongdong_night_market_seoul_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Street-food stalls in Myeongdong in the evening",
+  "credit": "Photo: Sgroey / CC BY-SA 4.0 via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Myeongdong_night_market_seoul_3.jpg",
+  "license": "CC BY-SA 4.0",
+  "modifiable": true,
+  "source": "commons",
+  "title": "Myeongdong night market seoul 3.jpg"
+ },
+ "img-namdaemun-market": {
+  "file": "hotels-in-myeongdong-img9.webp",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/87/2569287.jpg",
+  "alt": "Stalls and shoppers at Namdaemun Market, next to Myeongdong",
+  "credit": "Photo: Korea Tourism Organization / 라이브스튜디오",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "남대문시장"
+ },
+ "img-namsan-cable-car": {
+  "file": "hotels-in-myeongdong-img10.webp",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/47/3590447_image2_1.jpg",
+  "alt": "Namsan cable car climbing toward N Seoul Tower",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+  "link": "",
+  "license": "KOGL Type1",
+  "modifiable": true,
+  "source": "kto-tour",
+  "title": "남산케이블카"
+ },
+ "img-namdaemun": {
+  "file": "hotels-in-myeongdong-img11.webp",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/22/3344122.jpg",
+  "alt": "Sungnyemun Gate (Namdaemun) near Namdaemun Market",
+  "credit": "Photo: Korea Tourism Organization / 안영관",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "숭례문(남대문)"
+ },
+ "img-cheonggyecheon": {
+  "file": "hotels-in-myeongdong-img13.webp",
+  "url": "https://tong.visitkorea.or.kr/cms/resource_photo/35/3538135_image2_1.jpg",
+  "alt": "Walking paths along Cheonggyecheon Stream in central Seoul",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+  "link": "",
+  "license": "KOGL Type1",
+  "modifiable": true,
+  "source": "kto-tour",
+  "title": "청계천"
+ },
+ "img-namsangol-hanok-village": {
+  "file": "hotels-in-myeongdong-img14.webp",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/61/3037861.jpg",
+  "alt": "Traditional houses at Namsangol Hanok Village near Chungmuro",
+  "credit": "Photo: Korea Tourism Organization / 최린",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "남산골한옥마을"
+ },
+ "img-hongdae": {
+  "file": "hotels-in-myeongdong-img15.webp",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/52/2553352.jpg",
+  "alt": "A busy street in Hongdae, the nightlife alternative to Myeongdong",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "홍대거리"
+ },
+ "img-gwanghwamun": {
+  "file": "hotels-in-myeongdong-img16.webp",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/03/3551103.jpg",
+  "alt": "Gwanghwamun Square seen from above, a short subway ride from Myeongdong",
+  "credit": "Photo: Korea Tourism Organization / 서문교",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "광화문광장"
+ },
+ "img-seoul-plaza": {
+  "file": "hotels-in-myeongdong-img17.webp",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/96/3344096.jpg",
+  "alt": "Seoul Plaza in front of City Hall, near Myeongdong",
+  "credit": "Photo: Korea Tourism Organization / 안영관",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "서울광장"
+ },
+ "img-myeongdong-night": {
+  "file": "hotels-in-myeongdong-img18.webp",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Myeongdong_night_market_seoul_2.jpg/1920px-Myeongdong_night_market_seoul_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Myeongdong's shopping street lit up in the evening",
+  "credit": "Photo: Sgroey / CC BY-SA 4.0 via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Myeongdong_night_market_seoul_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "modifiable": true,
+  "source": "commons",
+  "title": "Myeongdong night market seoul 2.jpg"
+ },
+ "hotel-lotte-seoul-seoul": {
+  "file": "hotels-in-myeongdong-hotel-lotte-seoul-seoul.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/906381867.jpg?k=b33c0544148c9b2e8c715654b716c9c8e3fad24f9d333633542c344601a6c70b",
+  "alt": "A city-view guest room at The Grand Lotte Seoul",
+  "credit": "Photo: The Grand Lotte Seoul",
+  "hotel": true
+ },
+ "hotel-le-meridien-seoul-myeongdong": {
+  "file": "hotels-in-myeongdong-hotel-le-meridien-seoul-myeongdong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/459599650.jpg?k=a5995067ff666e603cc2b18260325fa53c5094d8a1717a38c7f7c42bf914707a",
+  "alt": "A guest room with floor-to-ceiling windows at Le Méridien Seoul Myeongdong",
+  "credit": "Photo: Le Méridien Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-westin-chosun-seoul": {
+  "file": "hotels-in-myeongdong-hotel-westin-chosun-seoul.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/933540061.jpg?k=da2454a4cc129fa62716bc87ab08e4fb13ebc66d46e2eecfbd2d8880a04cdec3",
+  "alt": "A king room with city views at The Westin Josun Seoul",
+  "credit": "Photo: The Westin Josun Seoul",
+  "hotel": true
+ },
+ "hotel-l7-myeongdong-by-lotte": {
+  "file": "hotels-in-myeongdong-hotel-l7-myeongdong-by-lotte.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/537971601.jpg?k=1a36f49fc4c7392977ed12064aacb00a3c105ce9e253942430cef0067ad6d409",
+  "alt": "A double room at L7 Myeongdong by Lotte",
+  "credit": "Photo: L7 Myeongdong by Lotte",
+  "hotel": true
+ },
+ "hotel-hotel28-myeongdong": {
+  "file": "hotels-in-myeongdong-hotel-hotel28-myeongdong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/249464497.jpg?k=61dfcaaa93b624096cd77d551fe917362739a02e413877da588d29939687ef94",
+  "alt": "A suite with a sitting area at Hotel28 Myeongdong",
+  "credit": "Photo: Hotel28 Myeongdong",
+  "hotel": true
+ },
+ "hotel-four-points-by-sheraton-seoul-myeongdong": {
+  "file": "hotels-in-myeongdong-hotel-four-points-by-sheraton-seoul-myeongdong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/439519194.jpg?k=3bfb8b7734e14c4ca069f60ee47a5b41282b3f21b1156c702d5e3f3f55c4dd09",
+  "alt": "A room with a view of N Seoul Tower at Four Points by Sheraton Josun Myeongdong",
+  "credit": "Photo: Four Points by Sheraton Josun, Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-lotte-city-seoul-myeongdong": {
+  "file": "hotels-in-myeongdong-hotel-lotte-city-seoul-myeongdong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/122934508.jpg?k=062212743411788efb3d9f9166b0277d44814db9d55b3235392ed1106a68304a",
+  "alt": "A double room with a night city view at Lotte City Hotel Myeongdong",
+  "credit": "Photo: Lotte City Hotel Myeongdong",
+  "hotel": true
+ },
+ "hotel-nine-tree": {
+  "file": "hotels-in-myeongdong-hotel-nine-tree.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/617159953.jpg?k=7aef749f6d3d8428988e4beb17d2cdeebf17ecf2d1deaed8e5a41ff126d52be3",
+  "alt": "A twin room at Nine Tree by Parnas Seoul Myeongdong 1",
+  "credit": "Photo: Nine Tree by Parnas Seoul Myeongdong 1",
+  "hotel": true
+ },
+ "hotel-sotetsu-fresa-inn-seoul-myeong-dong": {
+  "file": "hotels-in-myeongdong-hotel-sotetsu-fresa-inn-seoul-myeong-dong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/216146969.jpg?k=4b4dcd605d095da552c41aa784b73cdf8044ea98c68db3b78caa8bfc0e39ab60",
+  "alt": "A double room at Sotetsu Fresa Inn Seoul Myeongdong",
+  "credit": "Photo: Sotetsu Fresa Inn Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-solaria-nishitetsu-seoul": {
+  "file": "hotels-in-myeongdong-hotel-solaria-nishitetsu-seoul.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/769963994.jpg?k=466fe59015d7332fca25533f86be20553ddcbac18809293bb31079059aab6173",
+  "alt": "A double room at Solaria Nishitetsu Hotel Seoul Myeongdong",
+  "credit": "Photo: Solaria Nishitetsu Hotel Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-ibis-styles-seoul-myeongdong": {
+  "file": "hotels-in-myeongdong-hotel-ibis-styles-seoul-myeongdong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/946646716.jpg?k=8065a01bdd3e5818a3da0917e118cdd0f4cd1965049810434db178b83cfe477d",
+  "alt": "A double room at ibis Styles Ambassador Seoul Myeongdong",
+  "credit": "Photo: ibis Styles Ambassador Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-ara125": {
+  "file": "hotels-in-myeongdong-hotel-ara125.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/440834250.jpg?k=d54a5a0689665b46219ac3205137f8cea3a978bad00faf75ea509815e3d43dc1",
+  "alt": "A twin room at ARA125 in Myeongdong",
+  "credit": "Photo: ARA125",
+  "hotel": true
+ },
+ "hotel-seoul-tower": {
+  "file": "hotels-in-myeongdong-hotel-seoul-tower.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/487000802.jpg?k=2a7631aa241231432ef7becf6e5a965f8837c5b2c51778dfcef015757fb929c8",
+  "alt": "A twin room at Starria Hostel in Myeongdong",
+  "credit": "Photo: Starria Hostel",
+  "hotel": true
+ },
+ "hotel-slow-vibe-myeongdong": {
+  "file": "hotels-in-myeongdong-hotel-slow-vibe-myeongdong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/468224919.jpg?k=5d427cdf8661bb988577269c8f5e9d464185e731168d41ce60c649c32ede6e61",
+  "alt": "A twin room with garden-view windows at Slow Vibe Myeongdong",
+  "credit": "Photo: Slow Vibe Myeongdong",
+  "hotel": true
+ },
+ "hotel-l-39-escape": {
+  "file": "hotels-in-myeongdong-hotel-l-39-escape.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/843458592.jpg?k=1da8942e89ea45864c665279e0e332e041bd0d076916cd59cea096e84bc29080",
+  "alt": "A deep red, Parisian-style guest room at L'Escape Hotel",
+  "credit": "Photo: L'Escape Hotel",
+  "hotel": true
+ },
+ "hotel-moxy-seoul-myeongdong": {
+  "file": "hotels-in-myeongdong-hotel-moxy-seoul-myeongdong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/587048345.jpg?k=ecb5bd9acdac62e3c3995c636a68c29b2109cf25af9e00b95c806d52d7a388a0",
+  "alt": "A colorful guest room at Moxy Seoul Myeongdong",
+  "credit": "Photo: Moxy Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-aloft-seoul-myeongdong": {
+  "file": "hotels-in-myeongdong-hotel-aloft-seoul-myeongdong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/520967458.jpg?k=aa95351b2c7442c3366af47791da1300fb7d59942f434f7b2943ab75a5c44814",
+  "alt": "A bright guest room at Aloft Seoul Myeongdong",
+  "credit": "Photo: Aloft Seoul Myeongdong",
+  "hotel": true
+ }
+}

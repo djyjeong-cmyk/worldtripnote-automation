@@ -1,0 +1,198 @@
+{
+ "media": {
+  "img-myeongdong-cathedral": {
+   "id": 59,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-img1.webp",
+   "w": 940,
+   "h": 627
+  },
+  "img-seoul-station": {
+   "id": 61,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-img3.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "img-deoksugung": {
+   "id": 63,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-img5.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "img-myeongdong": {
+   "id": 64,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-img6.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "img-myeongdong-night-market": {
+   "id": 76,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-img7.webp",
+   "w": 1600,
+   "h": 1200
+  },
+  "img-namdaemun-market": {
+   "id": 66,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-img9.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "img-namsan-cable-car": {
+   "id": 67,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-img10.webp",
+   "w": 940,
+   "h": 627
+  },
+  "img-namdaemun": {
+   "id": 68,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-img11.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "img-cheonggyecheon": {
+   "id": 70,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-img13.webp",
+   "w": 940,
+   "h": 626
+  },
+  "img-namsangol-hanok-village": {
+   "id": 71,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-img14.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "img-hongdae": {
+   "id": 72,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-img15.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "img-gwanghwamun": {
+   "id": 73,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-img16.webp",
+   "w": 1280,
+   "h": 1044
+  },
+  "img-seoul-plaza": {
+   "id": 74,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-img17.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "img-myeongdong-night": {
+   "id": 75,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-img18.webp",
+   "w": 1600,
+   "h": 1200
+  },
+  "hotel-lotte-seoul-seoul": {
+   "id": 104,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-hotel-lotte-seoul-seoul-1.webp",
+   "w": 2048,
+   "h": 1367
+  },
+  "hotel-le-meridien-seoul-myeongdong": {
+   "id": 105,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-hotel-le-meridien-seoul-myeongdong-1.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-westin-chosun-seoul": {
+   "id": 106,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-hotel-westin-chosun-seoul-1.webp",
+   "w": 2048,
+   "h": 1367
+  },
+  "hotel-l7-myeongdong-by-lotte": {
+   "id": 107,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-hotel-l7-myeongdong-by-lotte-1.webp",
+   "w": 2048,
+   "h": 1367
+  },
+  "hotel-hotel28-myeongdong": {
+   "id": 108,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-hotel-hotel28-myeongdong-1.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-four-points-by-sheraton-seoul-myeongdong": {
+   "id": 109,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-hotel-four-points-by-sheraton-seoul-myeongdong-1.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-lotte-city-seoul-myeongdong": {
+   "id": 110,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-hotel-lotte-city-seoul-myeongdong-1.webp",
+   "w": 2000,
+   "h": 1333
+  },
+  "hotel-nine-tree": {
+   "id": 111,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-hotel-nine-tree-1.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-sotetsu-fresa-inn-seoul-myeong-dong": {
+   "id": 112,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-hotel-sotetsu-fresa-inn-seoul-myeong-dong-1.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-solaria-nishitetsu-seoul": {
+   "id": 113,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-hotel-solaria-nishitetsu-seoul-1.webp",
+   "w": 1200,
+   "h": 800
+  },
+  "hotel-ibis-styles-seoul-myeongdong": {
+   "id": 114,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-hotel-ibis-styles-seoul-myeongdong-1.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-ara125": {
+   "id": 115,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-hotel-ara125-1.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-seoul-tower": {
+   "id": 116,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-hotel-seoul-tower-1.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-slow-vibe-myeongdong": {
+   "id": 117,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-hotel-slow-vibe-myeongdong-1.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "featured": {
+   "id": 123,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-featured-430818518.webp",
+   "w": 2400,
+   "h": 1600
+  },
+  "hotel-l-39-escape": {
+   "id": 125,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-hotel-l-39-escape.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-moxy-seoul-myeongdong": {
+   "id": 126,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-hotel-moxy-seoul-myeongdong.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-aloft-seoul-myeongdong": {
+   "id": 127,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-myeongdong-hotel-aloft-seoul-myeongdong.webp",
+   "w": 2048,
+   "h": 1365
+  }
+ },
+ "translation_of_id": 78,
+ "post_id": 138
+}

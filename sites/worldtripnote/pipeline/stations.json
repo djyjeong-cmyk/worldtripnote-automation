@@ -1,0 +1,101 @@
+{
+ "_source": "OpenStreetMap (railway=station, station=subway), fetched 2026-12-12. Add stations for new areas with the same format.",
+ "stations": [
+  {
+   "name": "Myeongdong",
+   "lines": "Line 4",
+   "lat": 37.5609,
+   "lng": 126.98638
+  },
+  {
+   "name": "Euljiro 1-ga",
+   "lines": "Line 2",
+   "lat": 37.56595,
+   "lng": 126.98262
+  },
+  {
+   "name": "Euljiro 3-ga",
+   "lines": "Lines 2, 3",
+   "lat": 37.56643,
+   "lng": 126.99245
+  },
+  {
+   "name": "Euljiro 4-ga",
+   "lines": "Lines 2, 5",
+   "lat": 37.56664,
+   "lng": 126.99817
+  },
+  {
+   "name": "Chungmuro",
+   "lines": "Lines 3, 4",
+   "lat": 37.56135,
+   "lng": 126.99425
+  },
+  {
+   "name": "Hoehyeon",
+   "lines": "Line 4",
+   "lat": 37.5587,
+   "lng": 126.97842
+  },
+  {
+   "name": "City Hall",
+   "lines": "Lines 1, 2",
+   "lat": 37.5644,
+   "lng": 126.97596
+  },
+  {
+   "name": "Jonggak",
+   "lines": "Line 1",
+   "lat": 37.57017,
+   "lng": 126.98318
+  },
+  {
+   "name": "Gwanghwamun",
+   "lines": "Line 5",
+   "lat": 37.57162,
+   "lng": 126.9769
+  },
+  {
+   "name": "Jongno 3-ga",
+   "lines": "Lines 1, 3, 5",
+   "lat": 37.57097,
+   "lng": 126.99212
+  },
+  {
+   "name": "Seoul Station",
+   "lines": "Lines 1, 4, AREX",
+   "lat": 37.55446,
+   "lng": 126.97246
+  },
+  {
+   "name": "Incheon Int'l Airport Terminal 1",
+   "lines": "AREX",
+   "lat": 37.44716,
+   "lng": 126.45278
+  },
+  {
+   "name": "Incheon Int'l Airport Terminal 2",
+   "lines": "AREX",
+   "lat": 37.46894,
+   "lng": 126.43347
+  },
+  {
+   "name": "Airport Cargo Terminal",
+   "lines": "AREX",
+   "lat": 37.45903,
+   "lng": 126.4775
+  },
+  {
+   "name": "Unseo",
+   "lines": "AREX",
+   "lat": 37.49293,
+   "lng": 126.49381
+  },
+  {
+   "name": "Yeongjong",
+   "lines": "AREX",
+   "lat": 37.51189,
+   "lng": 126.5246
+  }
+ ]
+}

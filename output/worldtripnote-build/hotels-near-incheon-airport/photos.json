@@ -1,0 +1,253 @@
+{
+ "hotel-terminal2-transit": {
+  "file": "hotels-near-incheon-airport-hotel-terminal2-transit.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/127491711.jpg?k=6117debe2016b21e8ca5148939032b105141df7e13ef318e1233e7d85c935705",
+  "alt": "A twin room at Terminal 2 Transit Hotel Incheon Airport",
+  "credit": "Photo: Terminal 2 Transit Hotel Incheon Airport",
+  "hotel": true,
+  "crop": [
+   0.025,
+   0.1,
+   0.055,
+   0.01
+  ]
+ },
+ "hotel-incheon-airport-transit": {
+  "file": "hotels-near-incheon-airport-hotel-incheon-airport-transit.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/475897127.jpg?k=67c11018f09859052fa2856a204da748677b581643dd4025818bd31a66a71e24",
+  "alt": "A double room at Incheon Airport Transit Hotel Terminal 1",
+  "credit": "Photo: Incheon Airport Transit Hotel Terminal 1",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-hyatt-regency-incheon": {
+  "file": "hotels-near-incheon-airport-hotel-hyatt-regency-incheon.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/864422799.jpg?k=184b74a25a0151e7e5aecfb5b04bf9f5dc0b40bb2b7e14f567ab999f4384f2f9",
+  "alt": "A guest room with a king bed at Grand Hyatt Incheon",
+  "credit": "Photo: Grand Hyatt Incheon",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-hyatt-regency-incheon-paradise-city": {
+  "file": "hotels-near-incheon-airport-hotel-hyatt-regency-incheon-paradise-city.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/829683221.jpg?k=956121dba1ff5a53b82005fb28b334bd6274ee40c8185a45f90aae049d56cca6",
+  "alt": "A bright guest room with a view at Hyatt Regency Incheon Paradise City",
+  "credit": "Photo: Hyatt Regency Incheon Paradise City",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-paradise-city": {
+  "file": "hotels-near-incheon-airport-hotel-paradise-city.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/201895743.jpg?k=dd27afc1c6bde000970822d2677d21bca13a512e1fd61518722b975b9097d132",
+  "alt": "A deluxe twin room at Paradise City near Incheon Airport",
+  "credit": "Photo: Paradise City",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-best-western-premier-incheon-airport": {
+  "file": "hotels-near-incheon-airport-hotel-best-western-premier-incheon-airport.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/230204793.jpg?k=65603d8c313d9a9bef0e7d209105cbc84636c0c51342e6182c5ab67f44f73f2f",
+  "alt": "A twin room at Best Western Premier Incheon Airport Hotel",
+  "credit": "Photo: Best Western Premier Incheon Airport Hotel",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-inseupaieo-enteoteinmeonteu-rijoteu": {
+  "file": "hotels-near-incheon-airport-hotel-inseupaieo-enteoteinmeonteu-rijoteu.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/517061523.jpg?k=012df9393a1bd31b0c668988c3166e1bca322432df8396abdc7dd25368d729eb",
+  "alt": "A guest room with a sea view at INSPIRE Entertainment Resort",
+  "credit": "Photo: INSPIRE Entertainment Resort",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-nest-incheon": {
+  "file": "hotels-near-incheon-airport-hotel-nest-incheon.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/76771656.jpg?k=cb18bc0a2f169594df6936bc58410d82acef7fa319d637f6a595cc0c019034b3",
+  "alt": "A minimalist room with large windows at Nest Hotel Incheon",
+  "credit": "Photo: Nest Hotel Incheon",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-ibis-styles-ambassador-incheon-airport": {
+  "file": "hotels-near-incheon-airport-hotel-ibis-styles-ambassador-incheon-airport.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/885740698.jpg?k=81a03addc3fba6e8bf363b38a33ab60f7c1b1a94ca04140bf45451b257cda753",
+  "alt": "A double room at ibis Styles Ambassador Incheon Airport",
+  "credit": "Photo: ibis Styles Ambassador Incheon Airport",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-ora-incheon": {
+  "file": "hotels-near-incheon-airport-hotel-ora-incheon.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/740170765.jpg?k=c6f883e19f9fadd257db5a3e2027f4442e646edc2f15c095404280c8fcbe8306",
+  "alt": "A minimalist double room at Hotel ORA Incheon",
+  "credit": "Photo: Hotel ORA Incheon",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-golden-tulip-incheon-airport": {
+  "file": "hotels-near-incheon-airport-hotel-golden-tulip-incheon-airport.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/186759453.jpg?k=055d904444986e6cc1e48682515b1bfbdd0a032fdb42a4506b3a32aab54e10ae",
+  "alt": "A guest room with a sofa at Golden Tulip Incheon Airport Hotel",
+  "credit": "Photo: Golden Tulip Incheon Airport Hotel",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-deotaimhotel": {
+  "file": "hotels-near-incheon-airport-hotel-deotaimhotel.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/933573771.jpg?k=f2068d1741294b63aa0e4127d0f079d3958df7136c6d4f273cee9f4f47af8982",
+  "alt": "A bright room with a large bed at The Time Hotel Incheon Airport",
+  "credit": "Photo: The Time Hotel Incheon Airport",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-hamoni-geseuteu-hauseu": {
+  "file": "hotels-near-incheon-airport-hotel-hamoni-geseuteu-hauseu.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/385393826.jpg?k=6978d37d6cc1f301a3ee1f7f1af52434f965ca7ffcc36084af007bee38e6b7cc",
+  "alt": "A twin room at Treehouse Unseo Guesthouse",
+  "credit": "Photo: Treehouse Unseo Guesthouse",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-inceongonghang-geseuteuhauseu-el": {
+  "file": "hotels-near-incheon-airport-hotel-inceongonghang-geseuteuhauseu-el.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/740294206.jpg?k=6b3407fa0f903392949c26f67889463b56254f1fb742ca3ddb39d73fb6f1597a",
+  "alt": "A family room with several beds at Incheon Airport Guesthouse L",
+  "credit": "Photo: Incheon Airport Guesthouse L",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "featured": {
+  "file": "hotels-near-incheon-airport-featured-295025788.webp",
+  "query": "Paradise City",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/295025788.jpg?k=23404bef0acde91b7bb74a4d722d858ff79e3c5b3a80558c600ee7b3c4b6c909",
+  "alt": "Paradise City resort near Incheon Airport at dusk, with its outdoor pool lit up",
+  "credit": "Photo: Paradise City",
+  "source": "chosen",
+  "title": "Paradise City resort near Incheon Airport at dusk, with its outdoor pool lit up"
+ },
+ "img-incheon-international-airport-te": {
+  "file": "hotels-near-incheon-airport-img-incheon-international-airport-te.webp",
+  "query": "Incheon International Airport Terminal 2|인천국제공항 제2여객터미널",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/48/3396048_image2_1.JPG",
+  "alt": "Inside Incheon International Airport Terminal 2",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type3)",
+  "link": "",
+  "license": "KOGL Type3",
+  "modifiable": false,
+  "source": "kto-tour",
+  "title": "인천국제공항 제2여객터미널"
+ },
+ "img-paradise-city-incheon": {
+  "file": "hotels-near-incheon-airport-img-paradise-city-incheon.webp",
+  "query": "Paradise City Incheon|파라다이스시티",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/81/3568481_image2_1.jpg",
+  "alt": "The carousel at Wonderbox, the indoor theme park inside Paradise City near Incheon Airport",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type3)",
+  "link": "",
+  "license": "KOGL Type3",
+  "modifiable": false,
+  "source": "kto-tour",
+  "title": "파라다이스시티 원더박스"
+ },
+ "img-inspire-entertainment-resort": {
+  "file": "hotels-near-incheon-airport-img-inspire-entertainment-resort.webp",
+  "query": "Inspire Entertainment Resort|인스파이어 리조트",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Inspire_Entertainment_Resort_Exterior.jpg/1920px-Inspire_Entertainment_Resort_Exterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Inspire Entertainment Resort on Yeongjong Island, near Incheon Airport Terminal 2",
+  "credit": "Photo: Whoisim / CC BY-SA 4.0 via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Inspire_Entertainment_Resort_Exterior.jpg",
+  "license": "CC BY-SA 4.0",
+  "modifiable": true,
+  "source": "commons",
+  "title": "Inspire Entertainment Resort Exterior.jpg"
+ },
+ "img-unseo-station": {
+  "file": "hotels-near-incheon-airport-img-unseo-station.webp",
+  "query": "Unseo Station|운서역",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Unseo_Station_in_2022.jpg/1920px-Unseo_Station_in_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Unseo Station on the Airport Railroad, Yeongjong Island",
+  "credit": "Photo: Twotwo2019 / CC BY-SA 4.0 via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Unseo_Station_in_2022.jpg",
+  "license": "CC BY-SA 4.0",
+  "modifiable": true,
+  "source": "commons",
+  "title": "Unseo Station in 2022.jpg"
+ },
+ "img-incheon-international-airport-ra": {
+  "file": "hotels-near-incheon-airport-img-incheon-international-airport-ra.webp",
+  "query": "Incheon International Airport Railroad|인천공항철도",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Incheon_International_Airport_RailroadStation.jpg/1920px-Incheon_International_Airport_RailroadStation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "An Airport Railroad (AREX) train, which links Incheon Airport, Unseo and Seoul",
+  "credit": "Photo: ja:user:Sonata / CC BY-SA 3.0 via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Incheon_International_Airport_RailroadStation.jpg",
+  "license": "CC BY-SA 3.0",
+  "modifiable": true,
+  "source": "commons",
+  "title": "Incheon International Airport RailroadStation.jpg"
+ }
+}

@@ -1,0 +1,207 @@
+{
+ "_note": "WTN daily queue. The runner takes the first 'queued' item, sets it to 'drafted' or 'published'. Hotel-list posts wait for the Agoda content API (no Booking scraping in the cloud). Tour roundups wait for a tour data source.",
+ "waiting_for_data": [
+  {
+   "keyword": "hongdae seoul hotels",
+   "type": "hotel-list",
+   "needs": "hotel data API"
+  },
+  {
+   "keyword": "gangnam seoul hotels",
+   "type": "hotel-list",
+   "needs": "hotel data API"
+  },
+  {
+   "keyword": "insadong hotels + hanok stay seoul",
+   "type": "hotel-list",
+   "needs": "hotel data API"
+  },
+  {
+   "keyword": "seoul to dmz tour",
+   "type": "tour-compare",
+   "needs": "tour data source"
+  },
+  {
+   "keyword": "food tour in seoul",
+   "type": "tour-compare",
+   "needs": "tour data source"
+  },
+  {
+   "keyword": "day tour from seoul",
+   "type": "tour-compare",
+   "needs": "tour data source"
+  },
+  {
+   "keyword": "layover tour seoul",
+   "type": "tour-compare",
+   "needs": "tour data source"
+  }
+ ],
+ "queue": [
+  {
+   "keyword": "korea power adapter",
+   "slug": "korea-power-adapter",
+   "type": "how-to",
+   "category": "essentials",
+   "angle": "Plug type C/F, 220V, what to buy before you fly; covers 'south korea power plug adapter' and 'korea power outlet adapter'",
+   "volume": 2940,
+   "kd": "0",
+   "cpc": "0.45",
+   "status": "queued"
+  },
+  {
+   "keyword": "wowpass vs tmoney",
+   "slug": "wowpass-vs-t-money",
+   "type": "comparison",
+   "category": "transport",
+   "angle": "WOWPASS vs T-money vs Climate Card: which card for which trip; covers 'climate card vs t-money', 'wowpass card'",
+   "volume": 150,
+   "kd": "0",
+   "cpc": "",
+   "status": "queued"
+  },
+  {
+   "keyword": "incheon airport to seoul station",
+   "slug": "incheon-airport-to-seoul",
+   "type": "how-to",
+   "category": "transport",
+   "angle": "Every way from Incheon Airport into Seoul: AREX express/all-stop, limousine buses, taxi; covers 'incheon airport transfer to seoul'",
+   "volume": 430,
+   "kd": "7",
+   "cpc": "2.25",
+   "status": "queued"
+  },
+  {
+   "keyword": "itinerary for south korea",
+   "slug": "south-korea-itinerary-7-days",
+   "type": "itinerary",
+   "category": "itineraries",
+   "angle": "7-day first-trip itinerary (Seoul + Busan); covers '7 day itinerary south korea'",
+   "volume": 890,
+   "kd": "0",
+   "cpc": "4.17",
+   "status": "queued"
+  },
+  {
+   "keyword": "cherry blossom in korea",
+   "slug": "cherry-blossom-korea",
+   "type": "attraction",
+   "category": "things-to-do",
+   "angle": "When and where cherry blossoms bloom in Korea (forecast sources, Seoul/Jinhae/Gyeongju spots)",
+   "volume": 2190,
+   "kd": "0",
+   "cpc": "1.31",
+   "status": "queued"
+  },
+  {
+   "keyword": "t-money card",
+   "slug": "t-money-card-guide",
+   "type": "how-to",
+   "category": "transport",
+   "angle": "How to buy, top up and use T-money; Apple Wallet; airport purchase; covers 'where to buy t-money card', 't-money card apple wallet'",
+   "volume": 2770,
+   "kd": "20",
+   "cpc": "3.41",
+   "status": "queued"
+  },
+  {
+   "keyword": "korea travel insurance",
+   "slug": "korea-travel-insurance",
+   "type": "comparison",
+   "category": "essentials",
+   "angle": "Do you need travel insurance for Korea, what to cover, how to compare (no fake quotes)",
+   "volume": 120,
+   "kd": "0",
+   "cpc": "23.54",
+   "status": "queued"
+  },
+  {
+   "keyword": "ktx from seoul to busan",
+   "slug": "ktx-seoul-to-busan",
+   "type": "how-to",
+   "category": "transport",
+   "angle": "KTX Seoul to Busan: stations, booking on Korail, Korea Rail Pass, economy vs first; covers 'ktx economy vs first class'",
+   "volume": 2880,
+   "kd": "17",
+   "cpc": "3.76",
+   "status": "queued"
+  },
+  {
+   "keyword": "things to do in busan",
+   "slug": "things-to-do-in-busan",
+   "type": "list",
+   "category": "things-to-do",
+   "angle": "Top things to do in Busan by area",
+   "volume": 3810,
+   "kd": "0",
+   "cpc": "0.87",
+   "status": "queued"
+  },
+  {
+   "keyword": "seoul gimpo airport to incheon airport",
+   "slug": "gimpo-to-incheon-airport",
+   "type": "how-to",
+   "category": "transport",
+   "angle": "Transfer between Gimpo and Incheon: AREX, bus, taxi, timing",
+   "volume": 140,
+   "kd": "0",
+   "cpc": "0.28",
+   "status": "queued"
+  },
+  {
+   "keyword": "itinerary for seoul korea",
+   "slug": "seoul-itinerary",
+   "type": "itinerary",
+   "category": "itineraries",
+   "angle": "3-day and 5-day Seoul itineraries",
+   "volume": 480,
+   "kd": "0",
+   "cpc": "1.79",
+   "status": "queued"
+  },
+  {
+   "keyword": "seoul at night",
+   "slug": "seoul-at-night",
+   "type": "attraction",
+   "category": "things-to-do",
+   "angle": "Best things to do in Seoul at night",
+   "volume": 1720,
+   "kd": "0",
+   "cpc": "0.15",
+   "status": "queued"
+  },
+  {
+   "keyword": "10 day itinerary south korea",
+   "slug": "south-korea-itinerary-10-days",
+   "type": "itinerary",
+   "category": "itineraries",
+   "angle": "10-day Korea route: Seoul, Gyeongju, Busan, Jeju option",
+   "volume": 370,
+   "kd": "0",
+   "cpc": "4.6",
+   "status": "queued"
+  },
+  {
+   "keyword": "things to do near seoul incheon airport",
+   "slug": "things-to-do-near-incheon-airport",
+   "type": "list",
+   "category": "things-to-do",
+   "angle": "Layover ideas near Incheon Airport; links to the airport hotel guide",
+   "volume": 90,
+   "kd": "0",
+   "cpc": "0.66",
+   "status": "queued"
+  },
+  {
+   "keyword": "things to do in jeju island korea",
+   "slug": "things-to-do-in-jeju",
+   "type": "list",
+   "category": "things-to-do",
+   "angle": "Top things to do on Jeju by area",
+   "volume": 1900,
+   "kd": "0",
+   "cpc": "1",
+   "status": "queued"
+  }
+ ]
+}

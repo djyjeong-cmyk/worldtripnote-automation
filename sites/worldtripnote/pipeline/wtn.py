@@ -410,7 +410,7 @@ def review_sheet(spec, picks, path):
         font = ImageFont.truetype('/System/Library/Fonts/AppleSDGothicNeo.ttc', 13)
     except Exception:
         font = None
-    keys = [k for k, _ in image_slots(spec) if k in picks]
+    keys = [k for k, _ in image_slots(spec) if k in picks and (path.parent / 'img' / picks[k]['file']).exists()]
     w, h = 300, 200
     sheet = Image.new('RGB', (3 * w, max(1, (len(keys) + 2) // 3) * (h + 44)), 'white')
     d = ImageDraw.Draw(sheet)

@@ -22,13 +22,12 @@ FILES = [
 GLOBS = [f'{W}/pipeline/specs/*.json', 'output/worldtripnote-build/*/published.json',
          'output/worldtripnote-build/*/photos.json']
 EXTRA = {  # generated files: path in repo -> content
-    '.github/workflows/wtn-daily.yml': (SRC / W / 'automation/wtn-daily.yml').read_text(encoding='utf-8'),
     'requirements.txt': 'Pillow>=10\n',
     '.gitignore': '.env\n*.env\n**/auth.json\n__pycache__/\noutput/wtn-daily/\noutput/worldtripnote-build/*/img/\n'
                   'output/worldtripnote-build/*/post.html\noutput/worldtripnote-build/*/picks.jpg\n.DS_Store\n',
     'README.md': '# World Trip Note automation\n\nDaily post pipeline for worldtripnote.com: a topic calendar, '
-                 'a Codex writer that produces JSON specs, and a Python renderer/QA/publisher.\n'
-                 'Secrets live in GitHub Actions secrets only. See sites/worldtripnote/pipeline/WRITER.md.\n',
+                 'a Claude cloud scheduled task that writes JSON specs, and a Python renderer/QA/publisher.\n'
+                 'Secrets live only in the cloud environment variables, never in this repository. See sites/worldtripnote/pipeline/WRITER.md.\n',
 }
 
 

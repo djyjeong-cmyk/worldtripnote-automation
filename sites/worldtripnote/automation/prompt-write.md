@@ -23,4 +23,4 @@ a FAQ with 5-7 questions people really search, internal links to our published g
 (relative URLs /<slug>/; published: {published}), and the minimum words/images/links for the type in WRITER.md.
 Use the main keyword in the first paragraph and one H2; cover the related searches in the angle naturally.
 
-Write only the JSON file. Do not run the publish step and do not edit any code or other files.
+Write only the JSON file. Do not edit any code or other files.

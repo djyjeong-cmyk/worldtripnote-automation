@@ -1,0 +1,779 @@
+{
+ "slug": "cheap-hotels-in-seoul-zh-tw",
+ "title": "首爾平價住宿推薦10間｜評分8.5以上便宜飯店分區整理【2026最新】",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "seoul",
+ "keyword": "首爾 平價住宿",
+ "checked": "2026-12-19",
+ "excerpt": "首爾便宜飯店10間，全部評分8.5以上。弘大、明洞、仁寺洞、東大門、江南分區推薦，還有平價韓屋。",
+ "summary": [
+  "綜合第一名是Nesto弘大；想在古宮附近便宜住韓屋，選首爾DAAM韓屋飯店。",
+  "想在明洞正中心住便宜單人房選ARA125，江南選GOYOO INN & homes。",
+  "平價住宿最多的是機場鐵路直達的弘大；家庭旅遊選房間較大的東大門。"
+ ],
+ "cta": {
+  "label": "比較首爾平價飯店",
+  "search": "Seoul",
+  "button": "查看首爾平價飯店",
+  "note": "房價每天變動，請輸入日期確認。"
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/597705965.jpg?k=687a25f469896a0f085616761387b5086c15a326a46c89086794c81f4a4f55e8",
+  "alt": "夜晚首爾DAAM韓屋飯店的庭院入口",
+  "credit": "Photo: Hanok Hotel DAAM Seoul"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>首爾平價住宿最推薦的是Nesto弘大、古宮附近的首爾DAAM韓屋飯店，以及江南的GOYOO INN & homes，三間評分都在9分以上。</strong>首爾是亞洲大城市中最容易用小預算住得舒服的地方之一：小飯店和民宿乾淨、安全、離地鐵站近，幾乎不必為了便宜犧牲舒適。從台灣飛首爾只要兩個多小時，住宿省下來的錢，剛好拿去吃美食、逛街。"
+  },
+  {
+   "t": "p",
+   "text": "這篇從弘大、明洞、仁寺洞與古宮周邊、東大門、江南五個區域，挑出10間首爾便宜飯店。每一間評分都在8.5以上，附上官方照片、住客最愛與最常抱怨的地方，以及依日期查詢即時房價的連結。依序介紹比較表、地圖、區域比較、每間飯店的詳細評價和省錢技巧，趕時間的話只看「懶人包」也可以。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "我們怎麼挑",
+   "text": "我們在Booking.com搜尋首爾平價價位、評分8分以上的住宿，只留下評論數多、步行約10分鐘內有地鐵站、而且有獨立房型的地方。飯店無法付費上榜。房價每天變動，所以只標示價位等級並附上即時房價連結，不寫固定價格。"
+  },
+  {
+   "t": "picks",
+   "title": "懶人包：首爾平價住宿推薦",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "綜合第一",
+     "hotel": "Nesto弘大"
+    },
+    {
+     "icon": "🏯",
+     "label": "平價韓屋首選",
+     "hotel": "首爾DAAM韓屋飯店"
+    },
+    {
+     "icon": "📍",
+     "label": "明洞首選",
+     "hotel": "ARA125"
+    },
+    {
+     "icon": "💎",
+     "label": "江南首選",
+     "hotel": "GOYOO INN & homes"
+    },
+    {
+     "icon": "👨‍👩‍👧",
+     "label": "家庭旅遊首選",
+     "hotel": "東大門Acube飯店"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "首爾平價飯店一覽比較"
+  },
+  {
+   "t": "p",
+   "text": "10間住宿整理成一張表，點飯店名稱就能查看你日期的即時房價。"
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "首爾",
+   "hotels": "all",
+   "zoom": "12",
+   "height": "560",
+   "lead": "本文所有飯店都在這張地圖上，附照片、評分與即時房價："
+  },
+  {
+   "t": "h2",
+   "text": "首爾哪一區便宜飯店最多？"
+  },
+  {
+   "t": "p",
+   "text": "首爾到處都有平價住宿，但不同區域的CP值差很多。最划算的通常是小飯店多、彼此競爭，而且有一條地鐵線能不轉車直達景點的區域。反過來說，離車站遠或在陡坡上的住宿，看起來便宜，每天移動卻很累，所以這篇沒有選。"
+  },
+  {
+   "t": "compare",
+   "title": "首爾平價住宿最多的區域",
+   "items": [
+    {
+     "name": "弘大",
+     "label": "CP值最高",
+     "specs": {
+      "地鐵": "弘大入口（2號線、機場鐵路）",
+      "機場交通": "機場鐵路直達",
+      "氛圍": "年輕、夜生活、咖啡廳"
+     },
+     "pros": [
+      "平價選擇最多",
+      "機場鐵路直達"
+     ],
+     "cons": [
+      "週末晚上比較吵"
+     ],
+     "button": "查看弘大平價飯店",
+     "search": "Hongdae, Seoul",
+     "best": true
+    },
+    {
+     "name": "明洞",
+     "label": "第一次去首爾最推薦",
+     "specs": {
+      "地鐵": "2、4號線",
+      "機場交通": "機場巴士，或機場鐵路到首爾站",
+      "氛圍": "購物、路邊小吃"
+     },
+     "pros": [
+      "走路到商店街和南山",
+      "位置最中心"
+     ],
+     "cons": [
+      "房間小",
+      "人潮多"
+     ],
+     "button": "查看明洞平價飯店",
+     "search": "Myeongdong, Seoul"
+    },
+    {
+     "name": "仁寺洞與鍾路",
+     "label": "逛古宮首選",
+     "specs": {
+      "地鐵": "安國（3號線）、鍾路3街",
+      "機場交通": "機場巴士",
+      "氛圍": "傳統、茶館、韓屋"
+     },
+     "pros": [
+      "走路到景福宮和北村",
+      "可住韓屋"
+     ],
+     "cons": [
+      "深夜比較安靜"
+     ],
+     "button": "查看仁寺洞平價飯店",
+     "search": "Insadong, Seoul"
+    },
+    {
+     "name": "東大門",
+     "label": "家庭與夜間購物",
+     "specs": {
+      "地鐵": "1、2、4、5號線",
+      "機場交通": "機場巴士",
+      "氛圍": "夜市、DDP"
+     },
+     "pros": [
+      "同樣價格房間較大",
+      "四條地鐵線"
+     ],
+     "cons": [
+      "街景較普通"
+     ],
+     "button": "查看東大門平價飯店",
+     "search": "Dongdaemun, Seoul"
+    },
+    {
+     "name": "江南",
+     "label": "想住新房間",
+     "specs": {
+      "地鐵": "2、7、9號線",
+      "機場交通": "機場巴士，或機場鐵路轉9號線",
+      "氛圍": "現代、購物、醫美診所"
+     },
+     "pros": [
+      "較新的小飯店",
+      "巷弄安靜"
+     ],
+     "cons": [
+      "離古宮遠"
+     ],
+     "button": "查看江南平價飯店",
+     "search": "Gangnam, Seoul"
+    }
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Hongdae|홍대",
+   "alt": "首爾弘大熱鬧的購物街"
+  },
+  {
+   "t": "h2",
+   "text": "弘大平價飯店推薦"
+  },
+  {
+   "t": "p",
+   "text": "弘大是首爾平價住宿最多的區域，從仁川機場搭機場鐵路可以不轉車直達弘大入口站。下面兩間就在9號出口附近，是首爾評分數一數二的平價飯店。附近還有延南洞咖啡街和京義線林道，營業到深夜的餐廳也很多。"
+  },
+  {
+   "t": "hotel",
+   "badge": "首選",
+   "booking": "nesto-hongdae",
+   "price": "$",
+   "rating": "9.3",
+   "highlight": "員工9.9分、CP值最高",
+   "area": "弘大入口站附近",
+   "reasons": [
+    "近800則評論9.3分，員工9.9分",
+    "有獨立房也有床位，一個人、情侶都適合",
+    "步行即到弘大入口站（2號線、機場鐵路）"
+   ],
+   "name": "Nesto弘大",
+   "hcid": 15759210,
+   "lat": 37.55647,
+   "lng": 126.93801,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/845081077.jpg?k=44f0d9bb2ad694f3718ee320a646b51863724f119fd40370fe965e4c44643618",
+   "photo_alt": "Nesto弘大燈光柔和的雙人房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/823647994.jpg?k=1f33495e829d76859121bf2e5eae41e7efd6a218a0bc92c937fb342d4653d906",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/845080826.jpg?k=6b090c2b9e178e6f3e393cf51b5ebcaefc37bc7d7d906b7571425da6601088a6",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/845080922.jpg?k=fe8c54930db0acb6be63463a64898512ab2214ab0030bc9965a8418c1b8a094a"
+   ],
+   "name_en": "Nesto Hongdae"
+  },
+  {
+   "t": "p",
+   "text": "Nesto弘大是我們評選的首爾平價住宿綜合第一名。這裡同時有簡單的獨立房和床位，適合情侶、朋友，以及預算最緊的背包客。弘大入口站就是機場鐵路的車站，不用拖著大行李走很遠。房間不大但很新，接近滿分的員工評分要歸功於櫃台人員。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>員工9.9、位置9.6、CP值9.3。很多評論直接點名幫忙的員工，也稱讚房間乾淨、離地鐵近。缺點是青旅型住宿常見的問題：有人晚歸時床位房會吵，住滿時空氣容易悶。"
+  },
+  {
+   "t": "take",
+   "text": "首爾CP值之王，淺眠的人建議訂獨立房。"
+  },
+  {
+   "t": "hotel",
+   "badge": "平價",
+   "booking": "firststay-hongdae",
+   "price": "$",
+   "rating": "9.1",
+   "highlight": "安靜乾淨的獨立房",
+   "area": "弘大入口站附近",
+   "reasons": [
+    "1,000則以上評論9.1分，員工9.8分",
+    "獨立房，床舒服，有壁掛電視",
+    "緊鄰弘大入口站和機場鐵路"
+   ],
+   "name": "弘大Firststay飯店",
+   "hcid": 12614587,
+   "lat": 37.55649,
+   "lng": 126.93768,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/600968994.jpg?k=9df21ce94ba76dd29cb2ae31042a8c1fa9183e5910c07473f1f42c714ab2b674",
+   "photo_alt": "弘大Firststay飯店明亮的雙人房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/596230182.jpg?k=a3a331d5c1206c83a01ae9a5f2bb8adc033a209c0e276a099f7cbf741ec2a74a",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/604144231.jpg?k=3c8d6e1a7bacbd10aa0ec78944a4d3633326c50f94591f40fd6ce6da1631a8fe",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/600968997.jpg?k=323d993459d7a05e29ccf4e52e6f79a5a42907ddc08a863092e6c07c3939c932"
+   ],
+   "name_en": "Hotel Firststay Hongdae"
+  },
+  {
+   "t": "p",
+   "text": "弘大Firststay飯店是Nesto隔壁、只有獨立房的小飯店。比青旅安靜一點，舒服的床、兩個枕頭、電視、私人衛浴，住幾晚需要的都有。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>位置9.5、員工9.8、舒適度9.2都很高，住客喜歡安靜的房間和方便的機場鐵路。小缺點是房間燈光偏暗，也有人希望入住前寄放行李能更順利。"
+  },
+  {
+   "t": "take",
+   "text": "想要獨立房、建築更安靜的話，選這間比Nesto適合。"
+  },
+  {
+   "t": "h2",
+   "text": "明洞平價飯店推薦"
+  },
+  {
+   "t": "p",
+   "text": "明洞是首爾最中心的區域，但房間小、房價也漲得快。這兩間讓你保有好位置，又不用付高價。明洞會說中文的店家和換錢所也很多，第一次去韓國也很安心。"
+  },
+  {
+   "t": "hotel",
+   "badge": "平價",
+   "booking": "ara125",
+   "price": "$",
+   "rating": "8.8",
+   "highlight": "獨立房，位置9.8分",
+   "area": "明洞北側",
+   "reasons": [
+    "1,200則以上評論8.8分，位置9.8分",
+    "有電視和冷氣的獨立房，部分有市景",
+    "步行即到乙支路入口站（2號線）"
+   ],
+   "name": "ARA125",
+   "hcid": 9041108,
+   "lat": 37.56472,
+   "lng": 126.98453,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/440834250.jpg?k=d54a5a0689665b46219ac3205137f8cea3a978bad00faf75ea509815e3d43dc1",
+   "photo_alt": "ARA125簡單的獨立房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/440832078.jpg?k=050cda52fc81c75f355c29f0be418a1401d4ab6d57a4bb86e5fba8ae70daa4b2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/440832044.jpg?k=18f0177c4efe15cafc74d114fe5dbdb6c3a79daf6f9d770c3953c059d433ce3f",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/440832042.jpg?k=ef4214454d225c17cea9db41d7f4cde6c8c8fc49072d7896ca928897a3988270"
+   ],
+   "name_en": "ARA125"
+  },
+  {
+   "t": "p",
+   "text": "ARA125是明洞北側的小型平價住宿，就在購物街和2號線旁邊。房間簡單，部分有市景，還有共用交誼廳和洗衣房。想在明洞正中心住獨立房，這是最便宜的方法。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>位置9.8、CP值9.0非常出色，住客喜歡親切的員工和洗衣設備。淺眠的人要注意：有幾則評論提到街道噪音，窗簾無法完全遮光，床也偏硬。"
+  },
+  {
+   "t": "take",
+   "text": "這個價格有這個位置無敵，帶上耳塞和眼罩，當明洞據點完全沒問題。"
+  },
+  {
+   "t": "hotel",
+   "badge": "平價",
+   "booking": "the-m-seoul",
+   "price": "$",
+   "rating": "8.5",
+   "highlight": "大型又可靠的平價飯店",
+   "area": "會賢，首爾站與明洞之間",
+   "reasons": [
+    "日系商務飯店，2,200則以上評論，員工9.2分",
+    "健身房、24小時櫃台、洗衣房",
+    "步行到明洞、南大門市場、首爾站"
+   ],
+   "name": "首爾明洞相鐵Splaisir飯店",
+   "hcid": 1472963,
+   "lat": 37.56217,
+   "lng": 126.97871,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/522200517.jpg?k=49ca6fe9cde466b38aa02d94d7630ecbf2e5bfdff739d9bac55e5d1290ddeb8d",
+   "photo_alt": "首爾相鐵Splaisir飯店的雙人房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/144503552.jpg?k=2eb9c725b55a68456af1952d9f3d1b322c6364e5f8f8b40c7fa919b66184ff12",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/810511168.jpg?k=c125b17e11891b3940a8578d22f7096b14c5435d305e35c4941cde2ca4b1f80e",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/428629699.jpg?k=563d2dff03fc1347c49fa7e2c1a91d2d2df2631feb1c61bc15a843e9db5b69a9"
+   ],
+   "name_en": "Sotetsu Hotels The Splaisir Seoul Myeongdong"
+  },
+  {
+   "t": "p",
+   "text": "首爾明洞相鐵Splaisir飯店是日本連鎖品牌的大型商務飯店，位在首爾站和明洞之間。有24小時櫃台、小健身房和洗衣房，是正規飯店，價格卻和很多民宿差不多。南大門市場和明洞商圈都走得到。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>員工9.2、位置9.1，住客形容這是一間管理得很好的大飯店，房間乾淨舒適，附近便利商店也多。抱怨的是：部分房間除了床沒地方坐、尖峰時段電梯慢、熱水壺電線太短。"
+  },
+  {
+   "t": "take",
+   "text": "不踩雷的安心選擇，特別適合搭火車到首爾站的人。"
+  },
+  {
+   "t": "img",
+   "query": "Myeong-dong|명동",
+   "alt": "黃昏時明洞的路邊攤"
+  },
+  {
+   "t": "h2",
+   "text": "古宮附近平價飯店推薦：仁寺洞與鍾路"
+  },
+  {
+   "t": "p",
+   "text": "仁寺洞、鍾路和北村位在景福宮與昌德宮之間。這是體驗傳統首爾最好的區域，不用付豪華飯店的價格也能住韓屋。如果要租韓服逛古宮，住這一區換衣服和移動都輕鬆很多。"
+  },
+  {
+   "t": "hotel",
+   "badge": "平價",
+   "booking": "dam",
+   "price": "$",
+   "rating": "9.1",
+   "highlight": "古宮附近的韓屋住宿",
+   "area": "益善洞，安國站與鍾路3街站附近",
+   "reasons": [
+    "2,300則以上評論9.1分，位置9.6分",
+    "木格門的傳統韓屋設計，有獨立房和床位",
+    "提供早餐，步行到仁寺洞、益善洞與古宮"
+   ],
+   "name": "首爾DAAM韓屋飯店",
+   "hcid": 11714858,
+   "lat": 37.57642,
+   "lng": 126.9896,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/570388596.jpg?k=a8d8bd0d64d03a237a65ef994dd96d9f0972eb0229d529568a063648401c50be",
+   "photo_alt": "首爾DAAM韓屋飯店有木格門和地鋪床的客房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/597705965.jpg?k=687a25f469896a0f085616761387b5086c15a326a46c89086794c81f4a4f55e8",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/570340706.jpg?k=2cd0fffaacd73b5004255d2f3e014ede916b669de529bf6b23373c970bf355fc",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/570388480.jpg?k=9578869461680e32e6286c1de291c8f049692fe8c89a1fbe09abc13788d026cd"
+   ],
+   "name_en": "Hanok Hotel DAAM Seoul"
+  },
+  {
+   "t": "p",
+   "text": "首爾DAAM韓屋飯店是益善洞附近的韓屋風飯店，益善洞是首爾最有味道的巷弄之一，滿是咖啡廳和改建韓屋。客房用溫暖的木頭、紙門和貼近地面的床，可以選獨立房或共用房的床位。仁寺洞、昌德宮、鍾路3街站都走路就到。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>位置9.6、員工9.5、舒適度9.3都很高，住客大讚氣氛、早餐和住起來很安心。要知道兩件事：貼近地面的矮床需要習慣，夏天共用房的冷氣可能不夠強。"
+  },
+  {
+   "t": "take",
+   "text": "在首爾市中心最便宜住韓屋的方法，想完整體驗就訂獨立房。"
+  },
+  {
+   "t": "hotel",
+   "badge": "平價",
+   "booking": "ibis-ambassador-insadong",
+   "price": "$",
+   "rating": "8.6",
+   "highlight": "仁寺洞旁的可靠連鎖",
+   "area": "仁寺洞，安國站附近",
+   "reasons": [
+    "1,200則以上評論8.6分，位置9.4分",
+    "健身房、24小時櫃台、無障礙客房",
+    "步行到仁寺洞、北村、景福宮"
+   ],
+   "name": "首爾仁寺洞宜必思大使飯店",
+   "hcid": 469843,
+   "lat": 37.5743,
+   "lng": 126.98939,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/949849243.jpg?k=bc46ed3f2b62bef671a1dd3c8097fe78e5ca14011a4c02683e267d35537b620a",
+   "photo_alt": "首爾仁寺洞宜必思大使飯店的白色雙床房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/949849132.jpg?k=6ed9946f68dedacc022388910030c7f9b2cd0a86dab2ab013082107cab3e1405",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/949849205.jpg?k=1fe69b5ecaa27bd5255a14368f33b4d55bbf92e82e2f2d220214b99ed7d9d82c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/916585631.jpg?k=5b61dc85bcb8ea2824a7963f6ba88eeaa5930bf40764875d8e5b8250aada59c0"
+   ],
+   "name_en": "ibis Ambassador Seoul Insadong"
+  },
+  {
+   "t": "p",
+   "text": "首爾仁寺洞宜必思大使飯店是仁寺洞邊緣的現代連鎖飯店，離3號線安國站約5分鐘。房間小巧但好用，可以走路到仁寺洞茶館、北村韓屋村和景福宮。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>位置9.4、員工9.3特別突出，住客喜歡新穎的房間和走路就到的景點。缺點是早餐不一定合口味、淋浴間小、浴室有門檻。"
+  },
+  {
+   "t": "take",
+   "text": "比起民宿更喜歡連鎖飯店的人，逛古宮和北村的可靠據點，雅高會員還能累積點數。"
+  },
+  {
+   "t": "img",
+   "query": "Insadong|인사동",
+   "alt": "首爾仁寺洞街上的傳統商店"
+  },
+  {
+   "t": "h2",
+   "text": "東大門平價飯店推薦"
+  },
+  {
+   "t": "p",
+   "text": "東大門很適合家庭和夜貓子：同樣預算房間通常比較大，四條地鐵線在這裡交會，服飾商場營業到很晚。搭地鐵到廣藏市場吃小吃也很快。"
+  },
+  {
+   "t": "hotel",
+   "badge": "平價",
+   "booking": "acubhe-dongdaemun",
+   "price": "$",
+   "rating": "8.7",
+   "highlight": "家庭房、四條地鐵線",
+   "area": "新堂洞，東大門歷史文化公園站附近",
+   "reasons": [
+    "近750則評論8.7分，員工9.4分",
+    "家庭房、露台、每日打掃",
+    "步行即到東大門商場和DDP"
+   ],
+   "name": "東大門Acube飯店",
+   "hcid": 1555962,
+   "lat": 37.56614,
+   "lng": 127.00168,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/923869321.jpg?k=7b3ab74d9ef367270a3d8c353b30e5c0c6e05f8ac84d4283bf9f2924524c4998",
+   "photo_alt": "東大門Acube飯店明亮的雙人房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/888842785.jpg?k=b8ca228df4ca77d890784644c1c7e0216a8eb57d2371c2800f3372036f67ee48",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/938463768.jpg?k=7796274bb7ede3e37da5a7645cfaf871b24623282ee19b1fdddcc50f8d86415a",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/923880647.jpg?k=6c79f43b6ede3e25078e8c57281d0ee37b90d92525dba5a93ecc452cbd7acfb6"
+   ],
+   "name_en": "Acube Hotel Dongdaemun"
+  },
+  {
+   "t": "p",
+   "text": "東大門Acube飯店是一間現代小飯店，離2、4、5號線交會的東大門歷史文化公園站只要幾分鐘。這個價位少見的家庭房是它的強項，DDP和東大門服飾商場都走路就到。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>乾淨與舒適度9.1，住客提到床很好睡、淋浴水量強、每天打掃、員工親切。抱怨都是小事：部分房間比照片小，電梯裡的地毯會卡到行李箱輪子。"
+  },
+  {
+   "t": "take",
+   "text": "需要大房間的家庭，這是首爾最好的平價飯店。"
+  },
+  {
+   "t": "img",
+   "query": "Dongdaemun Design Plaza|동대문디자인플라자",
+   "alt": "東大門設計廣場曲線的銀色建築"
+  },
+  {
+   "t": "h2",
+   "text": "江南平價飯店推薦"
+  },
+  {
+   "t": "p",
+   "text": "江南給人很貴的印象，但巷子裡藏著幾間首爾評分最高的小飯店，而且比其他區的平價住宿更新。要去林蔭道、COEX或醫美診所的人也很方便。"
+  },
+  {
+   "t": "hotel",
+   "badge": "平價",
+   "booking": "goyoo-inn-amp-homes",
+   "price": "$",
+   "rating": "9.2",
+   "highlight": "舒適度9.7、屋頂露台",
+   "area": "宣陵站附近",
+   "reasons": [
+    "9.2分，舒適度9.7、員工9.6",
+    "防滑拖鞋、會說英文的員工等貼心細節",
+    "距宣陵站（2號線、水仁盆唐線）6分鐘"
+   ],
+   "name": "GOYOO INN & homes",
+   "hcid": 14399795,
+   "lat": 37.50648,
+   "lng": 127.0517,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/737437605.jpg?k=ac826cd5a8ae82ef7af73d972c01693d092b0d337a637eb400a2cc84bdd0e756",
+   "photo_alt": "GOYOO INN & homes的客房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/737438518.jpg?k=e46e5919cba79e561315465070b9e9488532b7da71a1b0008338d58230af9404",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/737437611.jpg?k=36cd3c2aea0f7c1f88c09d52f0083fff296aa9801fc075045f2d1571d37e7881",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/737437610.jpg?k=239539d8f3bc9e760b84e950fcbdf54ef9b00821b0b7b30ded88ae18959fa9a4"
+   ],
+   "name_en": "GOYOO INN & homes"
+  },
+  {
+   "t": "p",
+   "text": "GOYOO INN & homes是宣陵站附近的新小飯店，評分在江南名列前茅。沒有大廳和餐廳，但房間一塵不染，員工評價也是最高等級。2號線可以不轉車跑遍市區。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>舒適度9.7、員工9.6、乾淨度9.5非常出色，住客提到英文流利和讓住宿更輕鬆的小細節。代價是：沒有大廳、浴室小、沒有收納行李的抽屜。"
+  },
+  {
+   "t": "take",
+   "text": "比起飯店設施更在意房間品質的話，這是江南最好的平價飯店。"
+  },
+  {
+   "t": "hotel",
+   "badge": "平價",
+   "booking": "elriena",
+   "price": "$$",
+   "rating": "9.1",
+   "highlight": "平價就能住的正規飯店",
+   "area": "論峴洞，鶴洞站附近",
+   "reasons": [
+    "9.1分，員工9.6、CP值9.2",
+    "健身房、客房服務、家庭房",
+    "距鶴洞站（7號線）6分鐘"
+   ],
+   "name": "首爾江南Eliena酒店",
+   "hcid": 13254380,
+   "lat": 37.51122,
+   "lng": 127.0317,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/646378602.jpg?k=3048b993c5564d8fc7756251585092ac922afc124a93b66b4e370a68f0885bec",
+   "photo_alt": "首爾江南Eliena酒店的客房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/625031747.jpg?k=8d8f93eebb97cf76d0799c934cbfbe639e547431fdbfeb218e0b8131c7c75192",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/642832605.jpg?k=60efef25ff89fa028d8acb3985bcc2c27708b7e3df343752de25b2e4f9691c97",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/635452255.jpg?k=110b407f499511da3311efddbc5cbf03dc8bd1d062ed98743eab55b44d37c78e"
+   ],
+   "name_en": "Eliena Hotel Seoul Gangnam"
+  },
+  {
+   "t": "p",
+   "text": "首爾江南Eliena酒店比其他幾間稍微貴一點，但評分跟豪華飯店一樣高。這是論峴洞一間新穎優雅的飯店，有健身房、客房服務和家庭房，離7號線鶴洞站6分鐘。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>員工9.6、乾淨度9.4、CP值9.2非常出色，住客稱讚早餐和親切的團隊。小抱怨：毛巾偏硬，加枕頭要另外收費。"
+  },
+  {
+   "t": "take",
+   "text": "想用接近平價的預算享受正規飯店服務，多花一點很值得。"
+  },
+  {
+   "t": "hotel",
+   "badge": "平價",
+   "booking": "slow-vibe-myeongdong",
+   "price": "$",
+   "rating": "8.6",
+   "highlight": "有家庭房的民宿",
+   "area": "明洞南側，南山腳下",
+   "reasons": [
+    "有家庭房、露台和庭院的民宿",
+    "每間都有熱水壺和書桌，每日打掃",
+    "南山腳下的安靜街道"
+   ],
+   "name": "Slow Vibe明洞民宿",
+   "hcid": 10242277,
+   "lat": 37.55891,
+   "lng": 126.98511,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/468224919.jpg?k=5d427cdf8661bb988577269c8f5e9d464185e731168d41ce60c649c32ede6e61",
+   "photo_alt": "Slow Vibe明洞民宿的客房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/468225172.jpg?k=dde0afab9c793e798597c446e9164f06f0cf08a780b5a0918db80ebb5316fc7e",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/468224882.jpg?k=aa4b9244c8065d7e38e40bcfdcbdea1424ca0c380d125638560d8445e35af529",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/518084851.jpg?k=1c74a41b54e77dad726a5c044e9f551a725fb1ecc47d7160d360895c0abf5981"
+   ],
+   "name_en": "Slow Vibe Myeongdong"
+  },
+  {
+   "t": "p",
+   "text": "再推薦一間給團體：Slow Vibe明洞民宿是明洞南側、南山腳下的溫馨民宿。有家庭房、露台和庭院，是家庭或朋友團在明洞附近最便宜的住法之一。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客喜歡員工、好睡的床和簡單的入住流程。訂房前要知道：部分房間是共用衛浴，民宿在陡坡上，拖重行李很辛苦，夏天房間容易熱。"
+  },
+  {
+   "t": "take",
+   "text": "不介意走一小段上坡的家庭和團體很適合。"
+  },
+  {
+   "t": "h2",
+   "text": "依旅行類型推薦首爾平價飯店"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>預算最緊的一人旅：</strong>Nesto弘大或首爾DAAM韓屋飯店，都有床位和獨立房。",
+    "<strong>情侶：</strong>弘大Firststay飯店、ARA125或GOYOO INN & homes。",
+    "<strong>家庭和團體：</strong>東大門Acube飯店或Slow Vibe明洞民宿。",
+    "<strong>第一次去首爾：</strong>走路到明洞的ARA125或首爾明洞相鐵Splaisir飯店。",
+    "<strong>古宮與傳統首爾：</strong>首爾DAAM韓屋飯店或首爾仁寺洞宜必思大使飯店。",
+    "<strong>深夜抵達仁川機場：</strong>機場鐵路直達的弘大兩間。",
+    "<strong>新房間與購物：</strong>江南的GOYOO INN & homes或首爾江南Eliena酒店。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "民宿、青旅、平價飯店有什麼不同？"
+  },
+  {
+   "t": "p",
+   "text": "在首爾，「便宜住宿」分成三種。<strong>青年旅館</strong>（像Nesto弘大和首爾DAAM韓屋飯店）有床位和少數獨立房，最便宜也最容易交朋友。<strong>民宿</strong>（像ARA125和Slow Vibe明洞民宿）是家庭經營的小住宿，以獨立房為主，有時是共用衛浴。<strong>平價飯店</strong>（像Splaisir、宜必思、GOYOO）有櫃台，每間房都有私人衛浴，品質也比較穩定。"
+  },
+  {
+   "t": "p",
+   "text": "在首爾，三種基本上都很安全。主要差別是噪音、隱私和空間。淺眠的人選有私人衛浴的獨立房，並在評論裡確認街道噪音。需要空間的話，同樣預算房間通常比較大的東大門是好選擇。女生自助旅行的話，選有24小時櫃台、或女性住客評價高的住宿會更安心。"
+  },
+  {
+   "t": "h2",
+   "text": "首爾平價飯店的房間長什麼樣？"
+  },
+  {
+   "t": "p",
+   "text": "首爾平價飯店的房間小，但設備很齊全。就算是這份名單最便宜的獨立房，通常也有冷氣和地暖、免費Wi-Fi、有雨淋式蓮蓬頭或免治馬桶的私人衛浴、熱水壺或飲水機，以及電視。很多住宿還有共用洗衣房，長途旅行能省不少。韓國建築的冬季地暖很強，寒冬時室內也很溫暖，反而要注意乾燥，帶口罩和保濕乳液會舒服很多。"
+  },
+  {
+   "t": "p",
+   "text": "通常沒有的：大廳、餐廳、客房服務、健身房（Eliena和Splaisir例外）。明洞和弘大的房間可能非常小，帶兩個大行李箱的話，訂房前先確認平方公尺數。首爾很多小飯店也沒有衣櫃，只有吊衣桿和幾個掛鉤。"
+  },
+  {
+   "t": "p",
+   "text": "大部分平價飯店下午3點入住，上午11點或中午12點退房。幾乎都能在入住前和退房後免費寄放行李，一早抵達或搭晚班機都很方便。有些民宿用簡訊傳來的密碼自助入住，抵達時記得讓手機有電、有網路。"
+  },
+  {
+   "t": "h2",
+   "text": "首爾省錢移動技巧"
+  },
+  {
+   "t": "p",
+   "text": "便宜飯店要真的划算，還要能幫你省時間和交通費。首爾地鐵快速、乾淨又便宜，本文每間飯店離地鐵站都只要走一小段。在機場或便利商店買T-money等交通卡，搭地鐵和公車時感應上下車，一定時間內轉乘還有優惠。台灣的悠遊卡在韓國不能用，抵達後先準備T-money或WOWPASS。"
+  },
+  {
+   "t": "p",
+   "text": "2號線是連接弘大、市廳、東大門、江南的環狀線，住在2號線旁大部分行程都不用轉車。從仁川機場出發，機場鐵路普通車比計程車便宜很多，可以到弘大入口和首爾站。晚上短程搭計程車也不貴，三、四個人一起更划算，用Kakao T App可以用英文叫車。"
+  },
+  {
+   "t": "h2",
+   "text": "首爾住宿省錢方法"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>冬天或夏天去：</strong>春秋是旺季，12月到2月和7月梅雨季通常最便宜。台灣的連假和寒暑假也容易漲價，要提早訂。",
+    "<strong>依地鐵線選飯店：</strong>2號線或機場鐵路旁的便宜飯店，比離車站遠的市中心飯店更省時間和車資。",
+    "<strong>至少比較兩個網站：</strong>同一間房同一天在別的網站可能更便宜，本文連結可查即時房價。",
+    "<strong>選免費取消：</strong>提早用免費取消方案訂房，降價再重訂。",
+    "<strong>不吃飯店早餐：</strong>便利商店和在地咖啡廳便宜又到處都有。",
+    "<strong>弘大平日比較便宜：</strong>夜生活區週五、週六晚上比較貴。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "想住得更舒服一點，可以看<a href=\"/zh-tw/hotels-in-myeongdong/\">明洞飯店</a>、<a href=\"/zh-tw/hotels-in-hongdae/\">弘大飯店</a>、<a href=\"/zh-tw/hotels-in-gangnam/\">江南飯店</a>推薦。想奢侈一晚，請看<a href=\"/zh-tw/luxury-hotels-in-seoul/\">首爾高級飯店</a>。"
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "深夜才抵達？",
+   "text": "機場鐵路和大部分地鐵在午夜左右收班。如果是晚班機，選機場巴士站或弘大機場鐵路站附近的飯店，或第一晚先住機場附近。請看<a href=\"/zh-tw/hotels-near-incheon-airport/\">仁川機場附近飯店</a>。"
+  },
+  {
+   "t": "faq",
+   "title": "首爾平價住宿常見問題",
+   "items": [
+    {
+     "q": "首爾最推薦的平價飯店是哪間？",
+     "a": "綜合第一是Nesto弘大，評分9.3，員工分數接近滿分。韓屋推薦首爾DAAM韓屋飯店，江南推薦GOYOO INN & homes。"
+    },
+    {
+     "q": "首爾哪一區便宜飯店最多？",
+     "a": "弘大最多，還有機場鐵路直達。東大門同樣預算房間通常比較大；明洞在市中心，但房間偏小。"
+    },
+    {
+     "q": "住首爾便宜飯店安全嗎？",
+     "a": "安全。首爾是全世界最安全的大城市之一，評價好的平價飯店和民宿都乾淨安全。訂房前看最新評論確認噪音和衛浴是否共用。"
+    },
+    {
+     "q": "可以便宜住韓屋嗎？",
+     "a": "可以。益善洞附近的首爾DAAM韓屋飯店有韓屋風的獨立房和床位，價格平實，評分9.1。"
+    },
+    {
+     "q": "首爾飯店什麼時候最便宜？",
+     "a": "通常是12月到2月，以及7月梅雨季。春天（3月下旬到5月）和秋天（9月到11月）最貴。"
+    },
+    {
+     "q": "首爾民宿值得住嗎？",
+     "a": "對多數小資旅人來說值得。比飯店便宜，房東通常很熱心；代價是空間比較小，有時要共用衛浴。"
+    },
+    {
+     "q": "從仁川機場到平價飯店最省錢的方法？",
+     "a": "機場鐵路普通車是到弘大和首爾站又便宜又快的方式，再轉地鐵就能到本文所有區域。"
+    },
+    {
+     "q": "首爾平價飯店會說中文嗎？",
+     "a": "明洞和首爾站一帶有些飯店有會說中文的員工，但基本上是英文和韓文。手機裝好翻譯App，入住和問問題幾乎不會有困難。"
+    },
+    {
+     "q": "平價飯店有備品嗎？",
+     "a": "多數有洗髮精、沐浴乳和毛巾，但韓國越來越少免費提供拋棄式牙刷和刮鬍刀，牙刷建議自己帶或在便利商店買。"
+    },
+    {
+     "q": "首爾飯店要提前多久訂？",
+     "a": "春秋旺季和連假建議提前1到2個月，其他時間也最好提前2到3週。選免費取消方案，提早訂也安心。"
+    },
+    {
+     "q": "需要押金嗎？",
+     "a": "平價飯店和民宿多半不用，但部分飯店入住時會用信用卡預刷押金，請先看訂房頁面的「住宿規定」。"
+    },
+    {
+     "q": "韓國插座和台灣一樣嗎？",
+     "a": "不一樣。韓國是220V、C型和SE型插頭，台灣電器需要轉接頭，有些電器還需要變壓器。手機和筆電充電器通常支援100到240V。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "zh-tw",
+ "translation_of": "cheap-hotels-in-seoul",
+ "year": 2026
+}

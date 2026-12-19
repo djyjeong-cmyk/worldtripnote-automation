@@ -495,10 +495,89 @@ def partner_of(url):
     return 'Partner'
 
 
+import re
+PC_LABELS = {'en': '<strong>The good and the not-so-good:</strong>', 'ja': '<strong>良い点・気になる点：</strong>', 'zh-tw': '<strong>優點與缺點：</strong>'}
+PC_CUES = {
+ 'en': r"complain|negative|weak point|downside|trade-off|know before|to know|careful|the catch|however|gripe|but |weak|light sleepers|on the flip side|drawback|minus|issue|only real|note that|be aware|worth knowing",
+ 'ja': r"不満|弱点|意外|唯一|注意|知っておき|一方|その代わり|気になる|難点|ただし|デメリット|残念|マイナス",
+ 'zh-tw': r"缺點|抱怨|注意|要知道|代價|不過|美中不足|小問題|缺憾|可惜|扣分",
+}
+def sentences(text, lang):
+    if lang == 'en':
+        parts = re.split(r'(?<=[.!?])\s+(?=[A-Z<"(])', text)
+    else:
+        parts = re.split(r'(?<=[。！？])', text)
+    return [p.strip() for p in parts if p.strip()]
+def split_pc(body, lang):
+    s = sentences(body, lang)
+    cut = None
+    for i, x in enumerate(s):
+        if i and re.search(PC_CUES[lang], x, re.I):
+            cut = i; break
+    if cut is None:
+        if len(s) < 2: return None
+        cut = len(s) - 1
+    pros, cons = s[:cut], s[cut:]
+    # merge a short cue lead-in ("Two things to know." / "知っておきたい点は2つ。") into the next sentence
+    if len(cons) > 1 and len(cons[0]) < (30 if lang == 'en' else 14):
+        cons = [cons[0] + ' ' + cons[1]] + cons[2:] if lang == 'en' else [cons[0] + cons[1]] + cons[2:]
+    if lang == 'en':
+        pros = [p[0].upper() + p[1:] for p in pros]
+        cons = [c[0].upper() + c[1:] for c in cons]
+    return pros, cons
+
+PC_HEAD = {'en': ('What guests love', 'Know before you book'), 'ja': ('宿泊者の高評価ポイント', '予約前に知っておきたいこと'),
+           'zh-tw': ('住客好評', '訂房前要知道')}
+
+
+def render_pc(body, ctx):
+    """'The good and the not-so-good' paragraph -> two scannable boxes of bullets (pros / cons)."""
+    r = split_pc(body, LANG)
+    if not r:
+        return None
+    hotels, done = ctx['hotels'], ctx['linked']
+    def box(items, head, icon, fg, bg, extra=''):
+        lis = ''.join(f'<li style="margin:0 0 4px">{link_hotels(x, hotels, done)}</li>' for x in items)
+        return (f'<div style="background:{bg};border-radius:10px;padding:12px 16px 8px">'
+                f'<p style="margin:0 0 6px;font-weight:700;font-size:15px;color:{fg}">{icon} {head}</p>{extra}'
+                f'<ul style="margin:0;padding-left:1.15em;font-size:16px;line-height:1.55">{lis}</ul></div>')
+    h = PC_HEAD[LANG]
+    pros, cons = r
+    # cons written as "Lead: a, b and c" -> one short bullet per item
+    if len(cons) == 1:
+        m = re.match(r'^([^:：]{3,60})[:：]\s*(.+)$', cons[0])
+        if m:
+            items = re.split(r',\s*(?:and\s+)?|\s+and\s+(?=[a-z])|，|、|；|;', m.group(2).rstrip('.。'))
+            items = [x.strip() for x in items if len(x.strip()) > 3]
+            if 2 <= len(items) <= 5 and all(len(x) < 110 for x in items):
+                cons = [(x[0].upper() + x[1:]) if LANG == 'en' else x for x in items]
+    # guest subscores as small badges above the pros
+    lab = {'en': r'\b(location|staff|comfort|cleanliness|value(?: for money)?|facilities|Wi-Fi|breakfast)\s*\((\d\.\d)\)',
+           'ja': r'(立地|スタッフ|快適さ|清潔さ|コスパ|設備|朝食)(\d\.\d)',
+           'zh-tw': r'(位置|員工|舒適度|乾淨度|清潔度|CP值|設施|早餐)(\d\.\d)'}[LANG]
+    seen, chips = set(), []
+    for k, v in re.findall(lab, ' '.join(pros), re.I):
+        if k.lower() not in seen and len(chips) < 4:
+            seen.add(k.lower())
+            chips.append(f'<span style="display:inline-block;margin:0 6px 6px 0;padding:2px 9px;border-radius:999px;background:#fff;'
+                         f'border:1px solid #cfe3dc;font-size:13px;color:#1f6f63">{esc(k[0].upper() + k[1:] if LANG == "en" else k)} <b>{v}</b></span>')
+    head_extra = ('<div>' + ''.join(chips) + '</div>') if len(chips) >= 2 else ''
+    if head_extra and LANG == 'en':  # the badges carry the numbers; keep the sentence clean
+        pros = [re.sub(r'\s\((\d\.\d)\)', '', x) for x in pros]
+    r = (pros, cons)
+    html = ('<div class="wtn-pc" style="display:grid;gap:10px;margin:0.6em 0 1em">'
+            + box(r[0], h[0], '👍', '#1f6f63', '#eef6f3', head_extra) + box(r[1], h[1], '⚠️', '#9a3a2a', '#fbf1ec') + '</div>')
+    return block('html', html)
+
+
 def render_block(b, ctx):
     t = b['t']
     hotels, done = ctx['hotels'], ctx['linked']
     if t == 'p':
+        if b['text'].startswith(PC_LABELS[LANG]):
+            pc = render_pc(b['text'][len(PC_LABELS[LANG]):].strip(), ctx)
+            if pc:
+                return pc
         return block('paragraph', f'<p>{link_hotels(b["text"], hotels, done)}</p>')
     if t in ('h2', 'h3'):
         lvl = int(t[1])

@@ -1,0 +1,405 @@
+{
+ "hotel-nesto-hongdae": {
+  "file": "cheap-hotels-in-seoul-hotel-nesto-hongdae.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/845081077.jpg?k=44f0d9bb2ad694f3718ee320a646b51863724f119fd40370fe965e4c44643618",
+  "alt": "A simple double room with soft lighting at Nesto Hongdae",
+  "credit": "Photo: Nesto Hongdae",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-nesto-hongdae-g1": {
+  "file": "cheap-hotels-in-seoul-hotel-nesto-hongdae-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/823647994.jpg?k=1f33495e829d76859121bf2e5eae41e7efd6a218a0bc92c937fb342d4653d906",
+  "alt": "Nesto Hongdae (1)",
+  "credit": "Photo: Nesto Hongdae",
+  "hotel": true
+ },
+ "hotel-nesto-hongdae-g2": {
+  "file": "cheap-hotels-in-seoul-hotel-nesto-hongdae-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/845080826.jpg?k=6b090c2b9e178e6f3e393cf51b5ebcaefc37bc7d7d906b7571425da6601088a6",
+  "alt": "Nesto Hongdae (2)",
+  "credit": "Photo: Nesto Hongdae",
+  "hotel": true
+ },
+ "hotel-nesto-hongdae-g3": {
+  "file": "cheap-hotels-in-seoul-hotel-nesto-hongdae-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/845080922.jpg?k=fe8c54930db0acb6be63463a64898512ab2214ab0030bc9965a8418c1b8a094a",
+  "alt": "Nesto Hongdae (3)",
+  "credit": "Photo: Nesto Hongdae",
+  "hotel": true
+ },
+ "hotel-firststay-hongdae": {
+  "file": "cheap-hotels-in-seoul-hotel-firststay-hongdae.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/600968994.jpg?k=9df21ce94ba76dd29cb2ae31042a8c1fa9183e5910c07473f1f42c714ab2b674",
+  "alt": "A bright double room with a wall TV at Hotel Firststay Hongdae",
+  "credit": "Photo: Hotel Firststay Hongdae",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-firststay-hongdae-g1": {
+  "file": "cheap-hotels-in-seoul-hotel-firststay-hongdae-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/596230182.jpg?k=a3a331d5c1206c83a01ae9a5f2bb8adc033a209c0e276a099f7cbf741ec2a74a",
+  "alt": "Hotel Firststay Hongdae (1)",
+  "credit": "Photo: Hotel Firststay Hongdae",
+  "hotel": true
+ },
+ "hotel-firststay-hongdae-g2": {
+  "file": "cheap-hotels-in-seoul-hotel-firststay-hongdae-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/604144231.jpg?k=3c8d6e1a7bacbd10aa0ec78944a4d3633326c50f94591f40fd6ce6da1631a8fe",
+  "alt": "Hotel Firststay Hongdae (2)",
+  "credit": "Photo: Hotel Firststay Hongdae",
+  "hotel": true
+ },
+ "hotel-firststay-hongdae-g3": {
+  "file": "cheap-hotels-in-seoul-hotel-firststay-hongdae-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/600968997.jpg?k=323d993459d7a05e29ccf4e52e6f79a5a42907ddc08a863092e6c07c3939c932",
+  "alt": "Hotel Firststay Hongdae (3)",
+  "credit": "Photo: Hotel Firststay Hongdae",
+  "hotel": true
+ },
+ "hotel-ara125": {
+  "file": "cheap-hotels-in-seoul-hotel-ara125.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/440834250.jpg?k=d54a5a0689665b46219ac3205137f8cea3a978bad00faf75ea509815e3d43dc1",
+  "alt": "A twin room at ARA125 in Myeongdong",
+  "credit": "Photo: ARA125",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-ara125-g1": {
+  "file": "cheap-hotels-in-seoul-hotel-ara125-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/440832078.jpg?k=050cda52fc81c75f355c29f0be418a1401d4ab6d57a4bb86e5fba8ae70daa4b2",
+  "alt": "ARA125 (1)",
+  "credit": "Photo: ARA125",
+  "hotel": true
+ },
+ "hotel-ara125-g2": {
+  "file": "cheap-hotels-in-seoul-hotel-ara125-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/440832044.jpg?k=18f0177c4efe15cafc74d114fe5dbdb6c3a79daf6f9d770c3953c059d433ce3f",
+  "alt": "ARA125 (2)",
+  "credit": "Photo: ARA125",
+  "hotel": true
+ },
+ "hotel-ara125-g3": {
+  "file": "cheap-hotels-in-seoul-hotel-ara125-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/440832042.jpg?k=ef4214454d225c17cea9db41d7f4cde6c8c8fc49072d7896ca928897a3988270",
+  "alt": "ARA125 (3)",
+  "credit": "Photo: ARA125",
+  "hotel": true
+ },
+ "hotel-the-m-seoul": {
+  "file": "cheap-hotels-in-seoul-hotel-the-m-seoul.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/522200517.jpg?k=49ca6fe9cde466b38aa02d94d7630ecbf2e5bfdff739d9bac55e5d1290ddeb8d",
+  "alt": "A double room with a city photo on the wall at Sotetsu Hotels The Splaisir Seoul",
+  "credit": "Photo: Sotetsu Hotels The Splaisir Seoul Myeongdong",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-the-m-seoul-g1": {
+  "file": "cheap-hotels-in-seoul-hotel-the-m-seoul-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/144503552.jpg?k=2eb9c725b55a68456af1952d9f3d1b322c6364e5f8f8b40c7fa919b66184ff12",
+  "alt": "Sotetsu Hotels The Splaisir Seoul Myeongdong (1)",
+  "credit": "Photo: Sotetsu Hotels The Splaisir Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-the-m-seoul-g2": {
+  "file": "cheap-hotels-in-seoul-hotel-the-m-seoul-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/810511168.jpg?k=c125b17e11891b3940a8578d22f7096b14c5435d305e35c4941cde2ca4b1f80e",
+  "alt": "Sotetsu Hotels The Splaisir Seoul Myeongdong (2)",
+  "credit": "Photo: Sotetsu Hotels The Splaisir Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-the-m-seoul-g3": {
+  "file": "cheap-hotels-in-seoul-hotel-the-m-seoul-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/428629699.jpg?k=563d2dff03fc1347c49fa7e2c1a91d2d2df2631feb1c61bc15a843e9db5b69a9",
+  "alt": "Sotetsu Hotels The Splaisir Seoul Myeongdong (3)",
+  "credit": "Photo: Sotetsu Hotels The Splaisir Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-dam": {
+  "file": "cheap-hotels-in-seoul-hotel-dam.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/570388596.jpg?k=a8d8bd0d64d03a237a65ef994dd96d9f0972eb0229d529568a063648401c50be",
+  "alt": "A hanok-style room with wooden screens and a floor bed at Hanok Hotel DAAM Seoul",
+  "credit": "Photo: Hanok Hotel DAAM Seoul",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-dam-g1": {
+  "file": "cheap-hotels-in-seoul-hotel-dam-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/597705965.jpg?k=687a25f469896a0f085616761387b5086c15a326a46c89086794c81f4a4f55e8",
+  "alt": "Hanok Hotel DAAM Seoul (1)",
+  "credit": "Photo: Hanok Hotel DAAM Seoul",
+  "hotel": true
+ },
+ "hotel-dam-g2": {
+  "file": "cheap-hotels-in-seoul-hotel-dam-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/570340706.jpg?k=2cd0fffaacd73b5004255d2f3e014ede916b669de529bf6b23373c970bf355fc",
+  "alt": "Hanok Hotel DAAM Seoul (2)",
+  "credit": "Photo: Hanok Hotel DAAM Seoul",
+  "hotel": true
+ },
+ "hotel-dam-g3": {
+  "file": "cheap-hotels-in-seoul-hotel-dam-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/570388480.jpg?k=9578869461680e32e6286c1de291c8f049692fe8c89a1fbe09abc13788d026cd",
+  "alt": "Hanok Hotel DAAM Seoul (3)",
+  "credit": "Photo: Hanok Hotel DAAM Seoul",
+  "hotel": true
+ },
+ "hotel-ibis-ambassador-insadong": {
+  "file": "cheap-hotels-in-seoul-hotel-ibis-ambassador-insadong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/949849243.jpg?k=bc46ed3f2b62bef671a1dd3c8097fe78e5ca14011a4c02683e267d35537b620a",
+  "alt": "A twin room with white bedding at ibis Ambassador Seoul Insadong",
+  "credit": "Photo: ibis Ambassador Seoul Insadong",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-ibis-ambassador-insadong-g1": {
+  "file": "cheap-hotels-in-seoul-hotel-ibis-ambassador-insadong-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/949849132.jpg?k=6ed9946f68dedacc022388910030c7f9b2cd0a86dab2ab013082107cab3e1405",
+  "alt": "ibis Ambassador Seoul Insadong (1)",
+  "credit": "Photo: ibis Ambassador Seoul Insadong",
+  "hotel": true
+ },
+ "hotel-ibis-ambassador-insadong-g2": {
+  "file": "cheap-hotels-in-seoul-hotel-ibis-ambassador-insadong-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/949849205.jpg?k=1fe69b5ecaa27bd5255a14368f33b4d55bbf92e82e2f2d220214b99ed7d9d82c",
+  "alt": "ibis Ambassador Seoul Insadong (2)",
+  "credit": "Photo: ibis Ambassador Seoul Insadong",
+  "hotel": true
+ },
+ "hotel-ibis-ambassador-insadong-g3": {
+  "file": "cheap-hotels-in-seoul-hotel-ibis-ambassador-insadong-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/916585631.jpg?k=5b61dc85bcb8ea2824a7963f6ba88eeaa5930bf40764875d8e5b8250aada59c0",
+  "alt": "ibis Ambassador Seoul Insadong (3)",
+  "credit": "Photo: ibis Ambassador Seoul Insadong",
+  "hotel": true
+ },
+ "hotel-acubhe-dongdaemun": {
+  "file": "cheap-hotels-in-seoul-hotel-acubhe-dongdaemun.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/923869321.jpg?k=7b3ab74d9ef367270a3d8c353b30e5c0c6e05f8ac84d4283bf9f2924524c4998",
+  "alt": "A bright double room with sheer curtains at Acube Hotel Dongdaemun",
+  "credit": "Photo: Acube Hotel Dongdaemun",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-acubhe-dongdaemun-g1": {
+  "file": "cheap-hotels-in-seoul-hotel-acubhe-dongdaemun-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/888842785.jpg?k=b8ca228df4ca77d890784644c1c7e0216a8eb57d2371c2800f3372036f67ee48",
+  "alt": "Acube Hotel Dongdaemun (1)",
+  "credit": "Photo: Acube Hotel Dongdaemun",
+  "hotel": true
+ },
+ "hotel-acubhe-dongdaemun-g2": {
+  "file": "cheap-hotels-in-seoul-hotel-acubhe-dongdaemun-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/938463768.jpg?k=7796274bb7ede3e37da5a7645cfaf871b24623282ee19b1fdddcc50f8d86415a",
+  "alt": "Acube Hotel Dongdaemun (2)",
+  "credit": "Photo: Acube Hotel Dongdaemun",
+  "hotel": true
+ },
+ "hotel-acubhe-dongdaemun-g3": {
+  "file": "cheap-hotels-in-seoul-hotel-acubhe-dongdaemun-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/923880647.jpg?k=6c79f43b6ede3e25078e8c57281d0ee37b90d92525dba5a93ecc452cbd7acfb6",
+  "alt": "Acube Hotel Dongdaemun (3)",
+  "credit": "Photo: Acube Hotel Dongdaemun",
+  "hotel": true
+ },
+ "hotel-goyoo-inn-amp-homes": {
+  "file": "cheap-hotels-in-seoul-hotel-goyoo-inn-amp-homes.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/737437605.jpg?k=ac826cd5a8ae82ef7af73d972c01693d092b0d337a637eb400a2cc84bdd0e756",
+  "alt": "A clean twin room with a wall-mounted TV at GOYOO INN & homes",
+  "credit": "Photo: GOYOO INN & homes",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-goyoo-inn-amp-homes-g1": {
+  "file": "cheap-hotels-in-seoul-hotel-goyoo-inn-amp-homes-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/737438518.jpg?k=e46e5919cba79e561315465070b9e9488532b7da71a1b0008338d58230af9404",
+  "alt": "GOYOO INN & homes (1)",
+  "credit": "Photo: GOYOO INN & homes",
+  "hotel": true
+ },
+ "hotel-goyoo-inn-amp-homes-g2": {
+  "file": "cheap-hotels-in-seoul-hotel-goyoo-inn-amp-homes-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/737437611.jpg?k=36cd3c2aea0f7c1f88c09d52f0083fff296aa9801fc075045f2d1571d37e7881",
+  "alt": "GOYOO INN & homes (2)",
+  "credit": "Photo: GOYOO INN & homes",
+  "hotel": true
+ },
+ "hotel-goyoo-inn-amp-homes-g3": {
+  "file": "cheap-hotels-in-seoul-hotel-goyoo-inn-amp-homes-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/737437610.jpg?k=239539d8f3bc9e760b84e950fcbdf54ef9b00821b0b7b30ded88ae18959fa9a4",
+  "alt": "GOYOO INN & homes (3)",
+  "credit": "Photo: GOYOO INN & homes",
+  "hotel": true
+ },
+ "hotel-elriena": {
+  "file": "cheap-hotels-in-seoul-hotel-elriena.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/646378602.jpg?k=3048b993c5564d8fc7756251585092ac922afc124a93b66b4e370a68f0885bec",
+  "alt": "A spacious king room with a view of greenery at Eliena Hotel Seoul Gangnam",
+  "credit": "Photo: Eliena Hotel Seoul Gangnam",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-elriena-g1": {
+  "file": "cheap-hotels-in-seoul-hotel-elriena-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/625031747.jpg?k=8d8f93eebb97cf76d0799c934cbfbe639e547431fdbfeb218e0b8131c7c75192",
+  "alt": "Eliena Hotel Seoul Gangnam (1)",
+  "credit": "Photo: Eliena Hotel Seoul Gangnam",
+  "hotel": true
+ },
+ "hotel-elriena-g2": {
+  "file": "cheap-hotels-in-seoul-hotel-elriena-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/642832605.jpg?k=60efef25ff89fa028d8acb3985bcc2c27708b7e3df343752de25b2e4f9691c97",
+  "alt": "Eliena Hotel Seoul Gangnam (2)",
+  "credit": "Photo: Eliena Hotel Seoul Gangnam",
+  "hotel": true
+ },
+ "hotel-elriena-g3": {
+  "file": "cheap-hotels-in-seoul-hotel-elriena-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/635452255.jpg?k=110b407f499511da3311efddbc5cbf03dc8bd1d062ed98743eab55b44d37c78e",
+  "alt": "Eliena Hotel Seoul Gangnam (3)",
+  "credit": "Photo: Eliena Hotel Seoul Gangnam",
+  "hotel": true
+ },
+ "hotel-slow-vibe-myeongdong": {
+  "file": "cheap-hotels-in-seoul-hotel-slow-vibe-myeongdong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/468224919.jpg?k=5d427cdf8661bb988577269c8f5e9d464185e731168d41ce60c649c32ede6e61",
+  "alt": "A twin room with garden-view windows at Slow Vibe Myeongdong",
+  "credit": "Photo: Slow Vibe Myeongdong",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-slow-vibe-myeongdong-g1": {
+  "file": "cheap-hotels-in-seoul-hotel-slow-vibe-myeongdong-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/468225172.jpg?k=dde0afab9c793e798597c446e9164f06f0cf08a780b5a0918db80ebb5316fc7e",
+  "alt": "Slow Vibe Myeongdong (1)",
+  "credit": "Photo: Slow Vibe Myeongdong",
+  "hotel": true
+ },
+ "hotel-slow-vibe-myeongdong-g2": {
+  "file": "cheap-hotels-in-seoul-hotel-slow-vibe-myeongdong-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/468224882.jpg?k=aa4b9244c8065d7e38e40bcfdcbdea1424ca0c380d125638560d8445e35af529",
+  "alt": "Slow Vibe Myeongdong (2)",
+  "credit": "Photo: Slow Vibe Myeongdong",
+  "hotel": true
+ },
+ "hotel-slow-vibe-myeongdong-g3": {
+  "file": "cheap-hotels-in-seoul-hotel-slow-vibe-myeongdong-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/518084851.jpg?k=1c74a41b54e77dad726a5c044e9f551a725fb1ecc47d7160d360895c0abf5981",
+  "alt": "Slow Vibe Myeongdong (3)",
+  "credit": "Photo: Slow Vibe Myeongdong",
+  "hotel": true
+ },
+ "featured": {
+  "file": "cheap-hotels-in-seoul-featured-597705965.webp",
+  "query": "",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/597705965.jpg?k=687a25f469896a0f085616761387b5086c15a326a46c89086794c81f4a4f55e8",
+  "alt": "The courtyard entrance of Hanok Hotel DAAM Seoul at night",
+  "credit": "Photo: Hanok Hotel DAAM Seoul",
+  "source": "chosen",
+  "title": "The courtyard entrance of Hanok Hotel DAAM Seoul at night",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-hongdae": {
+  "file": "cheap-hotels-in-seoul-img-hongdae.webp",
+  "query": "Hongdae|홍대",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/52/2553352.jpg",
+  "alt": "A busy shopping street in Hongdae, Seoul",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "홍대거리"
+ },
+ "img-myeong-dong": {
+  "file": "cheap-hotels-in-seoul-img-myeong-dong.webp",
+  "query": "Myeong-dong|명동",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/01/2546301.jpg",
+  "alt": "Street food stalls in Myeongdong at dusk",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "명동거리"
+ },
+ "img-insadong": {
+  "file": "cheap-hotels-in-seoul-img-insadong.webp",
+  "query": "Insadong|인사동",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/04/3412104_image2_1.JPG",
+  "alt": "Traditional shops on Insadong-gil in Seoul",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type3)",
+  "link": "",
+  "license": "KOGL Type3",
+  "modifiable": false,
+  "source": "kto-tour",
+  "title": "인사동"
+ },
+ "img-dongdaemun-design-plaza": {
+  "file": "cheap-hotels-in-seoul-img-dongdaemun-design-plaza.webp",
+  "query": "Dongdaemun Design Plaza|동대문디자인플라자",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/11/3539611_image2_1.jpg",
+  "alt": "The curved silver building of Dongdaemun Design Plaza",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+  "link": "",
+  "license": "KOGL Type1",
+  "modifiable": true,
+  "source": "kto-tour",
+  "title": "동대문디자인플라자(DDP)"
+ }
+}

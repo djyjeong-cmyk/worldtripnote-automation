@@ -82,9 +82,16 @@
    "angle": "Best budget hotels and guesthouses across Seoul; cluster 7.2k",
    "volume": 7200,
    "kd": "0",
-   "status": "queued",
+   "status": "published",
    "needs": "chrome (Booking/GYG/Klook facts)",
-   "tier": "money"
+   "tier": "money",
+   "date": "2026-12-19",
+   "ids": {
+    "en": 561,
+    "ja": 562,
+    "zh-tw": 563
+   },
+   "by": "manual"
   },
   {
    "keyword": "insadong hotels seoul",
@@ -180,44 +187,17 @@
    "kd": "0",
    "cpc": "0.45",
    "status": "published",
-   "post_ids": [
-    593,
-    594,
-    595
-   ],
    "date": "2026-12-19"
   },
   {
-   "keyword": "wowpass vs tmoney",
-   "slug": "wowpass-vs-t-money",
-   "type": "comparison",
-   "category": "transport",
-   "angle": "WOWPASS vs T-money vs Climate Card: which card for which trip; covers 'climate card vs t-money', 'wowpass card'",
-   "volume": 150,
+   "keyword": "things to do in seoul",
+   "slug": "things-to-do-in-seoul",
+   "type": "list",
+   "category": "things-to-do",
+   "destination": "seoul",
+   "angle": "Top 25 things to do in Seoul for first-timers: palaces, markets, Han River, N Seoul Tower, K-culture; link tickets/tours; covers top ten and fun things to do in seoul",
+   "volume": 9900,
    "kd": "0",
-   "cpc": "",
-   "status": "queued"
-  },
-  {
-   "keyword": "incheon airport to seoul station",
-   "slug": "incheon-airport-to-seoul",
-   "type": "how-to",
-   "category": "transport",
-   "angle": "Every way from Incheon Airport into Seoul: AREX express/all-stop, limousine buses, taxi; covers 'incheon airport transfer to seoul'",
-   "volume": 430,
-   "kd": "7",
-   "cpc": "2.25",
-   "status": "queued"
-  },
-  {
-   "keyword": "itinerary for south korea",
-   "slug": "south-korea-itinerary-7-days",
-   "type": "itinerary",
-   "category": "itineraries",
-   "angle": "7-day first-trip itinerary (Seoul + Busan); covers '7 day itinerary south korea'",
-   "volume": 890,
-   "kd": "0",
-   "cpc": "4.17",
    "status": "queued"
   },
   {
@@ -243,14 +223,14 @@
    "status": "queued"
   },
   {
-   "keyword": "korea travel insurance",
-   "slug": "korea-travel-insurance",
-   "type": "comparison",
-   "category": "essentials",
-   "angle": "Do you need travel insurance for Korea, what to cover, how to compare (no fake quotes)",
-   "volume": 120,
+   "keyword": "things to do in busan",
+   "slug": "things-to-do-in-busan",
+   "type": "list",
+   "category": "things-to-do",
+   "angle": "Top things to do in Busan by area",
+   "volume": 3810,
    "kd": "0",
-   "cpc": "23.54",
+   "cpc": "0.87",
    "status": "queued"
   },
   {
@@ -265,91 +245,14 @@
    "status": "queued"
   },
   {
-   "keyword": "things to do in busan",
-   "slug": "things-to-do-in-busan",
-   "type": "list",
-   "category": "things-to-do",
-   "angle": "Top things to do in Busan by area",
-   "volume": 3810,
-   "kd": "0",
-   "cpc": "0.87",
-   "status": "queued"
-  },
-  {
-   "keyword": "seoul gimpo airport to incheon airport",
-   "slug": "gimpo-to-incheon-airport",
+   "keyword": "seoul weather",
+   "slug": "seoul-weather-by-month",
    "type": "how-to",
-   "category": "transport",
-   "angle": "Transfer between Gimpo and Incheon: AREX, bus, taxi, timing",
-   "volume": 140,
-   "kd": "0",
-   "cpc": "0.28",
-   "status": "queued"
-  },
-  {
-   "keyword": "itinerary for seoul korea",
-   "slug": "seoul-itinerary",
-   "type": "itinerary",
-   "category": "itineraries",
-   "angle": "3-day and 5-day Seoul itineraries",
-   "volume": 480,
-   "kd": "0",
-   "cpc": "1.79",
-   "status": "queued"
-  },
-  {
-   "keyword": "seoul at night",
-   "slug": "seoul-at-night",
-   "type": "attraction",
-   "category": "things-to-do",
-   "angle": "Best things to do in Seoul at night",
-   "volume": 1720,
-   "kd": "0",
-   "cpc": "0.15",
-   "status": "queued"
-  },
-  {
-   "keyword": "10 day itinerary south korea",
-   "slug": "south-korea-itinerary-10-days",
-   "type": "itinerary",
-   "category": "itineraries",
-   "angle": "10-day Korea route: Seoul, Gyeongju, Busan, Jeju option",
-   "volume": 370,
-   "kd": "0",
-   "cpc": "4.6",
-   "status": "queued"
-  },
-  {
-   "keyword": "things to do near seoul incheon airport",
-   "slug": "things-to-do-near-incheon-airport",
-   "type": "list",
-   "category": "things-to-do",
-   "angle": "Layover ideas near Incheon Airport; links to the airport hotel guide",
-   "volume": 90,
-   "kd": "0",
-   "cpc": "0.66",
-   "status": "queued"
-  },
-  {
-   "keyword": "things to do in jeju island korea",
-   "slug": "things-to-do-in-jeju",
-   "type": "list",
-   "category": "things-to-do",
-   "angle": "Top things to do on Jeju by area",
-   "volume": 1900,
-   "kd": "0",
-   "cpc": "1",
-   "status": "queued"
-  },
-  {
-   "keyword": "things to do in seoul",
-   "slug": "things-to-do-in-seoul",
-   "type": "list",
-   "category": "things-to-do",
+   "category": "essentials",
    "destination": "seoul",
-   "angle": "Top 25 things to do in Seoul for first-timers: palaces, markets, Han River, N Seoul Tower, K-culture; link tickets/tours; covers top ten and fun things to do in seoul",
-   "volume": 9900,
-   "kd": "0",
+   "angle": "Seoul weather month by month (KMA climate normals), what to pack, best time to visit, festivals by season",
+   "volume": 40500,
+   "kd": "9",
    "status": "queued"
   },
   {
@@ -364,25 +267,36 @@
    "status": "queued"
   },
   {
-   "keyword": "seoul weather",
-   "slug": "seoul-weather-by-month",
-   "type": "how-to",
-   "category": "essentials",
-   "destination": "seoul",
-   "angle": "Seoul weather month by month (KMA climate normals), what to pack, best time to visit, festivals by season",
-   "volume": 40500,
-   "kd": "9",
+   "keyword": "itinerary for south korea",
+   "slug": "south-korea-itinerary-7-days",
+   "type": "itinerary",
+   "category": "itineraries",
+   "angle": "7-day first-trip itinerary (Seoul + Busan); covers '7 day itinerary south korea'",
+   "volume": 890,
+   "kd": "0",
+   "cpc": "4.17",
    "status": "queued"
   },
   {
-   "keyword": "seoul itinerary 5 days",
-   "slug": "seoul-itinerary-5-days",
-   "type": "itinerary",
-   "category": "itineraries",
-   "destination": "seoul",
-   "angle": "5 days in Seoul incl. one day trip (DMZ or Nami/Suwon), by day with subway lines",
-   "volume": 320,
+   "keyword": "things to do in jeju island korea",
+   "slug": "things-to-do-in-jeju",
+   "type": "list",
+   "category": "things-to-do",
+   "angle": "Top things to do on Jeju by area",
+   "volume": 1900,
    "kd": "0",
+   "cpc": "1",
+   "status": "queued"
+  },
+  {
+   "keyword": "seoul at night",
+   "slug": "seoul-at-night",
+   "type": "attraction",
+   "category": "things-to-do",
+   "angle": "Best things to do in Seoul at night",
+   "volume": 1720,
+   "kd": "0",
+   "cpc": "0.15",
    "status": "queued"
   },
   {
@@ -408,6 +322,50 @@
    "status": "queued"
   },
   {
+   "keyword": "itinerary for seoul korea",
+   "slug": "seoul-itinerary",
+   "type": "itinerary",
+   "category": "itineraries",
+   "angle": "3-day and 5-day Seoul itineraries",
+   "volume": 480,
+   "kd": "0",
+   "cpc": "1.79",
+   "status": "queued"
+  },
+  {
+   "keyword": "incheon airport to seoul station",
+   "slug": "incheon-airport-to-seoul",
+   "type": "how-to",
+   "category": "transport",
+   "angle": "Every way from Incheon Airport into Seoul: AREX express/all-stop, limousine buses, taxi; covers 'incheon airport transfer to seoul'",
+   "volume": 430,
+   "kd": "7",
+   "cpc": "2.25",
+   "status": "queued"
+  },
+  {
+   "keyword": "10 day itinerary south korea",
+   "slug": "south-korea-itinerary-10-days",
+   "type": "itinerary",
+   "category": "itineraries",
+   "angle": "10-day Korea route: Seoul, Gyeongju, Busan, Jeju option",
+   "volume": 370,
+   "kd": "0",
+   "cpc": "4.6",
+   "status": "queued"
+  },
+  {
+   "keyword": "seoul itinerary 5 days",
+   "slug": "seoul-itinerary-5-days",
+   "type": "itinerary",
+   "category": "itineraries",
+   "destination": "seoul",
+   "angle": "5 days in Seoul incl. one day trip (DMZ or Nami/Suwon), by day with subway lines",
+   "volume": 320,
+   "kd": "0",
+   "status": "queued"
+  },
+  {
    "keyword": "ktx economy vs first class",
    "slug": "ktx-economy-vs-first-class",
    "type": "comparison",
@@ -427,6 +385,50 @@
    "angle": "3-day Jeju itinerary (east/west/south), car vs bus, where to stay",
    "volume": 170,
    "kd": "0",
+   "status": "queued"
+  },
+  {
+   "keyword": "wowpass vs tmoney",
+   "slug": "wowpass-vs-t-money",
+   "type": "comparison",
+   "category": "transport",
+   "angle": "WOWPASS vs T-money vs Climate Card: which card for which trip; covers 'climate card vs t-money', 'wowpass card'",
+   "volume": 150,
+   "kd": "0",
+   "cpc": "",
+   "status": "queued"
+  },
+  {
+   "keyword": "seoul gimpo airport to incheon airport",
+   "slug": "gimpo-to-incheon-airport",
+   "type": "how-to",
+   "category": "transport",
+   "angle": "Transfer between Gimpo and Incheon: AREX, bus, taxi, timing",
+   "volume": 140,
+   "kd": "0",
+   "cpc": "0.28",
+   "status": "queued"
+  },
+  {
+   "keyword": "korea travel insurance",
+   "slug": "korea-travel-insurance",
+   "type": "comparison",
+   "category": "essentials",
+   "angle": "Do you need travel insurance for Korea, what to cover, how to compare (no fake quotes)",
+   "volume": 120,
+   "kd": "0",
+   "cpc": "23.54",
+   "status": "queued"
+  },
+  {
+   "keyword": "things to do near seoul incheon airport",
+   "slug": "things-to-do-near-incheon-airport",
+   "type": "list",
+   "category": "things-to-do",
+   "angle": "Layover ideas near Incheon Airport; links to the airport hotel guide",
+   "volume": 90,
+   "kd": "0",
+   "cpc": "0.66",
    "status": "queued"
   }
  ],

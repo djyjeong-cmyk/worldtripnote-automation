@@ -1,0 +1,746 @@
+{
+ "slug": "cheap-hotels-in-seoul",
+ "title": "10 Best Cheap Hotels in Seoul, All Rated 8.5+ (2026 Guide by Area)",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "seoul",
+ "keyword": "cheap hotels in seoul",
+ "checked": "2026-12-19",
+ "excerpt": "The 10 best cheap hotels in Seoul, all rated 8.5+ by guests: budget hotels, guesthouses and a hanok stay in Hongdae, Myeongdong and more.",
+ "summary": [
+  "Nesto Hongdae is the best cheap hotel in Seoul overall; Hanok Hotel DAAM is the best budget hanok near the palaces.",
+  "ARA125 is the cheapest private room in central Myeongdong; GOYOO INN is the top budget pick in Gangnam.",
+  "Hongdae has the most budget choices and a direct airport train; Dongdaemun has bigger rooms for families."
+ ],
+ "cta": {
+  "label": "Compare cheap hotels in Seoul",
+  "search": "Seoul",
+  "button": "See budget hotels in Seoul",
+  "note": "Prices change daily; check your dates."
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/597705965.jpg?k=687a25f469896a0f085616761387b5086c15a326a46c89086794c81f4a4f55e8",
+  "alt": "The courtyard entrance of Hanok Hotel DAAM Seoul at night",
+  "credit": "Photo: Hanok Hotel DAAM Seoul"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>The best cheap hotels in Seoul are Nesto Hongdae, Hanok Hotel DAAM near the palaces, and GOYOO INN in Gangnam, all rated 9 or higher by guests.</strong> Seoul is one of the easiest big cities in Asia to sleep well on a budget: small hotels and guesthouses are spotless, safe and close to the subway, so you rarely have to trade comfort for price."
+  },
+  {
+   "t": "p",
+   "text": "This guide picks 10 cheap hotels in Seoul across five neighborhoods: Hongdae, Myeongdong, Insadong and the palaces, Dongdaemun and Gangnam. Every one has a guest rating of 8.5 or higher, its own photos, an honest list of what guests love and complain about, and a link to live prices for your dates."
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "How we chose",
+   "text": "We searched Booking.com for Seoul stays at the budget price level with a guest rating of 8 or higher, then kept only places with plenty of reviews, a subway station within about ten minutes on foot and private rooms available. Hotels can't pay to be listed. Prices change daily, so we show a price level and link to live rates instead of quoting a fixed price."
+  },
+  {
+   "t": "picks",
+   "title": "Short on time? The best cheap hotels in Seoul",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "Best overall",
+     "hotel": "Nesto Hongdae"
+    },
+    {
+     "icon": "🏯",
+     "label": "Best hanok on a budget",
+     "hotel": "Hanok Hotel DAAM Seoul"
+    },
+    {
+     "icon": "📍",
+     "label": "Best for Myeongdong",
+     "hotel": "ARA125"
+    },
+    {
+     "icon": "💎",
+     "label": "Best in Gangnam",
+     "hotel": "GOYOO INN & homes"
+    },
+    {
+     "icon": "👨‍👩‍👧",
+     "label": "Best for families",
+     "hotel": "Acube Hotel Dongdaemun"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Cheap hotels in Seoul at a glance"
+  },
+  {
+   "t": "p",
+   "text": "All 10 stays in one table. Tap a name to see live prices for your dates."
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "Seoul",
+   "hotels": "all",
+   "zoom": "12",
+   "height": "560",
+   "lead": "Every hotel in this guide on one map, with photos, guest ratings and live prices:"
+  },
+  {
+   "t": "h2",
+   "text": "Where to find cheap hotels in Seoul"
+  },
+  {
+   "t": "p",
+   "text": "Budget stays are spread all over Seoul, but some areas give you far more for your money. The best value is usually where there are lots of small hotels competing for travelers, close to a subway line that takes you to the sights without changes."
+  },
+  {
+   "t": "compare",
+   "title": "Best areas for cheap hotels in Seoul",
+   "items": [
+    {
+     "name": "Hongdae",
+     "label": "Best value overall",
+     "best": true,
+     "search": "Hongdae, Seoul",
+     "specs": {
+      "Subway": "Hongik Univ. (Line 2, AREX)",
+      "Airport": "Direct AREX train",
+      "Feel": "Young, nightlife, cafes"
+     },
+     "pros": [
+      "Most budget choices",
+      "Direct airport train"
+     ],
+     "cons": [
+      "Loud at night on weekends"
+     ],
+     "button": "See cheap hotels in Hongdae"
+    },
+    {
+     "name": "Myeongdong",
+     "label": "Best for first-timers",
+     "search": "Myeongdong, Seoul",
+     "specs": {
+      "Subway": "Lines 2 and 4",
+      "Airport": "Airport bus or AREX to Seoul Station",
+      "Feel": "Shopping, street food"
+     },
+     "pros": [
+      "Walk to the shops and Namsan",
+      "Very central"
+     ],
+     "cons": [
+      "Rooms are small",
+      "Busy streets"
+     ],
+     "button": "See cheap hotels in Myeongdong"
+    },
+    {
+     "name": "Insadong and Jongno",
+     "label": "Best for the palaces",
+     "search": "Insadong, Seoul",
+     "specs": {
+      "Subway": "Anguk (Line 3), Jongno 3-ga",
+      "Airport": "Airport bus",
+      "Feel": "Traditional, tea houses, hanok"
+     },
+     "pros": [
+      "Walk to Gyeongbokgung and Bukchon",
+      "Hanok stays"
+     ],
+     "cons": [
+      "Quiet late at night"
+     ],
+     "button": "See cheap hotels in Insadong"
+    },
+    {
+     "name": "Dongdaemun",
+     "label": "Best for families and late shopping",
+     "search": "Dongdaemun, Seoul",
+     "specs": {
+      "Subway": "Lines 1, 2, 4 and 5",
+      "Airport": "Airport bus",
+      "Feel": "Night markets, DDP"
+     },
+     "pros": [
+      "Bigger rooms for the price",
+      "Four subway lines"
+     ],
+     "cons": [
+      "Less charming streets"
+     ],
+     "button": "See cheap hotels in Dongdaemun"
+    },
+    {
+     "name": "Gangnam",
+     "label": "Best for modern rooms",
+     "search": "Gangnam, Seoul",
+     "specs": {
+      "Subway": "Lines 2, 7 and 9",
+      "Airport": "Airport bus or AREX + Line 9",
+      "Feel": "Modern, shopping, beauty clinics"
+     },
+     "pros": [
+      "Newer small hotels",
+      "Quiet side streets"
+     ],
+     "cons": [
+      "Far from the palaces"
+     ],
+     "button": "See cheap hotels in Gangnam"
+    }
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Hongdae|홍대",
+   "alt": "A busy shopping street in Hongdae, Seoul"
+  },
+  {
+   "t": "h2",
+   "text": "Best cheap hotels in Hongdae"
+  },
+  {
+   "t": "p",
+   "text": "Hongdae has more good budget stays than any other area, and the AREX train from Incheon Airport stops at Hongik University Station with no change. The two picks below are side by side near Exit 9 and among the best-rated budget hotels in Seoul."
+  },
+  {
+   "t": "hotel",
+   "badge": "Top pick",
+   "booking": "nesto-hongdae",
+   "price": "$",
+   "rating": "9.3",
+   "highlight": "Staff 9.9, best value",
+   "area": "Near Hongik Univ. Station",
+   "reasons": [
+    "Rated 9.3 across nearly 800 reviews, with staff at 9.9",
+    "Private rooms and dorm beds, so it works for solo travelers and couples",
+    "Short walk to Hongik Univ. Station (Line 2, AREX)"
+   ],
+   "name": "Nesto Hongdae",
+   "hcid": 15759210,
+   "lat": 37.55647,
+   "lng": 126.93801,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/845081077.jpg?k=44f0d9bb2ad694f3718ee320a646b51863724f119fd40370fe965e4c44643618",
+   "photo_alt": "A simple double room with soft lighting at Nesto Hongdae",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/823647994.jpg?k=1f33495e829d76859121bf2e5eae41e7efd6a218a0bc92c937fb342d4653d906",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/845080826.jpg?k=6b090c2b9e178e6f3e393cf51b5ebcaefc37bc7d7d906b7571425da6601088a6",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/845080922.jpg?k=fe8c54930db0acb6be63463a64898512ab2214ab0030bc9965a8418c1b8a094a"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Nesto Hongdae is our best cheap hotel in Seoul overall. It mixes simple private rooms with dorm beds, so it works for couples, friends and solo travelers on the tightest budget. The rooms are small but modern, and the team at the front desk is the reason for its near-perfect staff score."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> staff score 9.9, location 9.6 and value 9.3. Guests keep naming individual staff who helped them, and praise how clean the rooms are and how close the subway is. The downsides are typical for a hostel-style hotel: the dorms can be noisy when people come in late, and a full room can feel stuffy."
+  },
+  {
+   "t": "take",
+   "text": "the best value in Seoul. Book a private room if you are a light sleeper."
+  },
+  {
+   "t": "hotel",
+   "badge": "Budget",
+   "booking": "firststay-hongdae",
+   "price": "$",
+   "rating": "9.1",
+   "highlight": "Quiet, clean private rooms",
+   "area": "Near Hongik Univ. Station",
+   "reasons": [
+    "Rated 9.1 across more than 1,000 reviews; staff 9.8",
+    "Private rooms with comfortable beds and wall TVs",
+    "Close to Hongik Univ. Station and the airport train"
+   ],
+   "name": "Hotel Firststay Hongdae",
+   "hcid": 12614587,
+   "lat": 37.55649,
+   "lng": 126.93768,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/600968994.jpg?k=9df21ce94ba76dd29cb2ae31042a8c1fa9183e5910c07473f1f42c714ab2b674",
+   "photo_alt": "A bright double room with a wall TV at Hotel Firststay Hongdae",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/596230182.jpg?k=a3a331d5c1206c83a01ae9a5f2bb8adc033a209c0e276a099f7cbf741ec2a74a",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/604144231.jpg?k=3c8d6e1a7bacbd10aa0ec78944a4d3633326c50f94591f40fd6ce6da1631a8fe",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/600968997.jpg?k=323d993459d7a05e29ccf4e52e6f79a5a42907ddc08a863092e6c07c3939c932"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Hotel Firststay Hongdae is a small hotel with private rooms only, right next to Nesto. It's a little calmer than a hostel, and the rooms have everything you need for a few nights: a comfortable bed, two pillows, a TV and a private bathroom."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> location (9.5), staff (9.8) and comfort (9.2) all score highly, and guests like the quiet rooms and the easy airport train. Small complaints: the room lighting is dim, and one guest wished bag storage before check-in had been smoother."
+  },
+  {
+   "t": "take",
+   "text": "pick this over Nesto if you want a private room and a quieter building."
+  },
+  {
+   "t": "h2",
+   "text": "Best cheap hotels in Myeongdong"
+  },
+  {
+   "t": "p",
+   "text": "Myeongdong is the most central place to stay in Seoul, but rooms are small and prices climb fast. These two budget picks give you the location without the big price."
+  },
+  {
+   "t": "hotel",
+   "badge": "Budget",
+   "booking": "ara125",
+   "price": "$",
+   "rating": "8.8",
+   "highlight": "Private rooms, location 9.8",
+   "area": "North Myeongdong",
+   "reasons": [
+    "Rated 8.8 across more than 1,200 reviews; location 9.8",
+    "Private rooms with TV and air conditioning, some with city views",
+    "Short walk to Euljiro 1-ga Station (Line 2)"
+   ],
+   "name": "ARA125",
+   "hcid": 9041108,
+   "lat": 37.56472,
+   "lng": 126.98453,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/440834250.jpg?k=d54a5a0689665b46219ac3205137f8cea3a978bad00faf75ea509815e3d43dc1",
+   "photo_alt": "A twin room at ARA125 in Myeongdong",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/440832078.jpg?k=050cda52fc81c75f355c29f0be418a1401d4ab6d57a4bb86e5fba8ae70daa4b2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/440832044.jpg?k=18f0177c4efe15cafc74d114fe5dbdb6c3a79daf6f9d770c3953c059d433ce3f",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/440832042.jpg?k=ef4214454d225c17cea9db41d7f4cde6c8c8fc49072d7896ca928897a3988270"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "ARA125 is a small budget stay on the north side of Myeongdong, steps from the shopping streets and Line 2. Rooms are simple, some with city views, and there is a shared lounge and laundry. It's the cheapest way to sleep in the middle of Myeongdong in a private room."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> location (9.8) and value (9.0) are excellent, and guests like the friendly staff and the laundry. Light sleepers should know that several reviews mention street noise and curtains that don't fully block light, and the beds are on the firm side."
+  },
+  {
+   "t": "take",
+   "text": "unbeatable location for the price. Pack earplugs and an eye mask."
+  },
+  {
+   "t": "hotel",
+   "badge": "Budget",
+   "booking": "the-m-seoul",
+   "price": "$",
+   "rating": "8.5",
+   "highlight": "Big, well-run budget hotel",
+   "area": "Hoehyeon, between Seoul Station and Myeongdong",
+   "reasons": [
+    "A Japanese-run business hotel with 2,200+ reviews; staff 9.2",
+    "Fitness center, 24-hour front desk and laundry",
+    "Walk to Myeongdong, Namdaemun Market and Seoul Station"
+   ],
+   "name": "Sotetsu Hotels The Splaisir Seoul Myeongdong",
+   "hcid": 1472963,
+   "lat": 37.56217,
+   "lng": 126.97871,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/522200517.jpg?k=49ca6fe9cde466b38aa02d94d7630ecbf2e5bfdff739d9bac55e5d1290ddeb8d",
+   "photo_alt": "A double room with a city photo on the wall at Sotetsu Hotels The Splaisir Seoul",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/144503552.jpg?k=2eb9c725b55a68456af1952d9f3d1b322c6364e5f8f8b40c7fa919b66184ff12",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/810511168.jpg?k=c125b17e11891b3940a8578d22f7096b14c5435d305e35c4941cde2ca4b1f80e",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/428629699.jpg?k=563d2dff03fc1347c49fa7e2c1a91d2d2df2631feb1c61bc15a843e9db5b69a9"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Sotetsu Hotels The Splaisir Seoul is a large business hotel run by a Japanese chain, between Seoul Station and Myeongdong. It feels like a proper hotel, with a 24-hour front desk, a small gym and laundry, but costs about the same as many guesthouses. Namdaemun Market and the Myeongdong shopping streets are both walkable."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> staff score 9.2 and location 9.1, and guests describe a big, well-run hotel with clean, comfortable rooms and lots of convenience stores nearby. The complaints: some rooms have nowhere to sit except the bed, elevators can be slow at busy times, and the kettle cable is short."
+  },
+  {
+   "t": "take",
+   "text": "a safe, no-surprises choice, especially if you arrive by train at Seoul Station."
+  },
+  {
+   "t": "img",
+   "query": "Myeong-dong|명동",
+   "alt": "Street food stalls in Myeongdong at dusk"
+  },
+  {
+   "t": "h2",
+   "text": "Best cheap hotels near the palaces: Insadong and Jongno"
+  },
+  {
+   "t": "p",
+   "text": "Insadong, Jongno and Bukchon sit between Gyeongbokgung and Changdeokgung palaces. This is the best area for traditional Seoul, and you can stay in a hanok here without paying luxury prices."
+  },
+  {
+   "t": "hotel",
+   "badge": "Budget",
+   "booking": "dam",
+   "price": "$",
+   "rating": "9.1",
+   "highlight": "Hanok-style stay near the palaces",
+   "area": "Ikseon-dong, near Anguk and Jongno 3-ga",
+   "reasons": [
+    "Rated 9.1 across 2,300+ reviews; location 9.6",
+    "Traditional hanok design with wooden screens; private rooms and dorm beds",
+    "Breakfast available; walk to Insadong, Ikseon-dong and the palaces"
+   ],
+   "name": "Hanok Hotel DAAM Seoul",
+   "hcid": 11714858,
+   "lat": 37.57642,
+   "lng": 126.9896,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/570388596.jpg?k=a8d8bd0d64d03a237a65ef994dd96d9f0972eb0229d529568a063648401c50be",
+   "photo_alt": "A hanok-style room with wooden screens and a floor bed at Hanok Hotel DAAM Seoul",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/597705965.jpg?k=687a25f469896a0f085616761387b5086c15a326a46c89086794c81f4a4f55e8",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/570340706.jpg?k=2cd0fffaacd73b5004255d2f3e014ede916b669de529bf6b23373c970bf355fc",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/570388480.jpg?k=9578869461680e32e6286c1de291c8f049692fe8c89a1fbe09abc13788d026cd"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Hanok Hotel DAAM Seoul is a hanok-style hotel near Ikseon-dong, one of Seoul's most charming alleys of cafes and restored houses. Rooms use warm wood, paper-screen doors and floor-style beds, and you can choose a private room or a bed in a shared room. Insadong, Changdeokgung Palace and Jongno 3-ga Station are all a short walk away."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> location (9.6), staff (9.5) and comfort (9.3) are excellent, and guests rave about the atmosphere, the breakfast and feeling safe. Two things to know: the low, floor-style beds take some getting used to, and air conditioning in the shared rooms can be weak in summer."
+  },
+  {
+   "t": "take",
+   "text": "the cheapest way to sleep in a hanok in central Seoul. Book a private room for the full experience."
+  },
+  {
+   "t": "hotel",
+   "badge": "Budget",
+   "booking": "ibis-ambassador-insadong",
+   "price": "$",
+   "rating": "8.6",
+   "highlight": "Reliable chain hotel by Insadong",
+   "area": "Insadong, near Anguk Station",
+   "reasons": [
+    "Rated 8.6 across 1,200+ reviews; location 9.4",
+    "Fitness center, 24-hour front desk and accessible rooms",
+    "Walk to Insadong, Bukchon and Gyeongbokgung"
+   ],
+   "name": "ibis Ambassador Seoul Insadong",
+   "hcid": 469843,
+   "lat": 37.5743,
+   "lng": 126.98939,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/949849243.jpg?k=bc46ed3f2b62bef671a1dd3c8097fe78e5ca14011a4c02683e267d35537b620a",
+   "photo_alt": "A twin room with white bedding at ibis Ambassador Seoul Insadong",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/949849132.jpg?k=6ed9946f68dedacc022388910030c7f9b2cd0a86dab2ab013082107cab3e1405",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/949849205.jpg?k=1fe69b5ecaa27bd5255a14368f33b4d55bbf92e82e2f2d220214b99ed7d9d82c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/916585631.jpg?k=5b61dc85bcb8ea2824a7963f6ba88eeaa5930bf40764875d8e5b8250aada59c0"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "ibis Ambassador Seoul Insadong is a modern chain hotel at the edge of Insadong, about five minutes from Anguk Station on Line 3. Rooms are compact but well designed, and you can walk to Insadong's tea houses, Bukchon Hanok Village and Gyeongbokgung Palace."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> location (9.4) and staff (9.3) stand out, and guests like the modern rooms and the walkable sights. On the downside, breakfast is not to everyone's taste, showers are small and there is a raised step into the bathroom."
+  },
+  {
+   "t": "take",
+   "text": "a dependable budget base for palaces and Bukchon if you prefer a chain hotel to a guesthouse."
+  },
+  {
+   "t": "img",
+   "query": "Insadong|인사동",
+   "alt": "Traditional shops on Insadong-gil in Seoul"
+  },
+  {
+   "t": "h2",
+   "text": "Best cheap hotel in Dongdaemun"
+  },
+  {
+   "t": "p",
+   "text": "Dongdaemun is great for families and night owls: rooms tend to be bigger for the money, four subway lines meet here, and the fashion malls stay open late."
+  },
+  {
+   "t": "hotel",
+   "badge": "Budget",
+   "booking": "acubhe-dongdaemun",
+   "price": "$",
+   "rating": "8.7",
+   "highlight": "Family rooms, four subway lines",
+   "area": "Sindang-dong, near Dongdaemun History & Culture Park",
+   "reasons": [
+    "Rated 8.7 across nearly 750 reviews; staff 9.4",
+    "Family rooms, terrace and daily cleaning",
+    "Short walk to the Dongdaemun malls and DDP"
+   ],
+   "name": "Acube Hotel Dongdaemun",
+   "hcid": 1555962,
+   "lat": 37.56614,
+   "lng": 127.00168,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/923869321.jpg?k=7b3ab74d9ef367270a3d8c353b30e5c0c6e05f8ac84d4283bf9f2924524c4998",
+   "photo_alt": "A bright double room with sheer curtains at Acube Hotel Dongdaemun",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/888842785.jpg?k=b8ca228df4ca77d890784644c1c7e0216a8eb57d2371c2800f3372036f67ee48",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/938463768.jpg?k=7796274bb7ede3e37da5a7645cfaf871b24623282ee19b1fdddcc50f8d86415a",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/923880647.jpg?k=6c79f43b6ede3e25078e8c57281d0ee37b90d92525dba5a93ecc452cbd7acfb6"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Acube Hotel Dongdaemun is a small, modern hotel a few minutes from Dongdaemun History & Culture Park Station, where Lines 2, 4 and 5 meet. It has family rooms that are rare at this price, and the DDP and Dongdaemun shopping malls are a short walk away."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> cleanliness and comfort score 9.1, and guests mention comfy beds, a strong shower, daily cleaning and helpful staff. The complaints are small: some rooms are smaller than the photos suggest, and the rug in the elevator catches suitcase wheels."
+  },
+  {
+   "t": "take",
+   "text": "the best cheap hotel in Seoul for families who need a bigger room."
+  },
+  {
+   "t": "img",
+   "query": "Dongdaemun Design Plaza|동대문디자인플라자",
+   "alt": "The curved silver building of Dongdaemun Design Plaza"
+  },
+  {
+   "t": "h2",
+   "text": "Best cheap hotels in Gangnam"
+  },
+  {
+   "t": "p",
+   "text": "Gangnam has a reputation for being expensive, but its side streets hide some of the highest-rated small hotels in Seoul. They are newer than most budget stays elsewhere."
+  },
+  {
+   "t": "hotel",
+   "badge": "Budget",
+   "booking": "goyoo-inn-amp-homes",
+   "price": "$",
+   "rating": "9.2",
+   "highlight": "Comfort 9.7, rooftop terrace",
+   "area": "Near Seolleung Station",
+   "reasons": [
+    "Rated 9.2, with comfort at 9.7 and staff at 9.6",
+    "Thoughtful extras like non-slip slippers and English-speaking staff",
+    "Six minutes from Seolleung Station (Line 2, Suin-Bundang)"
+   ],
+   "name": "GOYOO INN & homes",
+   "hcid": 14399795,
+   "lat": 37.50648,
+   "lng": 127.0517,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/737437605.jpg?k=ac826cd5a8ae82ef7af73d972c01693d092b0d337a637eb400a2cc84bdd0e756",
+   "photo_alt": "A clean twin room with a wall-mounted TV at GOYOO INN & homes",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/737438518.jpg?k=e46e5919cba79e561315465070b9e9488532b7da71a1b0008338d58230af9404",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/737437611.jpg?k=36cd3c2aea0f7c1f88c09d52f0083fff296aa9801fc075045f2d1571d37e7881",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/737437610.jpg?k=239539d8f3bc9e760b84e950fcbdf54ef9b00821b0b7b30ded88ae18959fa9a4"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "GOYOO INN & homes is a small, newer hotel near Seolleung Station with one of the highest guest ratings in Gangnam. There is no big lobby or restaurant, but the rooms are spotless and the team gets top marks. Line 2 takes you across the city without changes."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> comfort (9.7), staff (9.6) and cleanliness (9.5) are exceptional, and guests mention perfect English and small touches that make a stay easier. The trade-offs: no lobby, tight bathrooms and no drawers for unpacking."
+  },
+  {
+   "t": "take",
+   "text": "the best budget hotel in Gangnam if you care more about a great room than hotel facilities."
+  },
+  {
+   "t": "hotel",
+   "badge": "Budget",
+   "booking": "elriena",
+   "price": "$$",
+   "rating": "9.1",
+   "highlight": "Polished hotel at a budget price",
+   "area": "Nonhyeon-dong, near Hak-dong Station",
+   "reasons": [
+    "Rated 9.1, with staff at 9.6 and value at 9.2",
+    "Fitness center, room service and family rooms",
+    "Six minutes from Hak-dong Station (Line 7)"
+   ],
+   "name": "Eliena Hotel Seoul Gangnam",
+   "hcid": 13254380,
+   "lat": 37.51122,
+   "lng": 127.0317,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/646378602.jpg?k=3048b993c5564d8fc7756251585092ac922afc124a93b66b4e370a68f0885bec",
+   "photo_alt": "A spacious king room with a view of greenery at Eliena Hotel Seoul Gangnam",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/625031747.jpg?k=8d8f93eebb97cf76d0799c934cbfbe639e547431fdbfeb218e0b8131c7c75192",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/642832605.jpg?k=60efef25ff89fa028d8acb3985bcc2c27708b7e3df343752de25b2e4f9691c97",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/635452255.jpg?k=110b407f499511da3311efddbc5cbf03dc8bd1d062ed98743eab55b44d37c78e"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Eliena Hotel Seoul Gangnam costs a little more than the others here, but it scores like a luxury hotel. It's a newer, elegant hotel in Nonhyeon-dong with a gym, room service and family rooms, six minutes from Hak-dong Station on Line 7."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> staff (9.6), cleanliness (9.4) and value (9.2) are outstanding, and guests praise the breakfast and the friendly team. Small complaints: towels can feel stiff, and extra pillows cost extra."
+  },
+  {
+   "t": "take",
+   "text": "worth the small step up if you want real hotel service for close to budget money."
+  },
+  {
+   "t": "hotel",
+   "badge": "Budget",
+   "booking": "slow-vibe-myeongdong",
+   "price": "$",
+   "rating": "8.6",
+   "highlight": "Guesthouse with family rooms",
+   "area": "South Myeongdong, below Namsan",
+   "reasons": [
+    "Guesthouse with family rooms, a terrace and a garden",
+    "Kettle and desk in every room; daily housekeeping",
+    "Quieter streets below Namsan"
+   ],
+   "name": "Slow Vibe Myeongdong",
+   "hcid": 10242277,
+   "lat": 37.55891,
+   "lng": 126.98511,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/468224919.jpg?k=5d427cdf8661bb988577269c8f5e9d464185e731168d41ce60c649c32ede6e61",
+   "photo_alt": "A twin room with garden-view windows at Slow Vibe Myeongdong",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/468225172.jpg?k=dde0afab9c793e798597c446e9164f06f0cf08a780b5a0918db80ebb5316fc7e",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/468224882.jpg?k=aa4b9244c8065d7e38e40bcfdcbdea1424ca0c380d125638560d8445e35af529",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/518084851.jpg?k=1c74a41b54e77dad726a5c044e9f551a725fb1ecc47d7160d360895c0abf5981"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "One more for groups: Slow Vibe Myeongdong is a friendly guesthouse on the quieter south side of Myeongdong, below Namsan. It has family rooms, a terrace and a garden, and it's one of the cheapest ways for a family or group of friends to stay near Myeongdong."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> guests love the staff, the comfortable beds and the easy check-in. Know before you book: some rooms share bathrooms, the guesthouse sits up a steep slope that is hard work with heavy luggage, and rooms can get warm in summer."
+  },
+  {
+   "t": "take",
+   "text": "great for families and groups who don't mind a short uphill walk."
+  },
+  {
+   "t": "h2",
+   "text": "Best cheap hotel in Seoul for your type of trip"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Solo travelers on the tightest budget:</strong> Nesto Hongdae or Hanok Hotel DAAM, both with dorm beds and private rooms.",
+    "<strong>Couples:</strong> Hotel Firststay Hongdae, ARA125 or GOYOO INN & homes.",
+    "<strong>Families and groups:</strong> Acube Hotel Dongdaemun or Slow Vibe Myeongdong.",
+    "<strong>First trip to Seoul:</strong> ARA125 or Sotetsu Hotels The Splaisir, both walkable to Myeongdong.",
+    "<strong>Palaces and traditional Seoul:</strong> Hanok Hotel DAAM or ibis Ambassador Insadong.",
+    "<strong>Arriving at Incheon Airport late:</strong> the Hongdae picks, on the direct AREX train.",
+    "<strong>Modern rooms and shopping:</strong> GOYOO INN or Eliena Hotel in Gangnam."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Guesthouse, hostel or budget hotel?"
+  },
+  {
+   "t": "p",
+   "text": "In Seoul, \"cheap\" covers three kinds of stays. <strong>Hostels</strong> like Nesto Hongdae and DAAM offer dorm beds plus a few private rooms; they are the cheapest and the most social. <strong>Guesthouses</strong> like ARA125 and Slow Vibe are small, family-run places with private rooms, sometimes with shared bathrooms. <strong>Budget hotels</strong> like The Splaisir, ibis and GOYOO have a front desk, private bathrooms in every room and more consistent standards."
+  },
+  {
+   "t": "p",
+   "text": "All three are generally very safe in Seoul. The main differences are noise, privacy and space. If you are a light sleeper, choose a private room with its own bathroom and check the reviews for street noise. If you need more space, look at Dongdaemun, where rooms are often bigger for the same money."
+  },
+  {
+   "t": "h2",
+   "text": "What to expect from a budget room in Seoul"
+  },
+  {
+   "t": "p",
+   "text": "Budget rooms in Seoul are small but very well equipped. Even in the cheapest private rooms on this list you can usually expect air conditioning and floor heating, free Wi-Fi, a private bathroom with a rain shower or a bidet toilet seat, a kettle or water dispenser, and a TV. Many places also have a shared laundry, which saves a lot on a long trip."
+  },
+  {
+   "t": "p",
+   "text": "What you usually won't get: a big lobby, a restaurant, room service or a gym (Eliena and The Splaisir are exceptions). Rooms in Myeongdong and Hongdae can be very compact, so if you travel with two large suitcases, check the room size in square meters before you book. Many small hotels in Seoul also have no closet, just a rail and a few hooks."
+  },
+  {
+   "t": "p",
+   "text": "Check-in at most budget hotels is at 3 p.m. and check-out at 11 a.m. or noon. Almost all of them will store your bags for free before check-in and after check-out, which makes an early arrival or a late flight easy. Some guesthouses have self check-in with a door code sent by message, so keep your phone charged and connected when you arrive."
+  },
+  {
+   "t": "h2",
+   "text": "Getting around Seoul on a budget"
+  },
+  {
+   "t": "p",
+   "text": "A cheap hotel is only a good deal if it saves you time and fares too. Seoul's subway is fast, clean and cheap, and every hotel in this guide is within a short walk of a station. Buy a rechargeable transport card such as T-money at the airport or any convenience store and tap in and out on the subway and buses; transfers within a set time are discounted."
+  },
+  {
+   "t": "p",
+   "text": "Line 2 is the loop line that connects Hongdae, City Hall, Dongdaemun and Gangnam, so a hotel near Line 2 makes almost every trip a single ride. From Incheon Airport, the AREX all-stop train is much cheaper than a taxi and runs to Hongik University and Seoul Station. Taxis are affordable for short hops at night, especially for groups of three or four, and the Kakao T app lets you book in English."
+  },
+  {
+   "t": "h2",
+   "text": "How to save money on a Seoul hotel"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Travel in winter or summer.</strong> Spring and autumn are peak seasons; December to February and the July rainy season are usually cheapest.",
+    "<strong>Stay near the right line.</strong> A cheaper hotel on Line 2 or the AREX can save you more in time and fares than a central hotel far from the subway.",
+    "<strong>Compare at least two sites.</strong> The same room can be cheaper on another site on the same day; our links show live prices.",
+    "<strong>Choose free cancellation.</strong> Book early with free cancellation, then rebook if the price drops.",
+    "<strong>Skip the hotel breakfast.</strong> Convenience stores and local cafes are cheap and everywhere in Seoul.",
+    "<strong>Weekdays are cheaper in Hongdae.</strong> Friday and Saturday nights cost more in nightlife areas."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Want a bit more comfort? See our guides to <a href=\"/hotels-in-myeongdong/\">hotels in Myeongdong</a>, <a href=\"/hotels-in-hongdae/\">hotels in Hongdae</a> and <a href=\"/hotels-in-gangnam/\">hotels in Gangnam</a>. For a splurge night, see <a href=\"/luxury-hotels-in-seoul/\">the best luxury hotels in Seoul</a>."
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "Arriving late at night?",
+   "text": "The AREX train and most subway lines stop around midnight. If you land late, pick a hotel near the airport bus stops or the Hongdae AREX station, or book a night at the airport first. See our guide to <a href=\"/hotels-near-incheon-airport/\">hotels near Incheon Airport</a>."
+  },
+  {
+   "t": "faq",
+   "title": "Cheap hotels in Seoul: FAQ",
+   "items": [
+    {
+     "q": "What is the best cheap hotel in Seoul?",
+     "a": "Nesto Hongdae is our top pick, rated 9.3 by guests with a near-perfect staff score. Hanok Hotel DAAM is the best budget hanok, and GOYOO INN & homes is the best cheap hotel in Gangnam."
+    },
+    {
+     "q": "Which area of Seoul has the cheapest hotels?",
+     "a": "Hongdae has the most budget choices and a direct airport train. Dongdaemun often has bigger rooms for the money. Myeongdong is central but rooms are smaller."
+    },
+    {
+     "q": "Is it safe to stay in cheap hotels in Seoul?",
+     "a": "Yes. Seoul is one of the safest big cities in the world, and well-reviewed budget hotels and guesthouses are clean and secure. Check recent reviews for noise and shared bathrooms."
+    },
+    {
+     "q": "Can I stay in a hanok on a budget?",
+     "a": "Yes. Hanok Hotel DAAM Seoul near Ikseon-dong offers hanok-style private rooms and dorm beds at a budget price, with a 9.1 guest rating."
+    },
+    {
+     "q": "When are Seoul hotels cheapest?",
+     "a": "Usually December to February and during the July rainy season. Spring (late March to May) and autumn (September to November) are the most expensive."
+    },
+    {
+     "q": "Are guesthouses in Seoul worth it?",
+     "a": "For most budget travelers, yes. They are cheaper than hotels and often have very helpful hosts. The trade-off is less space, and sometimes shared bathrooms."
+    },
+    {
+     "q": "What is the cheapest way to get from Incheon Airport to a budget hotel?",
+     "a": "The AREX all-stop train is the cheapest fast option to Hongdae and Seoul Station. From there, the subway reaches every area in this guide."
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

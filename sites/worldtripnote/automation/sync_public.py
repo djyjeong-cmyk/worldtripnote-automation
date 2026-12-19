@@ -31,7 +31,23 @@ EXTRA = {  # generated files: path in repo -> content
 }
 
 
+def merge_calendar():
+    """The cloud runner updates calendar.json in the repo; pull its statuses back before copying over it."""
+    import json
+    src, dst = SRC / W / 'automation/calendar.json', DST / W / 'automation/calendar.json'
+    if not dst.exists():
+        return
+    remote = {x['slug']: x for x in json.loads(dst.read_text(encoding='utf-8')).get('queue', [])}
+    cal = json.loads(src.read_text(encoding='utf-8'))
+    for x in cal['queue']:
+        r = remote.get(x['slug'])
+        if r and x.get('status') == 'queued' and r.get('status') != 'queued':
+            x.update({k: v for k, v in r.items() if k in ('status', 'date', 'ids', 'reason', 'by')})
+    src.write_text(json.dumps(cal, ensure_ascii=False, indent=1), encoding='utf-8')
+
+
 def main():
+    merge_calendar()
     paths = [SRC / f for f in FILES] + [p for g in GLOBS for p in SRC.glob(g)]
     for p in paths:
         if not p.exists():

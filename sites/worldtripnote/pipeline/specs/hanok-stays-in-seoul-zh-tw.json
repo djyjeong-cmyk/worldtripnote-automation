@@ -1,0 +1,771 @@
+{
+ "slug": "hanok-stays-in-seoul-zh-tw",
+ "title": "首爾韓屋住宿推薦10間｜北村韓屋飯店、包棟韓屋、平價韓屋民宿全整理【2026最新】",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "seoul",
+ "keyword": "首爾 韓屋住宿",
+ "checked": "2026-12-20",
+ "excerpt": "首爾韓屋住宿推薦10間，全部評分8.8以上：北村韓屋飯店、附浴缸的包棟韓屋到平價韓屋民宿，依預算和旅行類型一次整理。",
+ "summary": [
+  "整體第一名是Nostalgia懷舊韓屋飯店；家庭和團體首選評分9.7的花洞1番地（Hwadong 1Beonji）。",
+  "情侶推薦包棟的Onyou或Warm Nest；預算有限選Bukchonae或DAAM韓屋飯店。",
+  "10間都在安國站步行約15分鐘內；韓屋房間很少，建議提早訂房。"
+ ],
+ "cta": {
+  "label": "比較首爾韓屋住宿",
+  "search": "Bukchon Hanok Village, Seoul",
+  "button": "查看北村韓屋住宿",
+  "note": "韓屋房間少，日期確定就盡早查看。"
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/682782277.jpg?k=4ca6c1490187bd60c5cdd825d8c3ff76c3c0bdd8c7f3471c16003a67fd2d764e",
+  "alt": "北村Nostalgia懷舊韓屋飯店的木造庭院",
+  "credit": "Photo: Nostalgia Hanok Hotel"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>首爾韓屋住宿最推薦的是：想住得奢華選Nostalgia懷舊韓屋飯店，家庭和團體選花洞1番地（Hwadong 1Beonji），預算有限選Bukchonae北村韓屋民宿或首爾DAAM韓屋飯店。</strong>這篇的10間韓屋都在景福宮和昌德宮之間、瓦屋頂老街區北村裡面或旁邊，每一間的住客評分都在8.8以上。"
+  },
+  {
+   "t": "p",
+   "text": "韓屋是韓國的傳統房子：木造結構、上揚的瓦屋頂、圍著小庭院的房間，還有從地板下加熱的暖炕（溫突）。住一晚韓屋，是很多旅客首爾之旅最難忘的體驗。不過「韓屋住宿」差異很大，從睡地鋪的共用民宿，到庭院裡有浴缸的整棟包棟都有。這篇先說明不同類型的差別，再依預算和旅行類型，推薦最適合你的首爾韓屋。從台灣飛首爾只要兩個多小時，安排一兩晚韓屋，就能讓整趟旅行多一個亮點。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "我們怎麼選",
+   "text": "我們在Booking.com搜尋北村和首爾市中心評分8以上的韓屋住宿，比較總評分和各項分數、住客稱讚與抱怨的地方、設施，以及走到安國站的時間。住宿無法付費上榜。房價每天變動，而且韓屋房間很少，所以我們只標示價位，並附上即時房價連結，不寫固定價格。"
+  },
+  {
+   "t": "picks",
+   "title": "沒時間看完？首爾韓屋住宿推薦",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "整體第一名",
+     "hotel": "Nostalgia懷舊韓屋飯店"
+    },
+    {
+     "icon": "👨‍👩‍👧",
+     "label": "家庭與團體首選",
+     "hotel": "花洞1番地（Hwadong 1Beonji）"
+    },
+    {
+     "icon": "💑",
+     "label": "情侶包棟首選",
+     "hotel": "Onyou奢華韓屋"
+    },
+    {
+     "icon": "💰",
+     "label": "預算首選",
+     "hotel": "Bukchonae北村韓屋民宿"
+    },
+    {
+     "icon": "📍",
+     "label": "離地鐵最近",
+     "hotel": "SeoulStory韓屋"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "首爾韓屋住宿一覽表"
+  },
+  {
+   "t": "p",
+   "text": "10間韓屋整理在一張表裡。點住宿名稱就能查看你日期的即時房價和空房。"
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "首爾北村",
+   "hotels": "all",
+   "zoom": "15",
+   "height": "560",
+   "lead": "這篇所有韓屋都在地圖上，附照片、評分和即時房價，全部在安國站步行約15分鐘內："
+  },
+  {
+   "t": "h2",
+   "text": "韓屋住宿有三種：哪一種適合你？"
+  },
+  {
+   "t": "p",
+   "text": "比較住宿之前，先決定要哪一種韓屋。首爾所謂的「韓屋」其實分成三種很不一樣的住宿，選錯類型是住得失望最常見的原因。"
+  },
+  {
+   "t": "compare",
+   "title": "韓屋飯店、包棟韓屋還是韓屋民宿？",
+   "items": [
+    {
+     "name": "韓屋飯店",
+     "label": "第一次住韓屋首選",
+     "specs": {
+      "房間": "數間客房，有員工駐點",
+      "床": "通常是床",
+      "早餐": "常附早餐或可加購"
+     },
+     "pros": [
+      "像飯店一樣的服務",
+      "有早餐、幫忙搬行李"
+     ],
+     "cons": [
+      "每晚價格最高"
+     ],
+     "button": "查看韓屋飯店",
+     "search": "Nostalgia Hanok Hotel, Seoul",
+     "best": true
+    },
+    {
+     "name": "包棟韓屋",
+     "label": "情侶與家庭首選",
+     "specs": {
+      "房間": "整棟房子都是你的",
+      "床": "床或地鋪",
+      "早餐": "幾乎沒有（有廚房）"
+     },
+     "pros": [
+      "完全私密，庭院獨享",
+      "有廚房和洗衣機"
+     ],
+     "cons": [
+      "自助入住，沒有櫃檯"
+     ],
+     "button": "查看包棟韓屋",
+     "search": "Bukchon Hanok Village, Seoul"
+    },
+    {
+     "name": "韓屋民宿",
+     "label": "預算首選",
+     "specs": {
+      "房間": "圍著共用庭院的獨立房",
+      "床": "多為地鋪",
+      "早餐": "有時附簡單早餐"
+     },
+     "pros": [
+      "住韓屋最便宜的方式",
+      "民宿主人很親切"
+     ],
+     "cons": [
+      "牆薄、浴室小"
+     ],
+     "button": "查看韓屋民宿",
+     "search": "Bukchon, Seoul"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": "簡單判斷：第一次住韓屋、想要特別又不麻煩，選韓屋飯店。情侶或家庭想獨享庭院，選包棟韓屋。比起舒適更在意體驗的話，民宿用很少的錢就能住進真正的韓屋。"
+  },
+  {
+   "t": "img",
+   "query": "Bukchon Hanok Village|북촌한옥마을",
+   "alt": "北村的韓屋瓦屋頂，遠方是N首爾塔"
+  },
+  {
+   "t": "h2",
+   "text": "首爾最推薦的高級韓屋飯店"
+  },
+  {
+   "t": "p",
+   "text": "如果想要一個難忘的韓屋夜晚，有人迎接你、幫你搬行李、為你準備早餐，就是這裡。"
+  },
+  {
+   "t": "hotel",
+   "badge": "首選",
+   "booking": "nostalgia-hanok",
+   "price": "$$$$",
+   "rating": "9.5",
+   "highlight": "早餐獲「極佳」評價，員工9.6",
+   "area": "北村，步行9分鐘到安國站",
+   "reasons": [
+    "評分9.5，清潔度9.6、員工9.6",
+    "住客評早餐「極佳」；有按摩浴缸和庭院花園",
+    "家庭房、行李寄放和免費停車"
+   ],
+   "name": "Nostalgia懷舊韓屋飯店",
+   "hcid": 13585179,
+   "lat": 37.58108,
+   "lng": 126.98529,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/682782277.jpg?k=4ca6c1490187bd60c5cdd825d8c3ff76c3c0bdd8c7f3471c16003a67fd2d764e",
+   "photo_alt": "黃昏時北村Nostalgia懷舊韓屋飯店的木造庭院",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/646420151.jpg?k=7e4105503f1aabffee01f066f02f337ecfe70bd067a22276969a97f77ba3de6f",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/646420091.jpg?k=3d1b27f0d8ae53fe8b4c8785ab96c781e827131c6d3076204333f104ba57743d",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/646420100.jpg?k=94cdf2dd8255263f1b0afdddb764a276bc160877206ddfc773a975a797b29599"
+   ],
+   "name_en": "Nostalgia Hanok Hotel"
+  },
+  {
+   "t": "p",
+   "text": "Nostalgia懷舊韓屋飯店是我們首爾韓屋住宿的整體第一名。這是一棟位在北村中心、修復得很漂亮的小韓屋，經營方式像精品飯店：有專屬入住、會照顧你的主人、庭院花園、按摩浴缸，房間有小廚房和私人浴室。也是少數早餐本身就是亮點的韓屋住宿。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>清潔度9.6、員工9.6、舒適度9.5、位置9.5全都很高。住客形容它是北村一顆安靜又一塵不染的「小寶石」，主人親切，走路就到古宮；還有住客說真希望多住幾晚。缺點是：家庭房的第二間臥室很小，窗戶沒有遮光簾，紙門帶來的隱私比部分住客期待的少。"
+  },
+  {
+   "t": "take",
+   "text": "願意多花一點住一個特別的夜晚，這是首爾最好的韓屋。房間非常少，請提早訂。"
+  },
+  {
+   "t": "p",
+   "text": "想要更奢華？Nostalgia懷舊韓屋飯店也收錄在我們的<a href=\"/zh-tw/luxury-hotels-in-seoul/\">首爾高級飯店推薦</a>，和首爾的五星級飯店並列。"
+  },
+  {
+   "t": "h2",
+   "text": "情侶最推薦的包棟韓屋"
+  },
+  {
+   "t": "p",
+   "text": "包棟韓屋是首爾最浪漫的住法：大門一關，庭院、木造房間，通常還有一個深浴缸，都只屬於你們兩個。下面三間由經驗豐富的主人經營，評分都在9以上。"
+  },
+  {
+   "t": "hotel",
+   "badge": "情侶首選",
+   "booking": "onyouheon-by-butler-lee-hanok-korean-traditional-house",
+   "price": "$$$$",
+   "rating": "9.6",
+   "highlight": "清潔度和舒適度都是9.9",
+   "area": "北村，步行10分鐘到安國站",
+   "reasons": [
+    "評分9.6，清潔度和舒適度都是9.9",
+    "附花園、完整廚房和洗衣機的包棟韓屋",
+    "有沙發床和家庭房；有住客二度入住"
+   ],
+   "name": "Onyou奢華韓屋",
+   "hcid": 9339259,
+   "lat": 37.58154,
+   "lng": 126.98747,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/950820206.jpg?k=d3351cb06935b20c91da52477d3162023ab5deb308e0360f3abd778105fff855",
+   "photo_alt": "亮燈的韓屋庭院和木門，Onyou奢華韓屋",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/950820211.jpg?k=142fe6dc7299f9df7256f93f85ae9662d4d815565fa9b5903422eb0fc9b3b331",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/950820215.jpg?k=729f0db5a51eafbb690d63a6ecd8e9015147968c10761d0cc9ed3e2817ec4567",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/950820219.jpg?k=a1a24898f65d7f7bfcef87f0a4c2f3fa56aea59f4d22be9723168ccca853e57c"
+   ],
+   "name_en": "Luxury Hanok Stay Onyou"
+  },
+  {
+   "t": "p",
+   "text": "Onyou奢華韓屋是北村安靜巷弄裡的包棟韓屋，屬於一個經營多棟修復韓屋的高級品牌。整棟房子都是你的：亮燈的庭院、木格門、設備齊全的廚房、洗衣機和串流電視。清潔度和舒適度是這篇所有住宿中最高的。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>清潔度9.9、舒適度9.9、設施9.6幾乎滿分，住客很喜歡在傳統房子裡享受現代的舒適，也有不只一位評論者是第二次入住。小提醒：剛到時要花幾分鐘搞懂房子裡各種設備怎麼用，也有住客希望多準備廚房毛巾和小毛巾。"
+  },
+  {
+   "t": "take",
+   "text": "想要奢華又完全私密的情侶，最推薦的包棟韓屋。"
+  },
+  {
+   "t": "hotel",
+   "badge": "包棟",
+   "booking": "dongyoungjae-annex-by-butler-lee",
+   "price": "$$$",
+   "rating": "9.3",
+   "highlight": "附按摩浴缸的一房韓屋",
+   "area": "北村北側，步行13分鐘到安國站",
+   "reasons": [
+    "評分9.3，設施9.5、舒適度9.5",
+    "一房一廳，按摩浴缸和完整廚房",
+    "位在安靜街道，看得到自己的小庭院"
+   ],
+   "name": "Warm Nest奢華韓屋",
+   "hcid": 8644408,
+   "lat": 37.5832,
+   "lng": 126.98768,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/487813092.jpg?k=6d15d781abaca4830308e759823da96b323cd2fa62af96efb30737ff8985492a",
+   "photo_alt": "木椽下的臥室，Warm Nest奢華韓屋",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/752956010.jpg?k=b962afac458a5d0b5e9201ea785efbb2b58d4d6b70082ab5bf39df9850ed0aa0",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/752958034.jpg?k=f3796a0cf7da9f0ff0f400e4970dfee220803677240c389ed4f4138736076ae1",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/752956027.jpg?k=268a4739534c98f8711df9e29f10f088364a09c33bf2e7e15eed730e002767dc"
+   ],
+   "name_en": "Luxury Hanok Warm Nest Retreat"
+  },
+  {
+   "t": "p",
+   "text": "Warm Nest奢華韓屋是北村北邊安靜區域的一房小韓屋，和Onyou同一個經營團隊。臥室在外露的木椽下，浴室有深浴缸，客廳望出去是一個小小的私人庭院。離地鐵稍遠一點，但也代表門口比較少旅行團經過。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>舒適度9.5、設施9.5、清潔度9.4評價很高，住客說它是首爾歷史街區中心一間漂亮又溫馨的韓屋，備品貼心。缺點是：房子很小，有住客說沒有浴室腳踏墊和熱水壺，入住前和退房後也沒有地方寄放行李。"
+  },
+  {
+   "t": "take",
+   "text": "兩人專屬的浪漫小屋。沒有行李寄放，行程要配合入住時間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "包棟",
+   "booking": "luxury-hanok-with-private-bathtub-sn20",
+   "price": "$$$",
+   "rating": "9.0",
+   "highlight": "有SPA浴缸，位置9.8",
+   "area": "北村與三清洞之間，步行10分鐘到安國站",
+   "reasons": [
+    "評分9.0，位置9.8、舒適度9.8",
+    "剛翻新，有SPA浴缸、完整廚房和洗衣機",
+    "靠近三清洞咖啡廳和景福宮"
+   ],
+   "name": "CHAEHA奢華韓屋",
+   "hcid": 13073054,
+   "lat": 37.5807,
+   "lng": 126.98136,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/950823452.jpg?k=55348c98275b6e0b332b2ae42c0afe278ad2dc3f4d3099add47cfad1a0f84c13",
+   "photo_alt": "鋪石板的窄庭院，CHAEHA奢華韓屋",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/950823453.jpg?k=5fba6f14c9e3f5b3985545ac3a39ca229943de96313b6142a7a6d55201ad1198",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/950823451.jpg?k=974699914c6d81797bd6b5a546875cab4802047ce7358a04dd975af42f9f753e",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/950823450.jpg?k=d63f93e7db1e5412b5176c5a1fc3709a1b5af895d867c3363aa56993925d913f"
+   ],
+   "name_en": "Luxury Hanok Stay CHAEHA"
+  },
+  {
+   "t": "p",
+   "text": "CHAEHA奢華韓屋是北村西側剛翻新的一房韓屋，靠近三清洞的咖啡廳和藝廊，走到景福宮也很舒服。房子有一條鋪石板的窄庭院、現代化廚房和SPA浴缸，很多住客特別稱讚床和枕頭的品質。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>位置9.8、舒適度9.8非常出色，住客稱讚床墊和枕頭很棒、房間一塵不染、空間很放鬆。CP值分數（8.3）比其他幾間低，而且房子藏在巷子裡，抵達時要仔細照主人的指引走。"
+  },
+  {
+   "t": "take",
+   "text": "想住景福宮和三清洞附近，最推薦的包棟韓屋。"
+  },
+  {
+   "t": "img",
+   "query": "Gyeongbokgung Palace|경복궁",
+   "alt": "景福宮的香遠亭，後方是北岳山"
+  },
+  {
+   "t": "h2",
+   "text": "家庭與團體最推薦的整棟韓屋"
+  },
+  {
+   "t": "p",
+   "text": "帶小孩、陪爸媽或和朋友一起旅行？三房的整棟韓屋，平均每人常常比訂兩間飯店房便宜，還有庭院、廚房和洗衣機。"
+  },
+  {
+   "t": "hotel",
+   "badge": "團體首選",
+   "booking": "gogunggwa-misulgwanyeop-gamseong-hanog-seoulteugbyeolsi",
+   "price": "$$$",
+   "rating": "9.7",
+   "highlight": "這篇評分最高的韓屋",
+   "area": "花洞，景福宮與北村之間",
+   "reasons": [
+    "150則以上評論、評分9.7；員工和位置9.8",
+    "三間臥室、按摩浴缸、廚房和洗衣機",
+    "就在古宮和國立現代美術館旁"
+   ],
+   "name": "花洞1番地（Hwadong 1Beonji）",
+   "hcid": 11174925,
+   "lat": 37.58014,
+   "lng": 126.98247,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/839998724.jpg?k=3dc4f7f248927166774528d8ce90762f9ce6137fe893f3f9b9dcc371d0b56cfc",
+   "photo_alt": "花洞1番地韓屋的庭院和木門",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/850351608.jpg?k=4b24129dd9f3368f505c46155550661b350f05e205225889047d0bdb73a43f7e",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/546726562.jpg?k=69b33eaaafe44639ddffccd0894342b55bd1103fb2783046d10a3a1ece5a0065",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/786386248.jpg?k=1a6a3309740f7802f7a1b02de2db6adb9ed0a2e22e745d2af945390b4e9e6e25"
+   ],
+   "name_en": "Hwadong 1Beonji"
+  },
+  {
+   "t": "p",
+   "text": "花洞1番地（Hwadong 1Beonji）是位在景福宮和北村之間的三房整棟韓屋，走一下就到國立現代美術館。它是這篇評分最高的住宿，4到6人一起住也是CP值最高的選擇之一：整棟包下來，有庭院、按摩浴缸、廚房和洗衣機。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>員工9.8、位置9.8、舒適度9.8、設施9.7全都非常高，住客提到主人非常好溝通，還有小小的歡迎禮物。缺點是真正韓屋都會有的：牆是木頭和紙做的，房間之間聲音會傳，大門開關聲很大，三間臥室只有一間浴室。也有冬天入住的住客說，可惜戶外浴缸沒辦法好好泡個熱水澡。"
+  },
+  {
+   "t": "take",
+   "text": "家庭和團體住首爾韓屋的第一選擇。6個人住的話，先排好洗澡順序。"
+  },
+  {
+   "t": "hotel",
+   "badge": "團體",
+   "booking": "seouliyagihanoggeseuteuhauseu",
+   "price": "$$$$",
+   "rating": "9.3",
+   "highlight": "步行2分鐘到安國站",
+   "area": "北村南側，安國站旁",
+   "reasons": [
+    "評分9.3，位置9.9、CP值9.6",
+    "三房兩衛，有三溫暖、花園和露台",
+    "有廚房、洗衣機和烤肉設備"
+   ],
+   "name": "SeoulStory韓屋",
+   "hcid": 3395448,
+   "lat": 37.57703,
+   "lng": 126.98458,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/487891645.jpg?k=5a4e38383418f0a58871f59b73d256905512670d7412463be9d25991d74c40ca",
+   "photo_alt": "有木格門的韓屋客廳，SeoulStory韓屋",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/487890106.jpg?k=bd8e0e32ef0789b86e56cc9ad2913e5aac9ee9c915b8816cf4d1f3975101e538",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/487890105.jpg?k=560aa8bfb0b379ff08e5b5475438a8bb0382754bf95fc066880837ab2cba102d",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/487890129.jpg?k=dd682056abdbd0238ffbca969fe0046c35867b4f103d8af8cf29d1bcb5f39148"
+   ],
+   "name_en": "SeoulStory Hanok"
+  },
+  {
+   "t": "p",
+   "text": "SeoulStory韓屋是一棟寬敞的三房兩衛韓屋，從安國站走過去只要兩分鐘左右，是這篇離地鐵最近的住宿。有庭院花園、露台、三溫暖、廚房和烤肉設備，第二間浴室對團體來說差很多。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>位置9.9、員工9.7、舒適度9.7、CP值9.6評價都很好。住客說它很有味道、乾淨，團體住非常方便、價格合理，好幾則評論都說沒有不喜歡的地方。要考慮的一點：這是給團體的整棟房子，兩個人住就不划算。"
+  },
+  {
+   "t": "take",
+   "text": "首爾最方便的團體韓屋，還有家庭需要的第二間浴室。"
+  },
+  {
+   "t": "h2",
+   "text": "有飯店服務的韓屋住宿"
+  },
+  {
+   "t": "p",
+   "text": "介於韓屋飯店和包棟之間，有些新的韓屋住宿提供附小廚房的家庭房，還有員工當面幫你辦入住。"
+  },
+  {
+   "t": "hotel",
+   "badge": "有服務",
+   "booking": "awik-hanok-stay",
+   "price": "$$$",
+   "rating": "8.9",
+   "highlight": "員工9.6，有客房服務",
+   "area": "北村中心，步行8分鐘到安國站",
+   "reasons": [
+    "330則以上評論、評分8.9；員工9.6",
+    "附小廚房的家庭房、按摩浴缸、露台和花園",
+    "咖啡廳、客房服務和付費機場接送"
+   ],
+   "name": "AWIK韓屋",
+   "hcid": 13218175,
+   "lat": 37.58053,
+   "lng": 126.98685,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/643816330.jpg?k=8b558cf40e50eab1079b02ad7d96e2e9a4c1ddbb74015bd985db700d0d2116b5",
+   "photo_alt": "夜晚亮燈的AWIK韓屋庭院",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/928956635.jpg?k=0bb5b8760130eb5acb2e37185c8a802ba5fb0750345d7594a7742d63bbc8ec0e",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/928956646.jpg?k=9a09eb67bfa1af3d39abab80268e362ff395a9f1a1360799dd3ba895b48c8974",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/928956649.jpg?k=53f5b58833c86b7033f7ea4a0ad0dec4a0731776dc097147adf0332a1a00e47b"
+   ],
+   "name_en": "AWIK Hanok Stay"
+  },
+  {
+   "t": "p",
+   "text": "AWIK韓屋是北村中心一間較新的韓屋住宿，家庭房圍繞著亮燈的庭院。感覺比較像小飯店而不是出租房：員工當面迎接，有咖啡廳和客房服務，也可以預約付費機場接送。評論超過300則，是這一帶評論最多的韓屋住宿之一。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>員工9.6和位置9.4最突出，住客提到溫暖的接待、像家一樣的私密感和很有味道的街區。缺點是：某些格局從前兩間臥室去浴室不太方便，有住客覺得冷氣很吵，歷史街區的巷子車子進不去，要拖著行李走一小段路。"
+  },
+  {
+   "t": "take",
+   "text": "想住有員工在的韓屋獨立房，這是很好的折衷選擇。"
+  },
+  {
+   "t": "img",
+   "query": "Insadong|인사동",
+   "alt": "從北村走路就到的仁寺洞街磚造入口"
+  },
+  {
+   "t": "h2",
+   "text": "首爾最推薦的平價韓屋住宿"
+  },
+  {
+   "t": "p",
+   "text": "住韓屋不一定要花大錢。下面三間民宿讓你用比包棟便宜很多的價格，住進真正傳統房子裡的獨立房間。可以預期：地鋪、小浴室，還有非常熱心的主人。"
+  },
+  {
+   "t": "hotel",
+   "badge": "平價首選",
+   "booking": "bugconae-buckchonae",
+   "price": "$$",
+   "rating": "8.8",
+   "highlight": "真正的韓屋，每間都有私人浴室",
+   "area": "北村北側，步行12分鐘到安國站",
+   "reasons": [
+    "近300則評論、評分8.8；員工9.6",
+    "每間房都有私人浴室；共用廚房和洗衣設備",
+    "合法登記的韓屋民宿，傳統地鋪"
+   ],
+   "name": "Bukchonae北村韓屋民宿",
+   "hcid": 2106388,
+   "lat": 37.5825,
+   "lng": 126.98711,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/102588668.jpg?k=ec0147060215a583d5373fdf2d068cd10e733c8b5f5c7c2c13c1ed60720bc73d",
+   "photo_alt": "北村韓屋民宿Bukchonae的大門",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/102589224.jpg?k=05f6f593fbe2303f1c737d25ec73a939bf20bf9878eed19b6df4532d3547d793",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/102589220.jpg?k=c0f01ee6c9c5afbea218e9d947e67fd84b8dc49b28f6cb27bac4ad45a5c45948",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/85562766.jpg?k=d8b47650292fdf9c1cd91d30899d0c90ac3ea5b112ec8b1265e1e06f45b200e4"
+   ],
+   "name_en": "Bukchonae"
+  },
+  {
+   "t": "p",
+   "text": "Bukchonae北村韓屋民宿是北村安靜角落一間家庭經營的韓屋民宿。每間房都有自己的浴室和冷氣，客人共用廚房、洗衣設備和小庭院。這裡是傳統睡法，把床墊鋪在溫暖的地板上，很多住客說這正是他們想要的體驗。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>員工9.6、位置9.5很高，住客喜歡親切的主人、溫馨又非常乾淨的房間，還有終於睡到「傳統的床」。缺點是：浴室非常小，淋浴和馬桶之間沒有隔開，地鋪是兩張單人而不是一張雙人。"
+  },
+  {
+   "t": "take",
+   "text": "首爾最推薦的平價韓屋：道地、乾淨又親切。"
+  },
+  {
+   "t": "hotel",
+   "badge": "平價",
+   "booking": "inwoo-guesthouse",
+   "price": "$$",
+   "rating": "8.9",
+   "highlight": "員工9.8，有早餐",
+   "area": "北村北側，步行12分鐘到安國站",
+   "reasons": [
+    "近250則評論、評分8.9；員工9.8",
+    "房間有私人浴室、小廚房和洗衣機",
+    "住客評早餐「很好」"
+   ],
+   "name": "Inwoo韓屋民宿",
+   "hcid": 1581083,
+   "lat": 37.58265,
+   "lng": 126.98718,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/564094683.jpg?k=e880bb65ad8f1b62d3c31ea8a8edc593c1f9b44e3a8a70f2f7d2abb25d7ae792",
+   "photo_alt": "有木樑和矮桌的韓屋房間，Inwoo韓屋民宿",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/564178595.jpg?k=d6447ad42d0fff4379b5e551b4da2e6d34d40cded919f6eab368dc75d49ce539",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/564477843.jpg?k=deddf47d5f92f889c4665e74cf72a1f1a35d45115bfc685c91586572f7176a9c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/564109908.jpg?k=192c96119558474136e7d53c6a61fb14b9669d3633be9a8490904ee47a510bb2"
+   ],
+   "name_en": "Inwoo Guesthouse"
+  },
+  {
+   "t": "p",
+   "text": "Inwoo韓屋民宿是一間小小的韓屋民宿，和Bukchonae在北村北邊同一個安靜區域，相隔沒幾戶。房間簡單傳統，有屏風和矮桌，每間都有自己的浴室和廚房角落。大家訂這裡是因為主人：員工分數是這篇所有住宿中最高的。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>員工9.8、位置9.6最突出，住客形容房間是漂亮的傳統房、主人很可愛、街區安靜，走路就到地鐵和公車站。抱怨是：房間比預期小，也有住客偶爾聞到浴室排水孔的味道。"
+  },
+  {
+   "t": "take",
+   "text": "有主人細心照顧、溫暖又簡單的韓屋住宿。"
+  },
+  {
+   "t": "hotel",
+   "badge": "最便宜",
+   "booking": "dam",
+   "price": "$",
+   "rating": "9.1",
+   "highlight": "韓屋風飯店，2,300則以上評論",
+   "area": "益善洞，步行6分鐘到安國站",
+   "reasons": [
+    "2,300則以上評論、評分9.1；位置9.6",
+    "木格紙門的韓屋設計；有獨立房和床位",
+    "有早餐；走路到仁寺洞、益善洞和昌德宮"
+   ],
+   "name": "首爾DAAM韓屋飯店",
+   "hcid": 11714858,
+   "lat": 37.57642,
+   "lng": 126.9896,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/570388596.jpg?k=a8d8bd0d64d03a237a65ef994dd96d9f0972eb0229d529568a063648401c50be",
+   "photo_alt": "有木格紙門和地板床的韓屋風房間，首爾DAAM韓屋飯店",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/597705965.jpg?k=687a25f469896a0f085616761387b5086c15a326a46c89086794c81f4a4f55e8",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/570340706.jpg?k=2cd0fffaacd73b5004255d2f3e014ede916b669de529bf6b23373c970bf355fc",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/570388480.jpg?k=9578869461680e32e6286c1de291c8f049692fe8c89a1fbe09abc13788d026cd"
+   ],
+   "name_en": "Hanok Hotel DAAM Seoul"
+  },
+  {
+   "t": "p",
+   "text": "首爾DAAM韓屋飯店是一間韓屋風格的飯店，位在北村南邊、咖啡廳和修復韓屋林立的益善洞附近。它的房間比民宿多，小韓屋都客滿時常常還有空房，可以選獨立房或共用房的床位。我們的<a href=\"/zh-tw/cheap-hotels-in-seoul/\">首爾平價住宿推薦</a>也有收錄。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>位置9.6、員工9.5、舒適度9.3都很出色，住客大推這裡的氣氛、早餐和安全感。要知道兩件事：低矮的地板床需要一點時間適應，夏天共用房的冷氣可能不太夠力。"
+  },
+  {
+   "t": "take",
+   "text": "在首爾市中心住韓屋最便宜的方式，也是臨時訂房最容易訂到的一間。"
+  },
+  {
+   "t": "img",
+   "query": "Ikseon-dong|익선동",
+   "alt": "從高處俯瞰益善洞韓屋街區的瓦屋頂"
+  },
+  {
+   "t": "h2",
+   "text": "依旅行類型推薦首爾韓屋"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>第一次住韓屋、不想麻煩：</strong>有員工和早餐的Nostalgia懷舊韓屋飯店。",
+    "<strong>情侶與蜜月：</strong>附浴缸的包棟韓屋Onyou或Warm Nest。",
+    "<strong>帶小孩的家庭：</strong>三房附廚房的花洞1番地（Hwadong 1Beonji）或SeoulStory韓屋。",
+    "<strong>朋友團體：</strong>有兩間浴室和烤肉設備的SeoulStory韓屋。",
+    "<strong>預算有限：</strong>Bukchonae北村韓屋民宿、Inwoo韓屋民宿或首爾DAAM韓屋飯店。",
+    "<strong>一個人旅行：</strong>有獨立房和床位的首爾DAAM韓屋飯店。",
+    "<strong>想住景福宮附近：</strong>CHAEHA或花洞1番地。",
+    "<strong>臨時才訂房：</strong>房間比較多的首爾DAAM韓屋飯店或AWIK韓屋。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "住韓屋實際上是什麼感覺？"
+  },
+  {
+   "t": "p",
+   "text": "韓屋住宿很棒，但它不是開在老房子裡的飯店。事先知道會遇到什麼，決定了它會是旅程的亮點，還是一個睡不好的夜晚。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>地板是熱的，你可能睡在地上。</strong>韓屋用溫突（暖炕）從地板下加熱，冬天很溫暖；平價韓屋是把厚床墊鋪在熱地板上睡。腰或膝蓋不好的人，請選有床的住宿：Nostalgia、包棟韓屋和AWIK大多是床。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>聲音會傳。</strong>傳統的牆和門是木頭和紙做的，你會聽到隔壁房間說話和庭院的腳步聲，這是韓屋評論裡最常見的抱怨。淺眠的人請包整棟，或帶耳塞。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>浴室是現代的，但很小。</strong>現在幾乎所有韓屋都有附熱水淋浴和免治馬桶的私人浴室，但因為是在老房子裡後來加建的，空間都很精簡。有些是乾濕不分離的設計，淋浴和馬桶沒有隔開。包棟韓屋常會另外有一間放木頭或石頭深浴缸的浴室。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>要脫鞋。</strong>和到韓國人家裡一樣，進任何房間前都要在台階前脫鞋。帶一雙可以在屋裡走動的拖鞋或襪子會比較方便。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>這是有人住的社區。</strong>北村有居民生活，區政府把北村路11街一帶最熱門巷弄的觀光客參訪時間限制在白天（大約上午10點到下午5點），違規會被罰款。這個規定公布時，住在當地韓屋的房客不受限制，但規定可能會改，請向主人確認。不論如何，晚上在巷子裡都請小聲。"
+  },
+  {
+   "t": "h2",
+   "text": "韓屋什麼時候訂最好？"
+  },
+  {
+   "t": "p",
+   "text": "很多韓屋只有1到5間房，熱門的幾週前就會訂滿，特別是春天櫻花季（3月下旬到4月中）和秋天賞楓季（10月到11月初），台灣的連假期間也要注意。盡早用可免費取消的方案訂下來，找到更好的再改訂。"
+  },
+  {
+   "t": "p",
+   "text": "冬天是住韓屋最棒的季節。房價較低，溫突最能發揮，下雪的瓦屋頂更是首爾數一數二美的景色。夏天濕熱，老韓屋即使有冷氣也可能偏熱，7、8月去的話請看最新評論。"
+  },
+  {
+   "t": "h2",
+   "text": "從機場到北村怎麼去"
+  },
+  {
+   "t": "p",
+   "text": "這篇所有韓屋都在3號線<strong>安國站</strong>步行約15分鐘內。從仁川機場搭機場鐵路到首爾站，再搭地鐵（4號線到忠武路站轉3號線）到安國站。行李多的話，從首爾站搭計程車比較輕鬆，費用也不貴。"
+  },
+  {
+   "t": "p",
+   "text": "北村的巷子又窄又陡，還鋪著石板，很多房子車子開不進去。如果帶大行李箱，可以先問主人最近的下車點，或選SeoulStory韓屋、DAAM韓屋飯店這種離車站近的住宿，也可以用行李配送服務先把行李寄過去。"
+  },
+  {
+   "t": "h2",
+   "text": "住韓屋附近可以做什麼"
+  },
+  {
+   "t": "p",
+   "text": "住在北村，走路就能到傳統首爾最精彩的地方。景福宮和有祕苑（後苑）的昌德宮就在門口，穿韓服參觀古宮還能免費入場。仁寺洞的傳統茶館和工藝品店、三清洞和益善洞的咖啡廳、國立現代美術館都只要走一小段路。"
+  },
+  {
+   "t": "tour",
+   "badge": "和韓屋住宿最搭",
+   "name": "首爾：韓服租借＋景福宮入場",
+   "duration": "1小時到1天",
+   "rating": "GetYourGuide超過1,000則評論",
+   "url": "https://www.getyourguide.com/seoul-l197/seoul-hanbok-rental-with-gyeongbokgung-palace-entry-t568307/",
+   "reasons": [
+    "在景福宮附近租韓服，直接穿去古宮和北村散步",
+    "穿韓服參觀古宮免費入場",
+    "可選短時間到一整天"
+   ],
+   "name_en": "Seoul: Hanbok Rental with Gyeongbokgung Palace Entry",
+   "button": "查看可預訂日期"
+  },
+  {
+   "t": "p",
+   "text": "住韓屋最棒的部分是早起：在一日遊旅客還沒來之前走在北村巷子裡，晨光照在瓦屋頂上，整條巷子安靜無聲。晚上走10分鐘就到鍾路3街和益善洞的路邊攤和餐廳。"
+  },
+  {
+   "t": "p",
+   "text": "想在古宮附近住一般飯店？請看我們的<a href=\"/zh-tw/cheap-hotels-in-seoul/\">首爾平價住宿</a>、<a href=\"/zh-tw/hotels-in-myeongdong/\">明洞飯店</a>和<a href=\"/zh-tw/luxury-hotels-in-seoul/\">首爾高級飯店</a>推薦。"
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "深夜才抵達？",
+   "text": "大部分韓屋是自助入住，或主人晚上不處理入住，拖著行李走在暗巷裡也不容易。如果航班很晚才落地，第一晚先住機場附近，隔天早上再進市區。請看我們的<a href=\"/zh-tw/hotels-near-incheon-airport/\">仁川機場附近飯店推薦</a>。"
+  },
+  {
+   "t": "faq",
+   "title": "首爾韓屋住宿常見問題",
+   "items": [
+    {
+     "q": "首爾最推薦的韓屋住宿是哪一間？",
+     "a": "北村的Nostalgia懷舊韓屋飯店是我們的首選，住客評分9.5，早餐極佳，有飯店般的服務。家庭和團體推薦花洞1番地（Hwadong 1Beonji）（9.7），預算有限推薦Bukchonae北村韓屋民宿。"
+    },
+    {
+     "q": "在首爾住韓屋，哪一區最好？",
+     "a": "景福宮和昌德宮之間的北村，韓屋住宿最多也最好。往南一點的益善洞和仁寺洞一帶也有一些，通常比較便宜。"
+    },
+    {
+     "q": "住韓屋要睡地上嗎？",
+     "a": "很多平價韓屋是在加熱的地板上鋪厚床墊睡。韓屋飯店和大部分包棟韓屋是床。訂房前請看清楚房型說明。"
+    },
+    {
+     "q": "首爾韓屋住宿大概多少錢？",
+     "a": "價格依日期而定。韓屋民宿最便宜，情侶的包棟韓屋比較貴，高級韓屋飯店的價位和五星級飯店差不多。三房的整棟韓屋對團體來說，平均每人可能很划算。"
+    },
+    {
+     "q": "韓屋住一晚夠嗎？",
+     "a": "一晚就能體驗到，很多旅客會這樣安排：住一兩晚韓屋，其他天住明洞或弘大的一般飯店。"
+    },
+    {
+     "q": "冬天住韓屋會冷嗎？",
+     "a": "不會。溫突從地板加熱，冬天的韓屋非常溫暖舒服，房價也比較低，下雪的屋頂很美。夏天老房子可能會覺得熱。"
+    },
+    {
+     "q": "北村有觀光時間限制，還能在那裡過夜嗎？",
+     "a": "可以。白天限定的規定是針對參訪熱門巷弄的觀光客，公布時住在韓屋的房客不受限制。請向主人確認最新規定，晚上保持安靜。"
+    },
+    {
+     "q": "韓屋可以用中文溝通嗎？",
+     "a": "有些主人會說一點中文，但基本上是英文和韓文。自助入住的住宿會用訊息傳說明，用翻譯App看就沒什麼問題。"
+    },
+    {
+     "q": "韓屋有提供盥洗用品嗎？",
+     "a": "通常有毛巾、洗髮精和沐浴乳，但韓國現在越來越少免費提供一次性牙刷等用品。牙刷和室內拖鞋自己帶比較安心。"
+    },
+    {
+     "q": "帶小孩可以住韓屋嗎？",
+     "a": "可以。三房的整棟韓屋全家可以獨享庭院，睡地鋪也不用擔心小孩從床上掉下來。因為聲音容易傳，比起民宿更推薦包棟。"
+    },
+    {
+     "q": "訂韓屋要注意什麼？",
+     "a": "確認是床還是地鋪、浴室是不是私人的、離車站多遠和有沒有坡、入住方式（當面還是自助）、能不能寄放行李。房間很少，用可免費取消的方案提早訂最安心。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "zh-tw",
+ "translation_of": "hanok-stays-in-seoul",
+ "year": 2026
+}

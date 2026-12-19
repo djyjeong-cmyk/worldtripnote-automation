@@ -1,0 +1,740 @@
+{
+ "slug": "hanok-stays-in-seoul",
+ "title": "10 Best Hanok Stays in Seoul, From Budget to Luxury (2026 Guide)",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "seoul",
+ "keyword": "hanok stay seoul",
+ "checked": "2026-12-20",
+ "excerpt": "The 10 best hanok stays in Seoul, all rated 8.8+ by guests: hanok hotels, private houses with a tub and budget guesthouses in Bukchon.",
+ "summary": [
+  "Nostalgia Hanok Hotel is the best hanok stay in Seoul overall; Hwadong 1Beonji (9.7) is best for families and groups.",
+  "Onyou and Warm Nest are private hanok houses for couples; Bukchonae and Hanok Hotel DAAM are the best budget options.",
+  "All 10 are within about 15 minutes on foot of Anguk Station; book early, as most hanoks have very few rooms."
+ ],
+ "cta": {
+  "label": "Compare hanok stays in Seoul",
+  "search": "Bukchon Hanok Village, Seoul",
+  "button": "See hanok stays in Bukchon",
+  "note": "Hanoks have few rooms; check your dates early."
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/682782277.jpg?k=4ca6c1490187bd60c5cdd825d8c3ff76c3c0bdd8c7f3471c16003a67fd2d764e",
+  "alt": "The wooden courtyard of Nostalgia Hanok Hotel in Bukchon, Seoul",
+  "credit": "Photo: Nostalgia Hanok Hotel"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>The best hanok stays in Seoul are Nostalgia Hanok Hotel for a full-service splurge, Hwadong 1Beonji for families and groups, and Bukchonae or Hanok Hotel DAAM if you want the hanok experience on a budget.</strong> All ten stays in this guide are in or next to Bukchon, the old neighborhood of tiled-roof houses between Gyeongbokgung and Changdeokgung palaces, and every one is rated 8.8 or higher by guests."
+  },
+  {
+   "t": "p",
+   "text": "A hanok is a traditional Korean house: a wooden frame, curved tiled roof, rooms around a small courtyard and floors warmed from below. Sleeping in one is the most memorable thing many travelers do in Seoul. But hanok stays vary a lot, from shared guesthouses with mattresses on the floor to whole private houses with a bathtub in the courtyard. This guide explains the differences, then picks the best hanok in Seoul for every budget and type of trip."
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "How we chose",
+   "text": "We searched Booking.com for hanok stays in Bukchon and central Seoul with a guest rating of 8 or higher, then compared review scores and subscores, what guests praise and complain about, the facilities each stay lists and the walking time to Anguk Station. Places can't pay to be listed. Prices change daily and many hanoks have only a few rooms, so we show a price level and link to live rates instead of quoting a fixed price."
+  },
+  {
+   "t": "picks",
+   "title": "Short on time? The best hanok stays in Seoul",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "Best overall",
+     "hotel": "Nostalgia Hanok Hotel"
+    },
+    {
+     "icon": "👨‍👩‍👧",
+     "label": "Best for families and groups",
+     "hotel": "Hwadong 1Beonji"
+    },
+    {
+     "icon": "💑",
+     "label": "Best private hanok for couples",
+     "hotel": "Luxury Hanok Stay Onyou"
+    },
+    {
+     "icon": "💰",
+     "label": "Best on a budget",
+     "hotel": "Bukchonae"
+    },
+    {
+     "icon": "📍",
+     "label": "Closest to the subway",
+     "hotel": "SeoulStory Hanok"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Hanok stays in Seoul at a glance"
+  },
+  {
+   "t": "p",
+   "text": "All 10 hanok stays in one table. Tap a name to check live prices and availability for your dates."
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "Bukchon, Seoul",
+   "hotels": "all",
+   "zoom": "15",
+   "height": "560",
+   "lead": "Every hanok in this guide on one map, with photos, guest ratings and live prices. They are all within about 15 minutes on foot of Anguk Station:"
+  },
+  {
+   "t": "h2",
+   "text": "Three kinds of hanok stay: which one is right for you?"
+  },
+  {
+   "t": "p",
+   "text": "Before you compare places, decide which kind of hanok stay you want. The word \"hanok\" is used for three very different things in Seoul, and picking the wrong one is the most common reason for a disappointing stay."
+  },
+  {
+   "t": "compare",
+   "title": "Hanok hotel, private hanok house or hanok guesthouse?",
+   "items": [
+    {
+     "name": "Hanok hotel",
+     "label": "Best for a first hanok stay",
+     "best": true,
+     "search": "Nostalgia Hanok Hotel, Seoul",
+     "specs": {
+      "Rooms": "Several rooms, staff on site",
+      "Beds": "Usually Western beds",
+      "Breakfast": "Often included or available"
+     },
+     "pros": [
+      "Service like a hotel",
+      "Breakfast and help with bags"
+     ],
+     "cons": [
+      "Highest price per night"
+     ],
+     "button": "See hanok hotels"
+    },
+    {
+     "name": "Private hanok house",
+     "label": "Best for couples and families",
+     "search": "Bukchon Hanok Village, Seoul",
+     "specs": {
+      "Rooms": "The whole house is yours",
+      "Beds": "Beds or floor mattresses",
+      "Breakfast": "Rarely; you get a kitchen"
+     },
+     "pros": [
+      "Total privacy, own courtyard",
+      "Kitchen and washing machine"
+     ],
+     "cons": [
+      "Self check-in, no front desk"
+     ],
+     "button": "See private hanok houses"
+    },
+    {
+     "name": "Hanok guesthouse",
+     "label": "Best on a budget",
+     "search": "Bukchon, Seoul",
+     "specs": {
+      "Rooms": "Private rooms around a shared courtyard",
+      "Beds": "Mostly floor mattresses",
+      "Breakfast": "Sometimes, simple"
+     },
+     "pros": [
+      "Cheapest way to sleep in a hanok",
+      "Friendly hosts"
+     ],
+     "cons": [
+      "Thin walls, small bathrooms"
+     ],
+     "button": "See hanok guesthouses"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": "A simple rule: if it is your first hanok and you want it to feel special without any hassle, choose a hanok hotel. If you are a couple or family who wants the courtyard to yourselves, rent a private house. If the experience matters more than comfort, a guesthouse gives you the real thing for a fraction of the price."
+  },
+  {
+   "t": "img",
+   "query": "Bukchon Hanok Village|북촌한옥마을",
+   "alt": "Tiled hanok roofs in Bukchon with N Seoul Tower in the distance"
+  },
+  {
+   "t": "h2",
+   "text": "Best luxury hanok hotel in Seoul"
+  },
+  {
+   "t": "p",
+   "text": "If you want one unforgettable night in a hanok, with someone to welcome you, carry your bags and cook breakfast, this is the place."
+  },
+  {
+   "t": "hotel",
+   "badge": "Top pick",
+   "booking": "nostalgia-hanok",
+   "price": "$$$$",
+   "rating": "9.5",
+   "highlight": "Breakfast rated exceptional, staff 9.6",
+   "area": "Bukchon, 9 min walk to Anguk Station",
+   "reasons": [
+    "Rated 9.5, with cleanliness 9.6 and staff 9.6",
+    "Breakfast rated \"exceptional\" by guests; hot tub and garden courtyard",
+    "Family rooms, baggage storage and free parking"
+   ],
+   "name": "Nostalgia Hanok Hotel",
+   "hcid": 13585179,
+   "lat": 37.58108,
+   "lng": 126.98529,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/682782277.jpg?k=4ca6c1490187bd60c5cdd825d8c3ff76c3c0bdd8c7f3471c16003a67fd2d764e",
+   "photo_alt": "The wooden courtyard of Nostalgia Hanok Hotel in Bukchon at dusk",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/646420151.jpg?k=7e4105503f1aabffee01f066f02f337ecfe70bd067a22276969a97f77ba3de6f",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/646420091.jpg?k=3d1b27f0d8ae53fe8b4c8785ab96c781e827131c6d3076204333f104ba57743d",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/646420100.jpg?k=94cdf2dd8255263f1b0afdddb764a276bc160877206ddfc773a975a797b29599"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Nostalgia Hanok Hotel is our best hanok stay in Seoul overall. It's a small, beautifully restored hanok in the heart of Bukchon, run like a boutique hotel: there is private check-in, a host who looks after you, a courtyard garden, a hot tub, and rooms with a kitchenette and a private bathroom. It is one of the few hanok stays where breakfast is a highlight in itself."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> cleanliness (9.6), staff (9.6), comfort (9.5) and location (9.5) are all excellent. Guests describe a quiet, spotless \"little jewel\" in Bukchon with a kind host and a great base for walking to the palaces, and one guest simply wished they had booked more nights. The downsides: in a family room the second bedroom is very small, and there are no window shades, so the paper-screen doors give less privacy than some guests wanted."
+  },
+  {
+   "t": "take",
+   "text": "the best hanok in Seoul if you can spend more for one special night. Book early, as it has very few rooms."
+  },
+  {
+   "t": "p",
+   "text": "Want even more luxury? Nostalgia also appears in our guide to <a href=\"/luxury-hotels-in-seoul/\">the best luxury hotels in Seoul</a>, next to the city's five-star towers."
+  },
+  {
+   "t": "h2",
+   "text": "Best private hanok houses for couples"
+  },
+  {
+   "t": "p",
+   "text": "A private hanok house is the most romantic way to stay in Seoul: the gate closes behind you, and the courtyard, the wooden rooms and often a deep bathtub are yours alone. These three are run by experienced hosts and are rated 9 or higher."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best for couples",
+   "booking": "onyouheon-by-butler-lee-hanok-korean-traditional-house",
+   "price": "$$$$",
+   "rating": "9.6",
+   "highlight": "Cleanliness and comfort 9.9",
+   "area": "Bukchon, 10 min walk to Anguk Station",
+   "reasons": [
+    "Rated 9.6, with cleanliness and comfort both at 9.9",
+    "A private hanok villa with a garden, full kitchen and washing machine",
+    "Sofa bed and family rooms; guests come back for a second stay"
+   ],
+   "name": "Luxury Hanok Stay Onyou",
+   "hcid": 9339259,
+   "lat": 37.58154,
+   "lng": 126.98747,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/950820206.jpg?k=d3351cb06935b20c91da52477d3162023ab5deb308e0360f3abd778105fff855",
+   "photo_alt": "A lit hanok courtyard with wooden doors at Luxury Hanok Stay Onyou",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/950820211.jpg?k=142fe6dc7299f9df7256f93f85ae9662d4d815565fa9b5903422eb0fc9b3b331",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/950820215.jpg?k=729f0db5a51eafbb690d63a6ecd8e9015147968c10761d0cc9ed3e2817ec4567",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/950820219.jpg?k=a1a24898f65d7f7bfcef87f0a4c2f3fa56aea59f4d22be9723168ccca853e57c"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Luxury Hanok Stay Onyou is a private hanok villa on a quiet Bukchon lane, part of a group of restored houses managed by a premium hanok operator. You get the whole house: a lit courtyard, wooden lattice doors, a fully equipped kitchen, a washing machine and streaming TV. It has the highest cleanliness and comfort scores of any stay in this guide."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> cleanliness (9.9), comfort (9.9) and facilities (9.6) are near perfect, and guests love having modern comforts inside a traditional house; more than one reviewer was on their second stay. Small things to know: it can take a few minutes to work out how everything in the house works, and one guest wished there were kitchen towels and washcloths."
+  },
+  {
+   "t": "take",
+   "text": "the best private hanok for couples who want luxury and complete privacy."
+  },
+  {
+   "t": "hotel",
+   "badge": "Private house",
+   "booking": "dongyoungjae-annex-by-butler-lee",
+   "price": "$$$",
+   "rating": "9.3",
+   "highlight": "Cozy one-bedroom hanok with hot tub",
+   "area": "North Bukchon, 13 min walk to Anguk Station",
+   "reasons": [
+    "Rated 9.3, with facilities 9.5 and comfort 9.5",
+    "One bedroom plus living room, hot tub and full kitchen",
+    "On a quiet street with a view of its own small yard"
+   ],
+   "name": "Luxury Hanok Warm Nest Retreat",
+   "hcid": 8644408,
+   "lat": 37.5832,
+   "lng": 126.98768,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/487813092.jpg?k=6d15d781abaca4830308e759823da96b323cd2fa62af96efb30737ff8985492a",
+   "photo_alt": "A bedroom under wooden rafters at Luxury Hanok Warm Nest Retreat",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/752956010.jpg?k=b962afac458a5d0b5e9201ea785efbb2b58d4d6b70082ab5bf39df9850ed0aa0",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/752958034.jpg?k=f3796a0cf7da9f0ff0f400e4970dfee220803677240c389ed4f4138736076ae1",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/752956027.jpg?k=268a4739534c98f8711df9e29f10f088364a09c33bf2e7e15eed730e002767dc"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Luxury Hanok Warm Nest Retreat is a small one-bedroom hanok at the quiet northern end of Bukchon, from the same operator as Onyou. The bedroom sits under exposed wooden rafters, the bathroom has a deep tub, and the living room looks onto a tiny private yard. It is a little further from the subway, but that also means fewer tour groups outside your door."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> comfort (9.5), facilities (9.5) and cleanliness (9.4) score highly, and guests call it a gorgeous, cozy hanok in the historic heart of Seoul with helpful amenities. The not-so-good: the house is very small, there was no bath mat or water kettle for one guest, and there is nowhere to leave luggage before check-in or after check-out."
+  },
+  {
+   "t": "take",
+   "text": "a romantic hideaway for two. Plan around check-in times, as there is no bag storage."
+  },
+  {
+   "t": "hotel",
+   "badge": "Private house",
+   "booking": "luxury-hanok-with-private-bathtub-sn20",
+   "price": "$$$",
+   "rating": "9.0",
+   "highlight": "Spa bath, location 9.8",
+   "area": "Between Bukchon and Samcheong-dong, 10 min walk to Anguk",
+   "reasons": [
+    "Rated 9.0, with location 9.8 and comfort 9.8",
+    "Recently renovated, with a spa bath, full kitchen and washing machine",
+    "Close to Samcheong-dong cafes and Gyeongbokgung Palace"
+   ],
+   "name": "Luxury Hanok Stay CHAEHA",
+   "hcid": 13073054,
+   "lat": 37.5807,
+   "lng": 126.98136,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/950823452.jpg?k=55348c98275b6e0b332b2ae42c0afe278ad2dc3f4d3099add47cfad1a0f84c13",
+   "photo_alt": "A narrow hanok courtyard with a stone path at Luxury Hanok Stay CHAEHA",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/950823453.jpg?k=5fba6f14c9e3f5b3985545ac3a39ca229943de96313b6142a7a6d55201ad1198",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/950823451.jpg?k=974699914c6d81797bd6b5a546875cab4802047ce7358a04dd975af42f9f753e",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/950823450.jpg?k=d63f93e7db1e5412b5176c5a1fc3709a1b5af895d867c3363aa56993925d913f"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Luxury Hanok Stay CHAEHA is a recently renovated one-bedroom hanok on the western side of Bukchon, close to the cafes and galleries of Samcheong-dong and a pleasant walk from Gyeongbokgung Palace. The house has a narrow stone-paved courtyard, a modern kitchen and a spa bath, and guests single out the quality of the bed and pillows."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> location (9.8) and comfort (9.8) are outstanding, and guests praise the excellent mattress and pillows, the spotless rooms and the relaxing space. Value scores lower (8.3) than the others here, and the house is tucked away: follow the host's directions carefully on arrival."
+  },
+  {
+   "t": "take",
+   "text": "the best private hanok near Gyeongbokgung Palace and Samcheong-dong."
+  },
+  {
+   "t": "img",
+   "query": "Gyeongbokgung Palace|경복궁",
+   "alt": "Hyangwonjeong Pavilion at Gyeongbokgung Palace, with Bugaksan mountain behind"
+  },
+  {
+   "t": "h2",
+   "text": "Best whole hanok houses for families and groups"
+  },
+  {
+   "t": "p",
+   "text": "Traveling with kids, parents or friends? A whole hanok house with three bedrooms often costs less per person than two hotel rooms, and you get a courtyard, a kitchen and a washing machine."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best for groups",
+   "booking": "gogunggwa-misulgwanyeop-gamseong-hanog-seoulteugbyeolsi",
+   "price": "$$$",
+   "rating": "9.7",
+   "highlight": "Highest-rated hanok in this guide",
+   "area": "Hwa-dong, between Gyeongbokgung and Bukchon",
+   "reasons": [
+    "Rated 9.7 across 150+ reviews; staff and location 9.8",
+    "Three bedrooms, hot tub, kitchen and washing machine",
+    "Next to the palace and the National Museum of Modern and Contemporary Art"
+   ],
+   "name": "Hwadong 1Beonji",
+   "hcid": 11174925,
+   "lat": 37.58014,
+   "lng": 126.98247,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/839998724.jpg?k=3dc4f7f248927166774528d8ce90762f9ce6137fe893f3f9b9dcc371d0b56cfc",
+   "photo_alt": "The courtyard and wooden doors of Hwadong 1Beonji hanok",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/850351608.jpg?k=4b24129dd9f3368f505c46155550661b350f05e205225889047d0bdb73a43f7e",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/546726562.jpg?k=69b33eaaafe44639ddffccd0894342b55bd1103fb2783046d10a3a1ece5a0065",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/786386248.jpg?k=1a6a3309740f7802f7a1b02de2db6adb9ed0a2e22e745d2af945390b4e9e6e25"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Hwadong 1Beonji is a three-bedroom hanok house between Gyeongbokgung Palace and Bukchon, a short walk from the National Museum of Modern and Contemporary Art. It has the highest guest rating in this guide, and for a group of four to six it is also one of the best values: you rent the whole house, with a courtyard, a hot tub, a kitchen and a washing machine."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> staff (9.8), location (9.8), comfort (9.8) and facilities (9.7) are all exceptional, and guests mention very accommodating hosts and even a small welcome gift. The trade-offs of a real hanok: the walls are made of wood and paper, so sound travels between rooms, the main gate is noisy, and there is only one bathroom for three bedrooms. One winter guest wished the outdoor tub had been usable for a hot soak."
+  },
+  {
+   "t": "take",
+   "text": "the best hanok in Seoul for families and groups. Plan bathroom time if you are six."
+  },
+  {
+   "t": "hotel",
+   "badge": "Group house",
+   "booking": "seouliyagihanoggeseuteuhauseu",
+   "price": "$$$$",
+   "rating": "9.3",
+   "highlight": "Two minutes from Anguk Station",
+   "area": "South Bukchon, next to Anguk Station",
+   "reasons": [
+    "Rated 9.3, with location 9.9 and value 9.6",
+    "Three bedrooms and two bathrooms, sauna, garden and terrace",
+    "Kitchen, washing machine and barbecue"
+   ],
+   "name": "SeoulStory Hanok",
+   "hcid": 3395448,
+   "lat": 37.57703,
+   "lng": 126.98458,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/487891645.jpg?k=5a4e38383418f0a58871f59b73d256905512670d7412463be9d25991d74c40ca",
+   "photo_alt": "A hanok living room with wooden lattice doors at SeoulStory Hanok",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/487890106.jpg?k=bd8e0e32ef0789b86e56cc9ad2913e5aac9ee9c915b8816cf4d1f3975101e538",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/487890105.jpg?k=560aa8bfb0b379ff08e5b5475438a8bb0382754bf95fc066880837ab2cba102d",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/487890129.jpg?k=dd682056abdbd0238ffbca969fe0046c35867b4f103d8af8cf29d1bcb5f39148"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "SeoulStory Hanok is a spacious three-bedroom, two-bathroom hanok just a couple of minutes from Anguk Station, the closest of any stay in this guide. It has a courtyard garden, a terrace, a sauna, a kitchen and a barbecue, and the second bathroom makes a real difference for a group."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> location (9.9), staff (9.7), comfort (9.7) and value (9.6) are excellent. Guests call it charming, clean and super convenient for groups at a reasonable price, and several reviewers said there was nothing they didn't like. The one thing to consider: it is a whole house for a group, so it is poor value for a couple."
+  },
+  {
+   "t": "take",
+   "text": "the most convenient group hanok in Seoul, with the extra bathroom families need."
+  },
+  {
+   "t": "h2",
+   "text": "Best hanok stay with hotel service"
+  },
+  {
+   "t": "p",
+   "text": "In between a hanok hotel and a private house, some newer hanok stays offer private family rooms with kitchenettes and staff who check you in in person."
+  },
+  {
+   "t": "hotel",
+   "badge": "Hanok with service",
+   "booking": "awik-hanok-stay",
+   "price": "$$$",
+   "rating": "8.9",
+   "highlight": "Staff 9.6, room service",
+   "area": "Central Bukchon, 8 min walk to Anguk Station",
+   "reasons": [
+    "Rated 8.9 across 330+ reviews; staff 9.6",
+    "Family rooms with kitchenettes, hot tub, terrace and garden",
+    "Coffee shop, room service and a paid airport shuttle"
+   ],
+   "name": "AWIK Hanok Stay",
+   "hcid": 13218175,
+   "lat": 37.58053,
+   "lng": 126.98685,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/643816330.jpg?k=8b558cf40e50eab1079b02ad7d96e2e9a4c1ddbb74015bd985db700d0d2116b5",
+   "photo_alt": "The lit courtyard of AWIK Hanok Stay at night",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/928956635.jpg?k=0bb5b8760130eb5acb2e37185c8a802ba5fb0750345d7594a7742d63bbc8ec0e",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/928956646.jpg?k=9a09eb67bfa1af3d39abab80268e362ff395a9f1a1360799dd3ba895b48c8974",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/928956649.jpg?k=53f5b58833c86b7033f7ea4a0ad0dec4a0731776dc097147adf0332a1a00e47b"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "AWIK Hanok Stay is a newer hanok stay in central Bukchon with private family rooms around a lit courtyard. It feels more like a small hotel than a rental: staff welcome you in person, there is a coffee shop and room service, and you can book a paid shuttle from the airport. With over 300 reviews, it is one of the most reviewed hanok stays in the area."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> staff (9.6) and location (9.4) stand out, and guests mention the warm welcome, the homely, private feel and the quaint neighborhood. On the downside, in some layouts the bathroom is awkward to reach from the first two bedrooms, one guest found the air conditioner very loud, and cars can't drive into the historic lanes, so expect a short walk with your bags."
+  },
+  {
+   "t": "take",
+   "text": "a good middle ground if you want a private hanok room with staff on hand."
+  },
+  {
+   "t": "img",
+   "query": "Insadong|인사동",
+   "alt": "The brick entrance gates of Insadong-gil, a short walk from Bukchon"
+  },
+  {
+   "t": "h2",
+   "text": "Best budget hanok stays in Seoul"
+  },
+  {
+   "t": "p",
+   "text": "You don't need to spend a lot to sleep in a hanok. These three guesthouses offer private rooms in real traditional houses for a fraction of the price of a private house. Expect floor mattresses, small bathrooms and hosts who go out of their way to help."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best budget",
+   "booking": "bugconae-buckchonae",
+   "price": "$$",
+   "rating": "8.8",
+   "highlight": "Real hanok, private bathrooms",
+   "area": "North Bukchon, 12 min walk to Anguk Station",
+   "reasons": [
+    "Rated 8.8 across nearly 300 reviews; staff 9.6",
+    "Private bathroom in every room; shared kitchen and laundry",
+    "Traditional floor bedding in a licensed hanok guesthouse"
+   ],
+   "name": "Bukchonae",
+   "hcid": 2106388,
+   "lat": 37.5825,
+   "lng": 126.98711,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/102588668.jpg?k=ec0147060215a583d5373fdf2d068cd10e733c8b5f5c7c2c13c1ed60720bc73d",
+   "photo_alt": "The gate of Bukchonae hanok guesthouse in Bukchon",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/102589224.jpg?k=05f6f593fbe2303f1c737d25ec73a939bf20bf9878eed19b6df4532d3547d793",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/102589220.jpg?k=c0f01ee6c9c5afbea218e9d947e67fd84b8dc49b28f6cb27bac4ad45a5c45948",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/85562766.jpg?k=d8b47650292fdf9c1cd91d30899d0c90ac3ea5b112ec8b1265e1e06f45b200e4"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Bukchonae is a family-run hanok guesthouse in a quiet corner of Bukchon. Each room has its own bathroom and air conditioning, and guests share a kitchen, laundry and a small courtyard. You sleep the traditional way, on mattresses laid on a heated floor, which many guests say was exactly the experience they came for."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> staff (9.6) and location (9.5) are excellent, and guests love the kind host, the cozy, very clean rooms and finally sleeping in a \"traditional bed\". The downsides: the bathrooms are very small, with no separation between shower and toilet, and the floor mattresses are two singles rather than one double."
+  },
+  {
+   "t": "take",
+   "text": "our best budget hanok in Seoul: real, spotless and friendly."
+  },
+  {
+   "t": "hotel",
+   "badge": "Budget",
+   "booking": "inwoo-guesthouse",
+   "price": "$$",
+   "rating": "8.9",
+   "highlight": "Staff 9.8, breakfast",
+   "area": "North Bukchon, 12 min walk to Anguk Station",
+   "reasons": [
+    "Rated 8.9 across nearly 250 reviews; staff 9.8",
+    "Rooms with private bathrooms, a small kitchen and washing machine",
+    "Breakfast rated \"very good\" by guests"
+   ],
+   "name": "Inwoo Guesthouse",
+   "hcid": 1581083,
+   "lat": 37.58265,
+   "lng": 126.98718,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/564094683.jpg?k=e880bb65ad8f1b62d3c31ea8a8edc593c1f9b44e3a8a70f2f7d2abb25d7ae792",
+   "photo_alt": "A hanok room with wooden beams and a low table at Inwoo Guesthouse",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/564178595.jpg?k=d6447ad42d0fff4379b5e551b4da2e6d34d40cded919f6eab368dc75d49ce539",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/564477843.jpg?k=deddf47d5f92f889c4665e74cf72a1f1a35d45115bfc685c91586572f7176a9c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/564109908.jpg?k=192c96119558474136e7d53c6a61fb14b9669d3633be9a8490904ee47a510bb2"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Inwoo Guesthouse is a small hanok guesthouse in the same quiet part of northern Bukchon, a few doors from Bukchonae. Rooms are simple and traditional, with folding screens and low tables, and each has its own bathroom and kitchen corner. The hosts are the reason people book: Inwoo has the highest staff score of any stay in this guide."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> staff (9.8) and location (9.6) stand out, and guests describe a beautiful traditional room, lovely hosts and a quiet neighborhood within walking distance of the subway and buses. The complaints: rooms are smaller than some expected, and one guest noticed an occasional drain smell in the bathroom."
+  },
+  {
+   "t": "take",
+   "text": "a warm, simple hanok stay with a host who looks after you."
+  },
+  {
+   "t": "hotel",
+   "badge": "Cheapest",
+   "booking": "dam",
+   "price": "$",
+   "rating": "9.1",
+   "highlight": "Hanok-style hotel, 2,300+ reviews",
+   "area": "Ikseon-dong, 6 min walk to Anguk Station",
+   "reasons": [
+    "Rated 9.1 across 2,300+ reviews; location 9.6",
+    "Hanok design with wooden screens; private rooms and dorm beds",
+    "Breakfast available; walk to Insadong, Ikseon-dong and Changdeokgung"
+   ],
+   "name": "Hanok Hotel DAAM Seoul",
+   "hcid": 11714858,
+   "lat": 37.57642,
+   "lng": 126.9896,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/570388596.jpg?k=a8d8bd0d64d03a237a65ef994dd96d9f0972eb0229d529568a063648401c50be",
+   "photo_alt": "A hanok-style room with wooden screens and a floor bed at Hanok Hotel DAAM Seoul",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/597705965.jpg?k=687a25f469896a0f085616761387b5086c15a326a46c89086794c81f4a4f55e8",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/570340706.jpg?k=2cd0fffaacd73b5004255d2f3e014ede916b669de529bf6b23373c970bf355fc",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/570388480.jpg?k=9578869461680e32e6286c1de291c8f049692fe8c89a1fbe09abc13788d026cd"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Hanok Hotel DAAM Seoul is a hanok-style hotel near Ikseon-dong, a charming alley of cafes and restored houses just south of Bukchon. It has more rooms than a guesthouse, so it often has space when smaller hanoks are full, and you can choose a private room or a bed in a shared room. It also appears in our guide to <a href=\"/cheap-hotels-in-seoul/\">the best cheap hotels in Seoul</a>."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> location (9.6), staff (9.5) and comfort (9.3) are excellent, and guests rave about the atmosphere, the breakfast and feeling safe. Two things to know: the low, floor-style beds take some getting used to, and air conditioning in the shared rooms can be weak in summer."
+  },
+  {
+   "t": "take",
+   "text": "the cheapest way to sleep in a hanok in central Seoul, and the easiest to book at short notice."
+  },
+  {
+   "t": "img",
+   "query": "Ikseon-dong|익선동",
+   "alt": "The tiled rooftops of the Ikseon-dong hanok neighborhood seen from above"
+  },
+  {
+   "t": "h2",
+   "text": "Best hanok in Seoul for your type of trip"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>First hanok stay, no hassle:</strong> Nostalgia Hanok Hotel, with staff and breakfast.",
+    "<strong>Couples and honeymoons:</strong> Luxury Hanok Stay Onyou or Warm Nest Retreat, both private houses with a tub.",
+    "<strong>Families with kids:</strong> Hwadong 1Beonji or SeoulStory Hanok, both three-bedroom houses with kitchens.",
+    "<strong>Groups of friends:</strong> SeoulStory Hanok, for the second bathroom and barbecue.",
+    "<strong>On a budget:</strong> Bukchonae, Inwoo Guesthouse or Hanok Hotel DAAM.",
+    "<strong>Solo travelers:</strong> Hanok Hotel DAAM, with private rooms and dorm beds.",
+    "<strong>Near Gyeongbokgung Palace:</strong> Luxury Hanok Stay CHAEHA or Hwadong 1Beonji.",
+    "<strong>Booking at the last minute:</strong> Hanok Hotel DAAM or AWIK Hanok Stay, which have more rooms than most."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "What it is really like to stay in a hanok"
+  },
+  {
+   "t": "p",
+   "text": "Hanok stays are wonderful, but they are not hotels in an old building. Knowing what to expect is the difference between a highlight of your trip and a sleepless night."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The floor is heated, and you may sleep on it.</strong> Hanoks are warmed by ondol, a system that heats the floor from below. It is cozy in winter, and in budget hanoks you sleep on thick mattresses (yo) laid on the warm floor. If you have back or knee problems, filter for stays with Western beds: Nostalgia, the private houses and AWIK mostly have beds."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Sound travels.</strong> Traditional walls and doors are wood and paper, so you will hear people in the next room and footsteps in the courtyard. This is the most common complaint in hanok reviews. If you are a light sleeper, rent a whole house or bring earplugs."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Bathrooms are modern but small.</strong> Almost all hanoks now have private bathrooms with hot showers and bidet toilets, but they were added inside old houses, so they are compact. Some have a wet-room layout, with no separation between shower and toilet. Private houses often add a deep wooden or stone tub in its own room."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Shoes come off.</strong> You leave your shoes at the step before entering any room, just like in a Korean home. Bring slippers or socks you are happy to walk around in."
+  },
+  {
+   "t": "p",
+   "text": "<strong>It's a residential neighborhood.</strong> People live in Bukchon, and the district limits tourist visits to the busiest lanes around Bukchon-ro 11-gil to daytime hours (roughly 10 a.m. to 5 p.m.), with fines for breaking the rule. When the rule was announced, guests staying in hanoks in the area were exempt, but rules can change, so ask your host. Either way, keep your voice down in the lanes at night."
+  },
+  {
+   "t": "h2",
+   "text": "Best time to book a hanok stay"
+  },
+  {
+   "t": "p",
+   "text": "Many hanoks have only one to five rooms, so the best ones sell out weeks ahead, especially for spring cherry blossom season (late March to mid-April) and autumn foliage (October and early November). Book as early as you can with free cancellation, then rebook if you find something better."
+  },
+  {
+   "t": "p",
+   "text": "Winter is a great time for a hanok stay. Prices are lower, the floor heating is at its best, and snow on the tiled roofs is one of the most beautiful sights in Seoul. Summer is hot and humid, and older hanoks can feel warm despite air conditioning, so check recent reviews if you travel in July or August."
+  },
+  {
+   "t": "h2",
+   "text": "Getting to Bukchon from the airport"
+  },
+  {
+   "t": "p",
+   "text": "Every hanok in this guide is within about 15 minutes on foot of <strong>Anguk Station</strong> on Line 3. From Incheon Airport, take the AREX train to Seoul Station, then the subway (Line 4, changing to Line 3 at Chungmuro) to Anguk. With luggage, a taxi from Seoul Station is easier and not expensive."
+  },
+  {
+   "t": "p",
+   "text": "The lanes of Bukchon are narrow, steep and paved with stone, and cars can't reach many of the houses. If you have big suitcases, ask your host for the nearest drop-off point, choose a stay close to the station such as SeoulStory Hanok or Hanok Hotel DAAM, or send your bags ahead with a luggage delivery service."
+  },
+  {
+   "t": "h2",
+   "text": "Things to do near your hanok"
+  },
+  {
+   "t": "p",
+   "text": "Staying in Bukchon puts you within walking distance of the best of traditional Seoul. Gyeongbokgung Palace and Changdeokgung Palace with its Secret Garden are both on your doorstep, and visitors wearing hanbok get free entry to the palaces. Insadong's tea houses and craft shops, the cafes of Samcheong-dong and Ikseon-dong, and the National Museum of Modern and Contemporary Art are all a short walk away."
+  },
+  {
+   "t": "tour",
+   "badge": "Pairs well with a hanok stay",
+   "name": "Seoul: Hanbok Rental with Gyeongbokgung Palace Entry",
+   "duration": "1 hour to 1 day",
+   "rating": "1,000+ reviews on GetYourGuide",
+   "url": "https://www.getyourguide.com/seoul-l197/seoul-hanbok-rental-with-gyeongbokgung-palace-entry-t568307/",
+   "reasons": [
+    "Rent a hanbok near Gyeongbokgung and walk to the palace and Bukchon in it",
+    "Palace entry is free while you wear a hanbok",
+    "Choose from a short rental to a full day"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Get up early for the best part of a hanok stay: walking the lanes of Bukchon before the day visitors arrive, when the tiled roofs catch the morning light and the alleys are completely quiet. In the evening, the pojangmacha and restaurants of Jongno 3-ga and Ikseon-dong are ten minutes away on foot."
+  },
+  {
+   "t": "p",
+   "text": "Prefer a regular hotel near the palaces? See our guides to <a href=\"/cheap-hotels-in-seoul/\">cheap hotels in Seoul</a>, <a href=\"/hotels-in-myeongdong/\">hotels in Myeongdong</a> and <a href=\"/luxury-hotels-in-seoul/\">luxury hotels in Seoul</a>."
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "Arriving late at night?",
+   "text": "Most hanoks have self check-in or a host who stops working at night, and the lanes are dark and hard to navigate with luggage. If your flight lands late, spend the first night near the airport and come into the city the next morning. See our guide to <a href=\"/hotels-near-incheon-airport/\">hotels near Incheon Airport</a>."
+  },
+  {
+   "t": "faq",
+   "title": "Hanok stays in Seoul: FAQ",
+   "items": [
+    {
+     "q": "What is the best hanok stay in Seoul?",
+     "a": "Nostalgia Hanok Hotel in Bukchon is our top pick, rated 9.5 by guests, with an exceptional breakfast and hotel-style service. Hwadong 1Beonji (9.7) is the best for families and groups, and Bukchonae is the best budget option."
+    },
+    {
+     "q": "Where is the best area to stay in a hanok in Seoul?",
+     "a": "Bukchon, between Gyeongbokgung and Changdeokgung palaces, has the most and the best hanok stays. Ikseon-dong and the area around Insadong, just to the south, have a few more, often cheaper."
+    },
+    {
+     "q": "Do you sleep on the floor in a hanok?",
+     "a": "In many budget hanoks, yes, on thick mattresses laid on a heated floor. Hanok hotels and most private hanok houses have Western beds. Check the room description before you book."
+    },
+    {
+     "q": "How much does a hanok stay in Seoul cost?",
+     "a": "Prices vary by date. Hanok guesthouses are the cheapest, private hanok houses for couples cost more, and luxury hanok hotels are priced like five-star hotels. Whole three-bedroom houses can be good value per person for groups."
+    },
+    {
+     "q": "Is one night in a hanok enough?",
+     "a": "One night gives you the experience, and many travelers split their trip: one or two nights in a hanok, then a regular hotel in Myeongdong or Hongdae for the rest of their stay."
+    },
+    {
+     "q": "Are hanok stays good in winter?",
+     "a": "Yes. Floor heating makes hanoks very warm and cozy in winter, prices are lower, and snow on the roofs is beautiful. Summer can feel hot in older houses."
+    },
+    {
+     "q": "Can you stay overnight in Bukchon Hanok Village with the curfew?",
+     "a": "Yes. The daytime-only rule applies to tourists visiting the busiest lanes, and when it was announced, guests staying in hanoks were exempt. Ask your host for the latest rules and keep quiet at night."
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

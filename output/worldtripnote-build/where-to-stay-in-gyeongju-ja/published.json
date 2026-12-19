@@ -1,0 +1,276 @@
+{
+ "media": {
+  "hotel-siwoowadang": {
+   "id": 667,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-siwoowadang.webp",
+   "w": 1367,
+   "h": 2048
+  },
+  "hotel-siwoowadang-g1": {
+   "id": 668,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-siwoowadang-g1.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-siwoowadang-g2": {
+   "id": 669,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-siwoowadang-g2.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-siwoowadang-g3": {
+   "id": 670,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-siwoowadang-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-hanogseutei-dagagam": {
+   "id": 671,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-hanogseutei-dagagam.webp",
+   "w": 1365,
+   "h": 2048
+  },
+  "hotel-hanogseutei-dagagam-g1": {
+   "id": 672,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-hanogseutei-dagagam-g1.webp",
+   "w": 512,
+   "h": 768
+  },
+  "hotel-hanogseutei-dagagam-g2": {
+   "id": 673,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-hanogseutei-dagagam-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hanogseutei-dagagam-g3": {
+   "id": 674,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-hanogseutei-dagagam-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hanogseutei-seowa-gyeongjusi": {
+   "id": 675,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-hanogseutei-seowa-gyeongjusi.webp",
+   "w": 1400,
+   "h": 1050
+  },
+  "hotel-hanogseutei-seowa-gyeongjusi-g1": {
+   "id": 676,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-hanogseutei-seowa-gyeongjusi-g1.webp",
+   "w": 900,
+   "h": 599
+  },
+  "hotel-hanogseutei-seowa-gyeongjusi-g2": {
+   "id": 677,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-hanogseutei-seowa-gyeongjusi-g2.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-hanogseutei-seowa-gyeongjusi-g3": {
+   "id": 678,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-hanogseutei-seowa-gyeongjusi-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-hwangnamguan-hanok-village-gyeongjusi": {
+   "id": 679,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-hwangnamguan-hanok-village-gyeongjusi.webp",
+   "w": 1700,
+   "h": 1020
+  },
+  "hotel-hwangnamguan-hanok-village-gyeongjusi-g1": {
+   "id": 680,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-hwangnamguan-hanok-village-gyeongjusi-g1.webp",
+   "w": 900,
+   "h": 540
+  },
+  "hotel-hwangnamguan-hanok-village-gyeongjusi-g2": {
+   "id": 681,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-hwangnamguan-hanok-village-gyeongjusi-g2.webp",
+   "w": 900,
+   "h": 540
+  },
+  "hotel-hwangnamguan-hanok-village-gyeongjusi-g3": {
+   "id": 682,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-hwangnamguan-hanok-village-gyeongjusi-g3.webp",
+   "w": 900,
+   "h": 540
+  },
+  "hotel-dorandoran-guesthouse": {
+   "id": 683,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-dorandoran-guesthouse.webp",
+   "w": 2048,
+   "h": 1152
+  },
+  "hotel-dorandoran-guesthouse-g1": {
+   "id": 684,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-dorandoran-guesthouse-g1.webp",
+   "w": 900,
+   "h": 631
+  },
+  "hotel-dorandoran-guesthouse-g2": {
+   "id": 685,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-dorandoran-guesthouse-g2.webp",
+   "w": 900,
+   "h": 631
+  },
+  "hotel-dorandoran-guesthouse-g3": {
+   "id": 686,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-dorandoran-guesthouse-g3.webp",
+   "w": 900,
+   "h": 631
+  },
+  "hotel-gyeongju-sihyo-shihyo-hwangridangiljeom": {
+   "id": 687,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-gyeongju-sihyo-shihyo-hwangridangiljeom.webp",
+   "w": 1537,
+   "h": 1023
+  },
+  "hotel-gyeongju-sihyo-shihyo-hwangridangiljeom-g1": {
+   "id": 688,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-gyeongju-sihyo-shihyo-hwangridangiljeom-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-gyeongju-sihyo-shihyo-hwangridangiljeom-g2": {
+   "id": 689,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-gyeongju-sihyo-shihyo-hwangridangiljeom-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-gyeongju-sihyo-shihyo-hwangridangiljeom-g3": {
+   "id": 690,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-gyeongju-sihyo-shihyo-hwangridangiljeom-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hwanglidan-stay": {
+   "id": 691,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-hwanglidan-stay.webp",
+   "w": 1400,
+   "h": 730
+  },
+  "hotel-hwanglidan-stay-g1": {
+   "id": 692,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-hwanglidan-stay-g1.webp",
+   "w": 900,
+   "h": 469
+  },
+  "hotel-hwanglidan-stay-g2": {
+   "id": 693,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-hwanglidan-stay-g2.webp",
+   "w": 900,
+   "h": 469
+  },
+  "hotel-hwanglidan-stay-g3": {
+   "id": 694,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-hwanglidan-stay-g3.webp",
+   "w": 900,
+   "h": 469
+  },
+  "hotel-hyundai-gyeongju": {
+   "id": 695,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-hyundai-gyeongju.webp",
+   "w": 1920,
+   "h": 1370
+  },
+  "hotel-hyundai-gyeongju-g1": {
+   "id": 696,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-hyundai-gyeongju-g1.webp",
+   "w": 900,
+   "h": 591
+  },
+  "hotel-hyundai-gyeongju-g2": {
+   "id": 697,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-hyundai-gyeongju-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hyundai-gyeongju-g3": {
+   "id": 698,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-hyundai-gyeongju-g3.webp",
+   "w": 900,
+   "h": 609
+  },
+  "hotel-gyeongju-hilton": {
+   "id": 699,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-gyeongju-hilton.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-gyeongju-hilton-g1": {
+   "id": 700,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-gyeongju-hilton-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-gyeongju-hilton-g2": {
+   "id": 701,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-gyeongju-hilton-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-gyeongju-hilton-g3": {
+   "id": 702,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-gyeongju-hilton-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-gyeongju-h-avenue-gyeongjubulgugsajeom": {
+   "id": 703,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-gyeongju-h-avenue-gyeongjubulgugsajeom.webp",
+   "w": 1599,
+   "h": 901
+  },
+  "hotel-gyeongju-h-avenue-gyeongjubulgugsajeom-g1": {
+   "id": 704,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-gyeongju-h-avenue-gyeongjubulgugsajeom-g1.webp",
+   "w": 900,
+   "h": 563
+  },
+  "hotel-gyeongju-h-avenue-gyeongjubulgugsajeom-g2": {
+   "id": 705,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-gyeongju-h-avenue-gyeongjubulgugsajeom-g2.webp",
+   "w": 900,
+   "h": 563
+  },
+  "hotel-gyeongju-h-avenue-gyeongjubulgugsajeom-g3": {
+   "id": 706,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-hotel-gyeongju-h-avenue-gyeongjubulgugsajeom-g3.webp",
+   "w": 900,
+   "h": 563
+  },
+  "featured": {
+   "id": 707,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-featured-610353110.webp",
+   "w": 1400,
+   "h": 1050
+  },
+  "img-daereungwon-tomb-complex": {
+   "id": 708,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-img-daereungwon-tomb-complex.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "img-cheomseongdae": {
+   "id": 709,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-img-cheomseongdae.webp",
+   "w": 1280,
+   "h": 854
+  },
+  "img-donggung-palace-and-wolji-pond": {
+   "id": 710,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-img-donggung-palace-and-wolji-pond.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "img-bulguksa": {
+   "id": 711,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-gyeongju-img-bulguksa.webp",
+   "w": 939,
+   "h": 627
+  }
+ },
+ "translation_of_id": 712,
+ "post_id": 713
+}

@@ -9,6 +9,24 @@
  ],
  "queue": [
   {
+   "keyword": "where to stay in gyeongju",
+   "slug": "where-to-stay-in-gyeongju",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "Areas + 10 hanok/hotels; SERP = OTAs + 2 blogs",
+   "volume": 0,
+   "kd": "",
+   "tier": "money",
+   "priority": "serp-2026-12-20",
+   "status": "published",
+   "published": "2026-12-20",
+   "ids": {
+    "en": 712,
+    "ja": 713,
+    "zh-tw": 714
+   }
+  },
+  {
    "keyword": "hanok stay seoul",
    "slug": "hanok-stays-in-seoul",
    "type": "hotel-list",

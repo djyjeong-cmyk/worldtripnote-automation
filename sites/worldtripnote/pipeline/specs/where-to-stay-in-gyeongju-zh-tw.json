@@ -1,0 +1,777 @@
+{
+ "slug": "where-to-stay-in-gyeongju-zh-tw",
+ "title": "慶州住宿推薦10間｜皇理團路韓屋、普門湖度假飯店、佛國寺住宿分區整理【2026最新】",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "gyeongju",
+ "keyword": "慶州 住宿",
+ "checked": "2026-12-20",
+ "excerpt": "慶州住哪裡最好？比較舊市區、普門湖和佛國寺三個區域，推薦皇理團路韓屋到普門湖度假飯店共10間，全部評分8以上。",
+ "summary": [
+  "大部分旅客最推薦住皇理團路一帶的舊市區，走路就到古墳和瞻星臺。",
+  "整體第一名是Siwoowadang韓屋；想奢華選Dagagam韓屋Stay；預算有限選Dorandoran民宿。",
+  "想要有泳池的度假飯店選普門湖；想一早參觀佛國寺就住佛國寺附近。"
+ ],
+ "cta": {
+  "label": "比較慶州住宿",
+  "search": "Hwangnidan-gil, Gyeongju",
+  "button": "查看皇理團路附近住宿",
+  "note": "韓屋房間少，週末最先客滿。"
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/610353110.jpg?k=76a0db260fed770110213f962167b4092aa3fa0a06d99c2fb904f5e1368a5bb0",
+  "alt": "黃昏點燈的慶州Seowa韓屋Stay",
+  "credit": "Photo: Hanok Stay Seowa"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>慶州最推薦的住宿區域是皇理團路一帶的舊市區，可以住在韓屋裡，走路就到王陵古墳、瞻星臺和月精橋。</strong>我們最推薦的是早餐超有名的Siwoowadang韓屋、想奢華一晚的Dagagam韓屋Stay，以及預算有限的Dorandoran民宿。想要有泳池的度假飯店就選普門湖，以佛國寺為主要目的就住佛國寺附近。"
+  },
+  {
+   "t": "p",
+   "text": "慶州曾經是新羅王朝將近一千年的首都，是從首爾或釜山出發最值得去的旅行地之一：市中心就有長滿青草的王陵古墳，晚上宮殿池塘點燈倒映，山上還有佛國寺和石窟庵。因為景點分散在三個性質很不一樣的區域，住在哪裡對行程的影響比韓國其他城市都大。這篇先說明每個區域，再推薦評分8以上的慶州韓屋和飯店共10間。如果你喜歡京都、奈良那種古都氛圍，慶州一定會讓你喜歡。從台灣可以直飛釜山，再順遊慶州，安排起來很方便。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "我們怎麼選",
+   "text": "我們比較Booking.com上評分8以上、評論140則以上的慶州住宿，查看各項分數、住客稱讚與抱怨的地方、設施，以及走到主要景點的距離。住宿無法付費上榜。房價每天變動，所以我們只標示價位，並附上即時房價連結，不寫固定價格。"
+  },
+  {
+   "t": "picks",
+   "title": "沒時間看完？慶州住宿推薦",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "整體第一名",
+     "hotel": "Siwoowadang韓屋"
+    },
+    {
+     "icon": "💎",
+     "label": "奢華韓屋首選",
+     "hotel": "Dagagam韓屋Stay"
+    },
+    {
+     "icon": "💰",
+     "label": "預算首選",
+     "hotel": "Dorandoran民宿"
+    },
+    {
+     "icon": "🏊",
+     "label": "度假飯店首選",
+     "hotel": "慶州Lahan Select飯店"
+    },
+    {
+     "icon": "🛕",
+     "label": "佛國寺附近首選",
+     "hotel": "H Avenue慶州佛國寺店"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "慶州飯店與韓屋住宿一覽表"
+  },
+  {
+   "t": "p",
+   "text": "10間住宿整理在一張表裡。點住宿名稱就能查看你日期的即時房價和空房。"
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "慶州",
+   "hotels": "all",
+   "zoom": "12",
+   "height": "560",
+   "lead": "這篇所有住宿都在地圖上，附照片、評分和即時房價。左邊是舊市區，中間是普門湖，右下是佛國寺："
+  },
+  {
+   "t": "h2",
+   "text": "慶州住哪裡？三個區域比較"
+  },
+  {
+   "t": "p",
+   "text": "慶州不大，但景點並不集中。舊市區、普門湖和佛國寺之間開車或搭公車各要15到30分鐘，所以請依照你最想做的事，以及有沒有開車來選擇住宿區域。"
+  },
+  {
+   "t": "compare",
+   "title": "舊市區、普門湖還是佛國寺？",
+   "items": [
+    {
+     "name": "舊市區（皇理團路）",
+     "label": "大部分旅客首選",
+     "specs": {
+      "住宿": "韓屋、民宿、小型飯店",
+      "走路可到": "古墳、瞻星臺、東宮與月池",
+      "需要開車": "不用"
+     },
+     "pros": [
+      "走路就到主要景點和夜景",
+      "咖啡廳和餐廳就在門口"
+     ],
+     "cons": [
+      "週末人多",
+      "大型飯店少"
+     ],
+     "button": "查看皇理團路附近住宿",
+     "search": "Hwangnidan-gil, Gyeongju",
+     "best": true
+    },
+    {
+     "name": "普門湖",
+     "label": "家庭與度假首選",
+     "specs": {
+      "住宿": "有泳池的大型度假飯店",
+      "走路可到": "湖畔步道、博物館、主題樂園",
+      "需要開車": "有車比較方便"
+     },
+     "pros": [
+      "泳池、SPA和湖景",
+      "帶小孩空間大"
+     ],
+     "cons": [
+      "到舊市區要搭公車或計程車",
+      "外食選擇較少"
+     ],
+     "button": "查看普門湖飯店",
+     "search": "Bomun Lake, Gyeongju"
+    },
+    {
+     "name": "佛國寺周邊",
+     "label": "以佛國寺和石窟庵為主",
+     "specs": {
+      "住宿": "少數飯店和民宿",
+      "走路可到": "佛國寺",
+      "需要開車": "去其他地方需要"
+     },
+     "pros": [
+      "人潮來之前參觀佛國寺",
+      "安靜、綠意多"
+     ],
+     "cons": [
+      "搭公車到市中心很久",
+      "晚上幾乎沒有活動"
+     ],
+     "button": "查看佛國寺附近飯店",
+     "search": "Bulguksa, Gyeongju"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": "第一次來的建議：住舊市區。古墳、天文臺、點燈的宮殿池塘和數十間咖啡廳都在步行15分鐘內，去佛國寺搭公車或計程車半天就夠。帶小孩或想玩泳池選普門湖，只有佛國寺是主要目的時才住佛國寺附近。"
+  },
+  {
+   "t": "img",
+   "query": "Daereungwon Tomb Complex|대릉원",
+   "alt": "從高處俯瞰秋天慶州市中心大陵苑長滿青草的王陵古墳"
+  },
+  {
+   "t": "h2",
+   "text": "慶州市中心最推薦的韓屋住宿"
+  },
+  {
+   "t": "p",
+   "text": "住韓屋是體驗慶州最好的方式，皇理團路一帶的巷子裡，有好幾間韓國評分最高的韓屋住宿。下面四間都在古墳步行約15分鐘內。"
+  },
+  {
+   "t": "hotel",
+   "badge": "首選",
+   "booking": "siwoowadang",
+   "price": "$$$",
+   "rating": "9.6",
+   "highlight": "員工10分，早餐獲「極佳」評價",
+   "area": "皇理團路，步行7分鐘到大陵苑",
+   "reasons": [
+    "540則以上評論、評分9.6；員工10、位置9.9",
+    "住客大推的免費亞洲風早餐",
+    "每間都有私人浴室、冰箱和熱水壺；免費停車"
+   ],
+   "name": "Siwoowadang韓屋",
+   "hcid": 2249497,
+   "lat": 35.83487,
+   "lng": 129.21259,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/92575902.jpg?k=ec07e0cb3b1e7d754380049861b0f6e51fc20105f3c571ffb735c730e16a5535",
+   "photo_alt": "慶州兩層樓韓屋Siwoowadang的大門",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/249115012.jpg?k=2161b4a577c043ccbb9e262bfc87dad1a272dc7d44a65c48f21ce37a7ed081f9",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/249114994.jpg?k=a3c8e74068ad7f08b064b311164f80e5f3d7cd454259b3e39e4abc2ab96b2945",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/249114997.jpg?k=3c19dad47a33270df8e1953ae26838696b7ea5379e4e8a768e74f01a9a413e6a"
+   ],
+   "name_en": "Siwoowadang"
+  },
+  {
+   "t": "p",
+   "text": "Siwoowadang韓屋是我們慶州住宿的整體第一名。這是一間離皇理團路幾條巷子的兩層樓韓屋民宿，有傳統木造房間、會照顧每位客人的主人，還有幾乎每則評論都會提到的手作早餐。走到大陵苑王陵約7分鐘，再幾分鐘就到瞻星臺。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>員工10、位置9.9、清潔度9.7、舒適度9.7幾乎滿分，住客一再提到溫暖貼心的主人和超棒的早餐。小提醒：房間燈光可以再亮一點，有些房間要爬樓梯，要有提行李上樓的心理準備。"
+  },
+  {
+   "t": "take",
+   "text": "主人、早餐、位置三者兼具，最適合大多數旅客的慶州韓屋。"
+  },
+  {
+   "t": "hotel",
+   "badge": "奢華首選",
+   "booking": "hanogseutei-dagagam",
+   "price": "$$$$",
+   "rating": "9.9",
+   "highlight": "幾乎滿分，有按摩浴缸",
+   "area": "皇理團路，步行7分鐘到大陵苑",
+   "reasons": [
+    "350則以上評論、評分9.9；員工10、設施和舒適度9.9",
+    "有按摩浴缸、浴袍和送到房間的早餐的現代韓屋",
+    "位在舊市區正中央的安靜巷弄"
+   ],
+   "name": "Dagagam韓屋Stay",
+   "hcid": 12332350,
+   "lat": 35.83497,
+   "lng": 129.21297,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/573436330.jpg?k=a29db9ada38522a6004cb8e977b3740dcd589f8d8ea4cf94edb55a8048c1bf3b",
+   "photo_alt": "有圓形木窗的韓屋臥室，Dagagam韓屋Stay",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/605838091.jpg?k=757dfbc70158b9d63664b200b17d4126c6f161ae6e45ed470c8aa2aa073d4752",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/606328297.jpg?k=304c4d52d18a7bc13004c311005121f30fc662eb818a104aadcf4fcd487caeec",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/606328296.jpg?k=f9a9999b8dac948def2b49932b1ee3dcff52ddbe74e0d989162460af5b776311"
+   ],
+   "name_en": "Hanok Stay Dagagam"
+  },
+  {
+   "t": "p",
+   "text": "Dagagam韓屋Stay是舊市區正中央安靜巷弄裡的一間現代韓屋，也是我們查到的慶州住宿中評分最高的。房間結合溫暖的木頭、圓窗和傳統格窗，再加上按摩浴缸和浴袍，早餐會送到房間。它也獲得了Booking.com 2025年住客評鑑大獎。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>員工10、清潔度9.9、舒適度9.9、設施9.9、位置9.9全都接近滿分。住客形容這是一次特別又安靜的住宿，什麼都在步行範圍內，主人還會幫忙規劃行程。唯一重複出現的抱怨是放衣服的收納空間比較少。"
+  },
+  {
+   "t": "take",
+   "text": "慶州最好的奢華韓屋，值得為特別的夜晚多花一點。"
+  },
+  {
+   "t": "hotel",
+   "badge": "私人SPA",
+   "booking": "hanogseutei-seowa-gyeongjusi",
+   "price": "$$$",
+   "rating": "9.7",
+   "highlight": "私人SPA，清潔度9.9",
+   "area": "校村韓屋村西南邊",
+   "reasons": [
+    "310則以上評論、評分9.7；清潔度和舒適度9.9",
+    "房間有小廚房、浴袍和咖啡機；部分有私人SPA",
+    "早餐獲「很棒」評價；免費停車"
+   ],
+   "name": "Seowa韓屋Stay",
+   "hcid": 12970592,
+   "lat": 35.82771,
+   "lng": 129.20815,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/610353110.jpg?k=76a0db260fed770110213f962167b4092aa3fa0a06d99c2fb904f5e1368a5bb0",
+   "photo_alt": "黃昏點燈的慶州Seowa韓屋Stay",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/609198824.jpg?k=30a35b70878a8d3767ce01f6a68807293d836b5ddc7267de6f2e68be08983e63",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/648498250.jpg?k=be04875fd036d31bdc10ca7b5e134b4f29d7f00cbb5823bc118a66b3d43491a5",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/646010377.jpg?k=8071155a0e890b0d1be25fb55058595bbba3db88b35856f3744a9e9e1a2fbb13"
+   ],
+   "name_en": "Hanok Stay Seowa"
+  },
+  {
+   "t": "p",
+   "text": "Seowa韓屋Stay是位在校村韓屋村和月精橋西南邊、較安靜街道上的一間新韓屋。黃昏點燈時非常漂亮，房間有小廚房和咖啡機，部分房型還有私人SPA浴缸，早餐也很受好評。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>清潔度9.9、舒適度9.9、員工9.9非常出色，住客喜歡私人SPA、舒服的床、漂亮的房子和早餐。缺點是位置：離主要區域有點距離，走到月精橋約15分鐘，到皇理團路要更久。"
+  },
+  {
+   "t": "take",
+   "text": "附私人SPA的漂亮韓屋，最適合有開車或不介意走路的人。"
+  },
+  {
+   "t": "hotel",
+   "badge": "CP值韓屋",
+   "booking": "hwangnamguan-hanok-village-gyeongjusi",
+   "price": "$",
+   "rating": "8.4",
+   "highlight": "整座韓屋村，位置9.7",
+   "area": "皇理團路南端",
+   "reasons": [
+    "近950則評論、評分8.4；位置9.7",
+    "由多棟韓屋組成、附私人浴室的大型住宿",
+    "有住客提到免費韓服體驗；免費停車和行李寄放"
+   ],
+   "name": "皇南館韓屋村",
+   "hcid": 10762055,
+   "lat": 35.83363,
+   "lng": 129.20959,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/864398060.jpg?k=baba4ce4af8bd5905ec33dd74edead16e5e1eb538e6f1e2c272b9bb313603541",
+   "photo_alt": "瓦屋頂和松樹的皇南館韓屋村",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/864400206.jpg?k=d453369ddabbdd23efa29666e58aff4fb4e0b108d25f45effdf566b87c0ef415",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/864400230.jpg?k=b6bd3f5d8846cc7583b8120e9daadb04b1a93ec1e01d62f17288a055960dfc39",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/864400210.jpg?k=07e0e901970d41ee89e36da426e89dba990439505f1c699db2570e25f7ca1ce7"
+   ],
+   "name_en": "Hwangnamguan Hanok Village"
+  },
+  {
+   "t": "p",
+   "text": "皇南館韓屋村是舊市區最大的韓屋住宿：在皇理團路南端，一整片瓦屋頂建築和松樹組成的園區。因為房間多，小韓屋客滿時這裡常常還有空房，也是在慶州住韓屋最便宜的方式之一。有好幾位住客提到入住期間有短暫的免費韓服體驗。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>位置9.7、員工8.9評價不錯，住客喜歡「彷彿回到幾百年前」的氛圍、很暖的地暖和市中心的位置。缺點是：設施和清潔度分數（8.1）比小韓屋低，櫃檯有時不容易溝通，有些浴室淋浴不太方便。"
+  },
+  {
+   "t": "take",
+   "text": "慶州最容易訂到的韓屋，以位置來說CP值很高。"
+  },
+  {
+   "t": "img",
+   "query": "Cheomseongdae|첨성대",
+   "alt": "春天鬱金香花田後方的古代石造天文臺瞻星臺"
+  },
+  {
+   "t": "h2",
+   "text": "慶州市中心最推薦的平價住宿"
+  },
+  {
+   "t": "p",
+   "text": "慶州有韓國CP值數一數二的民宿。下面兩間乾淨、離景點近，價格比上面的高級韓屋親民很多。"
+  },
+  {
+   "t": "hotel",
+   "badge": "平價首選",
+   "booking": "dorandoran-guesthouse",
+   "price": "$$",
+   "rating": "9.3",
+   "highlight": "2,000則以上評論，早餐獲「極佳」評價",
+   "area": "瞻星臺旁",
+   "reasons": [
+    "2,000則以上評論、評分9.3；位置9.8、員工9.7",
+    "有庭院的韓屋風民宿，附私人浴室的家庭房",
+    "主人親手做的早餐"
+   ],
+   "name": "Dorandoran民宿",
+   "hcid": 2043443,
+   "lat": 35.8361,
+   "lng": 129.21911,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/269065983.jpg?k=a8b6702e3a21b2eee6796cad76eb0cd63b351fd9a077749cd37d30125acbe9ac",
+   "photo_alt": "Dorandoran民宿的韓屋庭院",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/714428560.jpg?k=6882eb48a44ffb2edacad9f02cb890311e7222c105d490a2f5f9168291a3397b",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/714428503.jpg?k=dd2d910e75d354b9bffa5e327b3e7062499bd242f5648e2e8bd367a9f28bc3a9",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/714428561.jpg?k=06a6896d20539f5cb92b6549f8177595f1b2f7222755651f5f2621f99d647c5f"
+   ],
+   "name_en": "Dorandoran Guesthouse"
+  },
+  {
+   "t": "p",
+   "text": "Dorandoran民宿是慶州評論數最多的住宿，走到瞻星臺只要幾分鐘。這是一間家庭經營的傳統風格民宿，有庭院、附私人浴室和隔音的房間，早餐由主人親手準備。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>位置9.8、員工9.7、CP值9.4、清潔度9.4評價都很好。住客說照片拍不出房子的美，稱讚房間安靜、布置用心，主人很可愛。唯一要知道的是：浴室幾乎沒有檯面可以放東西。"
+  },
+  {
+   "t": "take",
+   "text": "就在景點旁邊，慶州最推薦的平價住宿。"
+  },
+  {
+   "t": "hotel",
+   "badge": "平價",
+   "booking": "gyeongju-sihyo-shihyo-hwangridangiljeom",
+   "price": "$",
+   "rating": "9.1",
+   "highlight": "附SPA的新飯店，清潔度9.6",
+   "area": "市外巴士客運站旁",
+   "reasons": [
+    "評分9.1；清潔度9.6、舒適度9.6、員工9.7",
+    "有SPA、按摩浴缸和免費洗衣機、烘衣機的新飯店",
+    "走路就到市外和高速巴士客運站"
+   ],
+   "name": "慶州SHIHYO飯店",
+   "hcid": 16814169,
+   "lat": 35.84045,
+   "lng": 129.20305,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/891631995.jpg?k=e94481966db38547b012663775a46ff271b3af5882dc38e55f9b4c35bf7e5d4d",
+   "photo_alt": "夜晚亮燈的慶州SHIHYO飯店入口",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/891618743.jpg?k=3e22b119d4e09f7406d083bb97a46bbb6e00e9565b01c2ade6381971a5e770e5",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/891619212.jpg?k=6e860ae0b1e354cd7fa6e324da2524305c3abe528b34a3905c55421e50c735ed",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/891619211.jpg?k=807069f7b03ac42de6595bd6aaf7446d7075782a3d323ca03b5ebac82de06719"
+   ],
+   "name_en": "Gyeongju SHIHYO Hotel"
+  },
+  {
+   "t": "p",
+   "text": "慶州SHIHYO飯店是一間就在市外巴士和高速巴士客運站旁的新飯店，從釜山或首爾搭巴士來慶州最方便。房間是深色調的現代設計，有些房型有浴缸，還有SPA和免費洗衣機。走到古墳和皇理團路約15分鐘。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>員工9.7、清潔度9.6、舒適度9.6評價很高，住客提到療癒的SPA、很棒的浴室、免費洗衣和親切的員工。小抱怨：洗衣機和烘衣機各只有兩台，有時要排隊；有住客不喜歡房內浴缸；早餐比較簡單。"
+  },
+  {
+   "t": "take",
+   "text": "搭巴士到慶州的話，最推薦的平價飯店。"
+  },
+  {
+   "t": "h2",
+   "text": "舊市區最推薦的現代飯店"
+  },
+  {
+   "t": "hotel",
+   "badge": "現代飯店",
+   "booking": "hwanglidan-stay",
+   "price": "$$",
+   "rating": "9.0",
+   "highlight": "房間寬敞，有戶外泳池",
+   "area": "皇理團路北邊，步行6分鐘到大陵苑",
+   "reasons": [
+    "近550則評論、評分9.0；舒適度9.5",
+    "寬敞的現代家庭房；戶外泳池和電梯",
+    "免費停車和每日打掃"
+   ],
+   "name": "Hwangridan Stay",
+   "hcid": 10755037,
+   "lat": 35.84146,
+   "lng": 129.21496,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/491735632.jpg?k=f606f278a8afbfaf777d769345df6b3ae4e1fb07bc34337e7be2c4bc8fae7649",
+   "photo_alt": "Hwangridan Stay寬敞的現代客房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/491735625.jpg?k=fd3817f0a76f27abcd84c9e7486dfe1f5f4319d28ae3ac37f0f0309d7740a5c3",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/491735619.jpg?k=9b359f99770f66191d5b4e707ea8eeea8434394317b9c7c0d2dd461d6e8c6516",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/491735621.jpg?k=5863ed662409baeb37912978db34f3008fc706e5c8d555353b92a9c4608821cf"
+   ],
+   "name_en": "Hwangridan Stay"
+  },
+  {
+   "t": "p",
+   "text": "Hwangridan Stay是一間位在皇理團路和古墳公園北邊幾分鐘的現代小飯店。最大的賣點是空間：房間比舊市區一般住宿大很多，浴室也很新，離景點這麼近還有戶外泳池和免費停車，非常少見。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>舒適度9.5、清潔度9.4評價很高，住客大推房間寬敞又非常乾淨、服務很好，好幾位都說後悔沒多住幾晚。缺點是：Wi-Fi有時比較慢，早餐輕食比較簡單。"
+  },
+  {
+   "t": "take",
+   "text": "想住舊市區、比起韓屋更想要寬敞現代房間的人，這是最好的選擇。"
+  },
+  {
+   "t": "img",
+   "query": "Donggung Palace and Wolji Pond|동궁과 월지",
+   "alt": "慶州東宮與月池的樓閣"
+  },
+  {
+   "t": "h2",
+   "text": "普門湖最推薦的度假飯店"
+  },
+  {
+   "t": "p",
+   "text": "普門湖是慶州的度假區，有大型飯店、湖畔步道和寬敞的空間。最適合家庭和想玩泳池的人，但要到舊市區需要搭公車或計程車。"
+  },
+  {
+   "t": "hotel",
+   "badge": "度假首選",
+   "booking": "hyundai-gyeongju",
+   "price": "$$",
+   "rating": "8.3",
+   "highlight": "湖景，有室內和戶外泳池",
+   "area": "普門湖",
+   "reasons": [
+    "390則以上評論、評分8.3；員工8.9",
+    "俯瞰普門湖，有室內和戶外泳池、SPA和健身房",
+    "房間有陽台；早餐自助餐很豐富"
+   ],
+   "name": "慶州Lahan Select飯店",
+   "hcid": 904996,
+   "lat": 35.85026,
+   "lng": 129.27682,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/256284918.jpg?k=1548afb662070bd4ae996b0d7977e17bd053fe3d926e07d79b7655d111358602",
+   "photo_alt": "位在普門湖上方的慶州Lahan Select飯店",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/257294814.jpg?k=7e6f8e03f14eb78a89e812c3bad9b782ca9026bf63938c51412fa6dd7dfda6a2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/273290780.jpg?k=aa7fa9bac37e5967ea6f76ded96537720c1ff09055a9613c5b3e7500e2fc13b7",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/257295198.jpg?k=ee5d118b955acac885945991d9e2f776b5ba20eb2774029ae6de31ff3bc0012d"
+   ],
+   "name_en": "Lahan Select Gyeongju"
+  },
+  {
+   "t": "p",
+   "text": "慶州Lahan Select飯店是一間俯瞰普門湖的時尚高樓飯店。房間明亮現代，很多有陽台和湖景，還有室內和戶外泳池、SPA和健身中心。是普門湖度假飯店中CP值最高的選擇。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客喜歡湖景和自然環境、豐富的早餐自助餐和有禮貌的員工。缺點是：泳池和三溫暖要另外付費，早餐偏貴，離市中心遠，到舊市區要搭計程車。"
+  },
+  {
+   "t": "take",
+   "text": "適合家庭和想看湖景的人，慶州CP值最高的度假飯店。"
+  },
+  {
+   "t": "hotel",
+   "badge": "高級",
+   "booking": "gyeongju-hilton",
+   "price": "$$$",
+   "rating": "8.2",
+   "highlight": "經典希爾頓，六間餐廳",
+   "area": "普門湖，就在湖畔步道旁",
+   "reasons": [
+    "評分8.2；清潔度和舒適度8.7",
+    "季節性戶外泳池、大型室內泳池和壁球場",
+    "六間餐廳，門口就是普門湖步道"
+   ],
+   "name": "慶州希爾頓飯店",
+   "hcid": 321850,
+   "lat": 35.8401,
+   "lng": 129.28611,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/947471470.jpg?k=3c97946275b9fe1da8a5101ac7b7ebe6a5a869085889d7b1b532735d26939b98",
+   "photo_alt": "背靠山丘的普門湖畔慶州希爾頓飯店",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/926890201.jpg?k=f793d40ec27bad62fc63f8efb4ea59a72849444e212b8967c9346d3c4d75d4d6",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/926890185.jpg?k=60f1afa91e87b529f2d8df9ac23dad68d82fde09149b3e742deecf694fb370cc",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/926890320.jpg?k=8e3db7105c3c4783c2fd39747af7439b1ddff6f424f575082ccae1723a54ae68"
+   ],
+   "name_en": "Hilton Gyeongju"
+  },
+  {
+   "t": "p",
+   "text": "慶州希爾頓飯店是普門湖經典的高級飯店，有六間餐廳、大型室內泳池和季節性戶外泳池，出門就是湖畔步道。房間寬敞安靜，如果你在累積希爾頓點數，這是很穩的選擇。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客形容它有經典希爾頓的品質、早餐不錯、房間寬敞。批評是：CP值分數偏低（7.5），早餐和泳池要另外付費，晚上周邊很安靜，餐廳少，到舊市區要搭計程車。"
+  },
+  {
+   "t": "take",
+   "text": "看重品牌、泳池和湖景就選這裡；重視CP值請選Lahan Select。"
+  },
+  {
+   "t": "img",
+   "query": "Bulguksa|불국사",
+   "alt": "佛國寺的石階和木造殿堂"
+  },
+  {
+   "t": "h2",
+   "text": "佛國寺附近最推薦的飯店"
+  },
+  {
+   "t": "hotel",
+   "badge": "佛國寺首選",
+   "booking": "gyeongju-h-avenue-gyeongjubulgugsajeom",
+   "price": "$",
+   "rating": "8.9",
+   "highlight": "靠近佛國寺，有SPA和免費洗衣",
+   "area": "距佛國寺約1公里",
+   "reasons": [
+    "140則以上評論、評分8.9；清潔度9.5",
+    "韓屋風瓦屋頂、SPA、按摩浴缸和免費洗衣",
+    "到佛國寺和上石窟庵的路都很近"
+   ],
+   "name": "H Avenue慶州佛國寺店",
+   "hcid": 11413515,
+   "lat": 35.78339,
+   "lng": 129.32355,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/529413468.jpg?k=b274892c3b38cc671efdc8499baf8bbd163bdf731bd8568e5fb722f46df45233",
+   "photo_alt": "有韓屋風瓦屋頂的H Avenue慶州佛國寺店",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/521926474.jpg?k=137faabc469a2de27d54d70bc044847e59446b1efcc3f882c7d4cd5b362df8cc",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/521926479.jpg?k=dce9431a7140aff41bb69ef80a1f36b3aade41622efb580f7d4f35b35db016f8",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/521925861.jpg?k=e922487755b8ad7d54a581de5fc71642dd062f2b35fcd9bcdf8049ff85a15f8a"
+   ],
+   "name_en": "H Avenue Gyeongju Bulkuk Temple"
+  },
+  {
+   "t": "p",
+   "text": "H Avenue慶州佛國寺店是一間有傳統瓦屋頂的新飯店，距離佛國寺約1公里。房間乾淨舒適，有SPA，可以在遊覽車抵達前就到佛國寺門口，再繼續上山到石窟庵。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>清潔度9.5、舒適度9.3評價很高，住客提到員工非常親切、免費洗衣很方便、離佛國寺很近。好幾則評論說找不到缺點，但搭公車到市中心要很久（有住客說約45分鐘），早餐也比較簡單。"
+  },
+  {
+   "t": "take",
+   "text": "參觀佛國寺和石窟庵最好的據點，建議搭配一晚舊市區住宿。"
+  },
+  {
+   "t": "h2",
+   "text": "依旅行類型推薦慶州住宿"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>第一次來慶州：</strong>舊市區的Siwoowadang韓屋或Dorandoran民宿。",
+    "<strong>情侶與紀念日：</strong>有浴缸或SPA的Dagagam韓屋Stay或Seowa韓屋Stay。",
+    "<strong>預算有限：</strong>Dorandoran民宿、皇南館韓屋村或慶州SHIHYO飯店。",
+    "<strong>帶小孩的家庭：</strong>普門湖的慶州Lahan Select飯店或慶州希爾頓飯店，想住市區大房間就選Hwangridan Stay。",
+    "<strong>搭巴士抵達：</strong>就在客運站旁的慶州SHIHYO飯店。",
+    "<strong>想一開門就參觀佛國寺：</strong>H Avenue慶州佛國寺店。",
+    "<strong>臨時才訂房：</strong>房間最多的皇南館韓屋村。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "慶州要住幾晚？"
+  },
+  {
+   "t": "p",
+   "text": "兩晚最理想。第一天逛舊市區：大陵苑和天馬塚、瞻星臺、國立慶州博物館和月精橋，天黑後去東宮與月池，點燈的樓閣倒映在水面上，是慶州最美的畫面。第二天去佛國寺和石窟庵，回程順路去普門湖。"
+  },
+  {
+   "t": "p",
+   "text": "時間不夠的話住一晚也可以，特別是早上就到的話：白天和晚上逛舊市區，隔天早上去佛國寺。從釜山當天來回也可以，但會錯過慶州最美的夜晚。"
+  },
+  {
+   "t": "h2",
+   "text": "怎麼去慶州"
+  },
+  {
+   "t": "p",
+   "text": "<strong>從首爾出發：</strong>從首爾站搭KTX到慶州站約兩小時。慶州站（舊名新慶州站）在市區外，要搭市區公車或計程車到舊市區或普門湖。從首爾搭市外或高速巴士會直接到市區的客運站，但時間比較久。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>從釜山出發：</strong>從釜山搭巴士約一小時就到慶州市區的市外巴士客運站，也有火車到慶州站。很多旅客會參加從釜山出發的導覽一日遊，交通全部包辦。從台灣出發的話，直飛釜山金海機場再到慶州最方便，很多人會安排釜山住一兩晚、慶州住一兩晚。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>市區交通：</strong>舊市區地勢平坦、很好走，租腳踏車串連古墳、瞻星臺和月精橋很受歡迎。市區公車連接市中心和普門湖、佛國寺，短程搭計程車也不貴。如果想一天內逛完郊區景點，開車或參加旅遊團可以省很多時間。"
+  },
+  {
+   "t": "h2",
+   "text": "值得預訂的慶州行程"
+  },
+  {
+   "t": "p",
+   "text": "如果只有一天，或想聽導遊講新羅的歷史故事，這些評價很好的行程含交通，能一次走完主要的世界遺產景點。"
+  },
+  {
+   "t": "tour",
+   "badge": "釜山一日遊首選",
+   "name": "釜山出發：慶州世界遺產導覽一日遊",
+   "duration": "6到13.5小時",
+   "rating": "GetYourGuide超過1,600則評論",
+   "url": "https://www.getyourguide.com/busan-l32281/from-busan-gyeongju-unesco-world-heritage-guided-day-tour-t389363/",
+   "alt_url": "https://www.klook.com/en-US/activity/11062-gyeongju-unesco-world-heritage-site-day-trip-busan/",
+   "alt_button": "在Klook比較類似行程",
+   "reasons": [
+    "含釜山來回交通，不用自己研究巴士或火車",
+    "跟著導遊參觀慶州的世界遺產",
+    "有短程到整天多種方案"
+   ],
+   "name_en": "From Busan: Gyeongju UNESCO World Heritage Guided Day Tour"
+  },
+  {
+   "t": "tour",
+   "badge": "小團首選",
+   "name": "慶州：世界遺產故事小團導覽",
+   "duration": "7到9小時",
+   "rating": "GetYourGuide熱門行程",
+   "url": "https://www.getyourguide.com/gyeongju-l90389/gyeongju-unesco-sites-storytelling-tour-with-local-guide-t1290673/",
+   "alt_url": "https://www.klook.com/en-US/activity/74147-gyeongju-oneday-tour-gyeongju/",
+   "alt_button": "在Klook比較慶州行程",
+   "reasons": [
+    "當地導遊小團，也有私人包團",
+    "可在釜山或慶州接送",
+    "適合住在慶州、沒開車的人"
+   ],
+   "name_en": "Gyeongju: UNESCO Sites Storytelling Small Group Tour"
+  },
+  {
+   "t": "tour",
+   "badge": "私人導覽首選",
+   "name": "慶州：歷史專家帶隊小團或私人導覽",
+   "duration": "4到9小時",
+   "rating": "GetYourGuide高評價",
+   "url": "https://www.getyourguide.com/gyeongju-l90389/gyeongju-private-car-tour-with-a-licensed-tour-guide-t688231/",
+   "reasons": [
+    "由專精新羅歷史的合格導遊帶隊",
+    "可選半天或整天、小團或私人",
+    "一天串連佛國寺、石窟庵和舊市區最輕鬆的方式"
+   ],
+   "name_en": "Gyeongju: Small Group or Private Tour with a History Expert",
+   "alt_button": ""
+  },
+  {
+   "t": "h2",
+   "text": "什麼時候去慶州最好"
+  },
+  {
+   "t": "p",
+   "text": "春天是慶州最熱門的季節：四月上旬普門湖和古墳公園的櫻花是韓國最有名的賞櫻景點之一，飯店幾週前就會客滿。秋天（10月到11月初）佛國寺的楓葉一樣熱門。這兩個季節都請盡早用可免費取消的方案訂房。"
+  },
+  {
+   "t": "p",
+   "text": "夏天濕熱但很綠，七月瞻星臺附近的蓮花田盛開。冬天冷又安靜、房價最低，有地暖的韓屋反而是最舒服的時候之一。全年週末都比平日擁擠很多，皇理團路尤其明顯。"
+  },
+  {
+   "t": "p",
+   "text": "從首爾出發或在首爾結束旅程？請看我們的<a href=\"/zh-tw/hanok-stays-in-seoul/\">首爾韓屋住宿</a>、<a href=\"/zh-tw/cheap-hotels-in-seoul/\">首爾平價住宿</a>和<a href=\"/zh-tw/hotels-in-myeongdong/\">明洞飯店</a>推薦。"
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "週末小提醒",
+   "text": "慶州的韓屋房間非常少，星期六晚上最先客滿，價格也常常比較高。如果日期有彈性，請住星期日到星期四：皇理團路的巷子比較安靜，房價也比較便宜。"
+  },
+  {
+   "t": "faq",
+   "title": "慶州住宿常見問題",
+   "items": [
+    {
+     "q": "慶州住哪一區最好？",
+     "a": "大部分旅客最推薦皇理團路一帶的舊市區。走路就到古墳、瞻星臺、月精橋和東宮與月池，韓屋住宿和咖啡廳也很多。"
+    },
+    {
+     "q": "慶州最推薦的飯店是哪間？",
+     "a": "評分9.6、早餐很有名的韓屋民宿Siwoowadang韓屋是我們的首選。奢華韓屋推薦Dagagam韓屋Stay（9.9），普門湖度假飯店推薦慶州Lahan Select飯店。"
+    },
+    {
+     "q": "要住普門湖還是舊市區？",
+     "a": "想走路逛景點、看晚上點燈就住舊市區。帶小孩、想玩泳池或有開車就住普門湖。"
+    },
+    {
+     "q": "在慶州住韓屋值得嗎？",
+     "a": "值得。慶州有韓國評分最高的韓屋住宿，價格常常比首爾便宜，住在舊市區的韓屋是很多人旅程的亮點。"
+    },
+    {
+     "q": "慶州要玩幾天？",
+     "a": "兩天最理想：一天逛舊市區的白天和夜晚，一天去佛國寺和石窟庵。"
+    },
+    {
+     "q": "可以從釜山一日遊慶州嗎？",
+     "a": "可以。搭巴士約一小時，參加釜山出發的導覽一日遊也包含交通。但住一晚才能看到點燈的東宮與月池。"
+    },
+    {
+     "q": "在慶州需要開車嗎？",
+     "a": "住舊市區就不需要，走路和騎腳踏車都很方便。去佛國寺和石窟庵可以搭公車、計程車或參加行程。住普門湖的話有車最方便。"
+    },
+    {
+     "q": "從台灣怎麼去慶州最方便？",
+     "a": "最方便的是直飛釜山金海機場，從釜山市區搭巴士約一小時到慶州，或搭火車到慶州站。從首爾出發的話，搭KTX約兩小時。"
+    },
+    {
+     "q": "慶州的夜景在哪裡看？",
+     "a": "最有名的是東宮與月池，天黑後樓閣點燈倒映在池面上。月精橋的夜景也很美，住舊市區走路就能到。"
+    },
+    {
+     "q": "慶州可以租腳踏車嗎？",
+     "a": "可以。舊市區地勢平坦、道路寬，很多人騎腳踏車逛古墳、瞻星臺、月精橋和校村韓屋村。有些住宿也提供腳踏車，訂房前可以確認。"
+    },
+    {
+     "q": "慶州櫻花什麼時候開？",
+     "a": "通常在四月上旬左右盛開，每年會有些前後差異，請查看最新的開花預測，並盡早用可免費取消的方案訂房。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "zh-tw",
+ "translation_of": "where-to-stay-in-gyeongju",
+ "year": 2026
+}

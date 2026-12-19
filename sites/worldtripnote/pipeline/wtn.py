@@ -526,6 +526,11 @@ def split_pc(body, lang):
         cons = [c[0].upper() + c[1:] for c in cons]
     return pros, cons
 
+PC_VERB = (r"n't\b|\b(is|are|was|were|be|been|can|could|may|might|will|would|has|have|had|do|does|did|feel|feels|find|finds|found|"
+           r"mention|mentions|mentioned|wish|wished|want|wants|wanted|get|gets|got|need|needs|charge|charges|close|closes|open|opens|"
+           r"take|takes|let|lets|seem|seems|sit|sits|catch|catches|cost|costs|stop|stops|come|comes|say|says|said|note|noted|"
+           r"notice|noticed|complain|complained|lack|lacks|run|runs|show|shows|smell|smells|look|looks|make|makes|go|goes|"
+           r"there's|it's|that's)\b")
 PC_HEAD = {'en': ('What guests love', 'Know before you book'), 'ja': ('宿泊者の高評価ポイント', '予約前に知っておきたいこと'),
            'zh-tw': ('住客好評', '訂房前要知道')}
 
@@ -544,12 +549,18 @@ def render_pc(body, ctx):
     h = PC_HEAD[LANG]
     pros, cons = r
     # cons written as "Lead: a, b and c" -> one short bullet per item
-    if len(cons) == 1:
+    if len(cons) == 1 and LANG == 'en':  # Chinese commas join clauses as often as they list items: never split those
         m = re.match(r'^([^:：]{3,60})[:：]\s*(.+)$', cons[0])
         if m:
-            items = re.split(r',\s*(?:and\s+)?|\s+and\s+(?=[a-z])|，|、|；|;', m.group(2).rstrip('.。'))
+            items = re.split(r',\s*(?:and\s+)?|，|；|;', m.group(2).rstrip('.。'))  # not 、: it lists nouns inside one point
             items = [x.strip() for x in items if len(x.strip()) > 3]
-            if 2 <= len(items) <= 5 and all(len(x) < 110 for x in items):
+            def ok(x):  # every piece must read as a full point, not half of a phrase ("the low, floor-style beds")
+                if re.match(r'(though|so|but|which|while|plus|although)\b|(所以|但|不過|而且|而|也|ただし|でも)', x.strip(), re.I):
+                    return False  # a clause that leans on the previous one: keep the sentence whole
+                if LANG == 'en' and not re.search(PC_VERB, x, re.I):
+                    return False  # no verb: a fragment such as "ornate rooms too heavy"
+                return len(x) < 110 and (len(x.split()) >= 3 if LANG == 'en' else len(x) >= 6)
+            if 2 <= len(items) <= 5 and all(ok(x) for x in items):
                 cons = [(x[0].upper() + x[1:]) if LANG == 'en' else x for x in items]
     # guest subscores as small badges above the pros
     lab = {'en': r'\b(location|staff|comfort|cleanliness|value(?: for money)?|facilities|Wi-Fi|breakfast)\s*\((\d\.\d)\)',

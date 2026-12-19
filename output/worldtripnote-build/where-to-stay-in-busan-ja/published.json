@@ -1,0 +1,324 @@
+{
+ "media": {
+  "hotel-grand-josun-busan": {
+   "id": 745,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-grand-josun-busan.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-grand-josun-busan-g1": {
+   "id": 746,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-grand-josun-busan-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-grand-josun-busan-g2": {
+   "id": 747,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-grand-josun-busan-g2.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-grand-josun-busan-g3": {
+   "id": 748,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-grand-josun-busan-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-paradise-busan": {
+   "id": 749,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-paradise-busan.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-paradise-busan-g1": {
+   "id": 750,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-paradise-busan-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-paradise-busan-g2": {
+   "id": 751,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-paradise-busan-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-paradise-busan-g3": {
+   "id": 752,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-paradise-busan-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-l7-haeundae-busan": {
+   "id": 753,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-l7-haeundae-busan.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-l7-haeundae-busan-g1": {
+   "id": 754,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-l7-haeundae-busan-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-l7-haeundae-busan-g2": {
+   "id": 755,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-l7-haeundae-busan-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-l7-haeundae-busan-g3": {
+   "id": 756,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-l7-haeundae-busan-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-toyoko-inn-busan-haeundae-2": {
+   "id": 757,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-toyoko-inn-busan-haeundae-2.webp",
+   "w": 1536,
+   "h": 2048
+  },
+  "hotel-toyoko-inn-busan-haeundae-2-g1": {
+   "id": 758,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-toyoko-inn-busan-haeundae-2-g1.webp",
+   "w": 512,
+   "h": 768
+  },
+  "hotel-toyoko-inn-busan-haeundae-2-g2": {
+   "id": 759,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-toyoko-inn-busan-haeundae-2-g2.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-toyoko-inn-busan-haeundae-2-g3": {
+   "id": 760,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-toyoko-inn-busan-haeundae-2-g3.webp",
+   "w": 512,
+   "h": 768
+  },
+  "hotel-marin": {
+   "id": 761,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-marin.webp",
+   "w": 2048,
+   "h": 1367
+  },
+  "hotel-marin-g1": {
+   "id": 762,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-marin-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-marin-g2": {
+   "id": 763,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-marin-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-marin-g3": {
+   "id": 764,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-marin-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-gwanganli-1": {
+   "id": 765,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-gwanganli-1.webp",
+   "w": 1200,
+   "h": 800
+  },
+  "hotel-gwanganli-1-g1": {
+   "id": 766,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-gwanganli-1-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-gwanganli-1-g2": {
+   "id": 767,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-gwanganli-1-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-gwanganli-1-g3": {
+   "id": 768,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-gwanganli-1-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-lotte-busan": {
+   "id": 769,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-lotte-busan.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-lotte-busan-g1": {
+   "id": 770,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-lotte-busan-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-lotte-busan-g2": {
+   "id": 771,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-lotte-busan-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-lotte-busan-g3": {
+   "id": 772,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-lotte-busan-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-cozy-tree-seomyeon": {
+   "id": 773,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-cozy-tree-seomyeon.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-cozy-tree-seomyeon-g1": {
+   "id": 774,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-cozy-tree-seomyeon-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-cozy-tree-seomyeon-g2": {
+   "id": 775,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-cozy-tree-seomyeon-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-cozy-tree-seomyeon-g3": {
+   "id": 776,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-cozy-tree-seomyeon-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-jemseutei": {
+   "id": 777,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-jemseutei.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-jemseutei-g1": {
+   "id": 778,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-jemseutei-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-jemseutei-g2": {
+   "id": 779,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-jemseutei-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-jemseutei-g3": {
+   "id": 780,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-jemseutei-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-asti-busan": {
+   "id": 781,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-asti-busan.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-asti-busan-g1": {
+   "id": 782,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-asti-busan-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-asti-busan-g2": {
+   "id": 783,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-asti-busan-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-asti-busan-g3": {
+   "id": 784,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-asti-busan-g3.webp",
+   "w": 900,
+   "h": 436
+  },
+  "hotel-toyoko-inn-busan-no-1": {
+   "id": 785,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-toyoko-inn-busan-no-1.webp",
+   "w": 2048,
+   "h": 1152
+  },
+  "hotel-toyoko-inn-busan-no-1-g1": {
+   "id": 786,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-toyoko-inn-busan-no-1-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-toyoko-inn-busan-no-1-g2": {
+   "id": 787,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-toyoko-inn-busan-no-1-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-toyoko-inn-busan-no-1-g3": {
+   "id": 788,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-toyoko-inn-busan-no-1-g3.webp",
+   "w": 768,
+   "h": 768
+  },
+  "hotel-wyndham-grand-busan": {
+   "id": 789,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-wyndham-grand-busan.webp",
+   "w": 1638,
+   "h": 2048
+  },
+  "hotel-wyndham-grand-busan-g1": {
+   "id": 790,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-wyndham-grand-busan-g1.webp",
+   "w": 900,
+   "h": 602
+  },
+  "hotel-wyndham-grand-busan-g2": {
+   "id": 791,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-wyndham-grand-busan-g2.webp",
+   "w": 900,
+   "h": 475
+  },
+  "hotel-wyndham-grand-busan-g3": {
+   "id": 792,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-hotel-wyndham-grand-busan-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "featured": {
+   "id": 793,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-featured-92178378.webp",
+   "w": 2400,
+   "h": 1600
+  },
+  "img-haeundae-beach": {
+   "id": 794,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-img-haeundae-beach.webp",
+   "w": 1280,
+   "h": 671
+  },
+  "img-gwangalli-beach": {
+   "id": 795,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-img-gwangalli-beach.webp",
+   "w": 1280,
+   "h": 854
+  },
+  "img-gamcheon-culture-village": {
+   "id": 796,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-img-gamcheon-culture-village.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "img-haedong-yonggungsa": {
+   "id": 797,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-busan-img-haedong-yonggungsa.webp",
+   "w": 1280,
+   "h": 853
+  }
+ },
+ "translation_of_id": 798,
+ "post_id": 799
+}

@@ -1,0 +1,849 @@
+{
+ "slug": "where-to-stay-in-busan",
+ "title": "Where to Stay in Busan: Best Areas & 12 Best Hotels by Budget (2026)",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "busan",
+ "keyword": "where to stay in busan",
+ "checked": "2026-12-20",
+ "excerpt": "Where to stay in Busan: Haeundae, Gwangalli, Seomyeon and Busan Station compared, plus the 12 best hotels in Busan for every budget.",
+ "summary": [
+  "Haeundae is the best area to stay in Busan for most first-time visitors; Seomyeon is best for transport and value.",
+  "Grand Josun Busan is the best hotel overall; Paradise Hotel Busan is the best luxury stay; Cozy Tree Hotel Seomyeon is best on a budget.",
+  "Choose Gwangalli for bridge views and nightlife, and Busan Station for an early KTX."
+ ],
+ "cta": {
+  "label": "Compare hotels in Busan",
+  "search": "Haeundae Beach, Busan",
+  "button": "See hotels in Haeundae",
+  "note": "Beach hotels sell out first in summer and on weekends."
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/92178378.jpg?k=63352f81420aa5d0370c197c02d521ff2eb550894ad511a445fcc406f9439870",
+  "alt": "The outdoor pool above Haeundae Beach at dusk, Paradise Hotel Busan",
+  "credit": "Photo: Paradise Hotel Busan"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>The best place to stay in Busan for most first-time visitors is Haeundae, right on the city's most famous beach, or Seomyeon if you want the best transport links and lower prices.</strong> Our top picks are Grand Josun Busan for a beachfront stay in Haeundae, Gwanganli Hotel 1 for Gwangan Bridge views at a fair price, and Cozy Tree Hotel Seomyeon on a budget. Stay near Busan Station for an early KTX train, and in Nampo or Songdo for markets, Gamcheon Culture Village and a quieter beach."
+  },
+  {
+   "t": "p",
+   "text": "Busan is Korea's second city and its biggest port, and it is spread out along a long coastline. The beaches, the old harbor markets and the shopping districts are 30 to 50 minutes apart by subway, so the area you choose decides how much of your trip you spend on trains. This guide compares the five areas that matter for visitors, then picks the 12 best hotels in Busan across every budget, all rated 8 or higher by guests with hundreds of reviews each."
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "How we chose",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "Short on time? Where to stay in Busan",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "Best overall",
+     "hotel": "Grand Josun Busan"
+    },
+    {
+     "icon": "💎",
+     "label": "Best luxury",
+     "hotel": "Paradise Hotel Busan"
+    },
+    {
+     "icon": "🌉",
+     "label": "Best bridge view for the price",
+     "hotel": "Gwanganli Hotel 1"
+    },
+    {
+     "icon": "💰",
+     "label": "Best on a budget",
+     "hotel": "Cozy Tree Hotel Seomyeon"
+    },
+    {
+     "icon": "🚄",
+     "label": "Best for the KTX",
+     "hotel": "ASTI Hotel Busan Station"
+    },
+    {
+     "icon": "⭐",
+     "label": "Highest rated",
+     "hotel": "Wyndham Grand Busan"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Busan hotels at a glance"
+  },
+  {
+   "t": "p",
+   "text": "All 12 hotels in one table. Tap a name to check live prices and availability for your dates."
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "Busan",
+   "hotels": "all",
+   "zoom": "12",
+   "height": "560",
+   "lead": "Every hotel in this guide on one map, with photos, guest ratings and live prices. Haeundae is on the right, Gwangalli in the middle, Seomyeon at the top and Busan Station, Nampo and Songdo on the left:"
+  },
+  {
+   "t": "h2",
+   "text": "Where to stay in Busan: the best areas compared"
+  },
+  {
+   "t": "p",
+   "text": "Busan has no single center. Think of it as a string of neighborhoods along the coast, linked by four subway lines. Haeundae and Gwangalli are the beach areas in the east, Seomyeon is the downtown hub in the middle, and Busan Station, Nampo and Songdo sit around the old harbor in the west. Pick your base by what you want to do most."
+  },
+  {
+   "t": "compare",
+   "title": "Haeundae, Gwangalli, Seomyeon or Busan Station and Nampo?",
+   "items": [
+    {
+     "name": "Haeundae",
+     "label": "Best for first visits and beaches",
+     "best": true,
+     "search": "Haeundae Beach, Busan",
+     "specs": {
+      "Vibe": "Resort town on a big beach",
+      "Hotels": "Luxury towers to budget chains",
+      "To Seomyeon": "About 30 to 40 min by subway"
+     },
+     "pros": [
+      "Busan's famous beach on your doorstep",
+      "Sky Capsule, Blueline Park and Dongbaekseom nearby"
+     ],
+     "cons": [
+      "Far from the old town and Gamcheon",
+      "Pricey in July and August"
+     ],
+     "button": "See hotels in Haeundae"
+    },
+    {
+     "name": "Gwangalli",
+     "label": "Best for bridge views and nightlife",
+     "search": "Gwangalli Beach, Busan",
+     "specs": {
+      "Vibe": "Beach bars and cafes facing the bridge",
+      "Hotels": "Mid-range sea-view hotels",
+      "To Seomyeon": "About 20 to 30 min"
+     },
+     "pros": [
+      "Gwangan Bridge lit up every night",
+      "Better value sea views than Haeundae"
+     ],
+     "cons": [
+      "Few big hotels with pools",
+      "Busy and loud on weekend nights"
+     ],
+     "button": "See hotels in Gwangalli"
+    },
+    {
+     "name": "Seomyeon",
+     "label": "Best for transport and budget",
+     "search": "Seomyeon, Busan",
+     "specs": {
+      "Vibe": "Downtown shopping and food streets",
+      "Hotels": "Business hotels and good-value new builds",
+      "To Seomyeon": "You are here: Lines 1 and 2 meet"
+     },
+     "pros": [
+      "Easiest base for day trips across the city",
+      "Lots of food, shopping and late nights"
+     ],
+     "cons": [
+      "No sea views",
+      "Feels like a big city, not a beach town"
+     ],
+     "button": "See hotels in Seomyeon"
+    },
+    {
+     "name": "Busan Station and Nampo",
+     "label": "Best for the KTX and markets",
+     "search": "Busan Station, Busan",
+     "specs": {
+      "Vibe": "Old harbor, markets and Chinatown",
+      "Hotels": "Business and budget hotels",
+      "To Seomyeon": "About 15 to 20 min"
+     },
+     "pros": [
+      "Walk to the KTX or the airport-bound trains",
+      "Close to Jagalchi, BIFF Square and Gamcheon"
+     ],
+     "cons": [
+      "Quiet and plain at night around the station",
+      "Long ride to Haeundae"
+     ],
+     "button": "See hotels near Busan Station"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Our advice for a first visit: stay in Haeundae if the beach is the point of the trip, and in Seomyeon if you want to see the whole city on a budget. Gwangalli is the best compromise, with sea views, great nightlife and lower prices than Haeundae. Book near Busan Station only for one night before or after the KTX, and consider splitting a longer stay: two nights by the beach and one or two near the old town."
+  },
+  {
+   "t": "img",
+   "query": "Haeundae Beach|해운대해수욕장",
+   "alt": "Haeundae Beach and its high-rise skyline on a misty day in Busan"
+  },
+  {
+   "t": "h2",
+   "text": "Best hotels in Haeundae"
+  },
+  {
+   "t": "p",
+   "text": "Haeundae is Busan's classic beach base, with a wide sandy beach, a lively market street and the city's best luxury hotels. These four cover every budget, all within a short walk of the sand."
+  },
+  {
+   "t": "hotel",
+   "badge": "Top pick",
+   "booking": "grand-josun-busan",
+   "price": "$$$",
+   "rating": "9.2",
+   "highlight": "Beachfront, infinity pool, location 9.8",
+   "area": "Haeundae Beach, beachfront",
+   "reasons": [
+    "Rated 9.2 across 1,300+ reviews; location 9.8, cleanliness and comfort 9.6",
+    "Infinity pool facing the sea, spa, gym and a kids' lounge",
+    "Cantonese restaurant, buffet and bar on site"
+   ],
+   "name": "Grand Josun Busan",
+   "hcid": 6742517,
+   "lat": 35.16002,
+   "lng": 129.16305,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/937306291.jpg?k=eb7e9f90af7ffaaeae57ea23725e803c2173361a4e2281367b0613e6713678f1",
+   "photo_alt": "The infinity pool overlooking Haeundae Beach at Grand Josun Busan",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/277553570.jpg?k=ba56a28684680b0319075b8fcd2dfc002993b7f12ae080295343bf627752ee4c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/314772975.jpg?k=3b223a437c21c13cb3df5df25d2b4d4779319e216b55f778ededc00de1ad072f",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/314803975.jpg?k=5428b66c0c4852951391fa8bbd948423b0f6e93f95a99c992efcc236df32eea5"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Grand Josun Busan is our top pick for where to stay in Busan. It sits right on Haeundae Beach, a short walk from the market street and the subway, and its rooftop infinity pool looks straight over the sand. Rooms are bright and modern, many with sea views, and the hotel has a buffet, a Cantonese restaurant and a kids' lounge with laundry, which makes it as good for families as for couples."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests rate the location 9.8 and the cleanliness and comfort 9.6, and they keep coming back to the friendly staff and the stunning views. A few complaints repeat: the hotel has only three small elevators, so expect waits at busy times, the pool area is on the small side, and breakfast gets crowded."
+  },
+  {
+   "t": "take",
+   "text": "the best all-round hotel in Busan, with a perfect beachfront location and a great pool."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best luxury",
+   "booking": "paradise-busan",
+   "price": "$$$",
+   "rating": "9.0",
+   "highlight": "Beachfront spa, heated outdoor pool",
+   "area": "Haeundae Beach, east end",
+   "reasons": [
+    "Rated 9.0 across 700+ reviews; location 9.6, comfort 9.3",
+    "Heated outdoor pool and spa above the beach, plus a casino",
+    "Balcony rooms with sea views; airport shuttle available"
+   ],
+   "name": "Paradise Hotel Busan",
+   "hcid": 263153,
+   "lat": 35.16017,
+   "lng": 129.16437,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/92178378.jpg?k=63352f81420aa5d0370c197c02d521ff2eb550894ad511a445fcc406f9439870",
+   "photo_alt": "The outdoor pool above Haeundae Beach at dusk, Paradise Hotel Busan",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/89438720.jpg?k=c41f47656a1fc5c286f42bf37186b2d7ba36edeb43574bd599c385463e79ffa2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/92178621.jpg?k=b10316be651041791a1e113b76e567eb65e37d73d6f5afa756c4a1816b7af6b0",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/33959838.jpg?k=aef228d78bf747b2cff297a6dd19490b2a2c5e42d56c30e928dca20e21c406fe"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Paradise Hotel Busan is the classic luxury choice on Haeundae Beach. Its heated outdoor pool and spa look out over the water, many rooms have balconies facing the sea, and there is a casino and several restaurants on site. Guests call the spa one of the best they have used."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests praise the ocean balconies, the spa and pools and the welcoming staff, with comfort 9.3 and location 9.6. The downsides are price, especially in summer, and the value score (8.3) is its lowest; several guests wished breakfast was included in their rate."
+  },
+  {
+   "t": "take",
+   "text": "the best luxury hotel in Busan if you want a beach resort with a famous spa."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best mid-range",
+   "booking": "l7-haeundae-busan",
+   "price": "$$",
+   "rating": "8.9",
+   "highlight": "Rooftop pool, 3,400+ reviews",
+   "area": "Haeundae, a short walk to the beach",
+   "reasons": [
+    "Rated 8.9 across 3,400+ reviews; location 9.6, cleanliness 9.3",
+    "Rooftop pool with ocean views, gym and a bar",
+    "Lockers for luggage before check-in and after check-out"
+   ],
+   "name": "L7 Haeundae by LOTTE",
+   "hcid": 11695013,
+   "lat": 35.1601,
+   "lng": 129.16009,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/574252874.jpg?k=6f7d12a8a142de31aeb1bb5fc7a054764ea9c4be928f7073899511da39ff8968",
+   "photo_alt": "The rooftop pool with ocean views at L7 Haeundae",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/545794921.jpg?k=e73bec8456bd186f0cbd353e595916218a24a13fd196f1b0a8bd2a12853fd627",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/576008574.jpg?k=ef5be4e225ee0a7e0eae6f5fb2ee85cb0a71ceadf93d34cec5cbd491670c1cbe",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/545794933.jpg?k=1aeaf74f024c59f0932dc1a41bd7a13ee01fa90693946fe45e0f0f0436d76669"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "L7 Haeundae is Lotte's stylish lifestyle hotel a short walk from the beach, and the most-reviewed hotel in Haeundae. Rooms are modern and clean, there is a rooftop pool with sea views, and luggage lockers make early arrivals and late flights easy."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests praise the clean modern rooms, the rooftop pool, the polite staff and the easy access to the beach, shops and restaurants. Complaints are rare; value for money (8.6) is its lowest score, so compare prices on your dates."
+  },
+  {
+   "t": "take",
+   "text": "the best mid-range hotel in Haeundae, with a rooftop pool at a much lower price than the beachfront towers."
+  },
+  {
+   "t": "hotel",
+   "badge": "Budget",
+   "booking": "toyoko-inn-busan-haeundae-2",
+   "price": "$",
+   "rating": "8.5",
+   "highlight": "About 100 m from the beach, free breakfast",
+   "area": "Haeundae, near the beach and bus stops",
+   "reasons": [
+    "Rated 8.5 across 2,000+ reviews; location 9.2, value 8.9",
+    "Free breakfast; bath and shower in every room",
+    "Some rooms with ocean views; bus stop at the door"
+   ],
+   "name": "Toyoko Inn Busan Haeundae 2",
+   "hcid": 2097846,
+   "lat": 35.15967,
+   "lng": 129.15739,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/607569665.jpg?k=8c0db890ff67f5c138c4f7e8ad1e141545aded205d1309a723240c7a5f0277ee",
+   "photo_alt": "The Toyoko Inn Busan Haeundae 2 tower near Haeundae Beach",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/685885732.jpg?k=5383f8e521509e425601c16cd8c037cb363d34888e220ec7d7adfaeec3954d58",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/524127591.jpg?k=ecfd08b8e9685c1511d521ae9eff4505d76f7c4370b9cfd74573d3b53fe90966",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/85392476.jpg?k=f7d7509768be191186e3ae1c4fa7436ab03b6ef53e589b841a25e098aec6d017"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Toyoko Inn Busan Haeundae 2 is the best budget hotel in Haeundae: a Japanese business hotel about 100 meters from the beach, with free breakfast, simple clean rooms and a bus stop right outside. Higher floors look out over the ocean."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests like the location, the clean rooms, good water pressure and the ocean views from some rooms, with value rated 8.9. The common complaints are a front desk that can feel unwelcoming, a mostly Korean breakfast with few western options, and noisy air conditioning in some rooms."
+  },
+  {
+   "t": "take",
+   "text": "the cheapest good hotel near Haeundae Beach, with breakfast included."
+  },
+  {
+   "t": "img",
+   "query": "Gwangalli Beach|광안리해수욕장",
+   "alt": "Gwangalli Beach and its seafront hotels in Busan"
+  },
+  {
+   "t": "h2",
+   "text": "Best hotels in Gwangalli"
+  },
+  {
+   "t": "p",
+   "text": "Gwangalli is Busan's second beach and many locals' favorite. Its main draw is Gwangan Bridge, which glows in changing colors every night, and a waterfront full of bars, cafes and seafood restaurants. Sea-view rooms here usually cost less than in Haeundae."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best sea view",
+   "booking": "marin",
+   "price": "$",
+   "rating": "9.0",
+   "highlight": "Sea-view rooms, comfort 9.5",
+   "area": "Gwangalli Beach, 2 min walk to the sand",
+   "reasons": [
+    "Rated 9.0 across 800+ reviews; comfort 9.5, location 9.5",
+    "Modern rooms with sea views, bathrobes and some balconies",
+    "Western-style breakfast; free parking"
+   ],
+   "name": "Hotel Marine View",
+   "hcid": 5206635,
+   "lat": 35.15397,
+   "lng": 129.12454,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/458471562.jpg?k=c8e58510253b055cc9539df8fd46e5dfaa0bc95cddc682243d57fd702db6373d",
+   "photo_alt": "An ocean-view room at Hotel Marine View on Gwangalli Beach",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/458473397.jpg?k=a7d239e93776969cebac0c85ea4a4291b8817fb7f9a52d60bb2bb92b0a9e7ee1",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/458473373.jpg?k=8b0dfe0252ef6f22e1903b6c5ebe131127e7ec3867dd5e351a3be49db4abb7fa",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/458473383.jpg?k=4b1587e83af095d9eb347bbd1024e791118c243fcbd966658262cf223f2daa3f"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Hotel Marine View is a modern hotel two minutes from Gwangalli Beach, with bright rooms that look out to sea and, from many rooms, the bridge. Rooms are spacious and clean, some with balconies, and the hotel serves a western-style breakfast."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests love the view, the clean modern rooms and the comfortable bedding, rating comfort 9.5. Small complaints: breakfast starts at 8:30, towels are on the small side, and one guest found the outside of the building plain compared with the rooms."
+  },
+  {
+   "t": "take",
+   "text": "the best sea-view hotel in Gwangalli for the price."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best value",
+   "booking": "gwanganli-1",
+   "price": "$",
+   "rating": "9.0",
+   "highlight": "Staff 9.6, bridge views from the beach",
+   "area": "Gwangalli Beach, beachfront",
+   "reasons": [
+    "Rated 9.0 across 1,100+ reviews; staff 9.6, location 9.7",
+    "Rooms with views of Gwangan Bridge and the sea",
+    "Terrace, free parking and a 24-hour front desk"
+   ],
+   "name": "Gwanganli Hotel 1",
+   "hcid": 2459238,
+   "lat": 35.15251,
+   "lng": 129.1174,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/118739962.jpg?k=0daf3bb19e93e998781efd0eb5d7dcb061a9a667f313aef8336bfdbcb121528d",
+   "photo_alt": "Gwangan Bridge seen from a room at Gwanganli Hotel 1",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/117339302.jpg?k=cafe09480cfc29272d206599c864892970ee7ef8b1b737505baafcb7e18511f2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/118739966.jpg?k=23ce18ab15de84b6bca1d9f890d02e385393ca8db81d8f470ca7bb9c51a8c62d",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/118739546.jpg?k=b8bec150ce623030debcd26568c9ac41c5dc60361a0892532a6f8620f23c5b58"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Gwanganli Hotel 1 is a small beachfront hotel with some of the best views of Gwangan Bridge in Busan, often at a budget price. Guests describe it as spotless, with helpful staff and plenty of cozy places to sit outside the rooms."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Staff 9.6 and location 9.7 are excellent, and guests call it super clean with a spectacular view. The one weak point is breakfast, which is basic (instant noodles, cereal and milk), and a few guests wished for extra slippers."
+  },
+  {
+   "t": "take",
+   "text": "the best value in Busan for a room facing Gwangan Bridge."
+  },
+  {
+   "t": "h2",
+   "text": "Best hotels in Seomyeon"
+  },
+  {
+   "t": "p",
+   "text": "Seomyeon is downtown Busan, where subway Lines 1 and 2 meet. It is packed with shopping, food streets and nightlife, and it is the most practical base if you want to see the whole city without long rides. Hotels here are some of the best value in Busan."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best for shopping",
+   "booking": "lotte-busan",
+   "price": "$$",
+   "rating": "8.9",
+   "highlight": "Connected to Seomyeon Station, pools",
+   "area": "Seomyeon, underground link to the subway",
+   "reasons": [
+    "Rated 8.9 across 2,700+ reviews; cleanliness, comfort and staff 9.3",
+    "Indoor and outdoor pools, sauna and fitness center",
+    "Linked to a department store, duty-free shop and cinema"
+   ],
+   "name": "Lotte Hotel Busan",
+   "hcid": 246809,
+   "lat": 35.15738,
+   "lng": 129.0555,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/416034503.jpg?k=105d9796b1dc45a9ab66d07ca591fd74b44f51d7f976cb8b84bf243a029b622b",
+   "photo_alt": "The outdoor pool garden at Lotte Hotel Busan in Seomyeon",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/196142461.jpg?k=ee0dab95dc6b96b14ff77e5922e0946007a7db483eca348733502db40141eb62",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/196142497.jpg?k=f97039871112609a886ce45ad7836e5c1d552e7c16f69742ee33cdaea0615740",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/196142490.jpg?k=575f133c9eb37c4cfa42f6a009c0731b25fb5a7f4303a935f499c25db5b201b4"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Lotte Hotel Busan is the big full-service hotel in Seomyeon, reached through the underground shopping arcade from Seomyeon Station. It has six restaurants, indoor and outdoor pools and a spa, and a department store, duty-free shop and cinema next door, so it works well in any weather."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests praise the location, the breakfast, the spa treatments and the huge shopping mall, with cleanliness, comfort and staff all 9.3. The drawbacks: pool and gym cost extra, some bathrooms feel dated, and it is a long ride to Haeundae Beach."
+  },
+  {
+   "t": "take",
+   "text": "the best hotel in Seomyeon for shopping, rainy days and families who want a pool."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best budget",
+   "booking": "cozy-tree-seomyeon",
+   "price": "$",
+   "rating": "9.2",
+   "highlight": "Value 9.5, cleanliness 9.5",
+   "area": "Beomnaegol Station, one stop from Seomyeon",
+   "reasons": [
+    "Rated 9.2 across 2,100+ reviews; value, cleanliness and comfort 9.5",
+    "New rooms with a modern design; family rooms available",
+    "Guest laundry, free parking and a 24-hour front desk"
+   ],
+   "name": "Cozy Tree Hotel Seomyeon",
+   "hcid": 12105849,
+   "lat": 35.14837,
+   "lng": 129.06163,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/577699923.jpg?k=414e1ee1807ad8b92dcba0a2533d233e08db9ad42a9b308f97461ac7453392b9",
+   "photo_alt": "Cozy Tree Hotel Seomyeon lit up at night",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/577693085.jpg?k=ee81e5f19f10e6b86a29a55e555feb9a3751503314abc77e0bede2113e37a472",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/577693120.jpg?k=0151783b50dc0d3479ebf7c9d28805298240073261e0c7665804d2b7883e6fa1",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/577693082.jpg?k=f20031de57d986c006117d2273a1d47945bc11f462e073e5731ee7a80898562d"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Cozy Tree Hotel Seomyeon is the best budget hotel in Busan by its scores. It is a new hotel next to Beomnaegol Station, one subway stop from Seomyeon, in a quieter street than the downtown core, with clean modern rooms, family rooms and a guest laundry."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Value, cleanliness and comfort are all 9.5, and guests praise the helpful staff and the easy subway access. The usual complaints: two washing machines and one dryer are often busy, and check-in time is a little late, though staff will store your bags."
+  },
+  {
+   "t": "take",
+   "text": "the best budget hotel in Busan: new, spotless and one stop from Seomyeon."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best for longer stays",
+   "booking": "jemseutei",
+   "price": "$",
+   "rating": "9.0",
+   "highlight": "Apartments with a kitchen",
+   "area": "Seomyeon, near the station",
+   "reasons": [
+    "Rated 9.0 across 1,800+ reviews; location 9.6, value 9.3",
+    "Modern apartment-style units with a kitchen",
+    "Family rooms; convenience store in the building"
+   ],
+   "name": "Gem Stay Seomyeon",
+   "hcid": 12317838,
+   "lat": 35.15944,
+   "lng": 129.06081,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/828566589.jpg?k=09d147f728e08ddb7afeb346a89f9f0a894e5962132d2bc4bdccdd1383b7bdbf",
+   "photo_alt": "A bright room with city views at Gem Stay Seomyeon",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/828566457.jpg?k=7ddf03ebcc0865dd5163c37119335fc31398fe06d7669ab5fdaabeda99cd7a2b",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/828566592.jpg?k=14cd13fd87fc118ff21a723abaab69eac987b7270b96adbfa5d650889cf1f413",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/828566601.jpg?k=734e007e44404af55c07405239e98cf48e89f5821200c8c4abf518b25d22b2aa"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Gem Stay Seomyeon is an apartment-style stay in central Seomyeon, with modern units that include a kitchen, so it suits families and longer stays. Some rooms have city views, and there is a convenience store in the same building."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests rate the location 9.6 and value 9.3, and they like the modern rooms and having everything they need. Things to know before you book: elevator queues can be long, bathrooms are small, and the blinds don't fully block the light."
+  },
+  {
+   "t": "take",
+   "text": "the best choice in Seomyeon if you want a kitchen and more space for the price."
+  },
+  {
+   "t": "img",
+   "query": "Gamcheon Culture Village|감천문화마을",
+   "alt": "A narrow lane of shops and lanterns in Gamcheon Culture Village, Busan"
+  },
+  {
+   "t": "h2",
+   "text": "Best hotels near Busan Station and Nampo"
+  },
+  {
+   "t": "p",
+   "text": "The area around Busan Station and Nampo is the old heart of the city, close to Jagalchi Fish Market, BIFF Square, Gukje Market, Chinatown and the bus to Gamcheon Culture Village. It is the most practical base if you arrive or leave by KTX."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best for the KTX",
+   "booking": "asti-busan",
+   "price": "$$",
+   "rating": "8.7",
+   "highlight": "1 min walk to Busan Station, harbor views",
+   "area": "Directly opposite Busan Station",
+   "reasons": [
+    "Rated 8.7 across 1,700+ reviews; location 9.5, cleanliness and comfort 9.0",
+    "Rooftop restaurant and bar with harbor views",
+    "Buffet breakfast, gym and a 24-hour front desk"
+   ],
+   "name": "ASTI Hotel Busan Station",
+   "hcid": 3670914,
+   "lat": 35.11632,
+   "lng": 129.04168,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/202495489.jpg?k=1dea687752587eb82c5080d49c94a8656ba27a729e439cf062e011cb63bc867b",
+   "photo_alt": "ASTI Hotel Busan Station at dusk, next to Busan Station",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/280042096.jpg?k=b648d69b529795553bbd245b29c1d29d60f1e546b279982151bc8d810301b90a",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/280042122.jpg?k=8c365cc909ebd224a8bff0c093051ad29f55379c9e946bd659d20c2151c1da11",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/280042383.jpg?k=b0418db099155993466dc91ad4facd4699f8b5b36fccb0286ce47078282c79b5"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "ASTI Hotel Busan Station is about a minute's walk from Busan Station, the KTX terminal, so it is the easiest hotel in the city for an early train or a late arrival. Rooms are spacious and clean, and upper floors and the 21st-floor restaurant look over the port and its bridges."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests praise the convenience to the station, the spacious clean rooms and the harbor views, rating location 9.5. Complaints are mostly about breakfast and the pillows."
+  },
+  {
+   "t": "take",
+   "text": "the best hotel near Busan Station for KTX travelers."
+  },
+  {
+   "t": "hotel",
+   "badge": "Budget",
+   "booking": "toyoko-inn-busan-no-1",
+   "price": "$",
+   "rating": "8.5",
+   "highlight": "Free breakfast near Busan Station",
+   "area": "Near Busan Station and Chinatown",
+   "reasons": [
+    "Rated 8.5 across 2,400+ reviews; location 9.5, value 9.0",
+    "Free breakfast every day; coin laundry",
+    "Short walk to Busan Station, the subway and Chinatown"
+   ],
+   "name": "Toyoko Inn Busan Station No.1",
+   "hcid": 717000,
+   "lat": 35.11419,
+   "lng": 129.04069,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/942287014.jpg?k=d4570beaa8cd056458e3fbe2932743dcdf8a0313f117a6a8373ec33ffc253260",
+   "photo_alt": "Toyoko Inn Busan Station No.1 near Busan Station",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/652261111.jpg?k=8ec1a25f2422a247d92a462242927729a7829fb23a020614c0be247dd82197dd",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/652261289.jpg?k=7fa5a245d5fb416b9281a38b39119d85ece706114397bb499acac7ada05f579b",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/850329577.jpg?k=50b90f6784297764873fb35c3ac725d84e9cf0147f95e468b65d3c201e86ae85"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Toyoko Inn Busan Station No.1 is a simple, well-run business hotel a few minutes' walk from Busan Station, with free breakfast, a coin laundry and small but clean rooms. Some guests have stayed here year after year."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests like the convenience, the cleanliness and the free breakfast, with value 9.0. The drawbacks: breakfast has few western options, the elevators are slow at breakfast time, the Wi-Fi can be slow and rooms are small."
+  },
+  {
+   "t": "take",
+   "text": "the cheapest reliable hotel near Busan Station, with breakfast included."
+  },
+  {
+   "t": "h2",
+   "text": "Best hotel in Songdo"
+  },
+  {
+   "t": "hotel",
+   "badge": "Highest rated",
+   "booking": "wyndham-grand-busan",
+   "price": "$$",
+   "rating": "9.4",
+   "highlight": "Highest rated: staff 9.8, cleanliness 9.7",
+   "area": "Songdo, 7 min walk to Songdo Beach",
+   "reasons": [
+    "Rated 9.4 across 900+ reviews; staff 9.8, cleanliness and comfort 9.7",
+    "Indoor pool, four restaurants and a fitness center",
+    "Sea views over Songdo Beach; free parking"
+   ],
+   "name": "Wyndham Grand Busan",
+   "hcid": 10854725,
+   "lat": 35.08095,
+   "lng": 129.02461,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/859633185.jpg?k=2d173be0f714e10d41a62c58c9c5bae5cf2f0aaa79b82ecf3b65cdd57c3decc9",
+   "photo_alt": "Wyndham Grand Busan tower above Songdo Beach",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/501520455.jpg?k=59024f0f8f155f711b64eec7a05fdb757b811d926d00d1d803c6b370290442c6",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/804394868.jpg?k=ca9f55f30103b8b069c76c4abf34c04f08b870924be3d1aa9af3b26b10a65cec",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/497293007.jpg?k=9af6c0717a85d2f2c01a474a1f48d468970445b5cd5f66a6f1c996910858c769"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Wyndham Grand Busan is the highest-rated hotel in this guide. It stands above Songdo Beach, a quieter beach with a sea cable car, about 10 minutes by taxi from Nampo and Jagalchi. Rooms are new and elegant with big sea views, and it has an indoor pool and four restaurants."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Staff 9.8, cleanliness 9.7 and comfort 9.7 are outstanding, and guests praise the views, the restaurants and the calm setting. The only real drawback is location (8.7): it is away from the busy areas, so you will use taxis or buses, and one guest heard some equipment noise in the room."
+  },
+  {
+   "t": "take",
+   "text": "the best hotel in Busan for a calmer beach stay near the old town."
+  },
+  {
+   "t": "h2",
+   "text": "Best place to stay in Busan for your type of trip"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>First visit:</strong> Grand Josun Busan or L7 Haeundae by LOTTE in Haeundae.",
+    "<strong>Couples:</strong> Paradise Hotel Busan for the spa, or Hotel Marine View for bridge views.",
+    "<strong>On a budget:</strong> Cozy Tree Hotel Seomyeon, Gwanganli Hotel 1 or Toyoko Inn Busan Haeundae 2.",
+    "<strong>Families with kids:</strong> Grand Josun Busan for the beach, or Lotte Hotel Busan for pools and rainy-day shopping.",
+    "<strong>Nightlife:</strong> Gwangalli for beach bars, or Seomyeon for late-night food streets.",
+    "<strong>Early KTX train:</strong> ASTI Hotel Busan Station or Toyoko Inn Busan Station No.1.",
+    "<strong>Longer stays:</strong> Gem Stay Seomyeon, with a kitchen.",
+    "<strong>Quiet beach near the old town:</strong> Wyndham Grand Busan in Songdo."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "How many nights do you need in Busan?"
+  },
+  {
+   "t": "p",
+   "text": "Three nights is ideal for a first visit. Spend one day in the east around Haeundae, the Haeundae Blueline Park Sky Capsule, Dongbaekseom Island and Haedong Yonggungsa Temple, and the evening at Gwangalli. Spend a second day in the west at Gamcheon Culture Village, Jagalchi Market, BIFF Square and Taejongdae, and use the third for Songdo, a day trip to Gyeongju, or a slow beach day."
+  },
+  {
+   "t": "p",
+   "text": "With only two nights, stay in one place, ideally Haeundae or Seomyeon, and use the subway. With four or more, split your stay between the beach and the old town so you spend less time on trains."
+  },
+  {
+   "t": "h2",
+   "text": "How to get to Busan and around"
+  },
+  {
+   "t": "p",
+   "text": "<strong>From Seoul:</strong> the KTX from Seoul Station to Busan Station takes about two and a half hours, and there are frequent departures every day. Busan Station is on subway Line 1, about 15 minutes from Nampo and 20 from Seomyeon. Flights from Seoul to Gimhae Airport are about an hour."
+  },
+  {
+   "t": "p",
+   "text": "<strong>From Gimhae Airport:</strong> the airport is west of the city. The light rail connects to the subway, and airport limousine buses run to the main hotel areas, including Haeundae and Seomyeon; check current routes and times before you fly. A taxi to Haeundae is the easiest option with luggage. If you fly in from Japan or Taiwan, Gimhae has direct flights from many cities, and Busan is also reachable by ferry from Fukuoka."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Getting around:</strong> the subway covers almost everything a visitor needs, and a T-money card works on subways, buses and many taxis. Haeundae to Seomyeon is about 30 to 40 minutes on Line 2, and Seomyeon to Nampo about 15 minutes on Line 1. For places off the subway, such as Haedong Yonggungsa or Gamcheon, take a bus or taxi, or join a tour."
+  },
+  {
+   "t": "h2",
+   "text": "Busan tours worth booking"
+  },
+  {
+   "t": "p",
+   "text": "Busan's top sights are spread out, and some, like Haedong Yonggungsa Temple and Gamcheon Culture Village, are awkward by public transport. These well-reviewed tours include transport and cover the highlights in a day."
+  },
+  {
+   "t": "tour",
+   "badge": "Most popular day tour",
+   "name": "Busan: Day Trip to Haeundae Sky Capsule & Yonggungsa Temple",
+   "duration": "9 hours",
+   "rating": "1,000+ reviews on GetYourGuide",
+   "url": "https://www.getyourguide.com/busan-l32281/busan-gamcheon-village-and-haeundae-blueline-park-tour-t557737/",
+   "reasons": [
+    "Haedong Yonggungsa, the Blueline Park Sky Capsule or Beach Train, and a culture village",
+    "Transport included, with an easy meeting point",
+    "Good value for a full day of sights that are hard to reach by subway"
+   ]
+  },
+  {
+   "t": "tour",
+   "badge": "Best small-group tour",
+   "name": "Busan: Well-Rounded Small-Group Tour with Hotel Pickup",
+   "duration": "About 11.5 hours",
+   "rating": "1,100+ reviews on GetYourGuide",
+   "url": "https://www.getyourguide.com/busan-l32281/busan-small-group-tour-with-certified-guide-t772952/",
+   "reasons": [
+    "Small group with a certified guide",
+    "Hotel pickup, so nothing to figure out in the morning",
+    "Covers both the east coast and the old town in one long day"
+   ]
+  },
+  {
+   "t": "tour",
+   "badge": "Best day trip from Busan",
+   "name": "From Busan: Gyeongju UNESCO World Heritage Guided Day Tour",
+   "duration": "6 to 13.5 hours",
+   "rating": "1,600+ reviews on GetYourGuide",
+   "url": "https://www.getyourguide.com/busan-l32281/from-busan-gyeongju-unesco-world-heritage-guided-day-tour-t389363/",
+   "alt_url": "https://www.klook.com/en-US/activity/11062-gyeongju-unesco-world-heritage-site-day-trip-busan/",
+   "alt_button": "Compare a similar tour on Klook",
+   "reasons": [
+    "Bulguksa, royal tombs and more in the old Silla capital",
+    "Round-trip transport from Busan",
+    "Several options, from a short tour to a full day"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Thinking of staying in Gyeongju instead of a day trip? See our guide to <a href=\"/where-to-stay-in-gyeongju/\">where to stay in Gyeongju</a>. Starting or ending in Seoul? See our <a href=\"/cheap-hotels-in-seoul/\">cheap hotels in Seoul</a>, <a href=\"/hotels-in-myeongdong/\">Myeongdong hotels</a> and <a href=\"/hanok-stays-in-seoul/\">hanok stays in Seoul</a> guides."
+  },
+  {
+   "t": "img",
+   "query": "Haedong Yonggungsa|해동용궁사",
+   "alt": "Haedong Yonggungsa Temple on the rocky coast of Busan"
+  },
+  {
+   "t": "h2",
+   "text": "When to visit Busan"
+  },
+  {
+   "t": "p",
+   "text": "Late spring (May and June) and autumn (September to November) are the best times to visit Busan, with warm, mostly dry days that are great for walking the coast. Summer is beach season, with festivals and crowds in July and August, when Haeundae hotels are at their most expensive and book up weeks ahead. Autumn also brings the Busan International Film Festival and the fireworks festival over Gwangalli, two of the busiest weekends of the year."
+  },
+  {
+   "t": "p",
+   "text": "Winter is cold and windy but often sunny, quiet and the cheapest time for sea-view rooms. Whatever the season, weekends cost more than weekdays, especially at the beach hotels, so book a refundable rate early if your dates are fixed."
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "Split your stay",
+   "text": "Busan is spread out, so a split stay saves hours on the subway. A good plan for three or four nights: two nights in Haeundae or Gwangalli for the beaches and the east coast, then one or two nights in Seomyeon or near Busan Station for Gamcheon, Jagalchi and your train out."
+  },
+  {
+   "t": "faq",
+   "title": "Where to stay in Busan: FAQ",
+   "items": [
+    {
+     "q": "What is the best area to stay in Busan?",
+     "a": "Haeundae is the best area for most first-time visitors, with Busan's famous beach and its best hotels. Seomyeon is best for transport, food and lower prices, and Gwangalli is best for bridge views and nightlife."
+    },
+    {
+     "q": "What is the best hotel in Busan?",
+     "a": "Grand Josun Busan, rated 9.2 on Haeundae Beach with an infinity pool, is our top pick. Paradise Hotel Busan is the best luxury hotel, and Wyndham Grand Busan in Songdo is the highest rated at 9.4."
+    },
+    {
+     "q": "Is it better to stay in Haeundae or Seomyeon?",
+     "a": "Stay in Haeundae if the beach is the focus of your trip. Stay in Seomyeon if you want to explore the whole city, eat and shop late, and pay less, since Lines 1 and 2 meet there."
+    },
+    {
+     "q": "Where should I stay in Busan for the KTX?",
+     "a": "Stay near Busan Station. ASTI Hotel Busan Station is about a minute's walk from the station, and Toyoko Inn Busan Station No.1 is a cheaper option a few minutes away."
+    },
+    {
+     "q": "What is the cheapest good area to stay in Busan?",
+     "a": "Seomyeon and the Busan Station area have the best-value hotels. Cozy Tree Hotel Seomyeon is our top budget pick, and Gwanganli Hotel 1 offers sea views at a budget price."
+    },
+    {
+     "q": "How many days do you need in Busan?",
+     "a": "Three days is ideal: one for the east coast and Haeundae, one for Gamcheon and the old harbor, and one for Songdo or a day trip to Gyeongju."
+    },
+    {
+     "q": "Is Gwangalli or Haeundae better?",
+     "a": "Haeundae has the bigger beach and more luxury hotels. Gwangalli has the view of Gwangan Bridge, livelier bars and better-value sea-view rooms."
+    },
+    {
+     "q": "Can I visit Gyeongju from Busan?",
+     "a": "Yes. Gyeongju is about an hour away by bus, and guided day tours from Busan include transport. Stay a night in Gyeongju if you want to see the palace pond lit up after dark."
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

@@ -9,6 +9,24 @@
  ],
  "queue": [
   {
+   "keyword": "where to stay in busan",
+   "slug": "where-to-stay-in-busan",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "Areas + 12 hotels; SERP has blogs",
+   "volume": 0,
+   "kd": "",
+   "tier": "money",
+   "priority": "serp-2026-12-20",
+   "status": "published",
+   "published": "2026-12-20",
+   "ids": {
+    "en": 798,
+    "ja": 799,
+    "zh-tw": 800
+   }
+  },
+  {
    "keyword": "where to stay in gyeongju",
    "slug": "where-to-stay-in-gyeongju",
    "type": "hotel-list",

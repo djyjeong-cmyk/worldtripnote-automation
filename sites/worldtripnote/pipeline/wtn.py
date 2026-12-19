@@ -581,6 +581,16 @@ def render_pc(body, ctx):
     return block('html', html)
 
 
+METHOD_NOTE = {
+    'en': {'stay': 'Every place in this guide is rated 8 or higher by guests, with plenty of reviews, and we read what guests love and complain about before picking it. No place can pay to be listed, and prices change daily, so we link to live rates instead of quoting a fixed price.',
+           'tour': 'Every tour in this guide is well rated by hundreds of travelers, and we compared what each one includes, how long it takes and what reviewers complain about. No operator can pay to be listed, and prices change, so we link to live availability.'},
+    'ja': {'stay': 'この記事の宿はすべて口コミ評価8以上・口コミ数の多いところだけで、宿泊者が評価する点と不満な点を読んだうえで選んでいます。掲載料は受け取っていません。料金は毎日変わるため、固定の金額ではなく最新料金へのリンクをつけています。',
+           'tour': 'この記事のツアーはどれも多くの旅行者から高く評価されていて、含まれる内容、所要時間、口コミでの不満点を比べて選んでいます。掲載料は受け取っていません。料金は変わるため、最新の空き状況へのリンクをつけています。'},
+    'zh-tw': {'stay': '這篇的住宿全部是住客評分8以上、評論數多的地方，我們看過住客稱讚和抱怨的內容才挑選。住宿無法付費上榜；房價每天變動，所以附上即時房價連結，不寫固定價格。',
+              'tour': '這篇的行程都獲得大量旅客好評，我們比較了包含的內容、所需時間和評論中的抱怨才挑選。業者無法付費上榜；價格會變動，所以附上即時可預訂日期的連結。'},
+}
+
+
 def render_block(b, ctx):
     t = b['t']
     hotels, done = ctx['hotels'], ctx['linked']
@@ -598,6 +608,11 @@ def render_block(b, ctx):
     if t == 'ul':
         items = ''.join(f'<li>{link_hotels(x, hotels, done)}</li>' for x in b['items'])
         return block('list', f'<ul>{items}</ul>')
+    if t == 'tip' and re.search(r'How we chose|選び方|我們怎麼', b.get('title', '')):
+        # method note: one quiet sentence, no box, no booking-site name up front (the table caption cites the ratings source)
+        kind = 'tour' if 'tour' in ctx['spec'].get('type', '') else 'stay'
+        return (f'<!-- wp:paragraph {{"className":"wtn-method"}} -->\n<p class="wtn-method" style="font-size:0.9em;color:#666">'
+                f'{METHOD_NOTE[LANG][kind]}</p>\n<!-- /wp:paragraph -->')
     if t == 'tip':
         return block('shortcode', f'[wtn_tip type="{b.get("type","tip")}" title="{sc_attr(b.get("title",""))}"]{b["text"]}[/wtn_tip]')
     if t == 'picks':
@@ -808,7 +823,13 @@ def cmd_render(spec):
     image_slots(spec)  # assigns keys
     ctx = {'hotels': hotels_in(spec), 'linked': set(), 'photos': photos_, 'spec': spec, 'map_groups': map_groups(spec)}
     # Hotel cards link their own name; inline text should link hotels that appear before their card too.
-    parts = [render_block(b, ctx) for b in spec['blocks']]
+    blocks = list(spec['blocks'])
+    is_method = lambda x: x.get('t') == 'tip' and re.search(r'How we chose|選び方|我們怎麼', x.get('title', ''))
+    m = next((x for x in blocks if is_method(x)), None)
+    tbl = next((i for i, x in enumerate(blocks) if x.get('t') == 'hotel-table'), None)
+    if m is not None and tbl is not None:  # the method note sits under the comparison table, not above the picks
+        blocks.remove(m); tbl = next(i for i, x in enumerate(blocks) if x.get('t') == 'hotel-table'); blocks.insert(tbl + 1, m)
+    parts = [render_block(b, ctx) for b in blocks]
     body = '\n\n'.join(p for p in parts if p)
     (d / 'post.html').write_text(body, encoding='utf-8')
     return body

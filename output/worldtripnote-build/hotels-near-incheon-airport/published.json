@@ -119,6 +119,252 @@
    "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-terminal2-transit-1.webp",
    "w": 709,
    "h": 422
+  },
+  "hotel-terminal2-transit-g1": {
+   "id": 396,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-terminal2-transit-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-terminal2-transit-g2": {
+   "id": 397,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-terminal2-transit-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-terminal2-transit-g3": {
+   "id": 398,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-terminal2-transit-g3.webp",
+   "w": 768,
+   "h": 768
+  },
+  "hotel-incheon-airport-transit-g1": {
+   "id": 399,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-incheon-airport-transit-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-incheon-airport-transit-g2": {
+   "id": 400,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-incheon-airport-transit-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-incheon-airport-transit-g3": {
+   "id": 401,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-incheon-airport-transit-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hyatt-regency-incheon-g1": {
+   "id": 402,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-hyatt-regency-incheon-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hyatt-regency-incheon-g2": {
+   "id": 403,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-hyatt-regency-incheon-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hyatt-regency-incheon-g3": {
+   "id": 404,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-hyatt-regency-incheon-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hyatt-regency-incheon-paradise-city-g1": {
+   "id": 405,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-hyatt-regency-incheon-paradise-city-g1.webp",
+   "w": 900,
+   "h": 676
+  },
+  "hotel-hyatt-regency-incheon-paradise-city-g2": {
+   "id": 406,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-hyatt-regency-incheon-paradise-city-g2.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-hyatt-regency-incheon-paradise-city-g3": {
+   "id": 407,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-hyatt-regency-incheon-paradise-city-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-paradise-city-g1": {
+   "id": 408,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-paradise-city-g1.webp",
+   "w": 900,
+   "h": 705
+  },
+  "hotel-paradise-city-g2": {
+   "id": 409,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-paradise-city-g2.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-paradise-city-g3": {
+   "id": 410,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-paradise-city-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-best-western-premier-incheon-airport-g1": {
+   "id": 411,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-best-western-premier-incheon-airport-g1.webp",
+   "w": 578,
+   "h": 768
+  },
+  "hotel-best-western-premier-incheon-airport-g2": {
+   "id": 412,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-best-western-premier-incheon-airport-g2.webp",
+   "w": 512,
+   "h": 768
+  },
+  "hotel-best-western-premier-incheon-airport-g3": {
+   "id": 413,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-best-western-premier-incheon-airport-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-inseupaieo-enteoteinmeonteu-rijoteu-g1": {
+   "id": 414,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-inseupaieo-enteoteinmeonteu-rijoteu-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-inseupaieo-enteoteinmeonteu-rijoteu-g2": {
+   "id": 415,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-inseupaieo-enteoteinmeonteu-rijoteu-g2.webp",
+   "w": 900,
+   "h": 695
+  },
+  "hotel-inseupaieo-enteoteinmeonteu-rijoteu-g3": {
+   "id": 416,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-inseupaieo-enteoteinmeonteu-rijoteu-g3.webp",
+   "w": 900,
+   "h": 636
+  },
+  "hotel-nest-incheon-g1": {
+   "id": 417,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-nest-incheon-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-nest-incheon-g2": {
+   "id": 418,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-nest-incheon-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-nest-incheon-g3": {
+   "id": 419,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-nest-incheon-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-ibis-styles-ambassador-incheon-airport-g1": {
+   "id": 420,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-ibis-styles-ambassador-incheon-airport-g1.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-ibis-styles-ambassador-incheon-airport-g2": {
+   "id": 421,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-ibis-styles-ambassador-incheon-airport-g2.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-ora-incheon-g1": {
+   "id": 422,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-ora-incheon-g1.webp",
+   "w": 900,
+   "h": 710
+  },
+  "hotel-ora-incheon-g2": {
+   "id": 423,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-ora-incheon-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-ora-incheon-g3": {
+   "id": 424,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-ora-incheon-g3.webp",
+   "w": 900,
+   "h": 597
+  },
+  "hotel-golden-tulip-incheon-airport-g1": {
+   "id": 425,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-golden-tulip-incheon-airport-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-golden-tulip-incheon-airport-g2": {
+   "id": 426,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-golden-tulip-incheon-airport-g2.webp",
+   "w": 512,
+   "h": 768
+  },
+  "hotel-golden-tulip-incheon-airport-g3": {
+   "id": 427,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-golden-tulip-incheon-airport-g3.webp",
+   "w": 900,
+   "h": 676
+  },
+  "hotel-deotaimhotel-g1": {
+   "id": 428,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-deotaimhotel-g1.webp",
+   "w": 900,
+   "h": 519
+  },
+  "hotel-deotaimhotel-g2": {
+   "id": 429,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-deotaimhotel-g2.webp",
+   "w": 900,
+   "h": 502
+  },
+  "hotel-deotaimhotel-g3": {
+   "id": 430,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-deotaimhotel-g3.webp",
+   "w": 900,
+   "h": 506
+  },
+  "hotel-hamoni-geseuteu-hauseu-g1": {
+   "id": 431,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-hamoni-geseuteu-hauseu-g1.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-hamoni-geseuteu-hauseu-g2": {
+   "id": 432,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-hamoni-geseuteu-hauseu-g2.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-hamoni-geseuteu-hauseu-g3": {
+   "id": 433,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-hamoni-geseuteu-hauseu-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-inceongonghang-geseuteuhauseu-el-g1": {
+   "id": 434,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-inceongonghang-geseuteuhauseu-el-g1.webp",
+   "w": 900,
+   "h": 741
+  },
+  "hotel-inceongonghang-geseuteuhauseu-el-g2": {
+   "id": 435,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-inceongonghang-geseuteuhauseu-el-g2.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-inceongonghang-geseuteuhauseu-el-g3": {
+   "id": 436,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-near-incheon-airport-hotel-inceongonghang-geseuteuhauseu-el-g3.webp",
+   "w": 900,
+   "h": 675
   }
  },
  "post_id": 165

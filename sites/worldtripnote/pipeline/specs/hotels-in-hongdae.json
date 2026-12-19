@@ -1,0 +1,919 @@
+{
+ "slug": "hotels-in-hongdae",
+ "title": "Best Hotels in Hongdae, Seoul: Where to Stay by Budget",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "seoul",
+ "keyword": "hotels in hongdae",
+ "checked": "2026-12-19",
+ "excerpt": "The best hotels in Hongdae for every budget, which side of the neighborhood to pick, and how to get there from Incheon Airport, with live prices on a map.",
+ "summary": [
+  "RYSE, Autograph Collection is the most stylish stay in Hongdae; L7 Hongdae is the best all-rounder for a first trip.",
+  "Holiday Inn Express Seoul Hongdae sits almost on top of Hongik University Station, the stop for the AREX airport train.",
+  "On a budget, Parkavenue Guesthouse and Dream House are two of the highest-rated small stays in the area."
+ ],
+ "cta": {
+  "label": "Compare hotels in Hongdae",
+  "search": "Hongdae, Seoul",
+  "button": "See Hongdae hotels",
+  "note": "Prices change daily; check your dates."
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/138487927.jpg?k=33e48a4f8b861c01f239ac0c93607415af235462398c3ea2122af426f6f61be5",
+  "alt": "L7 Hongdae by Lotte Hotels lit up at night above the Hongdae streets",
+  "credit": "Photo: L7 HONGDAE by LOTTE HOTELS",
+  "photo_crop": [
+   0,
+   0,
+   0,
+   0.07
+  ]
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>Hongdae is the best place to stay in Seoul if you want nightlife, street music, cafes and cheap food right outside your door.</strong> It also has one of the easiest airport connections in the city: the AREX all-stop train runs straight from Incheon Airport to Hongik University Station, the heart of the neighborhood."
+  },
+  {
+   "t": "p",
+   "text": "This guide sorts the best hotels in Hongdae by budget, from design hotels to friendly guesthouses, and explains which side of the area suits you. Hongdae is lively until very late, so where exactly you sleep matters more here than in most of Seoul."
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "How we chose",
+   "text": "We looked at walking distance to Hongik University Station, guest reviews and review subscores on Booking.com, the facilities each hotel actually lists, and price level. Hotels can't pay to be listed. We don't quote fixed prices because they change daily; the maps below show live rates."
+  },
+  {
+   "t": "picks",
+   "title": "Short on time? Our top hotel picks in Hongdae",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "Best overall",
+     "hotel": "L7 Hongdae by Lotte Hotels"
+    },
+    {
+     "icon": "💎",
+     "label": "Best design hotel",
+     "hotel": "RYSE, Autograph Collection"
+    },
+    {
+     "icon": "🚇",
+     "label": "Best for the airport train",
+     "hotel": "Holiday Inn Express Seoul Hongdae"
+    },
+    {
+     "icon": "🛏️",
+     "label": "Most comfortable mid-range",
+     "hotel": "Mercure Ambassador Seoul Hongdae"
+    },
+    {
+     "icon": "🌿",
+     "label": "Best small hotel",
+     "hotel": "Hongdae Ongi Hotel"
+    },
+    {
+     "icon": "👨‍👩‍👧",
+     "label": "Best for families",
+     "hotel": "Oasis Y Stay Hongdae"
+    },
+    {
+     "icon": "💰",
+     "label": "Best value guesthouse",
+     "hotel": "Parkavenue Guesthouse"
+    },
+    {
+     "icon": "👩",
+     "label": "Best for solo women",
+     "hotel": "Slowon Hongdae"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Hongdae hotels at a glance"
+  },
+  {
+   "t": "p",
+   "text": "Every hotel in this guide in one table. Tap a name to check live prices for your dates."
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "Hongdae",
+   "hotels": "all",
+   "zoom": "15",
+   "height": "560",
+   "lead": "All the hotels in this guide on one map, with photos, guest ratings and live prices:"
+  },
+  {
+   "t": "h2",
+   "text": "Which part of Hongdae should you stay in?"
+  },
+  {
+   "t": "p",
+   "text": "\"Hongdae\" is the nickname for the streets around Hongik University, but travelers use it for a wider area that blends into Yeonnam-dong to the north and Hapjeong and Sangsu to the south. All of it is walkable, yet each side feels different at night."
+  },
+  {
+   "t": "compare",
+   "title": "Hongdae by area",
+   "items": [
+    {
+     "name": "Hongik University Station",
+     "label": "Best for first-timers",
+     "best": true,
+     "search": "Hongik University Station, Seoul",
+     "specs": {
+      "Subway": "Hongik Univ. (Line 2, AREX, Gyeongui-Jungang)",
+      "Airport": "AREX all-stop train",
+      "Feel": "Busy, shopping, nightlife"
+     },
+     "pros": [
+      "Direct airport train",
+      "Most hotel choice"
+     ],
+     "cons": [
+      "Loud on weekend nights"
+     ],
+     "button": "See hotels near the station"
+    },
+    {
+     "name": "Yeonnam-dong",
+     "label": "Best for cafes and quiet nights",
+     "search": "Yeonnam-dong, Seoul",
+     "specs": {
+      "Subway": "Hongik Univ. exit 3 area",
+      "Airport": "AREX to Hongik Univ.",
+      "Feel": "Cafes, park, residential"
+     },
+     "pros": [
+      "Gyeongui Line Forest Park",
+      "Calmer streets"
+     ],
+     "cons": [
+      "Mostly small stays, few big hotels"
+     ],
+     "button": "See Yeonnam hotels"
+    },
+    {
+     "name": "Hapjeong and Sangsu",
+     "label": "Best for couples",
+     "search": "Hapjeong, Seoul",
+     "specs": {
+      "Subway": "Hapjeong (Lines 2, 6), Sangsu (Line 6)",
+      "Airport": "Limousine bus or AREX + Line 2",
+      "Feel": "Wine bars, cafes, Han River"
+     },
+     "pros": [
+      "Walk to the Han River",
+      "More grown-up nightlife"
+     ],
+     "cons": [
+      "Ten to fifteen minutes from the station"
+     ],
+     "button": "See Hapjeong hotels"
+    },
+    {
+     "name": "Mangwon",
+     "label": "Best for local life",
+     "search": "Mangwon-dong, Seoul",
+     "specs": {
+      "Subway": "Mangwon (Line 6)",
+      "Airport": "AREX + transfer",
+      "Feel": "Market, residential"
+     },
+     "pros": [
+      "Mangwon Market food",
+      "Han River park nearby"
+     ],
+     "cons": [
+      "Farther from the main streets"
+     ],
+     "button": "See Mangwon hotels"
+    }
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Hongdae|홍대거리",
+   "alt": "Shops and signs on a busy Hongdae street"
+  },
+  {
+   "t": "h2",
+   "text": "Getting to Hongdae from Incheon Airport"
+  },
+  {
+   "t": "p",
+   "text": "Hongdae is one of the few big Seoul neighborhoods with a direct train from the airport. Take the <strong>AREX all-stop train</strong> (not the express, which runs nonstop to Seoul Station) and get off at Hongik University Station. The ride takes under an hour from either terminal, and you can pay with a T-money card."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>AREX all-stop train:</strong> the cheapest and most predictable option. Follow the airport railroad signs from arrivals; trains run from early morning until around midnight.",
+    "<strong>Airport limousine bus:</strong> buses also run to the Hongdae area and are handy with heavy luggage. Check the current route and stop on the Incheon Airport website before you fly.",
+    "<strong>Taxi:</strong> the easiest choice after a late landing or with a family, but much more expensive than the train."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Because the AREX platforms are at Hongik University Station, hotels close to exits 1 to 3 save you a long walk with bags. Holiday Inn Express Seoul Hongdae and L7 Hongdae by Lotte Hotels are the closest big hotels to the station."
+  },
+  {
+   "t": "h3",
+   "text": "Getting around from Hongdae"
+  },
+  {
+   "t": "p",
+   "text": "Line 2 is the big advantage. It loops around the city, so you can ride straight to City Hall, Euljiro for Myeongdong, Dongdaemun, Gangnam and Jamsil without changing trains. The Gyeongui-Jungang Line from the same station is useful for Yongsan, and Line 6 from Hapjeong reaches Itaewon."
+  },
+  {
+   "t": "p",
+   "text": "Taxis are easy to find, and the Kakao T app lets you book in English. After about midnight on weekends, taxis around Hongdae can be hard to get, so plan your ride home or stay within walking distance."
+  },
+  {
+   "t": "h2",
+   "text": "Best upscale hotels in Hongdae"
+  },
+  {
+   "t": "p",
+   "text": "Hongdae doesn't have classic five-star palaces like central Seoul. Instead it has newer design and upper-mid-range hotels, all within a few minutes of Hongik University Station. These are the most comfortable choices if you want a real hotel with a gym, a restaurant and a bar."
+  },
+  {
+   "t": "img",
+   "query": "Hongik University|홍익대학교",
+   "alt": "An entrance to Hongik University Station, the heart of Hongdae"
+  },
+  {
+   "t": "hotel",
+   "badge": "Design hotel",
+   "name": "RYSE, Autograph Collection",
+   "booking": "ryse-autograph-collection-korea",
+   "hcid": 242501,
+   "lat": 37.55406,
+   "lng": 126.92103,
+   "price": "$$$",
+   "rating": "9.0",
+   "highlight": "Design hotel, gym, bar",
+   "area": "Yanghwa-ro, central Hongdae",
+   "reasons": [
+    "Marriott's Autograph Collection, with an art-filled lobby and bright, modern rooms",
+    "Fitness center, restaurant, bar and room service",
+    "Cleanliness and comfort both score 9.4 on Booking.com"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/426598412.jpg?k=19c4c02618abd4dd69f74af9cfe24ef56e56884ee1c65584a60f6b4e1e68b7f8",
+   "photo_alt": "A blue-walled king room with a sofa at RYSE, Autograph Collection",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/426598388.jpg?k=9533aa15e6f40040cc64108c9d42b0c8953764de4990f8fcb83610a7495cbcc4",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/426598415.jpg?k=203b999e8a6429fe0f17c03688c600b1b2adba121db3b0ed409bb2ae397f6ae3",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/426598413.jpg?k=73d5d3a89dcfea2e0a519c2ccd5f19edb515f409d9edd3045c1a91ae973a8a41"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "RYSE, Autograph Collection is the most stylish hotel in Hongdae and the top-rated big hotel in this guide (9.0). It's part of Marriott's Autograph Collection, so you can earn and use Bonvoy points, and it sits on the main road between the station and the clubs, a few minutes on foot from Hongik University Station."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> cleanliness and comfort both score 9.4, and guests often praise the modern rooms, the friendly staff and the location in the middle of everything. Downsides that come up: check-in can be slow when only a couple of staff are on duty, and some rooms have fewer power outlets than you might expect. It's also the priciest hotel in this guide."
+  },
+  {
+   "t": "take",
+   "text": "if you want one special-feeling hotel in Hongdae, this is it. Pack a multi-plug adapter, and compare prices with Marriott's own site if you collect Bonvoy points."
+  },
+  {
+   "t": "hotel",
+   "badge": "Mid-range",
+   "name": "L7 Hongdae by Lotte Hotels",
+   "booking": "l7-hongdae",
+   "hcid": 2924478,
+   "lat": 37.55544,
+   "lng": 126.92151,
+   "price": "$$$",
+   "rating": "8.7",
+   "highlight": "Steps from the station, Olive Young",
+   "area": "Yanghwa-ro, by Hongik Univ. Station",
+   "reasons": [
+    "Big, modern Lotte hotel a few minutes from Hongik University Station",
+    "Fitness center, restaurant, bar and family rooms",
+    "Location scores 9.6 from nearly 4,000 reviews"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/131113700.jpg?k=145a55aa035461ce3b301fdc192602a09bf9be1416c1920d8e0df5c82fca2375",
+   "photo_alt": "A double room with a blue accent wall and desk at L7 Hongdae by Lotte Hotels",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/138487927.jpg?k=33e48a4f8b861c01f239ac0c93607415af235462398c3ea2122af426f6f61be5",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/563561809.jpg?k=2d4bea0a5565aa81578ed9f3d1402dad521015be791b080bc81b49a4981ceaf8",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/131114081.jpg?k=1ad3260361526353776b29e202a9cdd85b8773e814dc74f9b16914efd5299d47"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "L7 Hongdae by Lotte Hotels is our best overall pick. It's Lotte's younger, design-led brand, with a tall glass tower right on the main road, and it has more reviews than any other hotel in the area, which makes its scores easy to trust."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> location scores 9.6, and guests love having the subway, restaurants, pharmacies and an Olive Young beauty store in or next to the building. Comfort and cleanliness both score 9.0. On the downside, triple rooms feel tight, a few guests mention curtains that don't block all the street light, and toiletries are restocked sparingly on long stays."
+  },
+  {
+   "t": "take",
+   "text": "if it's your first trip to Seoul and you want Hongdae on your doorstep without giving up hotel comforts, this is the one I'd book. Bring an eye mask if you're a light sleeper."
+  },
+  {
+   "t": "hotel",
+   "badge": "Mid-range",
+   "name": "Holiday Inn Express Seoul Hongdae",
+   "booking": "holiday-inn-express-seoul-hongdae",
+   "hcid": 3606104,
+   "lat": 37.5575,
+   "lng": 126.92677,
+   "price": "$$",
+   "rating": "8.8",
+   "highlight": "Above the AREX station, breakfast",
+   "area": "Above Hongik Univ. Station",
+   "reasons": [
+    "Right above Hongik University Station and the AREX airport train",
+    "Location scores 9.7, the highest of the big hotels here",
+    "Breakfast and fitness center; family rooms available"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/399689132.jpg?k=7f56f75723c710fcbef51e7e352b555ee389020a973e84c5333f60c57cfda743",
+   "photo_alt": "A double room with a city-view window at Holiday Inn Express Seoul Hongdae",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/246278891.jpg?k=eaa6b13e500d8e354e815ad157e140eb1f091d9c6a74cb436999710ad44e11ad",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/667507032.jpg?k=50039f6527c9c6f72f7bc8c4c57a5111200240653847aa5ce388900180d69e94"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Holiday Inn Express Seoul Hongdae is the most convenient hotel in Hongdae for the airport. It sits almost directly above Hongik University Station, so you can step off the AREX train and be in the lobby in a couple of minutes. It's an IHG hotel, so you can earn IHG One Rewards points."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> location scores 9.7, and guests regularly mention the breakfast, the clean rooms and the views from upper floors. The main complaint is size: standard rooms are compact, and a few guests found them stuffy until they asked for an air purifier. The hotel also charges extra fees for things like throwing away an old suitcase."
+  },
+  {
+   "t": "take",
+   "text": "the best pick for short stays and late arrivals, when being next to the airport train matters most. Couples with big suitcases should book a larger room type."
+  },
+  {
+   "t": "hotel",
+   "badge": "Mid-range",
+   "name": "Mercure Ambassador Seoul Hongdae",
+   "booking": "mercure-ambassador-seoul-hongdae",
+   "hcid": 6358690,
+   "lat": 37.55513,
+   "lng": 126.92251,
+   "price": "$$",
+   "rating": "8.8",
+   "highlight": "Comfy beds, near the station",
+   "area": "Off Yanghwa-ro, central Hongdae",
+   "reasons": [
+    "Accor hotel a few minutes' walk from Hongik University Station",
+    "Fitness center, restaurant, bar and family rooms",
+    "Comfort scores 9.2, one of the best among mid-range hotels here"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/947639341.jpg?k=e1052749d8f1f44b16ea14ebca9fbf2468c5b3527e299f58f3251468c34bcff4",
+   "photo_alt": "A double room with a wooden headboard and street-art print at Mercure Ambassador Seoul Hongdae",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/947639299.jpg?k=cac4c3938112c678948fedf07164958887b4048f52daf6c50b5703c85d795058",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/947639342.jpg?k=b71f16f2874c2dbe73912ecd0ea1693ca3b0da37982dff9fd86bde8cde92c592",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/947639340.jpg?k=a7f73b9e7b292857d056d364eda278594d8a0ff1002ad90aa4dc55bb7f6a4f84"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Mercure Ambassador Seoul Hongdae is a newer Accor hotel tucked just off the main road, close to the station but slightly away from the loudest streets. Rooms are decorated with black-and-white street photography, a nod to Hongdae's art scene."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> comfort (9.2) and location (9.6) are the standouts, and reviewers often single out the soft beds and helpful staff, including early check-in when rooms are ready. On the other side, the small balconies are more decoration than space, breakfast gets mixed reviews, and the entrance from the main road can be hard to spot the first time."
+  },
+  {
+   "t": "take",
+   "text": "a great choice for couples who care most about sleeping well. Skip the hotel breakfast; Hongdae's cafes are better."
+  },
+  {
+   "t": "hotel",
+   "badge": "Mid-range",
+   "name": "Amanti Hotel Seoul Hongdae",
+   "booking": "amanti-seoul",
+   "hcid": 1777818,
+   "lat": 37.55706,
+   "lng": 126.91855,
+   "price": "$$",
+   "rating": "8.8",
+   "highlight": "Spacious rooms, free parking",
+   "area": "West Hongdae, Seogyo-dong",
+   "reasons": [
+    "Spacious rooms; deluxe rooms have bathtubs and some have night city views",
+    "Fitness center, family rooms and free on-site parking",
+    "Cleanliness and comfort both score 9.2 on Booking.com"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/752095284.jpg?k=c1968eee39d15dd5d87895866b5d71face997645cd753f0d0a6634d77d191609",
+   "photo_alt": "A double room with a night city view at Amanti Hotel Seoul Hongdae",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/72522279.jpg?k=42cff8b35d1fa1a6c28ec865a7ad61f75d1ca47609ac72c508a82580cbb846eb",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/752095301.jpg?k=e157d890d3a0b930070b1330eec185e3cdcf3903e7e8003920bad9f608a689af"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Amanti Hotel Seoul Hongdae is on the quieter west side of Hongdae, about an eight-minute walk from Hongik University Station. It's a good fit if you want more room to unpack and a calmer street at night, but still want to walk to the bars."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> cleanliness and comfort both score 9.2, and guests describe the rooms as spacious and well kept, with friendly staff. A few reviewers missed a heated bidet toilet, which most Korean hotels have. The hotel lists an outdoor pool, but Booking.com shows it as temporarily closed, so don't book for the pool."
+  },
+  {
+   "t": "take",
+   "text": "a solid mid-range pick for families or anyone driving, thanks to the free parking. Check the pool status for your dates if it matters."
+  },
+  {
+   "t": "p",
+   "text": "Choosing between them comes down to what you want next to your bed. Holiday Inn Express Seoul Hongdae is the closest to the airport train, L7 Hongdae by Lotte Hotels is the safest all-rounder, and RYSE, Autograph Collection feels the most special."
+  },
+  {
+   "t": "map",
+   "name": "Central Hongdae",
+   "zoom": "16",
+   "hotels": "section"
+  },
+  {
+   "t": "h2",
+   "text": "Best boutique and small hotels in Hongdae"
+  },
+  {
+   "t": "p",
+   "text": "Hongdae's small hotels are often better value than the big brands, and some of them score higher with guests. They're usually in quieter side streets, five to ten minutes from the station."
+  },
+  {
+   "t": "img",
+   "query": "Gyeongui Line Forest Park|경의선숲길",
+   "alt": "The tree-lined path of Gyeongui Line Forest Park in Yeonnam-dong"
+  },
+  {
+   "t": "hotel",
+   "badge": "Boutique",
+   "name": "Hongdae Ongi Hotel",
+   "booking": "hongdae-ongi-hongdae-ongi",
+   "hcid": 16050543,
+   "lat": 37.55379,
+   "lng": 126.92023,
+   "price": "$$",
+   "rating": "8.9",
+   "highlight": "Warm rooms, top-rated staff",
+   "area": "South side of central Hongdae",
+   "reasons": [
+    "Small, newer hotel with warm wood-and-cream rooms",
+    "Staff score 9.6; laundry and breakfast available",
+    "Value scores 8.9, high for central Hongdae"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/848126451.jpg?k=d7eece73ed0177980b0ad70b3652cda8b7e3022da68466c91be124015180ceca",
+   "photo_alt": "A cozy double room with a wooden bed frame and desk at Hongdae Ongi Hotel",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/854106122.jpg?k=a841ea95a06cec8bf11257726f989c6b65be2131c45b888dc3167fddd5914db9",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/848126459.jpg?k=4e555d9601e07600d2ed80ffcb724e377648c8493d325c9b806b7002cb6cda64",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/865032353.jpg?k=3e248899c50b09811c4ab360bf2f91ae8300ab11d09aeefff50704fb8a1f014c"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Hongdae Ongi Hotel is a small, newer hotel on the south side of central Hongdae, about seven minutes on foot from Hongik University Station. \"Ongi\" means warmth in Korean, and the rooms match the name, with wood, soft lighting and simple Korean touches."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> staff (9.6) and comfort (9.3) are the highlights, and guests like the comfortable beds, smooth check-in and how close it is to the airport bus stop. The trade-offs: there's no elevator, so you carry bags up two floors of stairs, the included breakfast is simple, and some bathroom fittings are on the small side."
+  },
+  {
+   "t": "take",
+   "text": "my favorite small hotel in Hongdae for couples who travel light. If you have heavy luggage, choose a big hotel with an elevator instead."
+  },
+  {
+   "t": "hotel",
+   "badge": "Boutique",
+   "name": "9 Brick Hotel",
+   "booking": "9brick",
+   "hcid": 2313062,
+   "lat": 37.55378,
+   "lng": 126.9205,
+   "price": "$$",
+   "rating": "8.6",
+   "highlight": "Deluxe rooms with tubs",
+   "area": "South side of central Hongdae",
+   "reasons": [
+    "Red-brick boutique hotel with retro-industrial rooms",
+    "Some deluxe rooms have large bathtubs",
+    "Restaurant, laundry and free parking"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/96390321.jpg?k=87805381d7e014e3861985d20187002ac4497537e5ae23c4d539c980eb84d524",
+   "photo_alt": "A deluxe double room with a leather armchair at 9 Brick Hotel",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/96390380.jpg?k=1c58956aa8480b7b3cab8fc264192675a2413bf25734f1c4c1c1c20bb2182ff5",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/96390359.jpg?k=250ddd369874b61501805863f2d25ab577d32d772e9fa0032c2b98da6332bfc1",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/96390355.jpg?k=5383db63bae2bc8dffaee9285de114270d8b5ee281b31b610822c60da8577921"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "9 Brick Hotel is a red-brick boutique hotel in the lanes south of the main Hongdae streets, around a seven-minute walk from the station. The look is retro-industrial, with dark wood, leather chairs and exposed brick."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> location scores 9.4 and comfort 9.0, and guests often mention the roomy deluxe rooms with big tubs. Less positive: a few reviewers found the bath water not quite hot enough, one or two noticed a drain smell in the bathroom, and the decor is starting to show its age."
+  },
+  {
+   "t": "take",
+   "text": "pick it for a characterful room with a bathtub at a mid-range price. Ask for a recently refreshed room when you check in."
+  },
+  {
+   "t": "hotel",
+   "badge": "Family",
+   "name": "Oasis Y Stay Hongdae",
+   "booking": "oasis-yeonnam",
+   "hcid": 14407569,
+   "lat": 37.562,
+   "lng": 126.92394,
+   "price": "$$$",
+   "rating": "8.8",
+   "highlight": "Apartments for families",
+   "area": "Yeonnam-dong",
+   "reasons": [
+    "Apartment-style stays with a dining table and separate bedrooms",
+    "Family rooms, laundry and room service",
+    "Quiet Yeonnam-dong streets near Gyeongui Line Forest Park"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/768537266.jpg?k=bdc94500fdcac93e76580478de02c91d39e0463756d129eb18c39b7fe4f2891d",
+   "photo_alt": "A bright bedroom with a double bed at Oasis Y Stay Hongdae",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/765650874.jpg?k=edb137695debe9eccbb962b0cb5b70cf49f64a83ce086ab7c26a489e9b55fa6a",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/765650488.jpg?k=8e0c69ad73d36b89823016c5aa6d3635fccaa330d63dbc054f9e8d02b39a4a68",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/765650958.jpg?k=744b76d7666c110ccc73103da5ff18385fb772a65d4169fa8b418f4382f85a45"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Oasis Y Stay Hongdae is a set of apartment-style rooms in Yeonnam-dong, the cafe district just north of Hongik University Station. Units have a living and dining area plus separate bedrooms, which is rare in Hongdae."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> guests, many of them families, praise the space, the easy check-in and the quiet street at night, and several say the apartment looked even better than the photos. The downsides are real, though: there's no elevator, which means many flights of stairs for upper units, there's no obvious luggage storage after checkout, and a few guests struggled with the water temperature."
+  },
+  {
+   "t": "take",
+   "text": "the best choice in this guide for a family of four who wants room to spread out. Ask for a lower floor if anyone in your group can't manage stairs."
+  },
+  {
+   "t": "p",
+   "text": "If you can only pick one, Hongdae Ongi Hotel has the best mix of comfort and value. Families should go straight to Oasis Y Stay Hongdae."
+  },
+  {
+   "t": "map",
+   "name": "Yeonnam-dong",
+   "zoom": "15",
+   "hotels": "section"
+  },
+  {
+   "t": "h2",
+   "text": "Best budget hotels and guesthouses in Hongdae"
+  },
+  {
+   "t": "p",
+   "text": "Hongdae has more good guesthouses than almost anywhere in Seoul, because it's always been popular with students and backpackers. The best of them have private rooms, spotless bathrooms and staff who score higher than most big hotels."
+  },
+  {
+   "t": "hotel",
+   "badge": "Guesthouse",
+   "name": "Parkavenue Guesthouse",
+   "booking": "parkavenue-guesthouse",
+   "hcid": 11174238,
+   "lat": 37.56247,
+   "lng": 126.92299,
+   "price": "$",
+   "rating": "9.2",
+   "highlight": "Staff 9.8, breakfast",
+   "area": "Yeonnam-dong",
+   "reasons": [
+    "Highest-rated stay in this guide at 9.2/10",
+    "Staff score 9.8 and value 9.3; breakfast and laundry",
+    "Quiet Yeonnam-dong street with a cafe downstairs"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/526198446.jpg?k=ea6441d622f436f2b55df9cd083a5c2c1bed13dabcd431f56be091ef79dd4c25",
+   "photo_alt": "A twin room with two single beds at Parkavenue Guesthouse",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/527793827.jpg?k=a96668df19d361206494322b91daad56e44cce047eaf6ed7070b98d0d167cb21",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/510894084.jpg?k=ae2b79b3da313ebe1d2402662e1ebf4c2233b044e1648e8cd04a0fce78974ae2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/510849136.jpg?k=d7026531af58ff7a47305ddec2f66b82d548351ca01852b5ba30c935f3c5f96c"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Parkavenue Guesthouse has the highest guest rating in this guide (9.2 from nearly 1,000 reviews). It's on a quiet street in Yeonnam-dong, about eleven minutes on foot from Hongik University Station, with a cafe on the ground floor."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> staff score 9.8, one of the highest we've seen in Seoul, and value 9.3. Guests describe the team as unusually kind and helpful, the rooms as very clean, and the street as quiet at night. The only regular complaint is that bathrooms are small and a little older, though they've been renovated."
+  },
+  {
+   "t": "take",
+   "text": "the best-value stay in Hongdae if you want friendly hosts and a quiet night's sleep. It's a short walk from the main streets, which is part of the appeal."
+  },
+  {
+   "t": "hotel",
+   "badge": "Guesthouse",
+   "name": "Dream House",
+   "booking": "dream-house",
+   "hcid": 682833,
+   "lat": 37.55448,
+   "lng": 126.9164,
+   "price": "$",
+   "rating": "9.1",
+   "highlight": "Comfort 9.5, elevator, garden",
+   "area": "Between Hapjeong and Mangwon",
+   "reasons": [
+    "Guesthouse rated 9.1, with comfort scoring 9.5",
+    "Elevator, laundry and a small garden",
+    "Quiet residential street west of central Hongdae"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/20612049.jpg?k=396bbeac36e7e870be247e441b837d6c1039cc0651706452a9dff3ce34aa8d40",
+   "photo_alt": "A double room with white bedding and a hanji-style window at Dream House",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/20612519.jpg?k=6bbd5ffc308750470de91713dc6abcb5a616a8e16371a09e02657213dde40ba0",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/20611450.jpg?k=a9d75198a66429ae2552fb56d9fb17273c6867de2dbca11325c4a1d80125d187",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/20612479.jpg?k=64c784e638c1f5aee6b27e55d54347ec0d668933acbf0700d9bf0a436c3fc28c"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Dream House is a well-loved guesthouse on the west side of Hongdae, between Hapjeong and Mangwon. It's about ten minutes on foot from Mangwon Station on Line 6 and a little longer to the center of Hongdae."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> comfort (9.5), cleanliness (9.4) and staff (9.4) all score very high, and guests mention roomy, tidy rooms and a quiet street that still feels close to the action. Unlike many guesthouses it has an elevator. On the downside, some rooms run warm and the thermostat isn't obvious, and you'll walk a bit more than from the hotels near the station."
+  },
+  {
+   "t": "take",
+   "text": "a great budget pick for anyone who values sleep over being in the middle of the nightlife. Solo women in reviews say they felt safe here."
+  },
+  {
+   "t": "hotel",
+   "badge": "Hostel",
+   "name": "Slowon Hongdae",
+   "booking": "seulrouon-yeoseongjeonyong-hoseutel-hongdaejeom",
+   "hcid": 13832185,
+   "lat": 37.55382,
+   "lng": 126.92022,
+   "price": "$",
+   "rating": "8.7",
+   "highlight": "Women-only, self check-in",
+   "area": "South side of central Hongdae",
+   "reasons": [
+    "Women-only hostel with small private rooms",
+    "Digital self check-in, handy for late arrivals",
+    "Location scores 9.6; laundry and breakfast"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/867325312.jpg?k=b4de939a768fd4e932100bf8665d21ae97727de2e04cf8268f24b5296cc15c65",
+   "photo_alt": "A small single room with a low wooden bed at Slowon Hongdae",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/889436961.jpg?k=56f407928f4323ae5b0b9e8796421e3dc2a310ad31d835f38427b7958862f12a",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/869659160.jpg?k=3fb3cf1bf79c9ac3a4ff8b25323ec8dcb4a6587f0826e338f7dd3af7b6e55854",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/876978367.jpg?k=281e64a285406d1692ba2bcdf3492ad92a4e1282ce8078d8b8db9a54f1443d70"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Slowon Hongdae is a women-only hostel on the same block as Hongdae Ongi Hotel, about seven minutes from the station. Rooms are small, simple and bright, and check-in is digital, so arriving late at night is easy."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> location (9.6) and staff (9.6) score highest, and guests say the team even helped carry luggage upstairs. The rooms are compact, the shower is often a wet-room style that splashes the whole bathroom, and the hostel is on an upper floor with no elevator."
+  },
+  {
+   "t": "take",
+   "text": "a safe, well-run base for women traveling solo on a budget. Pack light."
+  },
+  {
+   "t": "hotel",
+   "badge": "Guesthouse",
+   "name": "Dawoo House 1 in Hongdae",
+   "booking": "huayuan-house-2-in-hongdae",
+   "hcid": 4036399,
+   "lat": 37.55473,
+   "lng": 126.92816,
+   "price": "$",
+   "rating": "8.2",
+   "highlight": "Cheap, central, family rooms",
+   "area": "East Hongdae, toward Sinchon",
+   "reasons": [
+    "One of the cheapest private-room stays near the station",
+    "Family rooms and a small garden",
+    "Location scores 9.3"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/161837298.jpg?k=8e45ee5fb3aad7a6d5346fcef8e6cb9de52e65655ec218b7d119d9340d0544e5",
+   "photo_alt": "A simple double room with a wooden bed at Dawoo House 1 in Hongdae",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/162072038.jpg?k=0554f1ea8a178cb479ef7c72947c098c28b1a33cd6374670f748f836e02e3c7a",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/162068529.jpg?k=0d33b850af4a00f2a34bad4962e97689d0a88ce20baea44adc845660966cca53",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/941884016.jpg?k=104557beacf33741758d72741673920c1d8c2d9bbf4c86570e3ee6029861b1d8"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Dawoo House 1 in Hongdae is a no-frills guesthouse on the east side of Hongdae, about six minutes from Hongik University Station. It's one of the cheapest private rooms this close to the center, with helpful owners."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> location (9.3) and value (8.6) are its strengths, and guests say the price is very fair for what you get. Its scores for cleanliness and comfort are the lowest in this guide, there's no elevator or desk in the rooms, and a few guests found the check-in instructions confusing."
+  },
+  {
+   "t": "take",
+   "text": "fine for travelers who only need a clean bed and a central location. Read the check-in message carefully before you arrive."
+  },
+  {
+   "t": "p",
+   "text": "For most budget travelers, Parkavenue Guesthouse is the best overall. Choose Dream House for comfort and quiet, Slowon Hongdae if you want a women-only stay, and Dawoo House 1 in Hongdae if price comes first."
+  },
+  {
+   "t": "map",
+   "name": "Hongdae budget stays",
+   "zoom": "15",
+   "hotels": "section"
+  },
+  {
+   "t": "img",
+   "query": "Mangwon Market|망원시장",
+   "alt": "Lanterns and a Korean flag hanging inside Mangwon Market"
+  },
+  {
+   "t": "h2",
+   "text": "What's within walking distance of Hongdae hotels"
+  },
+  {
+   "t": "p",
+   "text": "Hongdae is at its best on foot. From any hotel in this guide you can reach the main streets, the park and a dozen cafes in a few minutes, and the Han River is a short walk or bus ride away."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Hongdae Walking Street and busking zone:</strong> the pedestrian streets near the station, with live music and dance performances most evenings.",
+    "<strong>Gyeongui Line Forest Park:</strong> a long, leafy path built on an old railway line, lined with cafes as it runs through Yeonnam-dong.",
+    "<strong>Yeonnam-dong cafes:</strong> some of Seoul's best independent coffee shops and bakeries, a few minutes north of the station.",
+    "<strong>Mangwon Market:</strong> a traditional market with cheap street food, about fifteen minutes' walk west.",
+    "<strong>Mangwon Hangang Park:</strong> the Han River park closest to Hongdae, great for a sunset walk or a picnic."
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Mangwon Hangang Park|망원한강공원",
+   "alt": "The walkway into Mangwon Hangang Park, with signs for the Hangang Bus"
+  },
+  {
+   "t": "img",
+   "query": "Hapjeong|합정",
+   "alt": "A Line 2 platform at Hapjeong Station, south of Hongdae"
+  },
+  {
+   "t": "h2",
+   "text": "What it's like to stay in Hongdae"
+  },
+  {
+   "t": "p",
+   "text": "Mornings in Hongdae are quiet. Most shops open late, and the streets feel almost empty until lunchtime, which makes it a nice time to walk Gyeongui Line Forest Park or find breakfast in Yeonnam-dong."
+  },
+  {
+   "t": "p",
+   "text": "From late afternoon the area fills with students, buskers and shoppers, and on Friday and Saturday nights the streets around the clubs stay busy until dawn. If you're a light sleeper, choose a hotel on a side street or in Yeonnam-dong rather than right on the main road."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Food at any hour:</strong> convenience stores, Korean barbecue, fried chicken and late-night noodle shops are everywhere.",
+    "<strong>Shopping:</strong> indie fashion, vintage shops, beauty stores and character goods line the streets around the station.",
+    "<strong>Nightlife:</strong> live music clubs, dance clubs, craft beer bars and karaoke, many open very late."
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Sangsu-dong|상수동",
+   "alt": "A clock-tower landmark on the cafe street in Sangsu-dong"
+  },
+  {
+   "t": "h2",
+   "text": "Best Hongdae hotel for your type of trip"
+  },
+  {
+   "t": "p",
+   "text": "The right hotel depends as much on how you travel as on your budget. Here's how the hotels in this guide line up."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>First trip to Seoul:</strong> L7 Hongdae by Lotte Hotels. Modern, close to the station and easy to get right.",
+    "<strong>Arriving late from the airport:</strong> Holiday Inn Express Seoul Hongdae, right above the AREX platforms.",
+    "<strong>A special stay or anniversary:</strong> RYSE, Autograph Collection.",
+    "<strong>Couples:</strong> Mercure Ambassador Seoul Hongdae or Hongdae Ongi Hotel.",
+    "<strong>Families:</strong> Oasis Y Stay Hongdae for space, or Amanti Hotel Seoul Hongdae for bigger hotel rooms and free parking.",
+    "<strong>Solo travelers on a budget:</strong> Parkavenue Guesthouse, or Slowon Hongdae for women."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Whatever you choose, compare the same hotel on the live map for your dates before you book. Prices in Hongdae jump on weekends and during university festival and holiday periods."
+  },
+  {
+   "t": "h2",
+   "text": "When to book a Hongdae hotel"
+  },
+  {
+   "t": "p",
+   "text": "Hongdae hotels are busiest in spring (late March to May), autumn (September to November) and around Korean holidays. Weekend nights cost noticeably more than weekdays because the area is a nightlife destination for locals, too."
+  },
+  {
+   "t": "p",
+   "text": "Instead of quoting prices that change daily, we link every hotel to live rates. As a rule of thumb, book four to eight weeks ahead for spring and autumn weekends, and choose a free-cancellation rate so you can switch if a better deal appears."
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "Split your stay",
+   "text": "Hongdae and Myeongdong are on the same subway line (Line 2 to Euljiro 1-ga). Many travelers spend the first nights in Hongdae for the airport train and nightlife, then move east for palaces and shopping. See our guide to the <a href=\"https://worldtripnote.com/hotels-in-myeongdong/\">best hotels in Myeongdong</a>."
+  },
+  {
+   "t": "h2",
+   "text": "Is Hongdae the right base for you?"
+  },
+  {
+   "t": "p",
+   "text": "Hongdae suits travelers who want energy: young couples, friends, solo travelers and anyone who likes music, cafes and late nights. It's less ideal if you mostly want palaces and old Seoul, which are 20 to 30 minutes away by subway."
+  },
+  {
+   "t": "img",
+   "query": "Ewha Campus Complex|이화여대 ECC",
+   "alt": "The Ewha Campus Complex at Ewha Womans University, one stop from Hongdae"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Good for:</strong> first trips with a direct airport train, nightlife, shopping, cafe hopping, budget travel.",
+    "<strong>Less good for:</strong> light sleepers who book on the main streets, travelers focused on palaces and Bukchon.",
+    "<strong>Nearby alternatives:</strong> Sinchon and Ewha, one stop east, are cheaper and calmer; Myeongdong is better for sightseeing."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Tips for booking a hotel in Hongdae"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Check the exact location on the map.</strong> Many places use \"Hongdae\" in their name but are fifteen minutes or more from the station.",
+    "<strong>Ask about elevators.</strong> Many small hotels and guesthouses don't have one, which matters with big suitcases.",
+    "<strong>Pick a side street for sleep.</strong> Rooms facing the main road or the club streets can be noisy on weekends.",
+    "<strong>Use the AREX all-stop train.</strong> The express train doesn't stop at Hongik University Station.",
+    "<strong>Check facilities for your dates.</strong> Pools and restaurants sometimes close for maintenance, as Amanti's outdoor pool is now."
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Seonyudo Park|선유도공원",
+   "alt": "Seonyudo Park, an island park on the Han River near Hapjeong, seen from above"
+  },
+  {
+   "t": "faq",
+   "title": "Hotels in Hongdae: FAQ",
+   "items": [
+    {
+     "q": "Is Hongdae a good area to stay in Seoul?",
+     "a": "Yes, especially if you like nightlife, cafes and shopping. It has a direct AREX train from Incheon Airport, Line 2 to most of the city, and many good-value hotels and guesthouses."
+    },
+    {
+     "q": "What is the best hotel in Hongdae?",
+     "a": "L7 Hongdae by Lotte Hotels is the best all-rounder for location and comfort. RYSE, Autograph Collection is the most stylish and has the highest rating among the big hotels, and Holiday Inn Express Seoul Hongdae is the most convenient for the airport train."
+    },
+    {
+     "q": "Is Hongdae too noisy to sleep?",
+     "a": "The main streets and club areas are loud on weekend nights. Choose a hotel on a side street, or stay in Yeonnam-dong, and ask for a higher floor away from the street."
+    },
+    {
+     "q": "How do I get from Incheon Airport to Hongdae?",
+     "a": "Take the AREX all-stop train to Hongik University Station; it takes under an hour. The express train doesn't stop there. Airport limousine buses and taxis are other options."
+    },
+    {
+     "q": "Is Hongdae safe for solo female travelers?",
+     "a": "Hongdae is generally safe and busy late into the night. Women traveling solo often choose well-reviewed stays such as Slowon Hongdae (women-only) or Dream House."
+    },
+    {
+     "q": "Is Hongdae or Myeongdong better for a first trip?",
+     "a": "Hongdae is better for nightlife, cafes and the direct airport train. Myeongdong is better for shopping and walking to palaces and Namsan. Both are on Line 2, so you can easily visit the other."
+    },
+    {
+     "q": "Are there cheap hotels in Hongdae?",
+     "a": "Yes. Hongdae has many guesthouses with private rooms. Parkavenue Guesthouse and Dream House are among the highest rated, and Dawoo House 1 in Hongdae is one of the cheapest near the station."
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

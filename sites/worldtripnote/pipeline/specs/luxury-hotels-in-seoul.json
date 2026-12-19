@@ -1,0 +1,806 @@
+{
+ "slug": "luxury-hotels-in-seoul",
+ "title": "11 Best Luxury Hotels in Seoul: Where to Splurge by Area (2026)",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "seoul",
+ "keyword": "luxury hotels in seoul",
+ "checked": "2026-12-19",
+ "excerpt": "The 11 best luxury hotels in Seoul compared by area, guest rating and views, from Josun Palace and Signiel to a private hanok in Bukchon.",
+ "summary": [
+  "Josun Palace in Gangnam is Seoul's highest-rated luxury hotel; The Westin Josun has the best location near Myeongdong.",
+  "Signiel Seoul has the best views, Conrad Seoul the best Han River views, and The Shilla the most resort-like feel.",
+  "For a uniquely Korean splurge, book a private hanok like Nostalgia Hanok Hotel in Bukchon."
+ ],
+ "cta": {
+  "label": "Compare luxury hotels in Seoul",
+  "search": "Seoul",
+  "button": "See 5-star hotels in Seoul",
+  "note": "Prices change daily; check your dates."
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/632329680.jpg?k=36d31bafa7480e2d2d7a66b47256152f800c8666bcc3f2f1fe9ec09495d9ff8e",
+  "alt": "Lotte World Tower, home of Signiel Seoul, at dusk",
+  "credit": "Photo: Signiel Seoul"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>The best luxury hotels in Seoul are Josun Palace in Gangnam, The Westin Josun near Myeongdong and Signiel Seoul at the top of Lotte World Tower.</strong> But \"best\" depends on where you want to wake up: Seoul's five-star hotels are spread across six or seven neighborhoods, and the wrong one can add an hour of travel to every day."
+  },
+  {
+   "t": "p",
+   "text": "This guide compares 11 luxury hotels in Seoul by area, guest rating and what each one does best, from sky-high towers and Han River views to a private hanok in Bukchon. Every hotel has its own photos, a short list of what guests love and complain about, and a link to live prices for your dates."
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "How we chose",
+   "text": "We started from every five-star hotel in Seoul with at least 80 guest reviews on Booking.com, then compared review scores and subscores, the facilities each hotel lists, walking time to the nearest subway station and price level. Hotels can't pay to be listed. Luxury rates swing a lot by date, so we show a price level and link to live rates instead of quoting a fixed price."
+  },
+  {
+   "t": "picks",
+   "title": "Short on time? The best luxury hotels in Seoul",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "Best overall",
+     "hotel": "Josun Palace, a Luxury Collection Hotel, Seoul Gangnam"
+    },
+    {
+     "icon": "📍",
+     "label": "Best location",
+     "hotel": "The Westin Josun Seoul"
+    },
+    {
+     "icon": "🌃",
+     "label": "Best views",
+     "hotel": "Signiel Seoul"
+    },
+    {
+     "icon": "🏯",
+     "label": "Best hanok stay",
+     "hotel": "Nostalgia Hanok Hotel"
+    },
+    {
+     "icon": "💎",
+     "label": "Best value luxury",
+     "hotel": "Le Méridien Seoul Myeongdong"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Seoul luxury hotels at a glance"
+  },
+  {
+   "t": "p",
+   "text": "All 11 hotels in one table. Tap a name to check live prices for your dates."
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "Seoul",
+   "hotels": "all",
+   "zoom": "12",
+   "height": "560",
+   "lead": "Every hotel in this guide on one map, with photos, guest ratings and live prices:"
+  },
+  {
+   "t": "h2",
+   "text": "Which area is best for a luxury hotel in Seoul?"
+  },
+  {
+   "t": "p",
+   "text": "Seoul doesn't have one luxury hotel district. The big names are spread out, and each area gives you a very different trip. Here is the short version before we get to the hotels."
+  },
+  {
+   "t": "compare",
+   "title": "Seoul luxury hotels by area",
+   "items": [
+    {
+     "name": "Myeongdong and City Hall",
+     "label": "Best for first-timers",
+     "best": true,
+     "search": "Myeongdong, Seoul",
+     "specs": {
+      "Subway": "Lines 1, 2 and 4",
+      "Hotels here": "Westin Josun, Le Méridien",
+      "Feel": "Central, shopping, street food"
+     },
+     "pros": [
+      "Walk to Myeongdong and Namdaemun",
+      "Short ride to the palaces"
+     ],
+     "cons": [
+      "Crowded streets",
+      "Smaller hotel grounds"
+     ],
+     "button": "See luxury hotels in Myeongdong"
+    },
+    {
+     "name": "Gangnam and COEX",
+     "label": "Best for modern luxury",
+     "search": "Gangnam, Seoul",
+     "specs": {
+      "Subway": "Lines 2, 3 and 9",
+      "Hotels here": "Josun Palace, Grand InterContinental",
+      "Feel": "Towers, malls, beauty clinics"
+     },
+     "pros": [
+      "Newest five-star hotels",
+      "COEX and Garosu-gil"
+     ],
+     "cons": [
+      "30-40 min to the palaces"
+     ],
+     "button": "See luxury hotels in Gangnam"
+    },
+    {
+     "name": "Jamsil",
+     "label": "Best for views and families",
+     "search": "Jamsil, Seoul",
+     "specs": {
+      "Subway": "Lines 2 and 8",
+      "Hotels here": "Signiel Seoul",
+      "Feel": "Skyscraper, mall, Lotte World"
+     },
+     "pros": [
+      "Korea's tallest building",
+      "Seokchon Lake and Lotte World"
+     ],
+     "cons": [
+      "Far east of the old city"
+     ],
+     "button": "See hotels in Jamsil"
+    },
+    {
+     "name": "Yeouido",
+     "label": "Best for the Han River",
+     "search": "Yeouido, Seoul",
+     "specs": {
+      "Subway": "Lines 5 and 9",
+      "Hotels here": "Conrad Seoul",
+      "Feel": "Business island, riverside parks"
+     },
+     "pros": [
+      "Riverside walks and picnics",
+      "Line 9 express to Gimpo"
+     ],
+     "cons": [
+      "Quiet at night"
+     ],
+     "button": "See hotels in Yeouido"
+    },
+    {
+     "name": "Namsan and Hannam",
+     "label": "Best for a resort feel",
+     "search": "Namsan, Seoul",
+     "specs": {
+      "Subway": "Line 3 and Line 6",
+      "Hotels here": "The Shilla, Grand Hyatt",
+      "Feel": "Green hillside, gardens, pools"
+     },
+     "pros": [
+      "Big grounds and pools",
+      "Calm and leafy"
+     ],
+     "cons": [
+      "Hilly, taxi or shuttle needed"
+     ],
+     "button": "See hotels near Namsan"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Two more areas have one standout luxury stay each: <strong>Dongdaemun</strong> (JW Marriott Dongdaemun Square, for shopping and the DDP) and <strong>Bukchon</strong> (Nostalgia Hanok Hotel, for a traditional house between the palaces). JW Marriott Hotel Seoul sits on its own in Seocho, next to the Express Bus Terminal."
+  },
+  {
+   "t": "img",
+   "query": "Namsan Seoul Tower|남산서울타워",
+   "alt": "N Seoul Tower on Namsan, above central Seoul"
+  },
+  {
+   "t": "h2",
+   "text": "Best luxury hotels in Myeongdong and City Hall"
+  },
+  {
+   "t": "p",
+   "text": "For a first trip, this is the area I'd choose. You can walk to Myeongdong's shops and street food, Namdaemun Market and Deoksugung Palace, and Lines 1, 2 and 4 take you almost anywhere without a change. The two five-star hotels here are a few minutes' walk apart."
+  },
+  {
+   "t": "hotel",
+   "badge": "Luxury",
+   "name": "The Westin Josun Seoul",
+   "booking": "westin-chosun-seoul",
+   "hcid": 383484,
+   "lat": 37.56448,
+   "lng": 126.97964,
+   "price": "$$$",
+   "rating": "9.4",
+   "highlight": "Best location, spa, indoor pool",
+   "area": "Sogong-ro, between City Hall and Myeongdong",
+   "reasons": [
+    "Guest rating 9.4 with 1,300+ reviews; staff and location both 9.6 or higher",
+    "Indoor pool, spa and fitness center",
+    "About five minutes on foot to Myeongdong and City Hall"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/933540061.jpg?k=da2454a4cc129fa62716bc87ab08e4fb13ebc66d46e2eecfbd2d8880a04cdec3",
+   "photo_alt": "A king room with city views at The Westin Josun Seoul",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/430818518.jpg?k=d664a3e098c2f9a5804edfb3822eda94c58437527b61e274d1b00b9bb85bf964",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/719974704.jpg?k=41b122e54d84ce4091dc5416d979f1c2a79343b11243e6315700e9d0764901a7",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/430818635.jpg?k=168e30c74276fa6354f0b7b4077029f618d72c7b2d4a0b57f4d7f29d48e269e5"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "The Westin Josun Seoul is the hotel I recommend most often to first-time visitors who want luxury. The Josun name goes back to 1914, but the hotel itself is modern and calm, set on Sogong-ro between City Hall Plaza and the Myeongdong shopping streets. It's the most central five-star in this guide, and Booking.com guests rate its location 9.6."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> with 1,339 reviews, it has the strongest track record here: staff 9.7, cleanliness and comfort 9.6. Guests keep mentioning how easy it is to walk to Myeongdong and the subway, and how helpful the staff are. The repeated complaint is breakfast: it is pricey if it isn't included, and busy mornings mean a wait for coffee and tables."
+  },
+  {
+   "t": "take",
+   "text": "the safest luxury pick in Seoul. Book a room-only rate and eat breakfast in Myeongdong instead."
+  },
+  {
+   "t": "hotel",
+   "badge": "Luxury",
+   "name": "Le Méridien Seoul Myeongdong",
+   "booking": "le-meridien-seoul-myeongdong",
+   "hcid": 9216906,
+   "lat": 37.56186,
+   "lng": 126.98268,
+   "price": "$$$",
+   "rating": "9.0",
+   "highlight": "Design rooms, indoor pool, best value",
+   "area": "Myeongdong 8na-gil, west side of Myeongdong",
+   "reasons": [
+    "Every room has a city view",
+    "Indoor pool, fitness center and three restaurants",
+    "Often cheaper than The Westin Josun nearby"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/459599650.jpg?k=a5995067ff666e603cc2b18260325fa53c5094d8a1717a38c7f7c42bf914707a",
+   "photo_alt": "A guest room with floor-to-ceiling windows at Le Méridien Seoul Myeongdong",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/742317159.jpg?k=a7befc4cdeff67a5b67ee0052312b1122b3eed33057f108ce2ea6d98bf0fcf86",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/742317209.jpg?k=8402c47313313d99a9c8cc59987059f6f82373ca577e78c2d0065a5d26028b26",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/459599643.jpg?k=fdc39867aaed29f5bc8cc1f5e74a07a3e5fa2301200ea6bbbe23e0e69c1edc7c"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Le Méridien Seoul Myeongdong is the newest of the three and usually the least expensive, which is why it's our best value luxury pick. It sits on the west side of Myeongdong, and every room looks out over the city. The design is playful and modern rather than classic, and there is an indoor pool for an evening swim after shopping."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> staff and comfort both score 9.4, location 9.6. Reviewers describe the rooms as spotless and the beds as very comfortable, and a few mention a steamer and a good air purifier in the room. Two things surprise people: the lobby isn't at street level, so you take an elevator up first, and in some rooms the toilet is in a separate compartment from the shower and sink."
+  },
+  {
+   "t": "take",
+   "text": "the one I'd pick for a stylish, central stay without paying top-tier prices."
+  },
+  {
+   "t": "img",
+   "query": "Myeong-dong|명동",
+   "alt": "Shoppers on a street in Myeongdong, central Seoul"
+  },
+  {
+   "t": "h2",
+   "text": "Best luxury hotels in Gangnam and COEX"
+  },
+  {
+   "t": "p",
+   "text": "Gangnam has the newest and highest-rated luxury hotels in Seoul. The two best are on Teheran-ro and right by COEX in Samseong-dong. Stay here for shopping, K-beauty, COEX events and modern design, and accept a 30 to 40 minute subway ride to the palaces."
+  },
+  {
+   "t": "hotel",
+   "badge": "Top pick",
+   "name": "Josun Palace, a Luxury Collection Hotel, Seoul Gangnam",
+   "booking": "josun-palace-a-luxury-collection-seoul-gangnam",
+   "hcid": 7260148,
+   "lat": 37.50342,
+   "lng": 127.0416,
+   "price": "$$$$",
+   "rating": "9.7",
+   "highlight": "Highest-rated hotel in Seoul",
+   "area": "Teheran-ro, between Yeoksam and Seolleung",
+   "reasons": [
+    "Highest guest rating in this guide: 9.7, with staff at 9.9",
+    "Indoor pool, fitness center, bar and room service",
+    "Big rooms with floor-to-ceiling windows over Gangnam"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/433372206.jpg?k=9143cf088932bce8db761c506932d99bc4016fc4d6b64c094e960273966f6933",
+   "photo_alt": "A king room with floor-to-ceiling city views at Josun Palace Seoul Gangnam",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/433372182.jpg?k=9b615d5bc8c994e02ac2076b0b049eb63de3d656e8b129c869264d211d551629",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/433372203.jpg?k=a7711d298221bd73a74abd6b30e08a35171cb25a0cd077f2897b02573b5bbc71",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/433372219.jpg?k=6101b849825c39487e84f56780f4c2124f13efb3c76d3177c90cd198a8058a1f"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Josun Palace is the best luxury hotel in Seoul by guest rating, and our best overall pick. It is the flagship of the Josun hotel group and part of Marriott's Luxury Collection, so Bonvoy members can earn and use points. The hotel fills the upper floors of a tower on Teheran-ro, and most rooms look straight out over Gangnam through floor-to-ceiling windows."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> almost every subscore is 9.8 or higher, with cleanliness and comfort at 9.9. Guests describe the rooms and bathrooms as very spacious, the service as faultless and the gym as one of the best they have used. The only real drawback is the setting: it is in a business district, so you will ride the subway to most sights."
+  },
+  {
+   "t": "take",
+   "text": "if you want one unforgettable night in Seoul and the budget allows, this is it. Ask for a high floor facing north."
+  },
+  {
+   "t": "hotel",
+   "badge": "Luxury",
+   "name": "Grand InterContinental Seoul Parnas",
+   "booking": "grand-intercontinental-seoul",
+   "hcid": 99219,
+   "lat": 37.5089,
+   "lng": 127.06114,
+   "price": "$$$$",
+   "rating": "8.9",
+   "highlight": "Linked to COEX Mall, indoor pool",
+   "area": "Samseong-dong, by COEX",
+   "reasons": [
+    "Indoor link to COEX Mall and Starfield Library",
+    "Indoor pool, fitness center, bar and room service",
+    "An IHG hotel: earn and use IHG One Rewards points"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/308912504.jpg?k=bf2f73160f2fb1b459fcdf5cb57a900d996aeee7eb8b43b402bbdf18dd1a732e",
+   "photo_alt": "A modern king room with a window seat at Grand InterContinental Seoul Parnas",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/613330264.jpg?k=457db642a4c8c5c3f51e3f7d08635aa676c4a4fe2f6d2b60374639ef014dad6c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/623911109.jpg?k=b2997321b24688920aaf46fd066f1565f39f1dd0a6b2da1e1b650a19dc21edbf",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/330992208.jpg?k=6f0bb07618c22fe1a0fd586402e2e85dabe14138757eac8c237b38373e784e6d"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Grand InterContinental Seoul Parnas is the landmark hotel of the COEX area, about three minutes on foot from Samseong Station. It connects indoors to COEX Mall, so on a rainy or freezing day you can reach Starfield Library, the aquarium and hundreds of shops without stepping outside."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> location scores 9.3 and staff 9.2, and guests like the spacious, modern rooms and a breakfast buffet with plenty of choice. A few reviewers found it busy during big events and wished for more places to eat inside the hotel, though COEX has dozens next door."
+  },
+  {
+   "t": "take",
+   "text": "the best luxury base for COEX, trade fairs and K-pop events in Samseong-dong."
+  },
+  {
+   "t": "img",
+   "query": "Lotte World Tower|롯데월드타워",
+   "alt": "Lotte World Tower, the tallest building in Korea, in Jamsil"
+  },
+  {
+   "t": "h2",
+   "text": "Best for views: Signiel Seoul in Jamsil"
+  },
+  {
+   "t": "p",
+   "text": "If you want the most dramatic view in Seoul, nothing beats sleeping near the top of Lotte World Tower, the tallest building in Korea. Jamsil is east of Gangnam, with Lotte World theme park, Seokchon Lake and a huge mall at the tower's base."
+  },
+  {
+   "t": "hotel",
+   "badge": "Luxury",
+   "name": "Signiel Seoul",
+   "booking": "signiel-seoul",
+   "hcid": 2126729,
+   "lat": 37.51265,
+   "lng": 127.10253,
+   "price": "$$$$",
+   "rating": "9.3",
+   "highlight": "Rooms near the top of Lotte World Tower",
+   "area": "Lotte World Tower, Jamsil",
+   "reasons": [
+    "Rooms high up in Korea's tallest building, with views across the city",
+    "Indoor pool, spa and fitness center",
+    "Four minutes from Jamsil Station; direct access to the mall"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/594198945.jpg?k=20dc6c7b0efd264ee4578f7558a75001ea9c5234c8854e51a3c09aecb6937104",
+   "photo_alt": "A sky-high king room with city views at Signiel Seoul",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/632329680.jpg?k=36d31bafa7480e2d2d7a66b47256152f800c8666bcc3f2f1fe9ec09495d9ff8e",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/721476428.jpg?k=e08b6650ea6ff31c1d34bc7a65be11db1735de7e4b99260073a9005e52d30b18",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/324646810.jpg?k=0f2e4c5bc9d44ea38f1c2d8f3f8da0e0de9293902606acb00d77bb932db5114c"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Signiel Seoul is Lotte's top luxury hotel, set in the upper floors of Lotte World Tower. Every room has a window wall over the city, the Han River or the mountains, and at night the view turns into a carpet of lights. Downstairs you have the Lotte World Mall, the Seoul Sky observation deck and Lotte World theme park."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> comfort (9.7), cleanliness (9.6) and facilities (9.5) are among the best in Seoul, and guests rave about the views, the calm atmosphere and the beautiful bathrooms. The criticisms: the hotel entrance is hard to find from the subway, some signs are missing, and breakfast is expensive. Jamsil is also far from the palaces and old Seoul."
+  },
+  {
+   "t": "take",
+   "text": "the hotel for a honeymoon, proposal or birthday. Pair it with a few nights in Myeongdong for sightseeing."
+  },
+  {
+   "t": "h2",
+   "text": "Best for the Han River: Conrad Seoul in Yeouido"
+  },
+  {
+   "t": "p",
+   "text": "Yeouido is an island in the Han River, Seoul's business and finance district, with the biggest riverside park in the city. Come here for river views, cherry blossoms in April and easy access to Gimpo Airport."
+  },
+  {
+   "t": "hotel",
+   "badge": "Luxury",
+   "name": "Conrad Seoul",
+   "booking": "conrad-seoul",
+   "hcid": 433855,
+   "lat": 37.52533,
+   "lng": 126.92656,
+   "price": "$$$$",
+   "rating": "9.2",
+   "highlight": "Han River views, indoor pool",
+   "area": "IFC Seoul, Yeouido",
+   "reasons": [
+    "Facilities 9.6 and cleanliness 9.7, the highest in this guide after Josun Palace",
+    "Indoor pool, spa and fitness center",
+    "Views over the Han River and the city; connected to IFC Mall"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/584929297.jpg?k=518af7654699205f76205c0748eed2b9be9ca373946edef6838437d9735ac4d8",
+   "photo_alt": "A twin room with city views at Conrad Seoul in Yeouido",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/590904787.jpg?k=fc3a055117b45594091f5f59304fd450ed806a55a265d9c5917eecd7e7175695",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/583606897.jpg?k=7681738747507d91846abb6872e2d1f8534f6abbf701bd87ebf24e0b92e4b143",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/638800164.jpg?k=96e9ee61fb1d5b4b4e25cebc8d9d34248aec56eb73ddbc2f504dfe994c65e539"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Conrad Seoul is Hilton's luxury hotel in the IFC Seoul complex in Yeouido, linked to IFC Mall. Many rooms look over the Han River, and Yeouido Hangang Park is a short walk away for evening strolls, bike rides or a picnic. It suits Hilton Honors members and anyone who wants a quieter, river-side stay."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> facilities score 9.6 and cleanliness 9.7, and guests praise the front desk, the river views and the modern suites. Complaints are minor: some bathroom amenities feel a little dated compared with the rest of the hotel, and Yeouido is a bit far from the main sights, though Line 5 and the Line 9 express are close."
+  },
+  {
+   "t": "take",
+   "text": "the best pick if you are flying in or out of Gimpo, or visiting in cherry blossom season."
+  },
+  {
+   "t": "img",
+   "query": "Yeouido Hangang Park|여의도한강공원",
+   "alt": "Yeouido Hangang Park on the Han River"
+  },
+  {
+   "t": "h2",
+   "text": "Best resort-style luxury: Namsan and Hannam"
+  },
+  {
+   "t": "p",
+   "text": "On the green slopes of Namsan, two hotels feel more like urban resorts than city towers: big grounds, outdoor spaces and pools. The trade-off is that they are hilly and not walkable to the main sights, so you will use the hotel shuttle or taxis."
+  },
+  {
+   "t": "hotel",
+   "badge": "Luxury",
+   "name": "The Shilla Seoul",
+   "booking": "the-shilla",
+   "hcid": 254475,
+   "lat": 37.55612,
+   "lng": 127.00548,
+   "price": "$$$$",
+   "rating": "9.1",
+   "highlight": "Gardens, pools, classic five-star",
+   "area": "Jangchung-dong, foot of Namsan",
+   "reasons": [
+    "Comfort and cleanliness both 9.6; staff 9.5",
+    "Fitness center, pools and landscaped grounds on Namsan",
+    "Shuttle to the nearest subway station"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/893616764.jpg?k=ad1f28b908f67ad11fb7f524aa88183427ad00e715f8853b08055ba44405a847",
+   "photo_alt": "A guest room with a garden view at The Shilla Seoul",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/520676172.jpg?k=9d8131b3b2e0138958e3a2a31a9260d5b5ab310b8bebd5744c926b2cd47a4a3b",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/763425252.jpg?k=3839405da04b6b2d0f7310f018935be0fb78845be14b8b740b48efe62dd2c5c2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/21202297.jpg?k=0e5b12b1d5628b6c2492df6845678838d7c40e5a1bc2f6b84c398078c09e2c47"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "The Shilla Seoul is the grande dame of Seoul luxury, run by the Samsung group's hotel arm and long a favorite of visiting heads of state. It sits on landscaped grounds at the foot of Namsan, with a sculpture garden, a famous bakery and a pool area that guests mention again and again. Dongguk University Station on Line 3 is about six minutes away, and the hotel runs rides to the station."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> comfort and cleanliness score 9.6 and staff 9.5, and guests call the service exceptional and the rooms immaculate. The main complaint is cost: value scores 8.3, and some guests felt nickel-and-dimed. Note that some room types include pool access and others don't, so check the room name before booking."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you want old-school five-star service and a resort feel in the city. Choose a room that includes pool access."
+  },
+  {
+   "t": "hotel",
+   "badge": "Luxury",
+   "name": "Grand Hyatt Seoul",
+   "booking": "grand-hyatt-seoul",
+   "hcid": 679794,
+   "lat": 37.53962,
+   "lng": 126.99652,
+   "price": "$$$",
+   "rating": "8.6",
+   "highlight": "Mountain views, outdoor pool, winter ice rink",
+   "area": "Hannam-dong, south slope of Namsan",
+   "reasons": [
+    "Views over Namsan and the Han River from many rooms",
+    "Pools in summer and an outdoor ice rink in winter",
+    "Fitness center and spa; airport bus stop at the hotel"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/168484050.jpg?k=5f772afc85bca1e39e3bee62e11c730d542832e0ba68ded333e2fae2c15d1413",
+   "photo_alt": "A twin room with Namsan views at Grand Hyatt Seoul",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/946143003.jpg?k=aed93d54c79fde96bdbfdd660e716c116f33600a6c64f9f24251eb820cebd244",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/326510650.jpg?k=967b943e53077369339b97e5a9dc3b8cb463a40b07b29a2097d2c49d44099908",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/195554406.jpg?k=3cbec5bf168de30fba4dc6024a3987de8c1c5502a0703e36940d93d9c3012308"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Grand Hyatt Seoul is a Seoul classic on the south side of Namsan, above Itaewon and Hannam-dong. Its pool and garden turn into an outdoor ice skating rink in winter, and many rooms look across the mountain or down to the Han River. Hangangjin Station on Line 6 is about eight minutes on foot, mostly downhill."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> staff (9.2) and comfort (9.2) score well, and guests love the large rooms, comfortable beds and the views. The drawbacks are real: the hotel is on a steep hill, so walking anywhere is hard work, and value (7.9) is the lowest in this guide. Expect to use taxis."
+  },
+  {
+   "t": "take",
+   "text": "great for a winter trip with the ice rink, or for a relaxing stay near Itaewon's restaurants. Not for travelers who want to walk everywhere."
+  },
+  {
+   "t": "h2",
+   "text": "Best for shopping: JW Marriott Dongdaemun Square"
+  },
+  {
+   "t": "p",
+   "text": "Dongdaemun is Seoul's fashion district, with wholesale markets open late into the night, Dongdaemun Design Plaza (DDP) and Heunginjimun Gate. It is also on four subway lines, so it is a well-connected base for sightseeing."
+  },
+  {
+   "t": "hotel",
+   "badge": "Luxury",
+   "name": "JW Marriott Dongdaemun Square Seoul",
+   "booking": "jw-marriott-dongdaemun-square-seoul",
+   "hcid": 842439,
+   "lat": 37.57043,
+   "lng": 127.0088,
+   "price": "$$$",
+   "rating": "9.1",
+   "highlight": "Views over Heunginjimun, pool, jazz bar",
+   "area": "Next to Heunginjimun Gate, Dongdaemun",
+   "reasons": [
+    "Five minutes from Dongdaemun Station (Lines 1 and 4)",
+    "Indoor pool, spa, fitness center and jazz bar",
+    "Staff 9.7: among the best service scores in Seoul"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/446558672.jpg?k=5504a943f9900e1c2007d5db683f607267ee86d00525d095f8cfe2d788ff8bed",
+   "photo_alt": "A king room with big windows at JW Marriott Dongdaemun Square Seoul",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/774417408.jpg?k=c4a190947101944113975641d98754cb848ca8f4a7a41b0fddfde8b74b1d2768",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/446558706.jpg?k=e2fa2630879864a0b7adda228f0d31fdf511b0f17deea07960aa093f1e38327f",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/430871396.jpg?k=27cf0af542cdde88311c9730f8c26d71d269496bddcb127711e29df9f3d08d4e"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "JW Marriott Dongdaemun Square Seoul faces Heunginjimun, one of Seoul's old city gates, and some rooms look straight out over it and the Naksan city wall. DDP and the Dongdaemun shopping malls are a few minutes away on foot, and Dongdaemun Station is about five minutes from the door."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> staff score 9.7 and comfort 9.5, and guests highlight friendly service, an excellent breakfast, a beautiful pool and the jazz bar. On the downside, lounge and bar service can be slow at busy times, and one guest found a room booked for three was set up for two, so confirm extra beds."
+  },
+  {
+   "t": "take",
+   "text": "a great-value JW with a view you can't get anywhere else. Perfect for shoppers and night owls."
+  },
+  {
+   "t": "img",
+   "query": "Heunginjimun|흥인지문",
+   "alt": "Heunginjimun Gate in Dongdaemun, lit up at night"
+  },
+  {
+   "t": "h2",
+   "text": "Best for Gangnam shopping on a budget: JW Marriott Hotel Seoul"
+  },
+  {
+   "t": "p",
+   "text": "Seocho, on the west side of Gangnam, has one big luxury hotel right on top of a major transit hub."
+  },
+  {
+   "t": "hotel",
+   "badge": "Luxury",
+   "name": "JW Marriott Hotel Seoul",
+   "booking": "jw-marriott-seoul",
+   "hcid": 282994,
+   "lat": 37.50358,
+   "lng": 127.00455,
+   "price": "$$$$",
+   "rating": "9.1",
+   "highlight": "On top of the Express Bus Terminal",
+   "area": "Banpo-dong, Express Bus Terminal",
+   "reasons": [
+    "Three minutes from Express Bus Terminal Station (Lines 3, 7 and 9)",
+    "Fitness center and spa",
+    "Next to the Shinsegae Gangnam department store and an underground shopping mall"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/766275481.jpg?k=a9e8dc85cad8af7ba26c52b262f10b336c404d603f92734925c7c74ee28d1622",
+   "photo_alt": "A king room with a sitting area at JW Marriott Hotel Seoul",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/879905700.jpg?k=d926a0ab161765a3bc84a72a787d54508bcd3213fb32e36d29ba59431713c223",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/426605893.jpg?k=c258fe980d9109ddfef0e44ee144a20c4deed54e6b01d476b5d6245f13679653",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/426605894.jpg?k=dd26bc4a8ca24026a069d22b65b2b9843e7addd9b7122e4d5c6f7d6d5a4eaf1e"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "JW Marriott Hotel Seoul sits in the Central City complex next to the Express Bus Terminal, with the Shinsegae Gangnam department store and the underground shopping arcade on its doorstep. Three subway lines meet here, including the Line 9 express to Gimpo Airport and Line 3 to the palaces, which makes it one of the best-connected luxury hotels in Seoul."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> comfort and cleanliness score 9.5 and staff 9.4, and guests often say there was nothing to dislike. The small complaints: the shutter-style bathroom door lets light through, the bathroom lighting is dim for makeup, and self-parking can be hard to find in a busy complex."
+  },
+  {
+   "t": "take",
+   "text": "the most practical luxury hotel in Seoul for day trips by bus and easy subway connections."
+  },
+  {
+   "t": "h2",
+   "text": "Best hanok stay: Nostalgia Hanok Hotel in Bukchon"
+  },
+  {
+   "t": "p",
+   "text": "For something you can only do in Seoul, swap the tower for a traditional Korean house. Bukchon sits between Gyeongbokgung and Changdeokgung palaces, and a private hanok is the most memorable luxury stay in the city."
+  },
+  {
+   "t": "hotel",
+   "badge": "Hanok",
+   "name": "Nostalgia Hanok Hotel",
+   "booking": "nostalgia-hanok",
+   "hcid": 13585179,
+   "lat": 37.58108,
+   "lng": 126.98529,
+   "price": "$$$$",
+   "rating": "9.5",
+   "highlight": "Private luxury hanok in Bukchon",
+   "area": "Bukchon, between the palaces",
+   "reasons": [
+    "A restored hanok with modern bathrooms, booked as a whole house",
+    "Guest rating 9.5; staff and cleanliness 9.6",
+    "About eight minutes on foot to Anguk Station (Line 3)"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/646420100.jpg?k=94cdf2dd8255263f1b0afdddb764a276bc160877206ddfc773a975a797b29599",
+   "photo_alt": "A floor-bed room with wooden beams at Nostalgia Hanok Hotel in Bukchon",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/682782277.jpg?k=4ca6c1490187bd60c5cdd825d8c3ff76c3c0bdd8c7f3471c16003a67fd2d764e",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/646420151.jpg?k=7e4105503f1aabffee01f066f02f337ecfe70bd067a22276969a97f77ba3de6f",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/646420112.jpg?k=61004169fa080efbf8d7d7acc43b77a78ea69e0140f4b6112231bff2d728819e"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Nostalgia Hanok Hotel is a small, beautifully restored hanok in Bukchon, with wooden beams, a courtyard and modern glass bathrooms. You stay in the house privately, so it works for couples, families and small groups. The palaces, Bukchon's alleys, Insadong and the cafes of Samcheong-dong are all walkable."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> guests call it quiet, spotless and an \"exquisite little jewel,\" and value scores 9.0, the highest among the luxury stays here. Keep in mind what a hanok is like: the second bedroom is small, there is no big-hotel service like a pool or room service, and a guest wished for window shades and more privacy."
+  },
+  {
+   "t": "take",
+   "text": "the stay that people remember most from a Seoul trip. Book two nights here and the rest in a hotel tower."
+  },
+  {
+   "t": "img",
+   "query": "Bukchon Hanok Village|북촌한옥마을",
+   "alt": "Traditional hanok roofs in Bukchon Hanok Village"
+  },
+  {
+   "t": "h2",
+   "text": "Best luxury hotel in Seoul for your type of trip"
+  },
+  {
+   "t": "p",
+   "text": "Here is how the 11 hotels line up for different kinds of trips."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>First trip to Seoul:</strong> The Westin Josun or Le Méridien Seoul Myeongdong, both walkable to Myeongdong.",
+    "<strong>Honeymoon or special occasion:</strong> Signiel Seoul for the views, or Josun Palace for the service.",
+    "<strong>Families:</strong> Signiel Seoul near Lotte World, or Conrad Seoul by the riverside park.",
+    "<strong>Shopping:</strong> JW Marriott Dongdaemun Square or JW Marriott Hotel Seoul.",
+    "<strong>Pools and a resort feel:</strong> The Shilla Seoul or Grand Hyatt Seoul.",
+    "<strong>Gimpo Airport flights:</strong> Conrad Seoul or JW Marriott Hotel Seoul, both near the Line 9 express.",
+    "<strong>A uniquely Korean stay:</strong> Nostalgia Hanok Hotel in Bukchon.",
+    "<strong>Hotel loyalty points:</strong> Marriott (Josun Palace, Westin Josun, Le Méridien, both JWs), Hyatt (Grand Hyatt), IHG (Grand InterContinental) and Hilton (Conrad)."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Is a luxury hotel in Seoul worth it?"
+  },
+  {
+   "t": "p",
+   "text": "Compared with Tokyo, Hong Kong or Singapore, Seoul's five-star hotels are often good value, especially outside spring and autumn. For the price of a small room in many Asian capitals, you can get a large room with a pool, spa and city views here."
+  },
+  {
+   "t": "p",
+   "text": "Where luxury pays off most in Seoul: big rooms after long days of walking, a pool or sauna in the cold winter, a concierge who can book restaurants that only take Korean phone numbers, and a central location that saves time every day. Where it pays off least: if you will only sleep in the room, a mid-range hotel near a station gives you most of the benefits. See our <a href=\"/hotels-in-myeongdong/\">Myeongdong hotel guide</a> and <a href=\"/hotels-in-gangnam/\">Gangnam hotel guide</a> for cheaper options in the same areas."
+  },
+  {
+   "t": "h2",
+   "text": "When to book a luxury hotel in Seoul"
+  },
+  {
+   "t": "p",
+   "text": "Luxury hotels in Seoul are busiest in spring (late March to May, with cherry blossoms in early April), autumn (September to November, with fall colors) and during big concerts and trade fairs. Year-end and Lunar New Year can also be expensive. Winter (December to February) and the rainy season in July usually bring the best deals."
+  },
+  {
+   "t": "p",
+   "text": "We don't list fixed prices because luxury rates change daily. As a rule, book four to eight weeks ahead for peak season, compare at least two sites, and choose a free-cancellation rate so you can rebook if the price drops. Check whether breakfast is included: hotel breakfast in Seoul is expensive, and many guests say they would rather eat out."
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "Split your stay",
+   "text": "Many travelers combine two hotels: a few nights in Myeongdong or Bukchon for the palaces and street food, then a splurge at Signiel, Josun Palace or Conrad for the views. Moving hotels in Seoul is easy by taxi or subway."
+  },
+  {
+   "t": "h2",
+   "text": "Tips for booking a luxury hotel in Seoul"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Check the nearest station.</strong> Some famous hotels, like Grand Hyatt and The Shilla, are on hills and need a taxi or shuttle.",
+    "<strong>Read the room name.</strong> At some hotels, pool or lounge access depends on the room type.",
+    "<strong>Ask about the view.</strong> High-floor and river-view rooms cost more but make the biggest difference at Signiel and Conrad.",
+    "<strong>Use your points.</strong> Most hotels here belong to Marriott, Hyatt, IHG or Hilton, so status perks can be worth more than a small discount.",
+    "<strong>Book restaurants early.</strong> Ask the concierge to reserve popular restaurants before you arrive.",
+    "<strong>Pick free cancellation.</strong> Luxury prices move a lot; a flexible rate lets you rebook."
+   ]
+  },
+  {
+   "t": "faq",
+   "title": "Luxury hotels in Seoul: FAQ",
+   "items": [
+    {
+     "q": "What is the best luxury hotel in Seoul?",
+     "a": "Josun Palace, a Luxury Collection Hotel, in Gangnam has the highest guest rating among Seoul's five-star hotels (9.7 on Booking.com). For a central location, The Westin Josun Seoul is the top choice, and Signiel Seoul has the best views."
+    },
+    {
+     "q": "Which area of Seoul is best for luxury hotels?",
+     "a": "Myeongdong and City Hall are best for first-timers who want to walk to sights. Gangnam has the newest, highest-rated hotels, Jamsil has the views and Yeouido has the Han River."
+    },
+    {
+     "q": "Which Seoul luxury hotel has the best view?",
+     "a": "Signiel Seoul, in the upper floors of Lotte World Tower, has the most dramatic views. Conrad Seoul is best for Han River views."
+    },
+    {
+     "q": "Which luxury hotels in Seoul have a pool?",
+     "a": "Most of them, including Josun Palace, Signiel, Conrad, The Westin Josun, Le Méridien Myeongdong, JW Marriott Dongdaemun Square, Grand InterContinental, The Shilla and Grand Hyatt. At The Shilla, pool access depends on the room type."
+    },
+    {
+     "q": "Is there a luxury hanok hotel in Seoul?",
+     "a": "Yes. Nostalgia Hanok Hotel in Bukchon is a restored private hanok with modern bathrooms, about eight minutes on foot from Anguk Station, with a 9.5 guest rating."
+    },
+    {
+     "q": "How much is a luxury hotel in Seoul per night?",
+     "a": "It depends heavily on the date and room. Rates are lowest in winter and highest in spring, autumn and during big events. Check live prices for your dates with the links in this guide."
+    },
+    {
+     "q": "Is Signiel or Josun Palace better?",
+     "a": "Josun Palace has slightly higher guest ratings and a more central Gangnam location. Signiel wins on views and is better for families visiting Lotte World. Both are excellent for a special occasion."
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

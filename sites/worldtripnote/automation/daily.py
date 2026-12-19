@@ -50,7 +50,7 @@ def wtn(cmd, spec):
 
 def cmd_next():
     cal = load_cal()
-    item = next((x for x in cal['queue'] if x.get('status') == 'queued'), None)
+    item = next((x for x in cal['queue'] if x.get('status') == 'queued' and not x.get('needs')), None)
     if not item:
         say('calendar is empty: nothing to write today')
         return 0

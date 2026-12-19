@@ -1,0 +1,384 @@
+{
+ "media": {
+  "hotel-westin-chosun-seoul": {
+   "id": 440,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-westin-chosun-seoul.webp",
+   "w": 2048,
+   "h": 1367
+  },
+  "hotel-westin-chosun-seoul-g1": {
+   "id": 441,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-westin-chosun-seoul-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-westin-chosun-seoul-g2": {
+   "id": 442,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-westin-chosun-seoul-g2.webp",
+   "w": 900,
+   "h": 599
+  },
+  "hotel-westin-chosun-seoul-g3": {
+   "id": 443,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-westin-chosun-seoul-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-lotte-seoul-seoul": {
+   "id": 444,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-lotte-seoul-seoul.webp",
+   "w": 2048,
+   "h": 1367
+  },
+  "hotel-lotte-seoul-seoul-g1": {
+   "id": 445,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-lotte-seoul-seoul-g1.webp",
+   "w": 614,
+   "h": 768
+  },
+  "hotel-lotte-seoul-seoul-g2": {
+   "id": 446,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-lotte-seoul-seoul-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-lotte-seoul-seoul-g3": {
+   "id": 447,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-lotte-seoul-seoul-g3.webp",
+   "w": 900,
+   "h": 506
+  },
+  "hotel-le-meridien-seoul-myeongdong": {
+   "id": 448,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-le-meridien-seoul-myeongdong.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-le-meridien-seoul-myeongdong-g1": {
+   "id": 449,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-le-meridien-seoul-myeongdong-g1.webp",
+   "w": 900,
+   "h": 592
+  },
+  "hotel-le-meridien-seoul-myeongdong-g2": {
+   "id": 450,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-le-meridien-seoul-myeongdong-g2.webp",
+   "w": 900,
+   "h": 672
+  },
+  "hotel-le-meridien-seoul-myeongdong-g3": {
+   "id": 451,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-le-meridien-seoul-myeongdong-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-josun-palace-a-luxury-collection-seoul-gangnam": {
+   "id": 452,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-josun-palace-a-luxury-collection-seoul-gangnam.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-josun-palace-a-luxury-collection-seoul-gangnam-g1": {
+   "id": 453,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-josun-palace-a-luxury-collection-seoul-gangnam-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-josun-palace-a-luxury-collection-seoul-gangnam-g2": {
+   "id": 454,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-josun-palace-a-luxury-collection-seoul-gangnam-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-josun-palace-a-luxury-collection-seoul-gangnam-g3": {
+   "id": 455,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-josun-palace-a-luxury-collection-seoul-gangnam-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-grand-intercontinental-seoul": {
+   "id": 456,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-grand-intercontinental-seoul.webp",
+   "w": 2048,
+   "h": 1369
+  },
+  "hotel-grand-intercontinental-seoul-g1": {
+   "id": 457,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-grand-intercontinental-seoul-g1.webp",
+   "w": 900,
+   "h": 593
+  },
+  "hotel-grand-intercontinental-seoul-g2": {
+   "id": 458,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-grand-intercontinental-seoul-g2.webp",
+   "w": 900,
+   "h": 606
+  },
+  "hotel-grand-intercontinental-seoul-g3": {
+   "id": 459,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-grand-intercontinental-seoul-g3.webp",
+   "w": 900,
+   "h": 614
+  },
+  "hotel-park-hyatt-seoul": {
+   "id": 460,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-park-hyatt-seoul.webp",
+   "w": 2048,
+   "h": 1602
+  },
+  "hotel-park-hyatt-seoul-g1": {
+   "id": 461,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-park-hyatt-seoul-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-park-hyatt-seoul-g2": {
+   "id": 462,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-park-hyatt-seoul-g2.webp",
+   "w": 900,
+   "h": 718
+  },
+  "hotel-park-hyatt-seoul-g3": {
+   "id": 463,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-park-hyatt-seoul-g3.webp",
+   "w": 900,
+   "h": 738
+  },
+  "hotel-andaz-seoul-gangnam": {
+   "id": 464,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-andaz-seoul-gangnam.webp",
+   "w": 2048,
+   "h": 1371
+  },
+  "hotel-andaz-seoul-gangnam-g1": {
+   "id": 465,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-andaz-seoul-gangnam-g1.webp",
+   "w": 900,
+   "h": 654
+  },
+  "hotel-andaz-seoul-gangnam-g2": {
+   "id": 466,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-andaz-seoul-gangnam-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-andaz-seoul-gangnam-g3": {
+   "id": 467,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-andaz-seoul-gangnam-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-signiel-seoul": {
+   "id": 468,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-signiel-seoul.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-signiel-seoul-g1": {
+   "id": 469,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-signiel-seoul-g1.webp",
+   "w": 900,
+   "h": 506
+  },
+  "hotel-signiel-seoul-g2": {
+   "id": 470,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-signiel-seoul-g2.webp",
+   "w": 900,
+   "h": 606
+  },
+  "hotel-signiel-seoul-g3": {
+   "id": 471,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-signiel-seoul-g3.webp",
+   "w": 900,
+   "h": 599
+  },
+  "hotel-conrad-seoul": {
+   "id": 472,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-conrad-seoul.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-conrad-seoul-g1": {
+   "id": 473,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-conrad-seoul-g1.webp",
+   "w": 900,
+   "h": 413
+  },
+  "hotel-conrad-seoul-g2": {
+   "id": 474,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-conrad-seoul-g2.webp",
+   "w": 900,
+   "h": 599
+  },
+  "hotel-conrad-seoul-g3": {
+   "id": 475,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-conrad-seoul-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-the-shilla": {
+   "id": 476,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-the-shilla.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-the-shilla-g1": {
+   "id": 477,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-the-shilla-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-the-shilla-g2": {
+   "id": 478,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-the-shilla-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-the-shilla-g3": {
+   "id": 479,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-the-shilla-g3.webp",
+   "w": 900,
+   "h": 599
+  },
+  "hotel-grand-hyatt-seoul": {
+   "id": 480,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-grand-hyatt-seoul.webp",
+   "w": 2048,
+   "h": 1214
+  },
+  "hotel-grand-hyatt-seoul-g1": {
+   "id": 481,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-grand-hyatt-seoul-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-grand-hyatt-seoul-g2": {
+   "id": 482,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-grand-hyatt-seoul-g2.webp",
+   "w": 900,
+   "h": 693
+  },
+  "hotel-grand-hyatt-seoul-g3": {
+   "id": 483,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-grand-hyatt-seoul-g3.webp",
+   "w": 900,
+   "h": 621
+  },
+  "hotel-jw-marriott-dongdaemun-square-seoul": {
+   "id": 484,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-jw-marriott-dongdaemun-square-seoul.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-jw-marriott-dongdaemun-square-seoul-g1": {
+   "id": 485,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-jw-marriott-dongdaemun-square-seoul-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-jw-marriott-dongdaemun-square-seoul-g2": {
+   "id": 486,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-jw-marriott-dongdaemun-square-seoul-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-jw-marriott-dongdaemun-square-seoul-g3": {
+   "id": 487,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-jw-marriott-dongdaemun-square-seoul-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-jw-marriott-seoul": {
+   "id": 488,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-jw-marriott-seoul.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-jw-marriott-seoul-g1": {
+   "id": 489,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-jw-marriott-seoul-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-jw-marriott-seoul-g2": {
+   "id": 490,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-jw-marriott-seoul-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-jw-marriott-seoul-g3": {
+   "id": 491,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-jw-marriott-seoul-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-nostalgia-hanok": {
+   "id": 492,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-nostalgia-hanok.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-nostalgia-hanok-g1": {
+   "id": 493,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-nostalgia-hanok-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-nostalgia-hanok-g2": {
+   "id": 494,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-nostalgia-hanok-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-nostalgia-hanok-g3": {
+   "id": 495,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-hotel-nostalgia-hanok-g3.webp",
+   "w": 577,
+   "h": 768
+  },
+  "featured": {
+   "id": 496,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-featured-632329680.webp",
+   "w": 1999,
+   "h": 1125
+  },
+  "img-myeong-dong": {
+   "id": 497,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-img-myeong-dong.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "img-lotte-world-tower": {
+   "id": 498,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-img-lotte-world-tower.webp",
+   "w": 940,
+   "h": 542
+  },
+  "img-yeouido-hangang-park": {
+   "id": 499,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-img-yeouido-hangang-park.webp",
+   "w": 940,
+   "h": 626
+  },
+  "img-heunginjimun": {
+   "id": 500,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-img-heunginjimun.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "img-bukchon-hanok-village": {
+   "id": 501,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-img-bukchon-hanok-village.webp",
+   "w": 1280,
+   "h": 854
+  },
+  "img-namsan-seoul-tower": {
+   "id": 502,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/luxury-hotels-in-seoul-img-namsan-seoul-tower.webp",
+   "w": 940,
+   "h": 627
+  }
+ },
+ "translation_of_id": 503,
+ "post_id": 513
+}

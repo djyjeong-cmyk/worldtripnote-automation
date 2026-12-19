@@ -1,0 +1,84 @@
+{
+ "media": {
+  "featured": {
+   "id": 210,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/dmz-tour-from-seoul-featured.webp",
+   "w": 1600,
+   "h": 1200
+  },
+  "img-third-tunnel": {
+   "id": 211,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/dmz-tour-from-seoul-img-third-tunnel.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "img-dora-observatory": {
+   "id": 212,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/dmz-tour-from-seoul-img-dora-observatory.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "img-dorasan-station": {
+   "id": 213,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/dmz-tour-from-seoul-img-dorasan-station.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "img-gamaksan-suspension-bridge": {
+   "id": 214,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/dmz-tour-from-seoul-img-gamaksan-suspension-bridge.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "img-odusan-unification-observatory": {
+   "id": 215,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/dmz-tour-from-seoul-img-odusan-unification-observatory.webp",
+   "w": 940,
+   "h": 423
+  },
+  "img-majang-lake": {
+   "id": 216,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/dmz-tour-from-seoul-img-majang-lake.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "img-imjingak-peace-gondola": {
+   "id": 217,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/dmz-tour-from-seoul-img-imjingak-peace-gondola.webp",
+   "w": 940,
+   "h": 626
+  },
+  "img-imjingak-peace-nuri-park": {
+   "id": 218,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/dmz-tour-from-seoul-img-imjingak-peace-nuri-park.webp",
+   "w": 1280,
+   "h": 854
+  },
+  "img-heyri": {
+   "id": 219,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/dmz-tour-from-seoul-img-heyri.webp",
+   "w": 940,
+   "h": 627
+  },
+  "img-imjin-river": {
+   "id": 220,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/dmz-tour-from-seoul-img-imjin-river.webp",
+   "w": 1280,
+   "h": 854
+  },
+  "img-imjingak": {
+   "id": 221,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/dmz-tour-from-seoul-img-imjingak.webp",
+   "w": 940,
+   "h": 627
+  },
+  "img-imjingak-tourist-site": {
+   "id": 222,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/dmz-tour-from-seoul-img-imjingak-tourist-site.webp",
+   "w": 1280,
+   "h": 853
+  }
+ },
+ "translation_of_id": 223,
+ "post_id": 224
+}

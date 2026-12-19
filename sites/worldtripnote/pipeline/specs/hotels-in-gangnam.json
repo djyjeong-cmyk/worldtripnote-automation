@@ -1,0 +1,990 @@
+{
+ "slug": "hotels-in-gangnam",
+ "title": "Best Hotels in Gangnam, Seoul: Where to Stay by Budget (2026)",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "seoul",
+ "keyword": "hotels in gangnam",
+ "checked": "2026-12-19",
+ "excerpt": "The best hotels in Gangnam by budget, from luxury towers by COEX to great-value small hotels, plus which area to pick and airport transfers.",
+ "summary": [
+  "Josun Palace is the highest-rated hotel in Gangnam; Grand InterContinental and The Westin are the picks for COEX.",
+  "voco Seoul Gangnam and AC Hotel by Marriott are the best mid-range choices; Eliena Hotel is the best value.",
+  "Stay near Line 2 or the Line 9 express. Line 9 runs straight to Gimpo Airport."
+ ],
+ "cta": {
+  "label": "Compare hotels in Gangnam",
+  "search": "Gangnam, Seoul",
+  "button": "See Gangnam hotels",
+  "note": "Prices change daily; check your dates."
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/409143054.jpg?k=2e65ea2a4bd321768e91741df75162d8ae60256c808a36fd1521c53ebe79ab89",
+  "alt": "The Samseong-dong skyline around COEX at dusk",
+  "credit": "Photo: Grand InterContinental Seoul Parnas"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>Gangnam is the best place to stay in Seoul if you want modern hotels, big shopping malls, K-beauty clinics and easy subway links on the south side of the Han River.</strong> It is also where you will find some of the city's highest-rated luxury hotels, many of them right on top of a subway station."
+  },
+  {
+   "t": "p",
+   "text": "This guide sorts the best hotels in Gangnam by budget, from five-star towers by COEX to small, spotless hotels that cost far less. It also explains which part of Gangnam suits you, because the district is big: Gangnam Station, COEX and Garosu-gil feel like three different neighborhoods."
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "How we chose",
+   "text": "We looked at walking distance to the nearest subway station, guest reviews and review subscores on Booking.com, the facilities each hotel actually lists, and price level. Hotels can't pay to be listed. Prices change daily, so we show a price level instead of a fixed price and link to live rates."
+  },
+  {
+   "t": "picks",
+   "title": "Short on time? Our top hotel picks in Gangnam",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "Best luxury hotel",
+     "hotel": "Josun Palace, a Luxury Collection Hotel, Seoul Gangnam"
+    },
+    {
+     "icon": "🏬",
+     "label": "Best for COEX",
+     "hotel": "Grand InterContinental Seoul Parnas"
+    },
+    {
+     "icon": "🛍️",
+     "label": "Best for Garosu-gil and Apgujeong",
+     "hotel": "Andaz Seoul Gangnam"
+    },
+    {
+     "icon": "⭐",
+     "label": "Best mid-range",
+     "hotel": "voco Seoul Gangnam by IHG"
+    },
+    {
+     "icon": "🚇",
+     "label": "Best for the subway",
+     "hotel": "AC Hotel by Marriott Seoul Gangnam"
+    },
+    {
+     "icon": "♨️",
+     "label": "Best with a public bath",
+     "hotel": "Dormy Inn SEOUL Gangnam"
+    },
+    {
+     "icon": "💎",
+     "label": "Best value",
+     "hotel": "Eliena Hotel Seoul Gangnam"
+    },
+    {
+     "icon": "💰",
+     "label": "Best small hotel",
+     "hotel": "GOYOO INN & homes"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Gangnam hotels at a glance"
+  },
+  {
+   "t": "p",
+   "text": "Every hotel in this guide in one table. Tap a name to check live prices for your dates."
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "Gangnam",
+   "hotels": "all",
+   "zoom": "14",
+   "height": "560",
+   "lead": "All the hotels in this guide on one map, with photos, guest ratings and live prices:"
+  },
+  {
+   "t": "h2",
+   "text": "Which part of Gangnam should you stay in?"
+  },
+  {
+   "t": "p",
+   "text": "\"Gangnam\" can mean the whole district south of the river or just the busy streets around Gangnam Station. For hotels, it helps to think of four areas, all linked by subway and none more than 15 minutes apart by taxi outside rush hour."
+  },
+  {
+   "t": "compare",
+   "title": "Gangnam by area",
+   "items": [
+    {
+     "name": "Gangnam Station and Teheran-ro",
+     "label": "Best for first-timers",
+     "best": true,
+     "search": "Gangnam Station, Seoul",
+     "specs": {
+      "Subway": "Gangnam, Yeoksam, Seolleung (Line 2)",
+      "Airport": "Limousine bus, or AREX + subway",
+      "Feel": "Busy, offices, food and nightlife"
+     },
+     "pros": [
+      "Line 2 to most of Seoul",
+      "Huge choice of restaurants"
+     ],
+     "cons": [
+      "Crowded, few sights"
+     ],
+     "button": "See hotels near Gangnam Station"
+    },
+    {
+     "name": "Samseong and COEX",
+     "label": "Best for shopping and events",
+     "search": "COEX, Seoul",
+     "specs": {
+      "Subway": "Samseong (Line 2), Bongeunsa (Line 9)",
+      "Airport": "Limousine bus, or AREX + Line 9",
+      "Feel": "Malls, business, temples"
+     },
+     "pros": [
+      "COEX Mall and Starfield Library",
+      "Top luxury hotels"
+     ],
+     "cons": [
+      "Pricier",
+      "Busy during big events"
+     ],
+     "button": "See hotels near COEX"
+    },
+    {
+     "name": "Sinsa and Garosu-gil",
+     "label": "Best for cafes and boutiques",
+     "search": "Sinsa-dong, Seoul",
+     "specs": {
+      "Subway": "Sinsa (Line 3, Sinbundang)",
+      "Airport": "Limousine bus or taxi",
+      "Feel": "Tree-lined streets, cafes"
+     },
+     "pros": [
+      "Walkable and stylish",
+      "Line 3 to the palaces"
+     ],
+     "cons": [
+      "Fewer big hotels"
+     ],
+     "button": "See hotels near Garosu-gil"
+    },
+    {
+     "name": "Apgujeong and Cheongdam",
+     "label": "Best for luxury shopping",
+     "search": "Cheongdam-dong, Seoul",
+     "specs": {
+      "Subway": "Apgujeong (Line 3), Apgujeong Rodeo",
+      "Airport": "Limousine bus or taxi",
+      "Feel": "Designer stores, upscale dining"
+     },
+     "pros": [
+      "Rodeo Street and flagship stores",
+      "Quieter nights"
+     ],
+     "cons": [
+      "Spread out",
+      "Expensive dining"
+     ],
+     "button": "See hotels in Cheongdam"
+    }
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Gangnam Station|강남역",
+   "alt": "The Gangnam Station intersection at night, seen from above"
+  },
+  {
+   "t": "h2",
+   "text": "Getting to Gangnam from the airport"
+  },
+  {
+   "t": "p",
+   "text": "Gangnam is about an hour from Incheon Airport without traffic. There is no direct airport train to Gangnam, so most travelers choose between the airport limousine bus and a train with one change."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Airport limousine bus:</strong> several routes run from Incheon Airport to stops in Gangnam, including major hotels and stations. It is the easiest option with luggage. Check the current route numbers at the airport bus counters or on the Incheon Airport website, because routes change.",
+    "<strong>AREX + Line 9:</strong> take the AREX all-stop train to Gimpo Airport, then change to the Line 9 express. Line 9 express trains stop at Sinnonhyeon, Seonjeongneung and Bongeunsa, which are close to many hotels in this guide.",
+    "<strong>From Gimpo Airport:</strong> if you fly in from Japan or Taiwan, you may land at Gimpo. The Line 9 express runs straight from Gimpo Airport into Gangnam, with no change.",
+    "<strong>Taxi:</strong> the most comfortable but the priciest choice, and slow at rush hour. The Kakao T app lets you book in English."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Hotels near Line 9 stations, such as Dormy Inn SEOUL Gangnam and The Westin Seoul Parnas, are the easiest to reach from Gimpo. For the limousine bus, check whether your hotel is on a route or a short walk from a stop."
+  },
+  {
+   "t": "h3",
+   "text": "Getting around from Gangnam"
+  },
+  {
+   "t": "p",
+   "text": "Line 2 is the workhorse. From Gangnam, Yeoksam, Seolleung or Samseong you can ride the loop line to Jamsil for Lotte World, to City Hall and Euljiro for Myeongdong, and all the way round to Hongdae. Line 3 from Sinsa and Apgujeong runs north across the river to Anguk and Gyeongbokgung for the palaces and Bukchon."
+  },
+  {
+   "t": "p",
+   "text": "Line 9 connects Gangnam to Yeouido and Gimpo Airport, and the Sinbundang Line links Gangnam Station and Sinsa. Taxis are everywhere, but traffic on Teheran-ro and the Gangnam-daero main road can be slow from 5 to 8 p.m."
+  },
+  {
+   "t": "h2",
+   "text": "Best luxury hotels in Gangnam"
+  },
+  {
+   "t": "p",
+   "text": "Gangnam has more five-star hotels than any other part of Seoul, and most are in two clusters: along Teheran-ro and around COEX in Samseong-dong. These are the best-rated, each with an indoor pool and a fitness center."
+  },
+  {
+   "t": "img",
+   "query": "COEX|코엑스",
+   "alt": "Shops inside Starfield COEX Mall in Samseong-dong"
+  },
+  {
+   "t": "hotel",
+   "badge": "Luxury",
+   "name": "Josun Palace, a Luxury Collection Hotel, Seoul Gangnam",
+   "booking": "josun-palace-a-luxury-collection-seoul-gangnam",
+   "hcid": 7260148,
+   "lat": 37.50342,
+   "lng": 127.0416,
+   "price": "$$$$",
+   "rating": "9.7",
+   "highlight": "Top-rated, indoor pool, city views",
+   "area": "Teheran-ro, between Yeoksam and Seolleung",
+   "reasons": [
+    "Highest guest rating in this guide: 9.7, with staff at 9.9",
+    "Indoor pool, fitness center, bar and room service",
+    "Big rooms with floor-to-ceiling windows over Gangnam"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/433372206.jpg?k=9143cf088932bce8db761c506932d99bc4016fc4d6b64c094e960273966f6933",
+   "photo_alt": "A king room with floor-to-ceiling city views at Josun Palace Seoul Gangnam",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/433372182.jpg?k=9b615d5bc8c994e02ac2076b0b049eb63de3d656e8b129c869264d211d551629",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/433372203.jpg?k=a7711d298221bd73a74abd6b30e08a35171cb25a0cd077f2897b02573b5bbc71",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/433372219.jpg?k=6101b849825c39487e84f56780f4c2124f13efb3c76d3177c90cd198a8058a1f"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Josun Palace is the highest-rated hotel in Gangnam and one of the best in Seoul. It is the luxury flagship of the Josun hotel group and part of Marriott's Luxury Collection, so you can earn and use Bonvoy points. The hotel occupies the upper floors of a tower on Teheran-ro, and most rooms look straight out over the city."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> almost every subscore is 9.8 or higher, including cleanliness and comfort at 9.9. Guests describe the rooms and bathrooms as very spacious, the service as world-class and the gym as one of the best they have seen. The only real criticism is location: it is in a business area, so you will ride the subway to most sights."
+  },
+  {
+   "t": "take",
+   "text": "if you want one truly special stay in Seoul and the budget allows, this is the hotel I'd book. Ask for a high floor facing north for the best views."
+  },
+  {
+   "t": "hotel",
+   "badge": "Luxury",
+   "name": "Grand InterContinental Seoul Parnas",
+   "booking": "grand-intercontinental-seoul",
+   "hcid": 99219,
+   "lat": 37.5089,
+   "lng": 127.06114,
+   "price": "$$$$",
+   "rating": "8.9",
+   "highlight": "Linked to COEX Mall, indoor pool",
+   "area": "Samseong-dong, by COEX",
+   "reasons": [
+    "Connected to COEX Mall and close to Samseong Station",
+    "Indoor pool, fitness center, bar and room service",
+    "An IHG hotel, so you can earn and use IHG One Rewards points"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/308912504.jpg?k=bf2f73160f2fb1b459fcdf5cb57a900d996aeee7eb8b43b402bbdf18dd1a732e",
+   "photo_alt": "A modern king room with a window seat at Grand InterContinental Seoul Parnas",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/613330264.jpg?k=457db642a4c8c5c3f51e3f7d08635aa676c4a4fe2f6d2b60374639ef014dad6c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/623911109.jpg?k=b2997321b24688920aaf46fd066f1565f39f1dd0a6b2da1e1b650a19dc21edbf",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/330992208.jpg?k=6f0bb07618c22fe1a0fd586402e2e85dabe14138757eac8c237b38373e784e6d"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Grand InterContinental Seoul Parnas is the classic big hotel of the COEX area, about three minutes on foot from Samseong Station. Its biggest advantage is the indoor link to COEX Mall, so on a rainy or freezing day you can reach Starfield Library, the aquarium and hundreds of shops without going outside."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> location scores 9.3 and staff 9.2, and guests mention spacious, modern rooms and a breakfast buffet with lots of variety. On the downside, a few reviewers found the hotel busy and wished for more dining options inside, though COEX has plenty next door."
+  },
+  {
+   "t": "take",
+   "text": "the best base for COEX, trade fairs and K-pop events in Samseong-dong. Book a room on a renovated floor if it is offered."
+  },
+  {
+   "t": "hotel",
+   "badge": "Luxury",
+   "name": "The Westin Seoul Parnas",
+   "booking": "coex-intercontinental-seoul",
+   "hcid": 247373,
+   "lat": 37.51284,
+   "lng": 127.05725,
+   "price": "$$$",
+   "rating": "9.1",
+   "highlight": "Spa, indoor pool, near Bongeunsa",
+   "area": "Samseong-dong, near Bongeunsa Station",
+   "reasons": [
+    "Facilities, cleanliness and comfort all score 9.5",
+    "Indoor pool, spa, fitness center, bar and room service",
+    "Five minutes from Bongeunsa Station on the Line 9 express"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/854956458.jpg?k=8680b8fcc884bfa05b59215b46cf70278471dd649cbbd059cd1614247da17995",
+   "photo_alt": "A twin room with a view over Samseong-dong at The Westin Seoul Parnas",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/813668202.jpg?k=44a7b0c0ef9c73a2fef9d8d991b30a271e4535f8f8e3cd96efd082c97f295d42",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/923010978.jpg?k=3bbc90f1c5e6df20ab73acd70cd57fe1e596e4ce76d6e0fbdd84b66bf7cf42b9",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/854956286.jpg?k=be915ad49fa338a4f0642653cba60b8dca499627e4a76b9449bb0d7619893e0c"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "The Westin Seoul Parnas is the sister hotel of the Grand InterContinental, a short walk away on the other side of COEX and close to Bongeunsa temple. It is a Marriott brand, so it is the COEX pick for Bonvoy members, and its Line 9 station makes it easy to reach from Gimpo Airport."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> facilities, cleanliness and comfort all score 9.5, and guests praise the buffet breakfast and the warm service from every department. The only repeated complaint is the strong signature scent in the public areas, which some guests found too much."
+  },
+  {
+   "t": "take",
+   "text": "my pick for the COEX area if you collect Marriott points or arrive at Gimpo. Light sleepers should ask for a room away from the elevators."
+  },
+  {
+   "t": "hotel",
+   "badge": "Luxury",
+   "name": "Andaz Seoul Gangnam",
+   "booking": "andaz-seoul-gangnam",
+   "hcid": 5347051,
+   "lat": 37.52557,
+   "lng": 127.02887,
+   "price": "$$$",
+   "rating": "8.8",
+   "highlight": "Design hotel by Garosu-gil, indoor pool",
+   "area": "Apgujeong, by Apgujeong Station",
+   "reasons": [
+    "Two minutes from Apgujeong Station (Line 3)",
+    "Indoor pool, spa, fitness center, bar and room service",
+    "Location 9.5 and comfort 9.4 on Booking.com"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/488890065.jpg?k=e5ddd03fe3256d9eed29ce3a43d7abe79e089d2a20c1289bb81e325440e436c0",
+   "photo_alt": "A bright, design-led king room with a yellow desk at Andaz Seoul Gangnam",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/267596965.jpg?k=af21d72d8f9d66e1be2b7eda6c2bec7a68544b991368617ef6e92e785f45cd1a",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/488889759.jpg?k=ed0e75d68f8acc6ba0dd12c5de60244e1c28840d9376a918852bbc0475176fd5",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/488889949.jpg?k=8a3c0ba992c105cc8556c7e6e6497fc7efa22814fb70512b43976880d0f00016"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Andaz Seoul Gangnam is Hyatt's lifestyle hotel at the north end of Gangnam, between Garosu-gil and Apgujeong. It is the only luxury hotel in this guide that puts you in a walkable shopping and cafe area rather than a business district, and Line 3 takes you straight to the palaces."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> location (9.5) and comfort (9.4) are the highlights. Guests love the spacious, stylish rooms, the breakfast and the cafes and restaurants on the doorstep. Less positive: a couple of guests found the spa hard to reach by phone, and one family's extra-bed request was missed, so confirm special requests before you arrive."
+  },
+  {
+   "t": "take",
+   "text": "the most fun luxury base in Gangnam for couples who want boutiques and brunch spots outside the door. Book directly with Hyatt if you have status."
+  },
+  {
+   "t": "hotel",
+   "badge": "Luxury",
+   "name": "Park Hyatt Seoul",
+   "booking": "park-hyatt-seoul",
+   "hcid": 545845,
+   "lat": 37.50865,
+   "lng": 127.06404,
+   "price": "$$$",
+   "rating": "8.6",
+   "highlight": "Top-floor lobby, city views",
+   "area": "Teheran-ro, by Samseong Station",
+   "reasons": [
+    "Two minutes from Samseong Station, about ten minutes on foot to COEX",
+    "Indoor pool, fitness center, bar and room service",
+    "Comfort scores 9.3; rooms have big windows over Teheran-ro"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/480143584.jpg?k=68f81ec15bd3d5e9f58fe305360a503bfb371b868de71d6fa2fa08609f8ea33c",
+   "photo_alt": "A king room with a city view at dusk at Park Hyatt Seoul",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/551857915.jpg?k=3fa06a95250ea6aeff26f3e98979b4f137a7894c029c94ed259a0759837518be",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/807827009.jpg?k=5b7fb7262518e4e1caa544cb83969c8a95a5d622d41dd88d09561355869d8fdc",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/406664624.jpg?k=fde68c16749856eb5a0ea85dfd11427b6186db7c3f223d17ae7af81f44e996bd"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Park Hyatt Seoul is a small, quiet luxury hotel in a slim tower beside Samseong Station. The lobby is on the top floor, so you check in above the city, and the rooms use warm wood and stone with large windows."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> comfort scores 9.3 and staff 9.0, and guests mention attentive service, a helpful concierge and thoughtful touches for special occasions. The value score (7.8) is the lowest among the luxury hotels here, and a few guests found changing elevators between the lobby and the rooms a hassle."
+  },
+  {
+   "t": "take",
+   "text": "a calm, grown-up choice for couples and business travelers who value privacy over a big resort feel."
+  },
+  {
+   "t": "p",
+   "text": "Choosing between them comes down to what you want outside the door. Josun Palace is the best hotel overall, Grand InterContinental and The Westin are the picks for COEX, and Andaz Seoul Gangnam is the one for shopping and cafes."
+  },
+  {
+   "t": "map",
+   "name": "Gangnam luxury hotels",
+   "zoom": "14",
+   "hotels": "section"
+  },
+  {
+   "t": "h2",
+   "text": "Best mid-range hotels in Gangnam"
+  },
+  {
+   "t": "p",
+   "text": "Gangnam's mid-range hotels are newer and better equipped than in most cities. Many are international brands with gyms and restaurants, and several score as high as the luxury hotels for cleanliness and staff."
+  },
+  {
+   "t": "img",
+   "query": "Starfield Library|별마당 도서관",
+   "alt": "The tall bookshelves of Starfield Library inside COEX Mall"
+  },
+  {
+   "t": "hotel",
+   "badge": "Mid-range",
+   "name": "L7 GANGNAM by LOTTE HOTELS",
+   "booking": "l7-gangnam",
+   "hcid": 2759154,
+   "lat": 37.50572,
+   "lng": 127.05174,
+   "price": "$$",
+   "rating": "8.6",
+   "highlight": "Rooftop foot bath, most reviews",
+   "area": "Teheran-ro, near Seolleung Station",
+   "reasons": [
+    "Five minutes from Seolleung Station (Line 2, Suin-Bundang)",
+    "Fitness center, restaurant, bar, family rooms and parking",
+    "More than 2,400 reviews on Booking.com"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/125234283.jpg?k=0cd28739167c5aa2143cec7c6c3e06820acb2c74311fef1b4d5cfc68ea090d4c",
+   "photo_alt": "A twin room with a reading lamp at L7 Gangnam by Lotte Hotels",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/437077468.jpg?k=e527257ef9fdcccbdf157fe187d669d82c8be8806015ad702f0ed693ce6a66ac",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/131256001.jpg?k=9643a1e59cbb5821a306edb531a829d6dc5b27540d3747d7805034aa9907b881",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/293223086.jpg?k=317ebdaa7a0497e3f732e906d8182afca2716e7bded74aeeba34b34935c7622d"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "L7 GANGNAM is Lotte's younger, design-led hotel on Teheran-ro, and it has more reviews than any other hotel in this guide, which makes its scores easy to trust. Some rooms look over the green royal tombs of Seonjeongneung, and guests mention a foot bath as a nice extra."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> location scores 9.1 and cleanliness 9.1, and repeat guests say they return every year. Downsides that come up: beds are on the smaller side, elevators can be slow, and the lobby doors are not automatic, which is awkward with luggage."
+  },
+  {
+   "t": "take",
+   "text": "a safe, well-located all-rounder for a first trip to Gangnam. Ask for a room facing the royal tombs."
+  },
+  {
+   "t": "hotel",
+   "badge": "Mid-range",
+   "name": "voco Seoul Gangnam by IHG",
+   "booking": "voco-seoul-gangnam-an-ihg",
+   "hcid": 8358797,
+   "lat": 37.51788,
+   "lng": 127.02465,
+   "price": "$$",
+   "rating": "8.9",
+   "highlight": "Great breakfast, quiet streets",
+   "area": "Nonhyeon-dong, between Sinsa and Hak-dong",
+   "reasons": [
+    "Comfort and staff both score 9.3",
+    "Fitness center, restaurant, bar and room service",
+    "An IHG hotel in a quieter area near Garosu-gil"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/350406114.jpg?k=ab131716b30e9341bac96510d6092e196d3b9f568fec268c38b08fbe42b74d93",
+   "photo_alt": "A twin room with gold lighting and artwork at voco Seoul Gangnam",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/887283977.jpg?k=c588f765c8a635637d01cb48db7296be2671ebdf0b7e0c7933b663b566bb3d2f",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/498340342.jpg?k=34a600c4d1e7df855cf79ab70db94b7d5693a2a0598b3c445f11921e3e9e46e6",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/350410355.jpg?k=a935b78bc7722f28e4396bfa8be75de99812b69ce0227be7af7ecc43fbdb21da"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "voco Seoul Gangnam is a stylish IHG hotel on a calmer street in Nonhyeon-dong, about eight minutes on foot from Sinsa Station and a short walk from Garosu-gil. It feels more like a boutique hotel than a chain."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> comfort and staff score 9.3, and guests regularly mention spacious, clean bathrooms and a standout breakfast with omelets made to order. The trade-offs: standard rooms are a little small, shower pressure can be weak, and some guests find the lobby scent strong."
+  },
+  {
+   "t": "take",
+   "text": "my favorite mid-range hotel in Gangnam for couples. You get a quiet night near Garosu-gil for far less than the luxury hotels."
+  },
+  {
+   "t": "hotel",
+   "badge": "Mid-range",
+   "name": "AC Hotel by Marriott Seoul Gangnam",
+   "booking": "ac-hotel-by-marriott-seoul-gangnam",
+   "hcid": 410312,
+   "lat": 37.5014,
+   "lng": 127.03545,
+   "price": "$$",
+   "rating": "8.8",
+   "highlight": "Three minutes to Yeoksam, guest laundry",
+   "area": "Yeoksam-dong, near Yeoksam Station",
+   "reasons": [
+    "Three minutes from Yeoksam Station on Line 2",
+    "Fitness center, restaurant, bar and room service",
+    "Comfort and staff both score 9.4"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/643441553.jpg?k=c9735be5fe20927f0f603934be50e6e1bef374d4655da23c6665f48a55f6d67e",
+   "photo_alt": "A king room with a private terrace at AC Hotel by Marriott Seoul Gangnam",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/468534506.jpg?k=7b62fe9b194821c7323c8270f950df7c850751b5a117bd5a9e730e98c0a54b7f",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/643441540.jpg?k=59d5b8596486c19dbb56cd6ea51e416e34e8783774d88e2a3ab9d2c9bd2455e2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/643202300.jpg?k=f099cb4e82a8c0a5db4c20b925f3c86a7901b60f21617deb7f213771edaf13ff"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "AC Hotel by Marriott Seoul Gangnam is a sleek, modern hotel three minutes from Yeoksam Station, one stop from Gangnam Station on Line 2. It is the closest hotel in this guide to the Line 2 loop, which makes day trips across the city simple."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> comfort and staff both score 9.4, and guests like the stylish rooms, the self-service laundry and flexible late check-out on request. A few found the beds too firm and the elevators slow."
+  },
+  {
+   "t": "take",
+   "text": "the best pick for travelers who want to be right on Line 2 and earn Marriott points without paying luxury prices."
+  },
+  {
+   "t": "hotel",
+   "badge": "Mid-range",
+   "name": "Dormy Inn SEOUL Gangnam",
+   "booking": "dormyinn-seoul-gangnam",
+   "hcid": 2043485,
+   "lat": 37.50563,
+   "lng": 127.02947,
+   "price": "$$",
+   "rating": "8.6",
+   "highlight": "Public bath, late-night noodles",
+   "area": "Between Sinnonhyeon and Eonju stations",
+   "reasons": [
+    "Japanese-style public bath and sauna",
+    "Restaurant with breakfast and a free late-night snack",
+    "Eight minutes from Sinnonhyeon Station (Line 9 express to Gimpo Airport)"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/87710305.jpg?k=c39601bad7785649fbee0c8cae2f28e724f82fd5f21f56e3048d1c342d1a7798",
+   "photo_alt": "A twin room with a sofa at Dormy Inn SEOUL Gangnam",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/941784528.jpg?k=610124d44f199e9e0b86bbd2cdc37a28a84452f9e4f2c3191fc1a88bc85cf9ab",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/89596078.jpg?k=9154e83393c8ebd465117b9e26ea4b6ae64ec17878782f7d2fded06e9c23f4ce",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/257565139.jpg?k=1f24b315285325f29bfdeebe819c2a5049e626b8b48ebb66123cf535c55804b5"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Dormy Inn SEOUL Gangnam is the Seoul branch of the Japanese Dormy Inn chain, known for its large public baths. After a long day of walking, a hot soak is a real treat, and guests love the ice cream after the bath and the free late-night snack."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> staff score 9.4 and facilities 9.0. Reviewers rave about the spa and the breakfast. The main complaint is room size: rooms are compact, and a few guests found the beds firm. Some also mention other guests not following bath etiquette."
+  },
+  {
+   "t": "take",
+   "text": "a great choice if you like Japanese hotels or want a hot bath every night. Travel light, because the rooms are small."
+  },
+  {
+   "t": "hotel",
+   "badge": "Mid-range",
+   "name": "GLAD Gangnam COEX Center",
+   "booking": "glad-gangnam-coex-center",
+   "hcid": 2894610,
+   "lat": 37.50881,
+   "lng": 127.06449,
+   "price": "$$",
+   "rating": "8.4",
+   "highlight": "Two minutes to Samseong Station",
+   "area": "Samseong-dong, near COEX",
+   "reasons": [
+    "Two minutes from Samseong Station on Line 2",
+    "Fitness center, restaurant and family rooms",
+    "Location scores 9.2; a cheaper way to stay by COEX"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/123187903.jpg?k=b7ee6c7eb9891a4359c256ca890bf3441599851f5474f7f7f4a04985d9ff8c2a",
+   "photo_alt": "A twin room with wall art at GLAD Gangnam COEX Center",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/123187850.jpg?k=4bcd8ff4ecb21cad5b4089a8a18d58d1287d0c6aa80fa8dbeeb01130f6c5a2c9",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/123187818.jpg?k=a97b9a2e4a75f9cd3c380ed9946af739b903be88f33204426e5ce94786fdcfbb",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/591398609.jpg?k=da8fcb54b2f0cb1125ef0818b2222f51a1d642361a33e85eb3b61dc1d14e4dbf"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "GLAD Gangnam COEX Center is a modern, good-value hotel beside Samseong Station, a short walk from COEX. It is the cheapest way to stay in the middle of the COEX area without giving up a proper hotel."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> location scores 9.2 and cleanliness 8.8, and guests mention friendly, helpful staff. The downsides: rooms and beds are small, the gym is basic, and there is a large construction site nearby that may be noisy during the day."
+  },
+  {
+   "t": "take",
+   "text": "book it if you want COEX on your doorstep on a mid-range budget, and ask for a room facing away from the construction."
+  },
+  {
+   "t": "hotel",
+   "badge": "Mid-range",
+   "name": "Eliena Hotel Seoul Gangnam",
+   "booking": "elriena",
+   "hcid": 13254380,
+   "lat": 37.51122,
+   "lng": 127.0317,
+   "price": "$$",
+   "rating": "9.1",
+   "highlight": "Staff 9.6, great value",
+   "area": "Nonhyeon-dong, near Hak-dong Station",
+   "reasons": [
+    "Rated 9.1, with staff at 9.6 and value at 9.2",
+    "Fitness center, room service and family rooms",
+    "Six minutes from Hak-dong Station (Line 7)"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/646378602.jpg?k=3048b993c5564d8fc7756251585092ac922afc124a93b66b4e370a68f0885bec",
+   "photo_alt": "A spacious king room with a view of greenery at Eliena Hotel Seoul Gangnam",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/625031747.jpg?k=8d8f93eebb97cf76d0799c934cbfbe639e547431fdbfeb218e0b8131c7c75192",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/642832605.jpg?k=60efef25ff89fa028d8acb3985bcc2c27708b7e3df343752de25b2e4f9691c97",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/635452255.jpg?k=110b407f499511da3311efddbc5cbf03dc8bd1d062ed98743eab55b44d37c78e"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Eliena Hotel Seoul Gangnam is a newer, elegant hotel in Nonhyeon-dong, six minutes from Hak-dong Station on Line 7. It scores as high as some luxury hotels for less than half the price."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> staff (9.6), cleanliness (9.4) and value (9.2) are outstanding, and guests praise the breakfast, the clean rooms and the friendly team from reception to housekeeping. Small complaints: towels can feel stiff, and extra pillows come at a charge."
+  },
+  {
+   "t": "take",
+   "text": "the best value in Gangnam if you want a polished hotel and don't need to be next to a Line 2 station."
+  },
+  {
+   "t": "p",
+   "text": "If you can only pick one, voco Seoul Gangnam is the most pleasant stay, AC Hotel is the most convenient for the subway, and Eliena is the best value. Pick Dormy Inn if a hot bath every night sounds like heaven."
+  },
+  {
+   "t": "map",
+   "name": "Gangnam mid-range hotels",
+   "zoom": "14",
+   "hotels": "section"
+  },
+  {
+   "t": "h2",
+   "text": "Best budget hotels in Gangnam"
+  },
+  {
+   "t": "p",
+   "text": "Gangnam isn't cheap, but there are good-value hotels that score well with guests. These cost noticeably less than the hotels above and still have private bathrooms and helpful staff."
+  },
+  {
+   "t": "hotel",
+   "badge": "Budget",
+   "name": "Aiden by Best Western Cheongdam",
+   "booking": "aiden-by-best-western-cheongdam",
+   "hcid": 4054796,
+   "lat": 37.52003,
+   "lng": 127.0304,
+   "price": "$",
+   "rating": "8.5",
+   "highlight": "Rooms for three, near Rodeo Street",
+   "area": "Cheongdam and Apgujeong area",
+   "reasons": [
+    "Rooms that sleep three, popular with friends and families",
+    "Fitness center, restaurant and family rooms",
+    "Walk to Apgujeong Rodeo Street and Dosan Park"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/161511223.jpg?k=a45f685f186348a0333c6f27b1d05f3825ab2d6a02bea599970a4fc0b445da72",
+   "photo_alt": "A twin room with red bed runners at Aiden by Best Western Cheongdam",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/164553813.jpg?k=c964ef48b04bd9502b46931cdd700485c1c913e751447cd82b4f0d59246146e9",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/925981797.jpg?k=9f9ad640931bce0472b77284eae658e01604dc865ce50e51f2a3f50a8f452268",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/161511239.jpg?k=fc348587c1ca7a667377a435a0a066c0a5ac6bc6baca84cb50404af902d93c01"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Aiden by Best Western Cheongdam is a budget-friendly hotel in an eye-catching building between Hak-dong and Apgujeong. It is a good base for the designer stores of Apgujeong Rodeo Street and the cafes around Dosan Park, though the nearest stations are about 11 to 12 minutes on foot."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> cleanliness and comfort score 8.9, and guests like the clean rooms and the option to fit three people. Weak points: the breakfast is ordinary, the gym is minimal, and the walk to the subway is longer than at most hotels here."
+  },
+  {
+   "t": "take",
+   "text": "a smart choice for groups of three who want a stylish neighborhood on a budget."
+  },
+  {
+   "t": "hotel",
+   "badge": "Budget",
+   "name": "GOYOO INN & homes",
+   "booking": "goyoo-inn-amp-homes",
+   "hcid": 14399795,
+   "lat": 37.50648,
+   "lng": 127.0517,
+   "price": "$",
+   "rating": "9.2",
+   "highlight": "Comfort 9.7, rooftop terrace",
+   "area": "Near Seolleung Station",
+   "reasons": [
+    "Rated 9.2, with comfort at 9.7 and staff at 9.6",
+    "Thoughtful extras like non-slip slippers and English-speaking staff",
+    "Six minutes from Seolleung Station (Line 2, Suin-Bundang)"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/737437605.jpg?k=ac826cd5a8ae82ef7af73d972c01693d092b0d337a637eb400a2cc84bdd0e756",
+   "photo_alt": "A clean twin room with a wall-mounted TV at GOYOO INN & homes",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/737438518.jpg?k=e46e5919cba79e561315465070b9e9488532b7da71a1b0008338d58230af9404",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/737437611.jpg?k=36cd3c2aea0f7c1f88c09d52f0083fff296aa9801fc075045f2d1571d37e7881",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/737437610.jpg?k=239539d8f3bc9e760b84e950fcbdf54ef9b00821b0b7b30ded88ae18959fa9a4"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "GOYOO INN & homes is a small, newer hotel near Seolleung Station with one of the highest guest ratings in Gangnam. It has no big lobby or restaurant, but the rooms are spotless and the team gets top marks."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> comfort (9.7), staff (9.6) and cleanliness (9.5) are exceptional, and guests mention perfect English, roomy rooms and small touches that make a stay easier. The trade-offs: there is no lobby, bathrooms are tight, there are no drawers for unpacking, and laundry is only in the biggest suite."
+  },
+  {
+   "t": "take",
+   "text": "the best small hotel in Gangnam if you care more about a great room than hotel facilities."
+  },
+  {
+   "t": "hotel",
+   "badge": "Budget",
+   "name": "Ibis Styles Ambassador Seoul Gangnam",
+   "booking": "ibis-seoul",
+   "hcid": 99176,
+   "lat": 37.50522,
+   "lng": 127.05708,
+   "price": "$",
+   "rating": "8.2",
+   "highlight": "Cheapest brand-name hotel",
+   "area": "Between Seolleung and Samseong",
+   "reasons": [
+    "A reliable Accor brand at a lower price",
+    "Fitness center, restaurant and laundry",
+    "Convenience store nearby; staff help with transport"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/948513283.jpg?k=405ad29570fc6725c8aa1436311a0e9b48de853637d574ec4a50b4a7c55f8fba",
+   "photo_alt": "A colorful double room with pendant lamps at Ibis Styles Ambassador Seoul Gangnam",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/939237473.jpg?k=182652caa7dea0260bc2d8bc346da99ef65b4cebfe4ea067f3e3fb9985640900",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/948513287.jpg?k=e0f0574399c76c92732df20b41fba80a3ae2c87ca5822e97613cffab1a01478d",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/948513268.jpg?k=fa66d9e4f897f0a022eb8c7578faa9c76890552e61cedba847625fdce0996754"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Ibis Styles Ambassador Seoul Gangnam is a simple, cheerful hotel between Seolleung and Samseong, about 11 minutes on foot from Samseong Station. It is one of the cheapest international-brand hotels in Gangnam."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> location scores 8.9 and staff 8.8, and guests mention helpful front desk staff and housekeeping. On the other side, rooms are small, the breakfast doesn't change much on a long stay, and the walk to the subway is longer than the name suggests."
+  },
+  {
+   "t": "take",
+   "text": "fine for short stays when price matters most and you want a familiar brand."
+  },
+  {
+   "t": "p",
+   "text": "For most budget travelers, GOYOO INN & homes is the best overall. Choose Aiden by Best Western Cheongdam for a group of three, and Ibis Styles if you want a brand name at the lowest price."
+  },
+  {
+   "t": "map",
+   "name": "Gangnam budget hotels",
+   "zoom": "14",
+   "hotels": "section"
+  },
+  {
+   "t": "img",
+   "query": "Bongeunsa|봉은사",
+   "alt": "The giant standing Buddha statue at Bongeunsa temple"
+  },
+  {
+   "t": "h2",
+   "text": "What's near Gangnam hotels"
+  },
+  {
+   "t": "p",
+   "text": "Gangnam isn't a palace district, but it has plenty to fill a day, and most of it is close to the hotels in this guide."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>COEX Mall and Starfield Library:</strong> a huge underground mall with a two-story library of tall bookshelves, the COEX Aquarium and countless restaurants.",
+    "<strong>Bongeunsa:</strong> a Buddhist temple founded over a thousand years ago, facing COEX. It offers temple stay programs and is peaceful early in the morning.",
+    "<strong>Seonjeongneung:</strong> royal tombs of the Joseon Dynasty in a wooded park between Seolleung and Samseong, part of a UNESCO World Heritage Site.",
+    "<strong>Garosu-gil:</strong> a tree-lined street in Sinsa-dong full of cafes, fashion and beauty shops.",
+    "<strong>Apgujeong Rodeo Street and Cheongdam:</strong> designer stores, flagship shops and upscale restaurants.",
+    "<strong>Lotte World and Lotte World Tower:</strong> a few stops east on Line 2 at Jamsil, with an indoor theme park and an observation deck."
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Seolleung Royal Tomb|선릉",
+   "alt": "The shrine in front of a royal tomb at Seolleung and Jeongneung"
+  },
+  {
+   "t": "img",
+   "query": "Garosu-gil|가로수길",
+   "alt": "Shops and trees along Garosu-gil in Sinsa-dong"
+  },
+  {
+   "t": "h2",
+   "text": "What it's like to stay in Gangnam"
+  },
+  {
+   "t": "p",
+   "text": "Gangnam is the modern face of Seoul. During the day, Teheran-ro is full of office workers, and the side streets around Gangnam Station fill up at lunch. In the evening, the restaurants, bars and karaoke rooms around Gangnam and Sinnonhyeon stations stay busy until late."
+  },
+  {
+   "t": "p",
+   "text": "Compared with Myeongdong or Hongdae, Gangnam feels more spacious and polished, with wider roads, newer buildings and more upscale shopping. The trade-off is that the classic sights, like Gyeongbokgung Palace and Bukchon, are 30 to 40 minutes away by subway."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Food:</strong> everything from Korean barbecue and late-night chicken to fine dining in Cheongdam and Sinsa.",
+    "<strong>Beauty and shopping:</strong> Gangnam is the center of Seoul's beauty clinics and skincare shops, plus COEX and the department stores of Apgujeong.",
+    "<strong>K-pop:</strong> several entertainment agencies and K-pop cafes are in Gangnam and Cheongdam, and COEX hosts big events.",
+    "<strong>Safety:</strong> Gangnam is very safe, with busy, well-lit streets at night."
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Gangnam-daero|강남대로",
+   "alt": "Office towers and buses along Gangnam-daero"
+  },
+  {
+   "t": "h2",
+   "text": "Best Gangnam hotel for your type of trip"
+  },
+  {
+   "t": "p",
+   "text": "The right hotel depends as much on how you travel as on your budget. Here's how the hotels in this guide line up."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Once-in-a-lifetime luxury:</strong> Josun Palace, the highest-rated hotel in Gangnam.",
+    "<strong>Shopping and events at COEX:</strong> Grand InterContinental Seoul Parnas or The Westin Seoul Parnas.",
+    "<strong>Cafes, boutiques and brunch:</strong> Andaz Seoul Gangnam or voco Seoul Gangnam near Garosu-gil.",
+    "<strong>Getting around by subway:</strong> AC Hotel by Marriott, three minutes from Yeoksam Station on Line 2.",
+    "<strong>Arriving at Gimpo Airport:</strong> Dormy Inn SEOUL Gangnam or The Westin Seoul Parnas, near Line 9 express stations.",
+    "<strong>Best value:</strong> Eliena Hotel Seoul Gangnam or GOYOO INN & homes.",
+    "<strong>Groups of three:</strong> Aiden by Best Western Cheongdam."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Whatever you choose, compare the same hotel on the live map for your dates before you book. Gangnam prices jump during big COEX events and Korean holidays."
+  },
+  {
+   "t": "h2",
+   "text": "When to book a Gangnam hotel"
+  },
+  {
+   "t": "p",
+   "text": "Gangnam hotels are busiest in spring (late March to May), autumn (September to November) and during major trade fairs and concerts at COEX. Unlike Hongdae, weekday nights can cost as much as weekends, because many hotels here serve business travelers."
+  },
+  {
+   "t": "p",
+   "text": "Instead of quoting prices that change daily, we link every hotel to live rates. As a rule of thumb, book four to eight weeks ahead for spring and autumn, and choose a free-cancellation rate so you can switch if a better deal appears."
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "Split your stay",
+   "text": "Gangnam and the old city are on opposite sides of the river. Many travelers spend a few nights in Myeongdong or Hongdae for the palaces and nightlife, then move to Gangnam for shopping, beauty appointments and COEX. Line 2 connects all three."
+  },
+  {
+   "t": "h2",
+   "text": "Gangnam vs. Myeongdong vs. Hongdae"
+  },
+  {
+   "t": "p",
+   "text": "If you are deciding between Seoul's three most popular areas, here is the short version."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Gangnam:</strong> modern hotels, luxury shopping and beauty clinics; farther from the palaces and the airport train.",
+    "<strong>Myeongdong:</strong> the most central, with street food and easy access to the palaces. See our <a href=\"/hotels-in-myeongdong/\">best hotels in Myeongdong</a>.",
+    "<strong>Hongdae:</strong> nightlife, street music and a direct AREX airport train. See our <a href=\"/hotels-in-hongdae/\">best hotels in Hongdae</a>."
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Apgujeong|압구정",
+   "alt": "A colorful sculpture on Apgujeong Rodeo Street"
+  },
+  {
+   "t": "h2",
+   "text": "Tips for booking a hotel in Gangnam"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Check which station is nearest.</strong> Gangnam is big. A hotel called \"Gangnam\" might be 15 minutes from Gangnam Station, so look at the map in this guide.",
+    "<strong>Prefer Line 2 or Line 9.</strong> Line 2 reaches most of Seoul without changes, and the Line 9 express is the fastest route to Gimpo Airport.",
+    "<strong>Look at rush hour.</strong> Taxis on Teheran-ro crawl in the evening, so stay near a station if you plan to move around a lot.",
+    "<strong>Check for big events.</strong> If a major fair or concert is on at COEX, nearby hotels fill up and prices rise.",
+    "<strong>Pick free cancellation.</strong> It lets you rebook if prices drop closer to your trip."
+   ]
+  },
+  {
+   "t": "faq",
+   "title": "Hotels in Gangnam: FAQ",
+   "items": [
+    {
+     "q": "Is Gangnam a good area to stay in Seoul?",
+     "a": "Yes, especially for shopping, beauty clinics, COEX events and modern hotels. It is well connected by Line 2 and Line 9. If palaces and old Seoul are your priority, Myeongdong or Insadong are closer."
+    },
+    {
+     "q": "What is the best hotel in Gangnam?",
+     "a": "Josun Palace, a Luxury Collection Hotel, has the highest guest rating in Gangnam (9.7 on Booking.com). For mid-range budgets, voco Seoul Gangnam and Eliena Hotel are excellent."
+    },
+    {
+     "q": "How do I get from Incheon Airport to Gangnam?",
+     "a": "The airport limousine bus is the easiest option with luggage. By train, take the AREX all-stop train to Gimpo Airport and change to the Line 9 express for Sinnonhyeon, Seonjeongneung or Bongeunsa."
+    },
+    {
+     "q": "Is it better to stay near Gangnam Station or COEX?",
+     "a": "Gangnam Station and Teheran-ro have more restaurants and nightlife and are on Line 2. COEX in Samseong-dong is better for shopping, events and luxury hotels, and is quieter at night."
+    },
+    {
+     "q": "How far is Gangnam from Myeongdong?",
+     "a": "About 30 minutes by subway. Line 2 runs from Gangnam Station to Euljiro 1-ga, a short walk from Myeongdong."
+    },
+    {
+     "q": "Are there cheap hotels in Gangnam?",
+     "a": "Yes. GOYOO INN & homes, Aiden by Best Western Cheongdam and Ibis Styles Ambassador Seoul Gangnam are among the best-rated budget options."
+    },
+    {
+     "q": "Is Gangnam safe at night?",
+     "a": "Yes. Gangnam is one of the safest parts of Seoul, with busy, well-lit streets late into the night."
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

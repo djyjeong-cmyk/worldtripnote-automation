@@ -1,0 +1,1011 @@
+{
+ "slug": "hotels-in-gangnam-zh-tw",
+ "title": "首爾江南住宿推薦14間｜依預算與區域比較【2026】",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "seoul",
+ "keyword": "江南 住宿",
+ "checked": "2026-12-19",
+ "excerpt": "首爾江南住宿推薦：從COEX周邊的頂級飯店到超值小飯店，依預算整理，並告訴你住哪一區、機場怎麼去。",
+ "summary": [
+  "江南評分最高的是首爾江南朝鮮皇宮豪華精選酒店；要住COEX就選帕那斯洲際或帕那斯威斯汀。",
+  "中價位推薦voco和萬豪AC酒店，CP值最高的是Eliena酒店。",
+  "住在2號線或9號線急行站附近最方便，9號線可直達金浦機場。"
+ ],
+ "cta": {
+  "label": "比較江南的飯店",
+  "search": "Gangnam, Seoul",
+  "button": "看江南飯店",
+  "note": "價格每天變動，請輸入日期查詢。"
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/409143054.jpg?k=2e65ea2a4bd321768e91741df75162d8ae60256c808a36fd1521c53ebe79ab89",
+  "alt": "COEX周邊三成洞黃昏的天際線",
+  "credit": "Photo: Grand InterContinental Seoul Parnas"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>江南是首爾漢江以南最熱門的住宿區：現代化飯店、大型購物中心、醫美診所和便利的地鐵全都在這裡。</strong>首爾評分最高的頂級飯店很多也在江南，不少就蓋在地鐵站正上方。"
+  },
+  {
+   "t": "p",
+   "text": "這篇依預算整理江南最值得住的飯店，從COEX旁的五星級大樓到便宜很多、又乾淨的小飯店都有。江南很大，江南站、COEX和林蔭道感覺像三個不同的地方，所以我們也會說明該住哪一區。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "我們怎麼選",
+   "text": "我們比較了到最近地鐵站的步行時間、Booking.com的住客評價與各項分數、飯店實際列出的設施，以及價位。飯店無法付費上榜。價格每天變動，所以只標示價位，並附上即時價格連結。"
+  },
+  {
+   "t": "picks",
+   "title": "沒時間看完？江南飯店推薦",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "最佳頂級飯店",
+     "hotel": "首爾江南朝鮮皇宮豪華精選酒店"
+    },
+    {
+     "icon": "🏬",
+     "label": "最適合逛COEX",
+     "hotel": "首爾帕那斯洲際大酒店"
+    },
+    {
+     "icon": "🛍️",
+     "label": "最適合林蔭道和狎鷗亭",
+     "hotel": "首爾江南安達仕酒店"
+    },
+    {
+     "icon": "⭐",
+     "label": "最佳中價位",
+     "hotel": "首爾江南voco酒店"
+    },
+    {
+     "icon": "🚇",
+     "label": "搭地鐵最方便",
+     "hotel": "首爾江南萬豪AC酒店"
+    },
+    {
+     "icon": "♨️",
+     "label": "有大浴場",
+     "hotel": "首爾江南Dormy Inn"
+    },
+    {
+     "icon": "💎",
+     "label": "CP值最高",
+     "hotel": "首爾江南Eliena酒店"
+    },
+    {
+     "icon": "💰",
+     "label": "最佳小飯店",
+     "hotel": "GOYOO INN & homes"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "江南飯店一覽"
+  },
+  {
+   "t": "p",
+   "text": "本篇所有飯店整理在一張表裡，點飯店名稱就能查你日期的即時價格。"
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "江南",
+   "hotels": "all",
+   "zoom": "14",
+   "height": "560",
+   "lead": "本篇所有飯店都在地圖上，附照片、評分和即時價格："
+  },
+  {
+   "t": "h2",
+   "text": "江南要住哪一區？"
+  },
+  {
+   "t": "p",
+   "text": "「江南」有時指漢江以南的整個江南區，有時只指江南站周邊熱鬧的街道。選飯店時分成四區來看最清楚，各區都有地鐵相連，非尖峰時段搭計程車也不超過15分鐘。"
+  },
+  {
+   "t": "compare",
+   "title": "江南各區比較",
+   "items": [
+    {
+     "name": "江南站與德黑蘭路",
+     "label": "第一次去最推薦",
+     "specs": {
+      "地鐵": "江南、驛三、宣陵（2號線）",
+      "機場": "機場巴士，或機場快線＋地鐵",
+      "氛圍": "熱鬧、辦公區、美食和夜生活"
+     },
+     "pros": [
+      "2號線到首爾大部分地方",
+      "餐廳非常多"
+     ],
+     "cons": [
+      "人多、景點少"
+     ],
+     "button": "看江南站附近飯店",
+     "search": "Gangnam Station, Seoul",
+     "best": true
+    },
+    {
+     "name": "三成與COEX",
+     "label": "購物和活動",
+     "specs": {
+      "地鐵": "三成（2號線）、奉恩寺（9號線）",
+      "機場": "機場巴士，或機場快線＋9號線",
+      "氛圍": "購物中心、商務、寺廟"
+     },
+     "pros": [
+      "COEX購物中心和星空圖書館",
+      "頂級飯店集中"
+     ],
+     "cons": [
+      "價格較高",
+      "大型活動時人多"
+     ],
+     "button": "看COEX附近飯店",
+     "search": "COEX, Seoul"
+    },
+    {
+     "name": "新沙與林蔭道",
+     "label": "咖啡廳和選物店",
+     "specs": {
+      "地鐵": "新沙（3號線、新盆唐線）",
+      "機場": "機場巴士或計程車",
+      "氛圍": "林蔭大道、咖啡廳"
+     },
+     "pros": [
+      "好逛又時髦",
+      "3號線直達古宮"
+     ],
+     "cons": [
+      "大型飯店較少"
+     ],
+     "button": "看林蔭道附近飯店",
+     "search": "Sinsa-dong, Seoul"
+    },
+    {
+     "name": "狎鷗亭與清潭",
+     "label": "精品購物",
+     "specs": {
+      "地鐵": "狎鷗亭（3號線）、狎鷗亭羅德奧",
+      "機場": "機場巴士或計程車",
+      "氛圍": "名牌街、高級餐廳"
+     },
+     "pros": [
+      "羅德奧街和旗艦店",
+      "晚上較安靜"
+     ],
+     "cons": [
+      "範圍較分散",
+      "用餐較貴"
+     ],
+     "button": "看清潭飯店",
+     "search": "Cheongdam-dong, Seoul"
+    }
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Gangnam Station|강남역",
+   "alt": "從高處俯瞰夜晚的江南站十字路口"
+  },
+  {
+   "t": "h2",
+   "text": "從機場到江南"
+  },
+  {
+   "t": "p",
+   "text": "不塞車的話，從仁川機場到江南約1小時。沒有直達江南的機場鐵路，所以大多數人會選機場巴士，或轉乘一次的鐵路。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>機場巴士：</strong>有好幾條路線從仁川機場開到江南的主要飯店和車站，帶行李最輕鬆。路線可能變動，請在機場巴士櫃檯或仁川機場官網確認最新號碼。",
+    "<strong>機場快線＋9號線：</strong>搭機場快線普通車到金浦機場，轉9號線急行。9號線急行停新論峴、宣靖陵、奉恩寺，離本篇很多飯店都很近。",
+    "<strong>從金浦機場出發：</strong>從台北松山飛首爾的航班會降落金浦機場，搭9號線急行不用轉車就能到江南。",
+    "<strong>計程車：</strong>最舒服但最貴，尖峰時段很慢。用Kakao T App可以用英文叫車。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "首爾江南Dormy Inn和首爾帕那斯威斯汀酒店等靠近9號線車站的飯店，從金浦過去特別方便。搭機場巴士的話，先確認飯店是否在路線上，或離站牌近不近。"
+  },
+  {
+   "t": "h3",
+   "text": "從江南出發怎麼移動"
+  },
+  {
+   "t": "p",
+   "text": "主力是2號線。從江南、驛三、宣陵、三成搭環狀線，不用轉車就能到樂天世界所在的蠶室、靠近明洞的市廳和乙支路，一路到弘大。從新沙和狎鷗亭搭3號線過漢江，可直達景福宮和北村所在的安國。"
+  },
+  {
+   "t": "p",
+   "text": "9號線連接江南和汝矣島、金浦機場，新盆唐線則連接江南站和新沙。計程車到處都叫得到，但德黑蘭路和江南大路在下午5點到8點很塞。"
+  },
+  {
+   "t": "h2",
+   "text": "江南頂級飯店推薦"
+  },
+  {
+   "t": "p",
+   "text": "江南是首爾五星級飯店最多的區域，大多集中在德黑蘭路沿線和COEX所在的三成洞。以下都是評分很高、有室內泳池和健身房的飯店。"
+  },
+  {
+   "t": "img",
+   "query": "COEX|코엑스",
+   "alt": "三成洞星空COEX購物中心裡的商店"
+  },
+  {
+   "t": "hotel",
+   "badge": "頂級",
+   "name": "首爾江南朝鮮皇宮豪華精選酒店",
+   "booking": "josun-palace-a-luxury-collection-seoul-gangnam",
+   "hcid": 7260148,
+   "lat": 37.50342,
+   "lng": 127.0416,
+   "price": "$$$$",
+   "rating": "9.7",
+   "highlight": "評分最高、室內泳池、城市景觀",
+   "area": "德黑蘭路，驛三和宣陵之間",
+   "reasons": [
+    "本篇評分最高：9.7，員工9.9",
+    "室內泳池、健身房、酒吧和客房服務",
+    "寬敞客房配落地窗，俯瞰江南"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/433372206.jpg?k=9143cf088932bce8db761c506932d99bc4016fc4d6b64c094e960273966f6933",
+   "photo_alt": "首爾江南朝鮮皇宮豪華精選酒店落地窗城市景觀的大床房",
+   "name_en": "Josun Palace, a Luxury Collection Hotel, Seoul Gangnam",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/433372182.jpg?k=9b615d5bc8c994e02ac2076b0b049eb63de3d656e8b129c869264d211d551629",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/433372203.jpg?k=a7711d298221bd73a74abd6b30e08a35171cb25a0cd077f2897b02573b5bbc71",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/433372219.jpg?k=6101b849825c39487e84f56780f4c2124f13efb3c76d3177c90cd198a8058a1f"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "朝鮮皇宮是江南評分最高的飯店，在全首爾也是頂尖。它是朝鮮飯店集團的頂級旗艦，屬於萬豪豪華精選系列，可以賺和用萬豪旅享家點數。飯店位在德黑蘭路一棟大樓的高樓層，大部分客房都能看到城市景觀。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>幾乎每個項目都在9.8以上，清潔和舒適度更是9.9。住客說客房和浴室非常寬敞、服務是世界級的、健身房是看過最好的之一。唯一的批評是位置：在商業區，去大部分景點都要搭地鐵。"
+  },
+  {
+   "t": "take",
+   "text": "預算允許、想在首爾住一次真正特別的飯店，我會訂這間。想看夜景可以要求朝北的高樓層。"
+  },
+  {
+   "t": "hotel",
+   "badge": "頂級",
+   "name": "首爾帕那斯洲際大酒店",
+   "booking": "grand-intercontinental-seoul",
+   "hcid": 99219,
+   "lat": 37.5089,
+   "lng": 127.06114,
+   "price": "$$$$",
+   "rating": "8.9",
+   "highlight": "連通COEX購物中心、室內泳池",
+   "area": "三成洞，COEX旁",
+   "reasons": [
+    "連通COEX購物中心，離三成站很近",
+    "室內泳池、健身房、酒吧和客房服務",
+    "IHG旗下，可以賺和用IHG優悅會點數"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/308912504.jpg?k=bf2f73160f2fb1b459fcdf5cb57a900d996aeee7eb8b43b402bbdf18dd1a732e",
+   "photo_alt": "首爾帕那斯洲際大酒店有窗邊座位的現代大床房",
+   "name_en": "Grand InterContinental Seoul Parnas",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/613330264.jpg?k=457db642a4c8c5c3f51e3f7d08635aa676c4a4fe2f6d2b60374639ef014dad6c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/623911109.jpg?k=b2997321b24688920aaf46fd066f1565f39f1dd0a6b2da1e1b650a19dc21edbf",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/330992208.jpg?k=6f0bb07618c22fe1a0fd586402e2e85dabe14138757eac8c237b38373e784e6d"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "首爾帕那斯洲際大酒店是COEX一帶的代表性大飯店，從三成站步行約3分鐘。最大優點是室內連通COEX購物中心，下雨或很冷的日子也不用出門就能去星空圖書館、水族館和上百家商店。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>位置9.3、員工9.2，住客常提到客房寬敞現代、早餐自助很豐富。缺點是有些人覺得飯店裡人多，希望館內餐廳選擇再多一點，不過隔壁COEX吃的很多。"
+  },
+  {
+   "t": "take",
+   "text": "去COEX看展、參加K-POP活動最方便的住宿。如果能選，建議選已翻新的樓層。"
+  },
+  {
+   "t": "hotel",
+   "badge": "頂級",
+   "name": "首爾帕那斯威斯汀酒店",
+   "booking": "coex-intercontinental-seoul",
+   "hcid": 247373,
+   "lat": 37.51284,
+   "lng": 127.05725,
+   "price": "$$$",
+   "rating": "9.1",
+   "highlight": "SPA、室內泳池、近奉恩寺",
+   "area": "三成洞，奉恩寺站附近",
+   "reasons": [
+    "設施、清潔、舒適度都是9.5",
+    "室內泳池、SPA、健身房、酒吧和客房服務",
+    "離9號線急行停靠的奉恩寺站步行5分鐘"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/854956458.jpg?k=8680b8fcc884bfa05b59215b46cf70278471dd649cbbd059cd1614247da17995",
+   "photo_alt": "首爾帕那斯威斯汀酒店俯瞰三成洞的雙床房",
+   "name_en": "The Westin Seoul Parnas",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/813668202.jpg?k=44a7b0c0ef9c73a2fef9d8d991b30a271e4535f8f8e3cd96efd082c97f295d42",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/923010978.jpg?k=3bbc90f1c5e6df20ab73acd70cd57fe1e596e4ce76d6e0fbdd84b66bf7cf42b9",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/854956286.jpg?k=be915ad49fa338a4f0642653cba60b8dca499627e4a76b9449bb0d7619893e0c"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "首爾帕那斯威斯汀酒店是洲際大酒店的姊妹飯店，在COEX的另一側、奉恩寺附近。屬於萬豪集團，所以是萬豪會員在COEX一帶的首選；靠近9號線車站，從金浦機場過去也方便。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>設施、清潔和舒適度都是9.5，住客稱讚早餐自助，以及各部門員工的熱情服務。唯一常見的抱怨是公共區域的招牌香氛太濃。"
+  },
+  {
+   "t": "take",
+   "text": "有萬豪點數、或降落金浦機場的人，這是我在COEX一帶的首選。淺眠的人可以要求遠離電梯的房間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "頂級",
+   "name": "首爾江南安達仕酒店",
+   "booking": "andaz-seoul-gangnam",
+   "hcid": 5347051,
+   "lat": 37.52557,
+   "lng": 127.02887,
+   "price": "$$$",
+   "rating": "8.8",
+   "highlight": "林蔭道旁的設計飯店、室內泳池",
+   "area": "狎鷗亭，狎鷗亭站旁",
+   "reasons": [
+    "離狎鷗亭站（3號線）步行2分鐘",
+    "室內泳池、SPA、健身房、酒吧和客房服務",
+    "Booking.com位置9.5、舒適度9.4"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/488890065.jpg?k=e5ddd03fe3256d9eed29ce3a43d7abe79e089d2a20c1289bb81e325440e436c0",
+   "photo_alt": "首爾江南安達仕酒店配黃色書桌的明亮設計大床房",
+   "name_en": "Andaz Seoul Gangnam",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/267596965.jpg?k=af21d72d8f9d66e1be2b7eda6c2bec7a68544b991368617ef6e92e785f45cd1a",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/488889759.jpg?k=ed0e75d68f8acc6ba0dd12c5de60244e1c28840d9376a918852bbc0475176fd5",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/488889949.jpg?k=8a3c0ba992c105cc8556c7e6e6497fc7efa22814fb70512b43976880d0f00016"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "首爾江南安達仕酒店是凱悅旗下的生活風格飯店，位在江南北邊、林蔭道和狎鷗亭之間。它是本篇唯一位在好逛的購物咖啡區、而不是商業區的頂級飯店，搭3號線可以直達古宮。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>位置（9.5）和舒適度（9.4）最突出，住客喜歡寬敞有設計感的客房、早餐，以及門口就有的咖啡廳和餐廳。比較不好的是：有人說SPA電話很難打通，也有家庭的加床需求被漏掉，特殊需求最好在入住前確認。"
+  },
+  {
+   "t": "take",
+   "text": "想被選物店和早午餐店包圍的情侶，這是江南最好玩的頂級飯店。有凱悅會籍的話，也比比看官網價格。"
+  },
+  {
+   "t": "hotel",
+   "badge": "頂級",
+   "name": "首爾柏悅酒店",
+   "booking": "park-hyatt-seoul",
+   "hcid": 545845,
+   "lat": 37.50865,
+   "lng": 127.06404,
+   "price": "$$$",
+   "rating": "8.6",
+   "highlight": "頂樓大廳、城市景觀",
+   "area": "德黑蘭路，三成站旁",
+   "reasons": [
+    "離三成站步行2分鐘，走到COEX約10分鐘",
+    "室內泳池、健身房、酒吧和客房服務",
+    "舒適度9.3，大窗俯瞰德黑蘭路"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/480143584.jpg?k=68f81ec15bd3d5e9f58fe305360a503bfb371b868de71d6fa2fa08609f8ea33c",
+   "photo_alt": "首爾柏悅酒店看得到黃昏城市景觀的大床房",
+   "name_en": "Park Hyatt Seoul",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/551857915.jpg?k=3fa06a95250ea6aeff26f3e98979b4f137a7894c029c94ed259a0759837518be",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/807827009.jpg?k=5b7fb7262518e4e1caa544cb83969c8a95a5d622d41dd88d09561355869d8fdc",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/406664624.jpg?k=fde68c16749856eb5a0ea85dfd11427b6186db7c3f223d17ae7af81f44e996bd"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "首爾柏悅酒店是三成站旁一棟細長大樓裡的小型安靜頂級飯店。大廳在頂樓，可以俯瞰城市辦理入住；客房用溫暖的木頭和石材，配上大片窗戶。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>舒適度9.3、員工9.0，住客提到服務貼心、禮賓很幫忙，還會為紀念日準備驚喜。不過CP值（7.8）是本篇頂級飯店中最低的，也有人覺得大廳和客房之間要換電梯很麻煩。"
+  },
+  {
+   "t": "take",
+   "text": "適合重視安靜與隱私、而不是熱鬧度假感的情侶和商務客，是很成熟的選擇。"
+  },
+  {
+   "t": "p",
+   "text": "怎麼選取決於你想要飯店外面有什麼。綜合最好是朝鮮皇宮，COEX選洲際或威斯汀，購物和咖啡廳選安達仕。"
+  },
+  {
+   "t": "map",
+   "name": "江南頂級飯店",
+   "zoom": "14",
+   "hotels": "section"
+  },
+  {
+   "t": "h2",
+   "text": "江南中價位飯店推薦"
+  },
+  {
+   "t": "p",
+   "text": "江南的中價位飯店比很多城市新、設備也更完整。很多是有健身房和餐廳的國際品牌，有幾間的清潔和員工分數甚至跟頂級飯店一樣高。"
+  },
+  {
+   "t": "img",
+   "query": "Starfield Library|별마당 도서관",
+   "alt": "COEX購物中心裡星空圖書館的巨大書牆"
+  },
+  {
+   "t": "hotel",
+   "badge": "中價位",
+   "name": "L7江南樂天酒店",
+   "booking": "l7-gangnam",
+   "hcid": 2759154,
+   "lat": 37.50572,
+   "lng": 127.05174,
+   "price": "$$",
+   "rating": "8.6",
+   "highlight": "足湯、評價數最多",
+   "area": "德黑蘭路，宣陵站附近",
+   "reasons": [
+    "離宣陵站（2號線、水仁盆唐線）步行5分鐘",
+    "健身房、餐廳、酒吧、家庭房和停車場",
+    "Booking.com超過2,400則評價"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/125234283.jpg?k=0cd28739167c5aa2143cec7c6c3e06820acb2c74311fef1b4d5cfc68ea090d4c",
+   "photo_alt": "L7江南樂天酒店附閱讀燈的雙床房",
+   "name_en": "L7 GANGNAM by LOTTE HOTELS",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/437077468.jpg?k=e527257ef9fdcccbdf157fe187d669d82c8be8806015ad702f0ed693ce6a66ac",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/131256001.jpg?k=9643a1e59cbb5821a306edb531a829d6dc5b27540d3747d7805034aa9907b881",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/293223086.jpg?k=317ebdaa7a0497e3f732e906d8182afca2716e7bded74aeeba34b34935c7622d"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "L7江南是樂天旗下較年輕、重設計的飯店，在德黑蘭路上。它是本篇評價數最多的飯店，分數很可信。有些客房看得到宣靖陵朝鮮王陵的綠意，住客也說足湯是很棒的加分。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>位置和清潔都是9.1，還有每年都回來住的回頭客。常見缺點：床偏小、電梯有時很慢、大廳門不是自動門，帶行李不方便。"
+  },
+  {
+   "t": "take",
+   "text": "第一次住江南、位置好又穩當的全能選擇。可以要求面向王陵的房間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "中價位",
+   "name": "首爾江南voco酒店",
+   "booking": "voco-seoul-gangnam-an-ihg",
+   "hcid": 8358797,
+   "lat": 37.51788,
+   "lng": 127.02465,
+   "price": "$$",
+   "rating": "8.9",
+   "highlight": "早餐好評、街道安靜",
+   "area": "論峴洞，新沙和鶴洞之間",
+   "reasons": [
+    "舒適度和員工都是9.3",
+    "健身房、餐廳、酒吧和客房服務",
+    "IHG旗下，位在林蔭道附近較安靜的區域"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/350406114.jpg?k=ab131716b30e9341bac96510d6092e196d3b9f568fec268c38b08fbe42b74d93",
+   "photo_alt": "首爾江南voco酒店金色燈光配藝術品的雙床房",
+   "name_en": "voco Seoul Gangnam by IHG",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/887283977.jpg?k=c588f765c8a635637d01cb48db7296be2671ebdf0b7e0c7933b663b566bb3d2f",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/498340342.jpg?k=34a600c4d1e7df855cf79ab70db94b7d5693a2a0598b3c445f11921e3e9e46e6",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/350410355.jpg?k=a935b78bc7722f28e4396bfa8be75de99812b69ce0227be7af7ecc43fbdb21da"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "首爾江南voco酒店是位在論峴洞安靜街道上的時髦IHG飯店，離新沙站步行約8分鐘，走到林蔭道也很近，感覺更像精品飯店而不是連鎖飯店。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>舒適度和員工都是9.3，住客常提到浴室寬敞乾淨，早餐很出色，還有現做歐姆蛋。缺點是標準房稍小、水壓有時偏弱，有人覺得大廳香氛太濃。"
+  },
+  {
+   "t": "take",
+   "text": "我最喜歡的江南中價位飯店，很適合情侶。比頂級飯店便宜很多，又能在林蔭道附近安靜過夜。"
+  },
+  {
+   "t": "hotel",
+   "badge": "中價位",
+   "name": "首爾江南萬豪AC酒店",
+   "booking": "ac-hotel-by-marriott-seoul-gangnam",
+   "hcid": 410312,
+   "lat": 37.5014,
+   "lng": 127.03545,
+   "price": "$$",
+   "rating": "8.8",
+   "highlight": "到驛三站3分鐘、自助洗衣",
+   "area": "驛三洞，驛三站附近",
+   "reasons": [
+    "離2號線驛三站步行3分鐘",
+    "健身房、餐廳、酒吧和客房服務",
+    "舒適度和員工都是9.4"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/643441553.jpg?k=c9735be5fe20927f0f603934be50e6e1bef374d4655da23c6665f48a55f6d67e",
+   "photo_alt": "首爾江南萬豪AC酒店附私人露台的大床房",
+   "name_en": "AC Hotel by Marriott Seoul Gangnam",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/468534506.jpg?k=7b62fe9b194821c7323c8270f950df7c850751b5a117bd5a9e730e98c0a54b7f",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/643441540.jpg?k=59d5b8596486c19dbb56cd6ea51e416e34e8783774d88e2a3ab9d2c9bd2455e2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/643202300.jpg?k=f099cb4e82a8c0a5db4c20b925f3c86a7901b60f21617deb7f213771edaf13ff"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "首爾江南萬豪AC酒店是離驛三站步行3分鐘的時髦飯店，驛三站距江南站只有一站（2號線）。它是本篇離2號線最近的飯店，一日遊跑遍首爾很方便。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>舒適度和員工都是9.4，住客喜歡時髦的客房、自助洗衣，以及可以應要求延後退房。有些人覺得床太硬、電梯慢。"
+  },
+  {
+   "t": "take",
+   "text": "想住在2號線旁、又想用萬豪點數但不想付頂級飯店價格的人，最推薦這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "中價位",
+   "name": "首爾江南Dormy Inn",
+   "booking": "dormyinn-seoul-gangnam",
+   "hcid": 2043485,
+   "lat": 37.50563,
+   "lng": 127.02947,
+   "price": "$$",
+   "rating": "8.6",
+   "highlight": "大浴場、宵夜拉麵",
+   "area": "新論峴站和彥州站之間",
+   "reasons": [
+    "日式大浴場和三溫暖",
+    "餐廳供應早餐，還有免費宵夜",
+    "離新論峴站（9號線急行直達金浦機場）步行8分鐘"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/87710305.jpg?k=c39601bad7785649fbee0c8cae2f28e724f82fd5f21f56e3048d1c342d1a7798",
+   "photo_alt": "首爾江南Dormy Inn附沙發的雙床房",
+   "name_en": "Dormy Inn SEOUL Gangnam",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/941784528.jpg?k=610124d44f199e9e0b86bbd2cdc37a28a84452f9e4f2c3191fc1a88bc85cf9ab",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/89596078.jpg?k=9154e83393c8ebd465117b9e26ea4b6ae64ec17878782f7d2fded06e9c23f4ce",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/257565139.jpg?k=1f24b315285325f29bfdeebe819c2a5049e626b8b48ebb66123cf535c55804b5"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "首爾江南Dormy Inn是日本Dormy Inn連鎖的首爾分店，以大浴場聞名。走了一整天後泡個熱水澡超享受，住客也很喜歡泡完澡的冰淇淋和免費宵夜。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>員工9.4、設施9.0，住客大推大浴場和早餐。最大的抱怨是房間大小：客房偏小，有人覺得床偏硬，也有人提到其他住客不守泡湯規矩。"
+  },
+  {
+   "t": "take",
+   "text": "喜歡日本飯店、或想每晚泡澡的人很適合。房間小，行李帶少一點。"
+  },
+  {
+   "t": "hotel",
+   "badge": "中價位",
+   "name": "GLAD江南COEX中心酒店",
+   "booking": "glad-gangnam-coex-center",
+   "hcid": 2894610,
+   "lat": 37.50881,
+   "lng": 127.06449,
+   "price": "$$",
+   "rating": "8.4",
+   "highlight": "到三成站2分鐘",
+   "area": "三成洞，COEX附近",
+   "reasons": [
+    "離2號線三成站步行2分鐘",
+    "健身房、餐廳和家庭房",
+    "位置9.2，平價住COEX旁"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/123187903.jpg?k=b7ee6c7eb9891a4359c256ca890bf3441599851f5474f7f7f4a04985d9ff8c2a",
+   "photo_alt": "GLAD江南COEX中心酒店掛著藝術品的雙床房",
+   "name_en": "GLAD Gangnam COEX Center",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/123187850.jpg?k=4bcd8ff4ecb21cad5b4089a8a18d58d1287d0c6aa80fa8dbeeb01130f6c5a2c9",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/123187818.jpg?k=a97b9a2e4a75f9cd3c380ed9946af739b903be88f33204426e5ce94786fdcfbb",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/591398609.jpg?k=da8fcb54b2f0cb1125ef0818b2222f51a1d642361a33e85eb3b61dc1d14e4dbf"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "GLAD江南COEX中心酒店是三成站旁現代又划算的飯店，走到COEX很近。想住在COEX一帶正中心、又要像樣的飯店，這是最便宜的方法。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>位置9.2、清潔8.8，住客常稱讚員工友善熱心。缺點是房間和床小、健身房陽春，附近還有大型工地，白天可能吵。"
+  },
+  {
+   "t": "take",
+   "text": "用中價位預算住COEX旁就訂這間，記得要求背對工地的房間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "中價位",
+   "name": "首爾江南Eliena酒店",
+   "booking": "elriena",
+   "hcid": 13254380,
+   "lat": 37.51122,
+   "lng": 127.0317,
+   "price": "$$",
+   "rating": "9.1",
+   "highlight": "員工9.6、CP值超高",
+   "area": "論峴洞，鶴洞站附近",
+   "reasons": [
+    "總評9.1，員工9.6、CP值9.2",
+    "健身房、客房服務和家庭房",
+    "離鶴洞站（7號線）步行6分鐘"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/646378602.jpg?k=3048b993c5564d8fc7756251585092ac922afc124a93b66b4e370a68f0885bec",
+   "photo_alt": "首爾江南Eliena酒店看得到綠意的寬敞大床房",
+   "name_en": "Eliena Hotel Seoul Gangnam",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/625031747.jpg?k=8d8f93eebb97cf76d0799c934cbfbe639e547431fdbfeb218e0b8131c7c75192",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/642832605.jpg?k=60efef25ff89fa028d8acb3985bcc2c27708b7e3df343752de25b2e4f9691c97",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/635452255.jpg?k=110b407f499511da3311efddbc5cbf03dc8bd1d062ed98743eab55b44d37c78e"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "首爾江南Eliena酒店是論峴洞一間較新、優雅的飯店，離7號線鶴洞站步行6分鐘。價格不到頂級飯店一半，分數卻跟頂級飯店差不多。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>員工（9.6）、清潔（9.4）和CP值（9.2）都非常高，住客稱讚早餐、乾淨的客房，以及從櫃檯到房務都很親切的團隊。小缺點：毛巾偏硬，加枕頭要收費。"
+  },
+  {
+   "t": "take",
+   "text": "想住質感好的飯店、又不一定要在2號線站旁，這是江南CP值最高的選擇。"
+  },
+  {
+   "t": "p",
+   "text": "只能選一間的話，住起來最舒服的是voco，搭地鐵最方便的是萬豪AC，CP值最高的是Eliena。想每晚泡澡就選Dormy Inn。"
+  },
+  {
+   "t": "map",
+   "name": "江南中價位飯店",
+   "zoom": "14",
+   "hotels": "section"
+  },
+  {
+   "t": "h2",
+   "text": "江南平價飯店推薦"
+  },
+  {
+   "t": "p",
+   "text": "江南不便宜，但還是有評價很好的划算飯店。以下比上面的飯店便宜不少，一樣有獨立衛浴和親切的員工。"
+  },
+  {
+   "t": "hotel",
+   "badge": "平價",
+   "name": "清潭Aiden貝斯特韋斯特酒店",
+   "booking": "aiden-by-best-western-cheongdam",
+   "hcid": 4054796,
+   "lat": 37.52003,
+   "lng": 127.0304,
+   "price": "$",
+   "rating": "8.5",
+   "highlight": "三人房、近羅德奧街",
+   "area": "清潭、狎鷗亭一帶",
+   "reasons": [
+    "有可住三人的房間，朋友和家庭很愛",
+    "健身房、餐廳和家庭房",
+    "走得到狎鷗亭羅德奧街和島山公園"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/161511223.jpg?k=a45f685f186348a0333c6f27b1d05f3825ab2d6a02bea599970a4fc0b445da72",
+   "photo_alt": "清潭Aiden貝斯特韋斯特酒店有紅色床旗的雙床房",
+   "name_en": "Aiden by Best Western Cheongdam",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/164553813.jpg?k=c964ef48b04bd9502b46931cdd700485c1c913e751447cd82b4f0d59246146e9",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/925981797.jpg?k=9f9ad640931bce0472b77284eae658e01604dc865ce50e51f2a3f50a8f452268",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/161511239.jpg?k=fc348587c1ca7a667377a435a0a066c0a5ac6bc6baca84cb50404af902d93c01"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "清潭Aiden貝斯特韋斯特酒店是位在鶴洞和狎鷗亭之間一棟顯眼建築裡的平價飯店，適合逛狎鷗亭羅德奧街的名牌店和島山公園一帶的咖啡廳，不過到最近的車站要走11到12分鐘。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>清潔和舒適度8.9，住客喜歡乾淨的客房和可以住三個人。缺點是早餐普通、健身房很陽春，走到地鐵比本篇其他飯店遠。"
+  },
+  {
+   "t": "take",
+   "text": "三個人想用平價住在時髦街區，這是聰明的選擇。"
+  },
+  {
+   "t": "hotel",
+   "badge": "平價",
+   "name": "GOYOO INN & homes",
+   "booking": "goyoo-inn-amp-homes",
+   "hcid": 14399795,
+   "lat": 37.50648,
+   "lng": 127.0517,
+   "price": "$",
+   "rating": "9.2",
+   "highlight": "舒適度9.7、屋頂露台",
+   "area": "宣陵站附近",
+   "reasons": [
+    "總評9.2，舒適度9.7、員工9.6",
+    "防滑拖鞋等貼心小物，員工英文流利",
+    "離宣陵站（2號線、水仁盆唐線）步行6分鐘"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/737437605.jpg?k=ac826cd5a8ae82ef7af73d972c01693d092b0d337a637eb400a2cc84bdd0e756",
+   "photo_alt": "GOYOO INN & homes有壁掛電視的乾淨雙床房",
+   "name_en": "GOYOO INN & homes",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/737438518.jpg?k=e46e5919cba79e561315465070b9e9488532b7da71a1b0008338d58230af9404",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/737437611.jpg?k=36cd3c2aea0f7c1f88c09d52f0083fff296aa9801fc075045f2d1571d37e7881",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/737437610.jpg?k=239539d8f3bc9e760b84e950fcbdf54ef9b00821b0b7b30ded88ae18959fa9a4"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "GOYOO INN & homes是宣陵站附近一間較新的小飯店，評分在江南名列前茅。沒有大廳或餐廳，但客房一塵不染，員工分數也是最高等級。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>舒適度（9.7）、員工（9.6）和清潔（9.5）都非常出色，住客提到英文流利、房間寬敞，還有很多讓住宿更方便的小細節。取捨是：沒有大廳、浴室較擠、沒有抽屜可以放衣服，洗衣機只有最大的套房才有。"
+  },
+  {
+   "t": "take",
+   "text": "比起飯店設施更在意房間品質，這是江南最好的小飯店。"
+  },
+  {
+   "t": "hotel",
+   "badge": "平價",
+   "name": "首爾江南大使宜必思尚品酒店",
+   "booking": "ibis-seoul",
+   "hcid": 99176,
+   "lat": 37.50522,
+   "lng": 127.05708,
+   "price": "$",
+   "rating": "8.2",
+   "highlight": "最便宜的品牌飯店",
+   "area": "宣陵和三成之間",
+   "reasons": [
+    "價格親民又可靠的雅高品牌",
+    "健身房、餐廳和洗衣服務",
+    "附近有便利商店，員工會幫忙查交通"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/948513283.jpg?k=405ad29570fc6725c8aa1436311a0e9b48de853637d574ec4a50b4a7c55f8fba",
+   "photo_alt": "首爾江南大使宜必思尚品酒店配吊燈的繽紛雙人房",
+   "name_en": "Ibis Styles Ambassador Seoul Gangnam",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/939237473.jpg?k=182652caa7dea0260bc2d8bc346da99ef65b4cebfe4ea067f3e3fb9985640900",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/948513287.jpg?k=e0f0574399c76c92732df20b41fba80a3ae2c87ca5822e97613cffab1a01478d",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/948513268.jpg?k=fa66d9e4f897f0a022eb8c7578faa9c76890552e61cedba847625fdce0996754"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "首爾江南大使宜必思尚品酒店是宣陵和三成之間一間簡單明亮的飯店，離三成站步行約11分鐘，是江南最便宜的國際品牌飯店之一。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>位置8.9、員工8.8，住客提到櫃檯和房務人員很幫忙。不過房間小，住久了早餐變化不多，走到地鐵也比名字給人的印象遠。"
+  },
+  {
+   "t": "take",
+   "text": "短住、價格優先、又想住熟悉品牌的話就夠了。"
+  },
+  {
+   "t": "p",
+   "text": "大多數平價旅客選GOYOO INN & homes最好。三個人選清潭Aiden，想用最低價住品牌飯店就選宜必思尚品。"
+  },
+  {
+   "t": "map",
+   "name": "江南平價飯店",
+   "zoom": "14",
+   "hotels": "section"
+  },
+  {
+   "t": "img",
+   "query": "Bongeunsa|봉은사",
+   "alt": "奉恩寺的巨大彌勒佛立像"
+  },
+  {
+   "t": "h2",
+   "text": "江南飯店附近的景點"
+  },
+  {
+   "t": "p",
+   "text": "江南不是古宮區，但可以玩一整天的地方很多，而且大多離本篇的飯店很近。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>COEX購物中心和星空圖書館：</strong>超大的地下購物中心，有兩層樓高書牆的圖書館、COEX水族館和數不清的餐廳。",
+    "<strong>奉恩寺：</strong>一千多年前創建的佛寺，就在COEX對面，有寺院寄宿體驗，清晨很寧靜。",
+    "<strong>宣靖陵：</strong>位在宣陵和三成之間森林公園裡的朝鮮王陵，是聯合國教科文組織世界遺產的一部分。",
+    "<strong>林蔭道：</strong>新沙洞的林蔭大道，咖啡廳、服飾和美妝店林立。",
+    "<strong>狎鷗亭羅德奧街和清潭：</strong>名牌店、旗艦店和高級餐廳集中的區域。",
+    "<strong>樂天世界和樂天世界塔：</strong>搭2號線往東幾站到蠶室，有室內主題樂園和觀景台。"
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Seolleung Royal Tomb|선릉",
+   "alt": "宣陵與靖陵王陵前的祭殿"
+  },
+  {
+   "t": "img",
+   "query": "Garosu-gil|가로수길",
+   "alt": "新沙洞林蔭道的行道樹和商店"
+  },
+  {
+   "t": "h2",
+   "text": "住在江南是什麼感覺？"
+  },
+  {
+   "t": "p",
+   "text": "江南是首爾的現代面貌。白天德黑蘭路滿是上班族，江南站周邊的巷子午餐時間人潮洶湧；晚上江南站和新論峴站一帶的餐廳、酒吧和KTV熱鬧到很晚。"
+  },
+  {
+   "t": "p",
+   "text": "跟明洞或弘大比起來，江南道路更寬、建築更新、高級購物更多，感覺更寬敞精緻。代價是景福宮和北村等經典景點要搭30到40分鐘地鐵。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>美食：</strong>從韓式烤肉、宵夜炸雞到清潭和新沙的高級餐廳應有盡有。",
+    "<strong>醫美和購物：</strong>江南是首爾醫美診所和保養品店的中心，還有COEX和狎鷗亭的百貨公司。",
+    "<strong>K-POP：</strong>江南和清潭有不少經紀公司和K-POP咖啡廳，COEX也常辦大型活動。",
+    "<strong>治安：</strong>江南非常安全，晚上街道熱鬧又明亮。"
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Gangnam-daero|강남대로",
+   "alt": "江南大路旁的辦公大樓和公車"
+  },
+  {
+   "t": "h2",
+   "text": "依旅行類型選江南飯店"
+  },
+  {
+   "t": "p",
+   "text": "適合哪間飯店，除了預算也看你怎麼旅行。以下依類型整理本篇的飯店。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>一生一次的奢華：</strong>江南評分最高的首爾江南朝鮮皇宮豪華精選酒店。",
+    "<strong>在COEX購物、看活動：</strong>首爾帕那斯洲際大酒店或首爾帕那斯威斯汀酒店。",
+    "<strong>咖啡廳、選物店和早午餐：</strong>林蔭道附近的首爾江南安達仕酒店或首爾江南voco酒店。",
+    "<strong>靠地鐵跑行程：</strong>離2號線驛三站步行3分鐘的首爾江南萬豪AC酒店。",
+    "<strong>降落金浦機場：</strong>靠近9號線急行站的首爾江南Dormy Inn或首爾帕那斯威斯汀酒店。",
+    "<strong>重視CP值：</strong>首爾江南Eliena酒店或GOYOO INN & homes。",
+    "<strong>三人同行：</strong>清潭Aiden貝斯特韋斯特酒店。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "不管選哪間，訂房前都在地圖上用你的日期比較同一間飯店的即時價格。COEX有大型活動或韓國連假時，江南房價會大漲。"
+  },
+  {
+   "t": "h2",
+   "text": "江南飯店什麼時候訂？"
+  },
+  {
+   "t": "p",
+   "text": "江南飯店最熱門的是春天（3月下旬到5月）、秋天（9到11月），以及COEX有大型展覽和演唱會的時候。因為商務客多，和弘大不同，平日晚上也可能跟週末一樣貴。"
+  },
+  {
+   "t": "p",
+   "text": "我們不寫每天變動的價格，而是每間飯店都附上即時價格連結。原則上春秋兩季提前4到8週，選可免費取消的方案，看到更好的價格再改訂。台灣連假和春節期間也要提早訂。"
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "分段住宿也不錯",
+   "text": "江南和舊城區在漢江兩岸。很多旅客前幾晚住明洞或弘大，方便逛古宮和夜生活，之後再搬到江南購物、做醫美、逛COEX。這三區都有2號線相連。"
+  },
+  {
+   "t": "h2",
+   "text": "江南、明洞、弘大怎麼選"
+  },
+  {
+   "t": "p",
+   "text": "如果你在首爾最熱門的三區之間猶豫，簡單整理如下。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>江南：</strong>現代化飯店、精品購物和醫美診所；離古宮和機場快線較遠。",
+    "<strong>明洞：</strong>最中心，有街頭小吃，去古宮很方便。可參考<a href=\"/zh-tw/hotels-in-myeongdong/\">明洞住宿推薦</a>。",
+    "<strong>弘大：</strong>夜生活、街頭表演，還有機場快線直達。可參考<a href=\"/zh-tw/hotels-in-hongdae/\">弘大住宿推薦</a>。"
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Apgujeong|압구정",
+   "alt": "狎鷗亭羅德奧街上的繽紛雕塑"
+  },
+  {
+   "t": "h2",
+   "text": "江南訂房小技巧"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>確認最近的車站：</strong>江南很大，名字有「江南」的飯店離江南站可能要走15分鐘，請看本篇的地圖。",
+    "<strong>選2號線或9號線附近：</strong>2號線不用轉車就能到首爾大部分地方，9號線急行是到金浦機場最快的路線。",
+    "<strong>注意尖峰時段：</strong>傍晚德黑蘭路的計程車幾乎不動，常移動的話就住車站附近。",
+    "<strong>查一下大型活動：</strong>COEX有大型展覽或演唱會時，附近飯店會客滿、價格上漲。",
+    "<strong>選可免費取消：</strong>出發前價格下降時可以改訂。"
+   ]
+  },
+  {
+   "t": "faq",
+   "title": "江南住宿常見問題",
+   "items": [
+    {
+     "q": "江南適合住嗎？",
+     "a": "適合，特別是想購物、做醫美、參加COEX活動或住現代化飯店的人。2號線和9號線交通方便。如果以古宮和舊城區為主，明洞或仁寺洞比較近。"
+    },
+    {
+     "q": "江南最好的飯店是哪間？",
+     "a": "首爾江南朝鮮皇宮豪華精選酒店是江南評分最高的飯店（Booking.com 9.7）。中價位推薦首爾江南voco酒店和Eliena酒店。"
+    },
+    {
+     "q": "從仁川機場到江南怎麼去？",
+     "a": "帶行李搭機場巴士最輕鬆。搭鐵路的話，坐機場快線普通車到金浦機場，轉9號線急行到新論峴、宣靖陵或奉恩寺。"
+    },
+    {
+     "q": "從金浦機場到江南怎麼去？",
+     "a": "搭9號線急行不用轉車，就能到新論峴、宣靖陵、奉恩寺等江南車站。從台北松山飛金浦的旅客最方便。"
+    },
+    {
+     "q": "住江南站附近還是COEX附近好？",
+     "a": "江南站和德黑蘭路餐廳和夜生活多，又有2號線。三成洞的COEX一帶適合購物、看活動和住頂級飯店，晚上比較安靜。"
+    },
+    {
+     "q": "江南到明洞多遠？",
+     "a": "搭地鐵約30分鐘。從江南站搭2號線到乙支路入口，走一下就到明洞。"
+    },
+    {
+     "q": "江南有便宜的飯店嗎？",
+     "a": "有。GOYOO INN & homes、清潭Aiden貝斯特韋斯特酒店和首爾江南大使宜必思尚品酒店都是評價很好的平價選擇。"
+    },
+    {
+     "q": "江南晚上安全嗎？",
+     "a": "安全。江南是首爾最安全的區域之一，街道熱鬧明亮到深夜。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "zh-tw",
+ "translation_of": "hotels-in-gangnam",
+ "year": 2026
+}

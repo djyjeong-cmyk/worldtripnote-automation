@@ -1,36 +1,6 @@
 {
- "_note": "WTN daily queue. The runner takes the first 'queued' item, sets it to 'drafted' or 'published'. Hotel-list posts wait for the Agoda content API (no Booking scraping in the cloud). Tour roundups wait for a tour data source.",
+ "_note": "WTN daily queue. The cloud runner (2x/day) takes the first 'queued' item WITHOUT a 'needs' field. Items with 'needs' (hotel lists, tour roundups: Booking/GYG data via Chrome) are written in local sessions.",
  "waiting_for_data": [
-  {
-   "keyword": "hongdae seoul hotels",
-   "type": "hotel-list",
-   "needs": "hotel data API"
-  },
-  {
-   "keyword": "gangnam seoul hotels",
-   "type": "hotel-list",
-   "needs": "hotel data API"
-  },
-  {
-   "keyword": "insadong hotels + hanok stay seoul",
-   "type": "hotel-list",
-   "needs": "hotel data API"
-  },
-  {
-   "keyword": "seoul to dmz tour",
-   "type": "tour-compare",
-   "needs": "tour data source"
-  },
-  {
-   "keyword": "food tour in seoul",
-   "type": "tour-compare",
-   "needs": "tour data source"
-  },
-  {
-   "keyword": "day tour from seoul",
-   "type": "tour-compare",
-   "needs": "tour data source"
-  },
   {
    "keyword": "layover tour seoul",
    "type": "tour-compare",
@@ -38,6 +8,168 @@
   }
  ],
  "queue": [
+  {
+   "keyword": "dmz tour from seoul",
+   "slug": "dmz-tour-from-seoul",
+   "type": "tour-compare",
+   "category": "tour",
+   "angle": "Compare DMZ/JSA tours on GetYourGuide and Klook: what each includes, passport rules, closures; cluster 21k/mo",
+   "volume": 21230,
+   "kd": "5",
+   "status": "published",
+   "needs": "chrome (Booking/GYG/Klook facts)",
+   "tier": "money",
+   "date": "2026-12-19",
+   "by": "manual"
+  },
+  {
+   "keyword": "hotels in gangnam seoul",
+   "slug": "hotels-in-gangnam",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "Gangnam hotels by budget, Gangnam vs Sinsa/Garosu-gil vs COEX/Samseong; cluster 27k/mo",
+   "volume": 27080,
+   "kd": "0",
+   "status": "published",
+   "needs": "chrome (Booking/GYG/Klook facts)",
+   "tier": "money",
+   "date": "2026-12-19",
+   "by": "manual"
+  },
+  {
+   "keyword": "luxury hotels in seoul",
+   "slug": "luxury-hotels-in-seoul",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "5-star hotels across Seoul (Signiel, Four Seasons, Josun Palace...), covers 5 star / 4 star queries; cluster 50k/mo",
+   "volume": 50500,
+   "kd": "16",
+   "status": "published",
+   "needs": "chrome (Booking/GYG/Klook facts)",
+   "tier": "money",
+   "date": "2026-12-19",
+   "by": "manual"
+  },
+  {
+   "keyword": "where to stay in seoul",
+   "slug": "where-to-stay-in-seoul",
+   "type": "where-to-stay",
+   "category": "stay",
+   "angle": "Hub: areas compared (Myeongdong, Hongdae, Gangnam, Insadong, Dongdaemun, Seoul Station) linking every area post; hotels at seoul 21k",
+   "volume": 21300,
+   "kd": "13",
+   "status": "queued",
+   "needs": "chrome (Booking/GYG/Klook facts)",
+   "tier": "money"
+  },
+  {
+   "keyword": "day tour from seoul",
+   "slug": "day-trips-from-seoul",
+   "type": "tour-compare",
+   "category": "tour",
+   "angle": "Best day tours: Nami Island, DMZ, Seoraksan, Suwon, Jeonju, Busan; GYG/Klook",
+   "volume": 2270,
+   "kd": "0",
+   "status": "queued",
+   "needs": "chrome (Booking/GYG/Klook facts)",
+   "tier": "money"
+  },
+  {
+   "keyword": "cheap hotels in seoul",
+   "slug": "cheap-hotels-in-seoul",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "Best budget hotels and guesthouses across Seoul; cluster 7.2k",
+   "volume": 7200,
+   "kd": "0",
+   "status": "queued",
+   "needs": "chrome (Booking/GYG/Klook facts)",
+   "tier": "money"
+  },
+  {
+   "keyword": "insadong hotels seoul",
+   "slug": "hotels-in-insadong",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "Insadong/Jongno hotels + hanok stays near palaces",
+   "volume": 2160,
+   "kd": "0",
+   "status": "queued",
+   "needs": "chrome (Booking/GYG/Klook facts)",
+   "tier": "money"
+  },
+  {
+   "keyword": "hotels near gimpo airport",
+   "slug": "hotels-near-gimpo-airport",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "GSC demand with no page; Japan/Taiwan flights land at Gimpo; ja-first",
+   "volume": 0,
+   "kd": "0",
+   "status": "queued",
+   "needs": "chrome (Booking/GYG/Klook facts)",
+   "tier": "money"
+  },
+  {
+   "keyword": "food tour in seoul",
+   "slug": "seoul-food-tours",
+   "type": "tour-compare",
+   "category": "tour",
+   "angle": "Gwangjang, night market and pub-crawl food tours on GYG/Klook",
+   "volume": 2300,
+   "kd": "0",
+   "status": "queued",
+   "needs": "chrome (Booking/GYG/Klook facts)",
+   "tier": "money"
+  },
+  {
+   "keyword": "boutique hotels in seoul",
+   "slug": "boutique-hotels-in-seoul",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "Design/boutique hotels across Seoul",
+   "volume": 880,
+   "kd": "0",
+   "status": "queued",
+   "needs": "chrome (Booking/GYG/Klook facts)",
+   "tier": "money"
+  },
+  {
+   "keyword": "south korea tour package",
+   "slug": "korea-tour-packages",
+   "type": "tour-compare",
+   "category": "tour",
+   "angle": "Multi-day Korea packages and private tours",
+   "volume": 2660,
+   "kd": "0",
+   "status": "queued",
+   "needs": "chrome (Booking/GYG/Klook facts)",
+   "tier": "money"
+  },
+  {
+   "keyword": "korea esim",
+   "slug": "korea-esim",
+   "type": "comparison",
+   "category": "essentials",
+   "angle": "eSIM vs SIM vs pocket wifi; Roam (Stay22) + Klook eSIM; volume unverified (DataForSEO paused)",
+   "volume": 0,
+   "kd": "0",
+   "status": "queued",
+   "needs": "chrome (Booking/GYG/Klook facts)",
+   "tier": "money"
+  },
+  {
+   "keyword": "incheon airport transit hotel",
+   "slug": "incheon-airport-transit-hotels",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "Airside/transit hotels + capsule; Japanese queries already rank ~10",
+   "volume": 0,
+   "kd": "0",
+   "status": "queued",
+   "needs": "chrome (Booking/GYG/Klook facts)",
+   "tier": "money"
+  },
   {
    "keyword": "korea power adapter",
    "slug": "korea-power-adapter",
@@ -202,6 +334,96 @@
    "kd": "0",
    "cpc": "1",
    "status": "queued"
+  },
+  {
+   "keyword": "things to do in seoul",
+   "slug": "things-to-do-in-seoul",
+   "type": "list",
+   "category": "things-to-do",
+   "destination": "seoul",
+   "angle": "Top 25 things to do in Seoul for first-timers: palaces, markets, Han River, N Seoul Tower, K-culture; link tickets/tours; covers top ten and fun things to do in seoul",
+   "volume": 9900,
+   "kd": "0",
+   "status": "queued"
+  },
+  {
+   "keyword": "things to do in south korea",
+   "slug": "things-to-do-in-korea",
+   "type": "list",
+   "category": "things-to-do",
+   "destination": "korea",
+   "angle": "Best things to do across Korea by region (Seoul, Busan, Jeju, Gyeongju, DMZ); how to fit them into a trip",
+   "volume": 6600,
+   "kd": "0",
+   "status": "queued"
+  },
+  {
+   "keyword": "seoul weather",
+   "slug": "seoul-weather-by-month",
+   "type": "how-to",
+   "category": "essentials",
+   "destination": "seoul",
+   "angle": "Seoul weather month by month (KMA climate normals), what to pack, best time to visit, festivals by season",
+   "volume": 40500,
+   "kd": "9",
+   "status": "queued"
+  },
+  {
+   "keyword": "seoul itinerary 5 days",
+   "slug": "seoul-itinerary-5-days",
+   "type": "itinerary",
+   "category": "itineraries",
+   "destination": "seoul",
+   "angle": "5 days in Seoul incl. one day trip (DMZ or Nami/Suwon), by day with subway lines",
+   "volume": 320,
+   "kd": "0",
+   "status": "queued"
+  },
+  {
+   "keyword": "night market seoul",
+   "slug": "seoul-night-markets",
+   "type": "attraction",
+   "category": "things-to-do",
+   "destination": "seoul",
+   "angle": "Seoul night markets: Gwangjang, Myeongdong street food, Dongdaemun, Bamdokkaebi season; hours from official sites",
+   "volume": 720,
+   "kd": "0",
+   "status": "queued"
+  },
+  {
+   "keyword": "things to do in incheon",
+   "slug": "things-to-do-in-incheon",
+   "type": "list",
+   "category": "things-to-do",
+   "destination": "incheon",
+   "angle": "Things to do in Incheon: Chinatown, Songdo Central Park, Wolmido, islands; good for layovers",
+   "volume": 720,
+   "kd": "1",
+   "status": "queued"
+  },
+  {
+   "keyword": "ktx economy vs first class",
+   "slug": "ktx-economy-vs-first-class",
+   "type": "comparison",
+   "category": "transport",
+   "destination": "korea",
+   "angle": "KTX standard vs first class: seats, price difference (Korail official), when first class is worth it",
+   "volume": 170,
+   "kd": "0",
+   "status": "queued"
+  },
+  {
+   "keyword": "jeju itinerary",
+   "slug": "jeju-itinerary-3-days",
+   "type": "itinerary",
+   "category": "itineraries",
+   "destination": "jeju",
+   "angle": "3-day Jeju itinerary (east/west/south), car vs bus, where to stay",
+   "volume": 170,
+   "kd": "0",
+   "status": "queued"
   }
- ]
+ ],
+ "_strategy": "2026-12-19 money-first: hotel-area, luxury/budget, and tour (GYG/Klook) posts before essentials/itineraries; each ships en+ja+zh-tw. Long-tail hotel+place queries rank top 15 within a week (GSC). Refresh old posts after ~30 posts.",
+ "_strategy_conversion": "2026-12-19: hotel posts now use photo strips + photo picks (theme 2.6.0). New posts: high-intent long-tail first (luxury hotels Seoul, hotels near COEX, hotels with pool, hotel A vs B), reuse collected Booking data."
 }

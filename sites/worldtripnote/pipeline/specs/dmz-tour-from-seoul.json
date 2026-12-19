@@ -1,0 +1,564 @@
+{
+ "slug": "dmz-tour-from-seoul",
+ "title": "DMZ Tour from Seoul (2026): Best Tours Compared + What to Know",
+ "type": "tour-compare",
+ "category": "tour",
+ "destination": "seoul",
+ "keyword": "dmz tour from seoul",
+ "checked": "2026-12-19",
+ "excerpt": "The best DMZ tours from Seoul compared: what each one includes, JSA status, passport rules, Monday closures and how to pick the right tour.",
+ "summary": [
+  "A standard DMZ tour from Seoul visits Imjingak, the Third Tunnel and Dora Observatory; you can't visit the DMZ area on your own.",
+  "Public JSA (Panmunjom) tours have been suspended since late 2023, so treat any \"JSA\" listing with care.",
+  "Bring your physical passport and don't plan a DMZ day on a Monday: the official sites are closed."
+ ],
+ "cta": {
+  "label": "Compare DMZ tours from Seoul",
+  "partner": "GetYourGuide",
+  "url": "https://www.getyourguide.com/seoul-l197/seoul-dmz-the-3rd-tunnel-and-suspension-bridge-tour-t63309/",
+  "button": "See the top DMZ tour",
+  "note": "Free cancellation up to 24 hours before."
+ },
+ "featured": {
+  "query": "Imjingak|임진각",
+  "alt": "The Imjingak building and park, the starting point of most DMZ tours"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>The easiest way to see the DMZ from Seoul is a guided day tour.</strong> The core sights, including the Third Infiltration Tunnel and Dora Observatory, sit inside a civilian control zone, so you can only enter with an organized group. Most tours leave central Seoul in the morning and are back by mid-afternoon or early evening."
+  },
+  {
+   "t": "p",
+   "text": "This guide compares the most-booked DMZ tours on GetYourGuide and Klook, explains what is and isn't open right now (including the JSA), and covers the rules that catch travelers out, like the passport check and Monday closures."
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "How we chose",
+   "text": "We compared the most-reviewed DMZ tours from Seoul on GetYourGuide and Klook: what each includes, how long it takes, the optional add-ons and the cancellation terms. Visitor rules come from the official Paju DMZ Peace Tour site. Tour operators can't pay to be listed, and we don't quote fixed prices because they change by date and option."
+  },
+  {
+   "t": "picks",
+   "title": "Short on time? Our top DMZ tour picks",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "Best overall",
+     "name": "Classic DMZ & Third Tunnel tour",
+     "url": "https://www.getyourguide.com/seoul-l197/seoul-dmz-the-3rd-tunnel-and-suspension-bridge-tour-t63309/"
+    },
+    {
+     "icon": "🎤",
+     "label": "Best with a defector talk",
+     "name": "DMZ, JSA Museum & defector talk",
+     "url": "https://www.getyourguide.com/seoul-l197/seoul-dmz-with-optional-suspension-bridge-north-korea-view-t390228/"
+    },
+    {
+     "icon": "🎖️",
+     "label": "Best guides",
+     "name": "Half-day DMZ with a retired officer",
+     "url": "https://www.getyourguide.com/seoul-l197/seoul-half-day-dmz-tour-led-by-a-retired-military-officer-t515571/"
+    },
+    {
+     "icon": "🚡",
+     "label": "Best add-ons",
+     "name": "DMZ with gondola or suspension bridge",
+     "url": "https://www.getyourguide.com/seoul-l197/seoul-dmz-guided-tour-with-suspension-bridge-and-gondola-t469557/"
+    },
+    {
+     "icon": "🚐",
+     "label": "Best private tour",
+     "name": "Private DMZ tour with hotel pickup",
+     "url": "https://www.getyourguide.com/seoul-l197/seoul-private-dmz-tour-with-hotel-pickup-drop-off-t1554580/"
+    },
+    {
+     "icon": "🧡",
+     "label": "Best on Klook",
+     "name": "DMZ tour with defector meetup",
+     "url": "https://www.klook.com/en-US/activity/216-dmz-tour-gyeonggi-do/"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "DMZ tours from Seoul compared"
+  },
+  {
+   "t": "p",
+   "text": "Almost every DMZ tour visits the same core stops, so the real differences are the guide, the length of the day and the extras. Here's how the main types compare."
+  },
+  {
+   "t": "compare",
+   "title": "Which type of DMZ tour?",
+   "items": [
+    {
+     "name": "Classic group tour",
+     "label": "Best for most travelers",
+     "best": true,
+     "url": "https://www.getyourguide.com/seoul-l197/seoul-dmz-the-3rd-tunnel-and-suspension-bridge-tour-t63309/",
+     "specs": {
+      "Length": "7 to 9.5 hours",
+      "Stops": "Imjingak, Third Tunnel, Dora Observatory",
+      "Pickup": "Central meeting point"
+     },
+     "pros": [
+      "Cheapest guided option",
+      "Thousands of reviews"
+     ],
+     "cons": [
+      "Big groups",
+      "Lunch not included"
+     ],
+     "button": "Check dates"
+    },
+    {
+     "name": "Tour with a defector talk",
+     "label": "Best for context",
+     "url": "https://www.getyourguide.com/seoul-l197/seoul-dmz-with-optional-suspension-bridge-north-korea-view-t390228/",
+     "specs": {
+      "Length": "6 to 9 hours",
+      "Extra": "Q&A with a North Korean defector",
+      "Pickup": "Central meeting point"
+     },
+     "pros": [
+      "First-hand stories",
+      "Monday option available"
+     ],
+     "cons": [
+      "Talk is an add-on"
+     ],
+     "button": "Check dates"
+    },
+    {
+     "name": "Half-day tour",
+     "label": "Best for short trips",
+     "url": "https://www.getyourguide.com/seoul-l197/seoul-half-day-dmz-tour-led-by-a-retired-military-officer-t515571/",
+     "specs": {
+      "Length": "About 6 hours",
+      "Guide": "Retired military officers",
+      "Pickup": "Central meeting point"
+     },
+     "pros": [
+      "Back in Seoul by afternoon",
+      "Expert guides"
+     ],
+     "cons": [
+      "No bridge or gondola"
+     ],
+     "button": "Check dates"
+    },
+    {
+     "name": "Private tour",
+     "label": "Best for families",
+     "url": "https://www.getyourguide.com/seoul-l197/seoul-private-dmz-tour-with-hotel-pickup-drop-off-t1554580/",
+     "specs": {
+      "Length": "Full day",
+      "Pickup": "Your hotel",
+      "Extras": "Choose your own stops"
+     },
+     "pros": [
+      "Hotel pickup and drop-off",
+      "Flexible pace"
+     ],
+     "cons": [
+      "Costs several times more"
+     ],
+     "button": "Check dates"
+    }
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Third Tunnel|제3땅굴",
+   "alt": "Soldier mascot statues in the visitor area of the Third Tunnel"
+  },
+  {
+   "t": "h2",
+   "text": "What you'll see on a DMZ tour"
+  },
+  {
+   "t": "p",
+   "text": "The official DMZ Peace Tour run by Paju City follows a fixed loop that starts and ends at Imjingak. According to the Paju DMZ site, the standard course takes about three hours inside the area, and tour companies add the drive from Seoul and a stop or two on either side."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Imjingak Park:</strong> the meeting point for every DMZ tour, with the Freedom Bridge, the ribbon-covered fence and an old steam locomotive damaged in the Korean War.",
+    "<strong>Third Infiltration Tunnel:</strong> a tunnel dug from the North and discovered in 1978. You walk (or ride a monorail) down into it; the passage is low, narrow and steep.",
+    "<strong>Dora Observatory:</strong> the closest viewpoint to North Korea on the tour, looking across to Kaesong and the North's propaganda village on a clear day.",
+    "<strong>Unification Village:</strong> a farming village inside the civilian control zone, often a short stop for local produce.",
+    "<strong>Dorasan Station:</strong> the last station before the border, built for a rail link that has never opened. It's on some itineraries and on Paju's monthly shuttle train."
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Dora Observatory|도라전망대",
+   "alt": "The entrance of Dora Observatory, with its 'End of Separation' sign"
+  },
+  {
+   "t": "tip",
+   "type": "warn",
+   "title": "Is the JSA (Panmunjom) open?",
+   "text": "Not for normal tours. Public tours of the Joint Security Area were suspended after a US soldier crossed into North Korea during a tour in July 2023, and only a limited special program restarted in 2025. Listings that say \"JSA\" usually visit a JSA museum or exhibition outside the zone, so read what's actually included before you book."
+  },
+  {
+   "t": "h2",
+   "text": "The best DMZ tours from Seoul"
+  },
+  {
+   "t": "p",
+   "text": "These are the DMZ tours with the most reviews and the clearest itineraries. All of them include the Third Tunnel and Dora Observatory, and all offer free cancellation up to 24 hours before the tour on GetYourGuide."
+  },
+  {
+   "t": "h3",
+   "text": "Classic DMZ & Third Tunnel tour (best overall)"
+  },
+  {
+   "t": "tour",
+   "badge": "Best overall",
+   "name": "Seoul: DMZ, 3rd Infiltration Tunnel and optional Suspension Bridge Tour",
+   "duration": "7 to 9.5 hours",
+   "rating": "10,000+ reviews on GetYourGuide",
+   "url": "https://www.getyourguide.com/seoul-l197/seoul-dmz-the-3rd-tunnel-and-suspension-bridge-tour-t63309/",
+   "alt_url": "https://www.klook.com/en-US/activity/29601-dmz-tour-seoul/",
+   "alt_button": "Compare a similar tour on Klook",
+   "reasons": [
+    "Imjingak, Freedom Bridge, the Third Tunnel, Unification Village and Dora Observatory",
+    "Optional Gamaksan Suspension Bridge add-on for a longer day",
+    "Entrance fees, a licensed guide and round-trip transport included; food is not"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "This is the most-booked DMZ tour on GetYourGuide, with more than 10,000 reviews. It covers every core stop with a licensed English-speaking guide, and you can add the red Gamaksan Suspension Bridge, a long footbridge in the hills near the battle site of Solma-ri."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Good to know:</strong> entrance fees and round-trip shared transport are included, but lunch, hotel drop-off and travel insurance are not, and the JSA is not part of the tour. Free hotel pickup is only offered to groups of ten or more. The tour isn't suitable for wheelchair users or people with heart problems because of the tunnel."
+  },
+  {
+   "t": "take",
+   "text": "if it's your first time and you want the safe, well-reviewed choice, start here. Add the bridge only if you don't mind a long day."
+  },
+  {
+   "t": "h3",
+   "text": "DMZ tour with a North Korean defector talk"
+  },
+  {
+   "t": "tour",
+   "badge": "Best context",
+   "name": "Seoul: DMZ Tour, JSA Museum, Defector Talk & Bridge Options",
+   "duration": "6 to 9 hours",
+   "rating": "4.9/5 from about 7,000 reviews",
+   "url": "https://www.getyourguide.com/seoul-l197/seoul-dmz-with-optional-suspension-bridge-north-korea-view-t390228/",
+   "alt_url": "https://www.klook.com/en-US/activity/75287-tour-dmz-seoul-guide/",
+   "alt_button": "Compare a similar tour on Klook",
+   "reasons": [
+    "Live Q&A with a North Korean defector as an add-on",
+    "Bridge options: Gamaksan red bridge or Majang Lake suspension bridge",
+    "A Monday option visits Aegibong Observatory instead of the closed DMZ sites"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "This tour stands out for its add-ons. You can book a live talk and Q&A with a North Korean defector, which many reviewers call the highlight of the day, and choose between two suspension bridges. Some options also include a visit to a JSA museum outside the zone."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Good to know:</strong> round-trip transport, a professional guide and DMZ entry fees are included; meals, tips and insurance are not, and the defector talk is only included if you select it. Hotel pickup is for the private option only. Its Monday option goes to Aegibong Observatory, which is handy if Monday is your only free day."
+  },
+  {
+   "t": "take",
+   "text": "the tour I'd pick for understanding the division, not just seeing it. Book the defector talk; it's what people remember."
+  },
+  {
+   "t": "h3",
+   "text": "Half-day DMZ tour with a retired military officer"
+  },
+  {
+   "t": "tour",
+   "badge": "Best guides",
+   "name": "Seoul: Half-Day DMZ, Retired Military Officer & Defector Q&A",
+   "duration": "About 6 hours",
+   "rating": "4.9/5 from 2,600+ reviews",
+   "url": "https://www.getyourguide.com/seoul-l197/seoul-half-day-dmz-tour-led-by-a-retired-military-officer-t515571/",
+   "alt_url": "https://www.klook.com/en-US/activity/158737-north-korea-view-hunting-dmz-tour-from-seoul/",
+   "alt_button": "Compare a similar tour on Klook",
+   "reasons": [
+    "Guided by former Korean military officers",
+    "Third Tunnel walk and Dora Observatory in a shorter day",
+    "Defector Q&A; back in Seoul by the afternoon"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "If you only have half a day, this is the one to look at. The guides are former Korean military officers, so you get a soldier's view of the border, the tunnel and the observation post, plus a Q&A with a defector."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Good to know:</strong> the guide, round-trip transfer from Seoul, DMZ admission and the tunnel walk are included; lunch and insurance are not. Luggage and large bags aren't allowed, and the tour isn't suitable for people with limited mobility."
+  },
+  {
+   "t": "take",
+   "text": "my pick if your Seoul trip is short or you want the most knowledgeable guide. You'll still have the evening free."
+  },
+  {
+   "t": "h3",
+   "text": "DMZ tour with gondola or suspension bridge"
+  },
+  {
+   "t": "tour",
+   "badge": "Best add-ons",
+   "name": "Seoul: DMZ Guided Tour with N.K. Defector, Gondola, Bridge",
+   "duration": "8 to 10 hours",
+   "rating": "4.9/5 from 1,000+ reviews",
+   "url": "https://www.getyourguide.com/seoul-l197/seoul-dmz-guided-tour-with-suspension-bridge-and-gondola-t469557/",
+   "alt_url": "https://www.klook.com/en-US/activity/216-dmz-tour-gyeonggi-do/",
+   "alt_button": "Compare a similar tour on Klook",
+   "reasons": [
+    "Optional gondola ride over the Imjin River",
+    "Optional suspension bridge or defector session",
+    "Hotel pickup for private bookings or groups over ten"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "This longer tour adds a choice of extras to the core DMZ stops: the Imjingak peace gondola over the Imjin River, a suspension bridge in the mountains or a session with a North Korean defector. The gondola and the defector session can't be combined on the same day."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Good to know:</strong> transfers, a professional guide and DMZ tickets are included, plus the extras you choose; food and tips are not. Each option has slightly different inclusions, so check the one you pick."
+  },
+  {
+   "t": "take",
+   "text": "great for travelers who want a full day out of the city with views as well as history."
+  },
+  {
+   "t": "img",
+   "query": "Imjingak Peace Gondola|임진각 평화곤돌라",
+   "alt": "The DMZ Space building at the Imjingak Peace Gondola station"
+  },
+  {
+   "t": "h3",
+   "text": "Private DMZ tour with hotel pickup"
+  },
+  {
+   "t": "tour",
+   "badge": "Best private",
+   "name": "Seoul: Private DMZ Tour with Hotel Pickup & Drop-off",
+   "duration": "Full day",
+   "rating": "Private group only",
+   "url": "https://www.getyourguide.com/seoul-l197/seoul-private-dmz-tour-with-hotel-pickup-drop-off-t1554580/",
+   "reasons": [
+    "Pickup and drop-off at your hotel",
+    "Third Tunnel, Dorasan Observatory and Jangdan Bean Village",
+    "Add stops such as Gamaksan Suspension Bridge or Heyri Art Village"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "A private tour costs much more than a group tour, but for a family or a group of friends it can be worth it. You're picked up and dropped off at your hotel, and you can add stops like the Gamaksan Suspension Bridge, Heyri Art Village or the outlet malls near Paju."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Good to know:</strong> lunch and drinks aren't included. The operator notes that the DMZ sites close every Monday and that Tuesday entries can sell out early; if the DMZ closes, the tour may switch to the DMZ gondola and Odusan Observatory."
+  },
+  {
+   "t": "take",
+   "text": "worth it for families with young kids or older parents, when hotel pickup matters more than price."
+  },
+  {
+   "t": "h2",
+   "text": "Other DMZ tours worth a look"
+  },
+  {
+   "t": "p",
+   "text": "If the tours above are sold out for your date, these are popular alternatives with similar itineraries. Compare the stops, the add-ons and the meeting point, and check whether lunch and hotel pickup are included before you book."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<a href=\"https://www.klook.com/en-US/activity/77005-dmz-3rd-invasion-tunnel-suspension-bridge-one-day-tour-from-seoul/\">DMZ Insider Tour with NK defector Q&amp;A</a> (Klook): Third Tunnel options with a defector Q&amp;A.",
+    "<a href=\"https://www.klook.com/en-US/activity/143545-dmz-2nd-tunnel-lake-suspension-bridge/\">DMZ with North Korean defector and suspension bridge</a> (Klook): pairs the border sights with a lake bridge.",
+    "<a href=\"https://www.getyourguide.com/seoul-l197/seoul-dmz-tour-and-north-korean-defector-meet-up-add-on-t92337/\">DMZ tour and North Korean defector meetup</a> (GetYourGuide): a classic tour with a meetup add-on.",
+    "<a href=\"https://www.getyourguide.com/seoul-l197/seoul-dmz-tunnel-observatory-nk-defector-jsa-photo-zone-t1344620/\">DMZ tunnel, observatory and defector tour</a> (GetYourGuide): includes a photo stop themed on the JSA, not the JSA itself.",
+    "<a href=\"https://www.getyourguide.com/seoul-l197/seoul-dmz-tour-with-optional-suspension-bridge-t63099/\">DMZ tour with optional suspension bridge</a> (GetYourGuide): another long-running classic tour.",
+    "<a href=\"https://www.getyourguide.com/seoul-l197/from-seoul-dmz-tour-with-north-korea-museum-entry-t1261494/\">DMZ tour with North Korea museum entry</a> (GetYourGuide): adds a museum visit to the standard stops."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Prices for these tours change with the date, the group size and the options you add, so compare the final price on the booking page. On both GetYourGuide and Klook, the price you see before checkout already includes the options you've selected."
+  },
+  {
+   "t": "img",
+   "query": "Imjin River|임진강",
+   "alt": "Kochia gardens beside the Imjin River in Paju"
+  },
+  {
+   "t": "h2",
+   "text": "DMZ rules: what to know before you book"
+  },
+  {
+   "t": "p",
+   "text": "The DMZ is an active military area, and the rules are strict. These come from the official Paju DMZ Peace Tour visitor guide and are the same whichever company you book with."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Bring your physical passport.</strong> Foreigners need a valid passport (or Korean alien registration card). Photocopies, photos, screenshots and expired passports are refused.",
+    "<strong>Closed on Mondays.</strong> The DMZ Peace Tour is closed every Monday, on weekday public holidays, on New Year's Day and on Chuseok. Some companies run Monday alternatives to other observatories.",
+    "<strong>Tours can be cancelled at short notice.</strong> Security issues, bad weather or safety concerns can close the area on the day. Good operators offer an alternative or a refund.",
+    "<strong>The tunnel isn't for everyone.</strong> Wheelchair users and people with mobility problems may not be able to enter the Third Tunnel because it's narrow and steep.",
+    "<strong>Stay where you're told.</strong> Only designated areas are open; anything off the roads is treated as an uncleared minefield."
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Dorasan Station|도라산역",
+   "alt": "Dorasan Station, the last stop before the North Korean border"
+  },
+  {
+   "t": "h2",
+   "text": "How to choose the right DMZ tour"
+  },
+  {
+   "t": "p",
+   "text": "Most travelers are happy with a classic group tour. Pay more only if one of these matters to you."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>First visit, tight budget:</strong> the classic group tour.",
+    "<strong>You want to understand North Korea:</strong> a tour with a defector talk.",
+    "<strong>Short on time:</strong> the half-day tour, back in Seoul by the afternoon.",
+    "<strong>Scenery as well as history:</strong> add the gondola or a suspension bridge.",
+    "<strong>Families or small groups:</strong> a private tour with hotel pickup.",
+    "<strong>Only free on a Monday:</strong> pick a tour with a Monday option, such as Aegibong Observatory."
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Gamaksan suspension bridge|감악산 출렁다리",
+   "alt": "The red Gamaksan suspension bridge in the hills north of Seoul"
+  },
+  {
+   "t": "h2",
+   "text": "When to book and what to bring"
+  },
+  {
+   "t": "p",
+   "text": "Weekend and holiday tours fill up first, especially in spring and autumn. Book at least a few days ahead, and a week or more for weekends. Every tour listed here has free cancellation up to 24 hours before, so there's little risk in booking early."
+  },
+  {
+   "t": "p",
+   "text": "Most group tours leave central Seoul early in the morning, often from near City Hall, Myeongdong or Hongik University Station, so a hotel close to one of those stops makes the start easier. Check the exact meeting point and time in your booking confirmation the day before, because some operators use different points for different options."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Passport:</strong> the original, not a copy.",
+    "<strong>Comfortable shoes:</strong> the walk back up from the Third Tunnel is steep.",
+    "<strong>Cash or a card for lunch:</strong> meals are rarely included.",
+    "<strong>Layers:</strong> the border area is often colder and windier than Seoul in winter.",
+    "<strong>A light bag:</strong> large bags and luggage aren't allowed on some tours, and you can't take photos everywhere."
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Imjingak Peace Nuri Park|평화누리공원",
+   "alt": "A pond and open lawns at Peace Nuri Park next to Imjingak"
+  },
+  {
+   "t": "h2",
+   "text": "Can you visit the DMZ without a tour?"
+  },
+  {
+   "t": "img",
+   "query": "Imjingak tourist site|임진각 관광지",
+   "alt": "Signs at the entrance to Imjingak's Peace Nuri area"
+  },
+  {
+   "t": "p",
+   "text": "You can travel to Imjingak on your own, by train or bus, and walk around the park. But to go further, to the Third Tunnel and Dora Observatory, you need to join the official DMZ Peace Tour, which sells tickets at Imjingak only to people who are there in person. The Paju DMZ site notes that it does not provide its own English-speaking guide."
+  },
+  {
+   "t": "p",
+   "text": "Tickets sell out early on busy days, and without a guide much of the context is lost. For most international visitors, a tour from Seoul is simpler and not much more expensive once you add transport."
+  },
+  {
+   "t": "img",
+   "query": "Odusan Unification Observatory|오두산통일전망대",
+   "alt": "An exhibition hall inside Odusan Unification Observatory"
+  },
+  {
+   "t": "h2",
+   "text": "Make a day of it: what's near the DMZ"
+  },
+  {
+   "t": "p",
+   "text": "Many tours combine the DMZ with nearby sights in Paju, and private tours let you choose. These are the most common add-ons."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Heyri Art Village:</strong> galleries, cafes and small museums in an artists' village.",
+    "<strong>Odusan Unification Observatory:</strong> another viewpoint over the river border, often used when the DMZ is closed.",
+    "<strong>Majang Lake:</strong> a lake with a long suspension bridge and a walking trail.",
+    "<strong>Paju outlets:</strong> large outlet malls on the way back to Seoul."
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Heyri|헤이리",
+   "alt": "The entrance to Heyri Art Village in Paju"
+  },
+  {
+   "t": "img",
+   "query": "Majang Lake|마장호수",
+   "alt": "The suspension bridge over Majang Lake"
+  },
+  {
+   "t": "p",
+   "text": "Staying in Seoul for a few nights? Most DMZ tours meet near City Hall, Myeongdong or Hongik University Station. See our guides to the <a href=\"https://worldtripnote.com/hotels-in-myeongdong/\">best hotels in Myeongdong</a> and the <a href=\"https://worldtripnote.com/hotels-in-hongdae/\">best hotels in Hongdae</a>."
+  },
+  {
+   "t": "faq",
+   "title": "DMZ tour from Seoul: FAQ",
+   "items": [
+    {
+     "q": "Is it safe to visit the DMZ?",
+     "a": "Yes. Tours visit areas managed for tourists and follow strict military rules. The area can close at short notice for security reasons, in which case operators offer an alternative or a refund."
+    },
+    {
+     "q": "Can I visit the JSA (Panmunjom) in 2026?",
+     "a": "Not on a normal tour. Public JSA tours have been suspended since late 2023, and only a limited special program restarted in 2025. Tours advertised with \"JSA\" usually visit a JSA museum outside the zone."
+    },
+    {
+     "q": "Do I need my passport for a DMZ tour?",
+     "a": "Yes. Foreigners must show a valid physical passport (or alien registration card). Copies, photos and expired passports are not accepted."
+    },
+    {
+     "q": "Are DMZ tours open on Mondays?",
+     "a": "The official DMZ sites are closed every Monday and on weekday public holidays. Some tours run a Monday alternative, such as Aegibong Observatory or the DMZ gondola."
+    },
+    {
+     "q": "How long is a DMZ tour from Seoul?",
+     "a": "Half-day tours take about six hours, and full-day tours seven to ten hours depending on add-ons like a suspension bridge or gondola."
+    },
+    {
+     "q": "Which DMZ tour is best?",
+     "a": "For most people, a classic group tour with the Third Tunnel and Dora Observatory. Add a defector talk for context, choose a half-day tour if you're short on time, or book a private tour for families."
+    },
+    {
+     "q": "Can kids go on a DMZ tour?",
+     "a": "Yes, minors can enter with a responsible adult. The Third Tunnel walk is steep, so it's tiring for small children and not possible with a stroller or wheelchair."
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

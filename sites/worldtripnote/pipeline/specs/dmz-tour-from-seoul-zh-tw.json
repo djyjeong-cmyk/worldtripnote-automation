@@ -1,0 +1,608 @@
+{
+ "slug": "dmz-tour-from-seoul-zh-tw",
+ "title": "首爾DMZ一日遊推薦【2026】行程比較、JSA現況、護照與週一休息",
+ "type": "tour-compare",
+ "category": "tour",
+ "destination": "seoul",
+ "keyword": "dmz 一日遊",
+ "checked": "2026-12-19",
+ "excerpt": "首爾出發DMZ非軍事區一日遊比較：各團內容、JSA板門店現況、護照規定和週一休息，訂之前必看。",
+ "summary": [
+  "首爾出發的經典DMZ行程會去臨津閣、第三地道和都羅瞭望台；非軍事區內不能自行進入。",
+  "JSA（板門店）一般參觀從2023年底暫停至今，標榜「JSA」的行程要看清楚內容。",
+  "一定要帶護照正本，DMZ官方景點每週一休息。"
+ ],
+ "cta": {
+  "label": "比較首爾DMZ一日遊",
+  "partner": "GetYourGuide",
+  "url": "https://www.getyourguide.com/seoul-l197/seoul-dmz-the-3rd-tunnel-and-suspension-bridge-tour-t63309/",
+  "button": "看最熱門的DMZ行程",
+  "note": "出發前24小時都可免費取消。"
+ },
+ "featured": {
+  "query": "Imjingak|임진각",
+  "alt": "臨津閣建築和公園，大部分DMZ行程的出發點"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>從首爾去DMZ（非軍事區），最簡單的方式就是參加導遊帶領的一日遊。</strong>第三地道、都羅瞭望台等主要景點都在民間人控制區內，只能跟團進入。大部分行程早上從首爾市中心出發，下午到傍晚回到首爾。"
+  },
+  {
+   "t": "p",
+   "text": "這篇比較 GetYourGuide 和 Klook 上預訂最多的DMZ行程，說明目前哪些地方能去、哪些不能去（包括JSA），以及護照檢查、週一休息等旅客最容易踩雷的規定。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "我們怎麼選",
+   "text": "我們比較了 GetYourGuide 和 Klook 上評價最多的首爾出發DMZ行程：包含內容、所需時間、加購選項和取消條件。參觀規定來自坡州市DMZ和平觀光官方網站。業者無法付費上榜；價格會依日期和選項變動，所以不寫固定金額。"
+  },
+  {
+   "t": "picks",
+   "title": "沒時間看完？DMZ行程推薦",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "綜合第一",
+     "name": "經典DMZ＋第三地道行程",
+     "url": "https://www.getyourguide.com/seoul-l197/seoul-dmz-the-3rd-tunnel-and-suspension-bridge-tour-t63309/"
+    },
+    {
+     "icon": "🎤",
+     "label": "可聽脫北者分享",
+     "name": "DMZ、JSA博物館＋脫北者講座",
+     "url": "https://www.getyourguide.com/seoul-l197/seoul-dmz-with-optional-suspension-bridge-north-korea-view-t390228/"
+    },
+    {
+     "icon": "🎖️",
+     "label": "導遊最強",
+     "name": "退役軍官帶隊半日DMZ",
+     "url": "https://www.getyourguide.com/seoul-l197/seoul-half-day-dmz-tour-led-by-a-retired-military-officer-t515571/"
+    },
+    {
+     "icon": "🚡",
+     "label": "加購最豐富",
+     "name": "DMZ＋纜車或吊橋",
+     "url": "https://www.getyourguide.com/seoul-l197/seoul-dmz-guided-tour-with-suspension-bridge-and-gondola-t469557/"
+    },
+    {
+     "icon": "🚐",
+     "label": "最佳包車",
+     "name": "飯店接送私人DMZ行程",
+     "url": "https://www.getyourguide.com/seoul-l197/seoul-private-dmz-tour-with-hotel-pickup-drop-off-t1554580/"
+    },
+    {
+     "icon": "🧡",
+     "label": "Klook首選",
+     "name": "DMZ＋脫北者見面會",
+     "url": "https://www.klook.com/en-US/activity/216-dmz-tour-gyeonggi-do/"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "首爾出發DMZ行程比較"
+  },
+  {
+   "t": "p",
+   "text": "幾乎所有DMZ行程都去同樣的核心景點，真正的差別在導遊、一天的長度和加購項目。以下比較主要類型。"
+  },
+  {
+   "t": "compare",
+   "title": "選哪一種DMZ行程？",
+   "items": [
+    {
+     "name": "經典團體行程",
+     "label": "大多數人最適合",
+     "specs": {
+      "時間": "7到9.5小時",
+      "景點": "臨津閣、第三地道、都羅瞭望台",
+      "集合": "市中心集合點"
+     },
+     "pros": [
+      "最便宜的導覽行程",
+      "評價數千則"
+     ],
+     "cons": [
+      "團體人數多",
+      "不含午餐"
+     ],
+     "button": "查看日期",
+     "url": "https://www.getyourguide.com/seoul-l197/seoul-dmz-the-3rd-tunnel-and-suspension-bridge-tour-t63309/",
+     "best": true
+    },
+    {
+     "name": "含脫北者講座",
+     "label": "想了解背景的人",
+     "specs": {
+      "時間": "6到9小時",
+      "特色": "和脫北者問答",
+      "集合": "市中心集合點"
+     },
+     "pros": [
+      "第一手親身經歷",
+      "有週一方案"
+     ],
+     "cons": [
+      "講座需加購"
+     ],
+     "button": "查看日期",
+     "url": "https://www.getyourguide.com/seoul-l197/seoul-dmz-with-optional-suspension-bridge-north-korea-view-t390228/"
+    },
+    {
+     "name": "半日行程",
+     "label": "短天數旅行",
+     "specs": {
+      "時間": "約6小時",
+      "導遊": "退役軍官",
+      "集合": "市中心集合點"
+     },
+     "pros": [
+      "下午就回首爾",
+      "導遊很專業"
+     ],
+     "cons": [
+      "沒有吊橋或纜車"
+     ],
+     "button": "查看日期",
+     "url": "https://www.getyourguide.com/seoul-l197/seoul-half-day-dmz-tour-led-by-a-retired-military-officer-t515571/"
+    },
+    {
+     "name": "私人包車",
+     "label": "最適合家庭",
+     "specs": {
+      "時間": "一整天",
+      "接送": "飯店接送",
+      "特色": "可自選景點"
+     },
+     "pros": [
+      "飯店接送",
+      "行程彈性"
+     ],
+     "cons": [
+      "價格是團體的好幾倍"
+     ],
+     "button": "查看日期",
+     "url": "https://www.getyourguide.com/seoul-l197/seoul-private-dmz-tour-with-hotel-pickup-drop-off-t1554580/"
+    }
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Third Tunnel|제3땅굴",
+   "alt": "第三地道參觀區的士兵吉祥物雕像"
+  },
+  {
+   "t": "h2",
+   "text": "DMZ行程會看到什麼"
+  },
+  {
+   "t": "p",
+   "text": "坡州市營運的官方DMZ和平觀光是從臨津閣出發、回到臨津閣的固定路線。根據坡州DMZ官網，區內標準路線約3小時，旅行社再加上從首爾往返的車程和前後的景點。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>臨津閣公園：</strong>所有DMZ行程的集合點，有自由之橋、綁滿彩帶的圍欄，以及在韓戰中被炸毀的蒸汽火車頭。",
+    "<strong>第三地道：</strong>從北韓那一側挖過來、1978年被發現的地道。走路（或搭單軌車）下去，通道又低又窄又陡。",
+    "<strong>都羅瞭望台：</strong>行程中最接近北韓的瞭望台，天氣好時可以看到開城和北韓的宣傳村。",
+    "<strong>統一村：</strong>民間人控制區內的農村，通常短暫停留買當地農產品。",
+    "<strong>都羅山站：</strong>邊界前的最後一站，為了從未通車的南北鐵路而建。部分行程和坡州每月一次的接駁列車會去。"
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Dora Observatory|도라전망대",
+   "alt": "都羅瞭望台入口和「分斷的盡頭」招牌"
+  },
+  {
+   "t": "tip",
+   "type": "warn",
+   "title": "JSA（板門店）能去嗎？",
+   "text": "一般行程不能去。2023年7月一名美軍在參觀時越境進入北韓後，共同警備區的一般參觀就暫停了，2025年恢復的只有有限的特別參觀計畫。標榜「JSA」的行程大多是去區外的JSA博物館或展覽，訂之前請看清楚包含內容。"
+  },
+  {
+   "t": "h2",
+   "text": "出發前先了解DMZ"
+  },
+  {
+   "t": "p",
+   "text": "DMZ（非軍事區）是1950年爆發的韓戰在1953年7月簽訂停戰協定時設立的緩衝區。以軍事分界線為中心，南北各約2公里，寬約4公里、長約250公里，橫跨整個朝鮮半島。韓戰在法律上並沒有結束，至今仍是停戰狀態。"
+  },
+  {
+   "t": "p",
+   "text": "行程中參觀的第三地道，被認為是北韓為了南侵而挖的地道之一，1978年被發現。從都羅瞭望台天氣好時可以看到北韓開城的街景和田野，親身感受邊界只在幾公里外。先知道這些背景，導遊的解說會更容易懂。"
+  },
+  {
+   "t": "h2",
+   "text": "首爾出發DMZ行程推薦"
+  },
+  {
+   "t": "p",
+   "text": "以下是評價最多、行程最清楚的DMZ行程。全部都包含第三地道和都羅瞭望台，在 GetYourGuide 上都能在出發前24小時免費取消。導遊語言請在訂購頁面確認。"
+  },
+  {
+   "t": "h3",
+   "text": "經典DMZ＋第三地道行程（綜合第一）"
+  },
+  {
+   "t": "tour",
+   "badge": "綜合第一",
+   "name": "首爾出發：DMZ、第三地道與吊橋（可選）一日遊",
+   "duration": "7到9.5小時",
+   "rating": "GetYourGuide 上超過10,000則評價",
+   "url": "https://www.getyourguide.com/seoul-l197/seoul-dmz-the-3rd-tunnel-and-suspension-bridge-tour-t63309/",
+   "alt_url": "https://www.klook.com/en-US/activity/29601-dmz-tour-seoul/",
+   "alt_button": "比較 Klook 上類似的行程",
+   "reasons": [
+    "臨津閣、自由之橋、第三地道、統一村、都羅瞭望台",
+    "可加購紺岳山吊橋，玩一整天",
+    "含門票、持證導遊和來回交通；不含餐"
+   ],
+   "name_en": "Seoul: DMZ, 3rd Infiltration Tunnel and optional Suspension Bridge Tour"
+  },
+  {
+   "t": "p",
+   "text": "這是 GetYourGuide 上預訂最多的DMZ行程，評價超過10,000則。由持證英文導遊帶你走完所有核心景點，還可以加購位在雪馬里戰役遺址附近山上的紅色紺岳山吊橋。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>注意事項：</strong>含門票和來回共乘交通，但不含午餐、送回飯店和旅遊保險，JSA也不在行程內。10人以上的團體才有免費飯店接送。因為有地道，不適合坐輪椅或心臟不好的人。"
+  },
+  {
+   "t": "take",
+   "text": "第一次去、想選評價最穩的，就從這團開始。能接受行程比較長再加購吊橋。"
+  },
+  {
+   "t": "h3",
+   "text": "可聽脫北者分享的DMZ行程"
+  },
+  {
+   "t": "tour",
+   "badge": "最懂背景",
+   "name": "首爾出發：DMZ、JSA博物館、脫北者講座與吊橋選項",
+   "duration": "6到9小時",
+   "rating": "約7,000則評價 4.9/5",
+   "url": "https://www.getyourguide.com/seoul-l197/seoul-dmz-with-optional-suspension-bridge-north-korea-view-t390228/",
+   "alt_url": "https://www.klook.com/en-US/activity/75287-tour-dmz-seoul-guide/",
+   "alt_button": "比較 Klook 上類似的行程",
+   "reasons": [
+    "可加購和北韓脫北者現場問答",
+    "吊橋可選紺岳山紅色吊橋或馬場湖吊橋",
+    "週一方案改去愛妓峰瞭望台"
+   ],
+   "name_en": "Seoul: DMZ Tour, JSA Museum, Defector Talk & Bridge Options"
+  },
+  {
+   "t": "p",
+   "text": "這團的亮點是加購項目。可以加購北韓脫北者的講座和問答，很多評價說這是當天最難忘的部分；吊橋也有兩種可選，部分方案還會去區外的JSA博物館。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>注意事項：</strong>含來回交通、導遊和DMZ門票，不含餐費、小費和保險，脫北者講座要有選才包含。飯店接送只限私人方案。週一方案會去愛妓峰瞭望台，只有週一有空的人很方便。"
+  },
+  {
+   "t": "take",
+   "text": "如果你不只想「看」分斷，而是想「理解」，我會選這團。一定要加購脫北者講座，那是大家最記得的部分。"
+  },
+  {
+   "t": "h3",
+   "text": "退役軍官帶隊的半日DMZ行程"
+  },
+  {
+   "t": "tour",
+   "badge": "導遊最強",
+   "name": "首爾出發：半日DMZ、退役軍官導覽與脫北者問答",
+   "duration": "約6小時",
+   "rating": "超過2,600則評價 4.9/5",
+   "url": "https://www.getyourguide.com/seoul-l197/seoul-half-day-dmz-tour-led-by-a-retired-military-officer-t515571/",
+   "alt_url": "https://www.klook.com/en-US/activity/158737-north-korea-view-hunting-dmz-tour-from-seoul/",
+   "alt_button": "比較 Klook 上類似的行程",
+   "reasons": [
+    "由韓國退役軍官帶隊",
+    "較短時間走完第三地道和都羅瞭望台",
+    "含脫北者問答，下午回首爾"
+   ],
+   "name_en": "Seoul: Half-Day DMZ, Retired Military Officer & Defector Q&A"
+  },
+  {
+   "t": "p",
+   "text": "只有半天的話就看這團。導遊是韓國退役軍官，用軍人的角度解說邊界、地道和瞭望台，還有和脫北者的問答。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>注意事項：</strong>含導遊、首爾來回交通、DMZ門票和地道參觀，不含午餐和保險。不能帶行李箱或大包包，也不適合行動不便的人。"
+  },
+  {
+   "t": "take",
+   "text": "首爾行程很短、或想要最專業導遊的人，我最推薦這團。晚上還能自由安排。"
+  },
+  {
+   "t": "h3",
+   "text": "DMZ＋纜車或吊橋行程"
+  },
+  {
+   "t": "tour",
+   "badge": "加購最多",
+   "name": "首爾出發：DMZ導覽（脫北者、纜車、吊橋）",
+   "duration": "8到10小時",
+   "rating": "超過1,000則評價 4.9/5",
+   "url": "https://www.getyourguide.com/seoul-l197/seoul-dmz-guided-tour-with-suspension-bridge-and-gondola-t469557/",
+   "alt_url": "https://www.klook.com/en-US/activity/216-dmz-tour-gyeonggi-do/",
+   "alt_button": "比較 Klook 上類似的行程",
+   "reasons": [
+    "可加購橫越臨津江的纜車",
+    "也可選吊橋或脫北者講座",
+    "私人方案或10人以上有飯店接送"
+   ],
+   "name_en": "Seoul: DMZ Guided Tour with N.K. Defector, Gondola, Bridge"
+  },
+  {
+   "t": "p",
+   "text": "這個較長的行程在DMZ核心景點之外，可以選擇橫越臨津江的臨津閣和平纜車、山上的吊橋，或和脫北者的講座。纜車和脫北者講座無法安排在同一天。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>注意事項：</strong>含交通、導遊、DMZ門票和你選的加購項目，不含餐費和小費。每個方案包含的內容略有不同，請確認你選的方案。"
+  },
+  {
+   "t": "take",
+   "text": "想要歷史加風景、出城玩一整天的人很適合。"
+  },
+  {
+   "t": "img",
+   "query": "Imjingak Peace Gondola|임진각 평화곤돌라",
+   "alt": "臨津閣和平纜車站的「DMZ SPACE」建築"
+  },
+  {
+   "t": "h3",
+   "text": "飯店接送的私人DMZ行程"
+  },
+  {
+   "t": "tour",
+   "badge": "私人包車",
+   "name": "首爾出發：飯店接送私人DMZ行程",
+   "duration": "一整天",
+   "rating": "僅限私人團",
+   "url": "https://www.getyourguide.com/seoul-l197/seoul-private-dmz-tour-with-hotel-pickup-drop-off-t1554580/",
+   "reasons": [
+    "飯店接送",
+    "第三地道、都羅山瞭望台、長湍豆村",
+    "可加紺岳山吊橋或Heyri藝術村"
+   ],
+   "name_en": "Seoul: Private DMZ Tour with Hotel Pickup & Drop-off"
+  },
+  {
+   "t": "p",
+   "text": "私人行程比團體貴很多，但家庭或朋友一起去就很值得。從飯店接送，還可以加去紺岳山吊橋、Heyri藝術村或坡州的Outlet。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>注意事項：</strong>不含午餐和飲料。業者提醒DMZ每週一休息、週二名額常提早額滿；如果DMZ臨時關閉，行程可能改成DMZ纜車和烏頭山統一瞭望台。"
+  },
+  {
+   "t": "take",
+   "text": "帶小孩或長輩的家庭，飯店接送比價格更重要時很值得。"
+  },
+  {
+   "t": "h2",
+   "text": "其他值得考慮的DMZ行程"
+  },
+  {
+   "t": "p",
+   "text": "如果上面的行程你想去的日期已經額滿，可以看看這些行程類似的熱門選擇。比較景點、加購項目和集合地點，也要確認是否含午餐和飯店接送。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<a href=\"https://www.klook.com/en-US/activity/77005-dmz-3rd-invasion-tunnel-suspension-bridge-one-day-tour-from-seoul/\">DMZ深度行程（含脫北者問答）</a>（Klook）：第三地道方案加脫北者問答。",
+    "<a href=\"https://www.klook.com/en-US/activity/143545-dmz-2nd-tunnel-lake-suspension-bridge/\">DMZ＋脫北者講座＋吊橋</a>（Klook）：邊界景點加湖上吊橋。",
+    "<a href=\"https://www.getyourguide.com/seoul-l197/seoul-dmz-tour-and-north-korean-defector-meet-up-add-on-t92337/\">DMZ行程＋脫北者見面會</a>（GetYourGuide）：經典行程可加購見面會。",
+    "<a href=\"https://www.getyourguide.com/seoul-l197/seoul-dmz-tunnel-observatory-nk-defector-jsa-photo-zone-t1344620/\">地道、瞭望台與脫北者行程</a>（GetYourGuide）：有JSA主題拍照點（不是JSA本身）。",
+    "<a href=\"https://www.getyourguide.com/seoul-l197/seoul-dmz-tour-with-optional-suspension-bridge-t63099/\">DMZ＋吊橋（可選）行程</a>（GetYourGuide）：另一個老牌經典行程。",
+    "<a href=\"https://www.getyourguide.com/seoul-l197/from-seoul-dmz-tour-with-north-korea-museum-entry-t1261494/\">DMZ＋北韓博物館門票</a>（GetYourGuide）：經典路線再加博物館參觀。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "這些行程的價格會依日期、人數和加購項目變動，最終價格請在訂購頁面比較。在 GetYourGuide 和 Klook 上，結帳前顯示的價格已經包含你選的選項。"
+  },
+  {
+   "t": "img",
+   "query": "Imjin River|임진강",
+   "alt": "坡州臨津江畔的地膚草花園"
+  },
+  {
+   "t": "h2",
+   "text": "台灣旅客：把DMZ排進行程的小技巧"
+  },
+  {
+   "t": "p",
+   "text": "從台灣到首爾，大多數人飛仁川機場，也有從松山飛金浦的航班，行程多半是4天3夜或5天4夜。DMZ行程通常一早出發、接近傍晚才回來，建議排在中間完整空出來的一天，不要排在抵達或回程那天。"
+  },
+  {
+   "t": "p",
+   "text": "另外要注意星期幾。DMZ官方景點每週一休息，行程有週末的話選週六或週日，只有週一有空就選有週一方案的行程。週末比較容易額滿，日期確定後早點訂比較安心。多數行程是英文導遊，導遊語言請務必在訂購頁面確認。"
+  },
+  {
+   "t": "h2",
+   "text": "DMZ規定：訂之前一定要知道"
+  },
+  {
+   "t": "p",
+   "text": "DMZ是現役軍事區，規定很嚴格。以下來自坡州市DMZ和平觀光官方參觀須知，不管跟哪家業者訂都一樣。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>帶護照正本：</strong>外國人需要有效護照（或外國人登錄證）。影本、照片、截圖和過期護照都不能入場。",
+    "<strong>週一休息：</strong>DMZ和平觀光每週一、平日國定假日、元旦和中秋節休息。有些業者週一會改去其他瞭望台。",
+    "<strong>可能臨時取消：</strong>遇到安全問題、天氣不佳或安全疑慮，當天可能關閉。好的業者會提供替代行程或退款。",
+    "<strong>地道不是每個人都能進：</strong>第三地道狹窄陡峭，坐輪椅或行動不便的人可能無法進入。",
+    "<strong>只能在指定區域：</strong>只開放指定區域，道路以外都視為未清除的地雷區。"
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Dorasan Station|도라산역",
+   "alt": "北韓邊界前的最後一站：都羅山站"
+  },
+  {
+   "t": "h2",
+   "text": "怎麼選適合自己的DMZ行程"
+  },
+  {
+   "t": "p",
+   "text": "大部分旅客選經典團體行程就很滿意。只有下列情況才值得多花錢。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>第一次、預算有限：</strong>經典團體行程。",
+    "<strong>想了解北韓：</strong>含脫北者講座的行程。",
+    "<strong>時間不夠：</strong>下午就回首爾的半日行程。",
+    "<strong>歷史加風景：</strong>加購纜車或吊橋。",
+    "<strong>家庭或小團體：</strong>飯店接送的私人行程。",
+    "<strong>只有週一有空：</strong>選有週一方案的行程，例如愛妓峰瞭望台。"
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Gamaksan suspension bridge|감악산 출렁다리",
+   "alt": "首爾北部山中的紅色紺岳山吊橋"
+  },
+  {
+   "t": "h2",
+   "text": "什麼時候訂、要帶什麼"
+  },
+  {
+   "t": "p",
+   "text": "週末和假日的行程最先額滿，春秋兩季更是。至少提前幾天預訂，週末最好提前一週以上。本篇的行程都能在24小時前免費取消，所以早點訂幾乎沒有風險。台灣連假或春節期間出發的話，更要提早訂。"
+  },
+  {
+   "t": "p",
+   "text": "大部分團體行程一大早從首爾市中心出發，集合點常在市廳、明洞或弘大入口站附近，住在附近早上會輕鬆很多。不同方案的集合點可能不同，前一天請在訂單確認信中再確認時間和地點。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>護照：</strong>要正本，不能用影本。",
+    "<strong>好走的鞋：</strong>從第三地道走回上來的坡很陡。",
+    "<strong>午餐費（現金或信用卡）：</strong>大多不含餐。",
+    "<strong>多層次穿搭：</strong>冬天邊界一帶常比首爾更冷、風更大。",
+    "<strong>輕便的包：</strong>有些行程不能帶行李箱或大包包，也有地方禁止拍照。"
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Imjingak Peace Nuri Park|평화누리공원",
+   "alt": "臨津閣旁和平樂園公園的池塘和草地"
+  },
+  {
+   "t": "h3",
+   "text": "各季節注意事項"
+  },
+  {
+   "t": "p",
+   "text": "春天（4到5月）和秋天（9到11月）氣候最舒服，也是最熱門的季節。夏天要準備帽子和雨具應付炎熱和梅雨；冬天邊界一帶風很冷，記得帶手套和厚外套。冬天白天短，選半日行程可以在天黑前回到首爾。不管哪個季節，行程都可能因天氣或安全原因當天調整，安排時記得保留一點彈性。"
+  },
+  {
+   "t": "p",
+   "text": "行程當天通常是在集合點報到上車，到臨津閣辦理入場手續後進入民間人控制區。入場時會檢查護照，有些地方禁止拍照，請聽從導遊指示。回程多在首爾市中心解散，可以直接去吃晚餐。"
+  },
+  {
+   "t": "h2",
+   "text": "不跟團可以去DMZ嗎？"
+  },
+  {
+   "t": "img",
+   "query": "Imjingak tourist site|임진각 관광지",
+   "alt": "臨津閣和平樂園區入口的指示牌"
+  },
+  {
+   "t": "p",
+   "text": "你可以自己搭火車或公車到臨津閣，在公園裡走走。但要再往前到第三地道和都羅瞭望台，就必須參加官方的DMZ和平觀光，門票只在臨津閣售票處賣給本人到場的人。坡州DMZ官網也註明不另外提供導遊。"
+  },
+  {
+   "t": "p",
+   "text": "熱門日子票很快賣完，沒有導遊也很難了解背景。對大多數外國旅客來說，算上交通費，從首爾跟團更簡單，價格也差不多。光是要自己搭車到臨津閣、排隊買票、辦入場手續就很花時間，第一次去DMZ，跟著導遊邊聽解說邊參觀滿意度最高。"
+  },
+  {
+   "t": "img",
+   "query": "Odusan Unification Observatory|오두산통일전망대",
+   "alt": "烏頭山統一瞭望台的展示廳"
+  },
+  {
+   "t": "h2",
+   "text": "DMZ附近順遊景點"
+  },
+  {
+   "t": "p",
+   "text": "很多行程會把DMZ和坡州的景點排在一起，私人行程則可以自己選。最常見的有這些。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Heyri藝術村：</strong>藝術家村，聚集畫廊、咖啡廳和小型博物館。",
+    "<strong>烏頭山統一瞭望台：</strong>另一個俯瞰河界的瞭望台，DMZ關閉時常當作替代景點。",
+    "<strong>馬場湖：</strong>有長吊橋和步道的湖。",
+    "<strong>坡州Outlet：</strong>回首爾路上的大型Outlet。"
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Heyri|헤이리",
+   "alt": "坡州Heyri藝術村入口"
+  },
+  {
+   "t": "img",
+   "query": "Majang Lake|마장호수",
+   "alt": "橫跨馬場湖的吊橋"
+  },
+  {
+   "t": "p",
+   "text": "在首爾住幾晚的話，DMZ行程的集合點多在市廳、明洞或弘大入口站附近。可以參考我們的<a href=\"/zh-tw/hotels-in-myeongdong/\">明洞住宿推薦</a>和<a href=\"/zh-tw/hotels-in-hongdae/\">弘大住宿推薦</a>。"
+  },
+  {
+   "t": "faq",
+   "title": "首爾DMZ一日遊常見問題",
+   "items": [
+    {
+     "q": "去DMZ安全嗎？",
+     "a": "安全。行程只去為觀光管理的區域，並遵守嚴格的軍方規定。有時會因安全原因臨時關閉，這時業者會提供替代行程或退款。"
+    },
+    {
+     "q": "2026年可以去JSA（板門店）嗎？",
+     "a": "一般行程不行。JSA一般參觀從2023年底暫停，2025年恢復的只有有限的特別參觀。標榜「JSA」的行程大多是去區外的JSA博物館。"
+    },
+    {
+     "q": "DMZ行程需要護照嗎？",
+     "a": "需要。外國人要出示有效護照正本（或外國人登錄證），影本、照片和過期護照都不行。"
+    },
+    {
+     "q": "DMZ週一有開嗎？",
+     "a": "DMZ官方景點每週一和平日國定假日休息。有些行程有週一方案，改去愛妓峰瞭望台或DMZ纜車等。"
+    },
+    {
+     "q": "首爾DMZ一日遊要多久？",
+     "a": "半日行程約6小時，全日行程依吊橋、纜車等加購項目約7到10小時。"
+    },
+    {
+     "q": "哪個DMZ行程最好？",
+     "a": "大多數人選含第三地道和都羅瞭望台的經典團體行程就夠了。想了解背景加脫北者講座，時間不夠選半日行程，家庭選私人行程。"
+    },
+    {
+     "q": "小孩可以參加嗎？",
+     "a": "可以，未成年人有成人陪同即可入場。第三地道坡很陡，小小孩會很累，也不能推嬰兒車或坐輪椅進入。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "zh-tw",
+ "translation_of": "dmz-tour-from-seoul",
+ "year": 2026
+}

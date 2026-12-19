@@ -1,5 +1,5 @@
 {
- "_source": "OpenStreetMap (railway=station, station=subway), fetched 2026-12-12. Add stations for new areas with the same format.",
+ "_source": "OpenStreetMap (railway=station), fetched 2026-12-12; Hongdae area added 2026-12-19. Add stations for new areas with the same format. Gangnam area added 2026-12-19. Luxury-hotel stations added 2026-12-19.",
  "stations": [
   {
    "name": "Myeongdong",
@@ -96,6 +96,204 @@
    "lines": "AREX",
    "lat": 37.51189,
    "lng": 126.5246
+  },
+  {
+   "name": "Hongik University",
+   "lines": "Line 2, AREX, Gyeongui-Jungang",
+   "lat": 37.55663,
+   "lng": 126.92345
+  },
+  {
+   "name": "Hongik University",
+   "lines": "Line 2, AREX, Gyeongui-Jungang",
+   "lat": 37.55765,
+   "lng": 126.92654
+  },
+  {
+   "name": "Hapjeong",
+   "lines": "Lines 2, 6",
+   "lat": 37.54936,
+   "lng": 126.91366
+  },
+  {
+   "name": "Sangsu",
+   "lines": "Line 6",
+   "lat": 37.54776,
+   "lng": 126.92289
+  },
+  {
+   "name": "Mangwon",
+   "lines": "Line 6",
+   "lat": 37.55603,
+   "lng": 126.91013
+  },
+  {
+   "name": "Sinchon",
+   "lines": "Line 2",
+   "lat": 37.55515,
+   "lng": 126.93691
+  },
+  {
+   "name": "Gajwa",
+   "lines": "Gyeongui-Jungang",
+   "lat": 37.56868,
+   "lng": 126.91506
+  },
+  {
+   "name": "Gangnam",
+   "lines": "Line 2, Sinbundang",
+   "lat": 37.49804,
+   "lng": 127.02798
+  },
+  {
+   "name": "Yeoksam",
+   "lines": "Line 2",
+   "lat": 37.50082,
+   "lng": 127.03696
+  },
+  {
+   "name": "Seolleung",
+   "lines": "Line 2, Suin-Bundang",
+   "lat": 37.50447,
+   "lng": 127.04895
+  },
+  {
+   "name": "Samseong",
+   "lines": "Line 2",
+   "lat": 37.50884,
+   "lng": 127.06314
+  },
+  {
+   "name": "Bongeunsa",
+   "lines": "Line 9",
+   "lat": 37.51419,
+   "lng": 127.06024
+  },
+  {
+   "name": "Samseong Jungang",
+   "lines": "Line 9",
+   "lat": 37.5131,
+   "lng": 127.05347
+  },
+  {
+   "name": "Seonjeongneung",
+   "lines": "Line 9, Suin-Bundang",
+   "lat": 37.51025,
+   "lng": 127.04386
+  },
+  {
+   "name": "Eonju",
+   "lines": "Line 9",
+   "lat": 37.50732,
+   "lng": 127.03387
+  },
+  {
+   "name": "Sinnonhyeon",
+   "lines": "Line 9, Sinbundang",
+   "lat": 37.50455,
+   "lng": 127.02473
+  },
+  {
+   "name": "Nonhyeon",
+   "lines": "Line 7, Sinbundang",
+   "lat": 37.51113,
+   "lng": 127.02155
+  },
+  {
+   "name": "Hak-dong",
+   "lines": "Line 7",
+   "lat": 37.51396,
+   "lng": 127.03075
+  },
+  {
+   "name": "Gangnam-gu Office",
+   "lines": "Line 7, Suin-Bundang",
+   "lat": 37.51718,
+   "lng": 127.04129
+  },
+  {
+   "name": "Cheongdam",
+   "lines": "Line 7",
+   "lat": 37.51909,
+   "lng": 127.05168
+  },
+  {
+   "name": "Sinsa",
+   "lines": "Line 3, Sinbundang",
+   "lat": 37.51617,
+   "lng": 127.0197
+  },
+  {
+   "name": "Apgujeong",
+   "lines": "Line 3",
+   "lat": 37.52618,
+   "lng": 127.0285
+  },
+  {
+   "name": "Apgujeong Rodeo",
+   "lines": "Suin-Bundang",
+   "lat": 37.52781,
+   "lng": 127.04071
+  },
+  {
+   "name": "Hanti",
+   "lines": "Suin-Bundang",
+   "lat": 37.49627,
+   "lng": 127.05287
+  },
+  {
+   "name": "Express Bus Terminal",
+   "lines": "Lines 3, 7, 9",
+   "lat": 37.50504,
+   "lng": 127.00492
+  },
+  {
+   "name": "Dongdaemun History & Culture Park",
+   "lines": "Lines 2, 4, 5",
+   "lat": 37.56526,
+   "lng": 127.00812
+  },
+  {
+   "name": "Anguk",
+   "lines": "Line 3",
+   "lat": 37.57683,
+   "lng": 126.98617
+  },
+  {
+   "name": "Dongdaemun",
+   "lines": "Lines 1, 4",
+   "lat": 37.57186,
+   "lng": 127.01149
+  },
+  {
+   "name": "Jamsil",
+   "lines": "Lines 2, 8",
+   "lat": 37.51322,
+   "lng": 127.10014
+  },
+  {
+   "name": "Dongguk Univ.",
+   "lines": "Line 3",
+   "lat": 37.55906,
+   "lng": 127.00573
+  },
+  {
+   "name": "Yeouido",
+   "lines": "Lines 5, 9",
+   "lat": 37.52167,
+   "lng": 126.9243
+  },
+  {
+   "name": "Hangangjin",
+   "lines": "Line 6",
+   "lat": 37.5398,
+   "lng": 127.00175
+  },
+  {
+   "name": "Itaewon",
+   "lines": "Line 6",
+   "lat": 37.5345,
+   "lng": 126.99437
   }
  ]
 }

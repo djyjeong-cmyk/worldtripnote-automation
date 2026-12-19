@@ -1,0 +1,565 @@
+{
+ "hotel-westin-chosun-seoul": {
+  "file": "luxury-hotels-in-seoul-hotel-westin-chosun-seoul.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/933540061.jpg?k=da2454a4cc129fa62716bc87ab08e4fb13ebc66d46e2eecfbd2d8880a04cdec3",
+  "alt": "A king room with city views at The Westin Josun Seoul",
+  "credit": "Photo: The Westin Josun Seoul",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-westin-chosun-seoul-g1": {
+  "file": "luxury-hotels-in-seoul-hotel-westin-chosun-seoul-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/430818518.jpg?k=d664a3e098c2f9a5804edfb3822eda94c58437527b61e274d1b00b9bb85bf964",
+  "alt": "The Westin Josun Seoul (1)",
+  "credit": "Photo: The Westin Josun Seoul",
+  "hotel": true
+ },
+ "hotel-westin-chosun-seoul-g2": {
+  "file": "luxury-hotels-in-seoul-hotel-westin-chosun-seoul-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/719974704.jpg?k=41b122e54d84ce4091dc5416d979f1c2a79343b11243e6315700e9d0764901a7",
+  "alt": "The Westin Josun Seoul (2)",
+  "credit": "Photo: The Westin Josun Seoul",
+  "hotel": true
+ },
+ "hotel-westin-chosun-seoul-g3": {
+  "file": "luxury-hotels-in-seoul-hotel-westin-chosun-seoul-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/430818635.jpg?k=168e30c74276fa6354f0b7b4077029f618d72c7b2d4a0b57f4d7f29d48e269e5",
+  "alt": "The Westin Josun Seoul (3)",
+  "credit": "Photo: The Westin Josun Seoul",
+  "hotel": true
+ },
+ "hotel-lotte-seoul-seoul": {
+  "file": "luxury-hotels-in-seoul-hotel-lotte-seoul-seoul.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/906381867.jpg?k=b33c0544148c9b2e8c715654b716c9c8e3fad24f9d333633542c344601a6c70b",
+  "alt": "A city-view guest room at The Grand Lotte Seoul",
+  "credit": "Photo: The Grand Lotte Seoul",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-lotte-seoul-seoul-g1": {
+  "file": "luxury-hotels-in-seoul-hotel-lotte-seoul-seoul-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/906400309.jpg?k=d6ab39a1098c48cb690582321f21c358d1789fbd9f1d43971b382f2ea3775679",
+  "alt": "The Grand Lotte Seoul (1)",
+  "credit": "Photo: The Grand Lotte Seoul",
+  "hotel": true
+ },
+ "hotel-lotte-seoul-seoul-g2": {
+  "file": "luxury-hotels-in-seoul-hotel-lotte-seoul-seoul-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/909733005.jpg?k=28dd0bf1b7a0bc571949f152b8ae215b3c1869e7164a8937c73b7c530ced10b5",
+  "alt": "The Grand Lotte Seoul (2)",
+  "credit": "Photo: The Grand Lotte Seoul",
+  "hotel": true
+ },
+ "hotel-lotte-seoul-seoul-g3": {
+  "file": "luxury-hotels-in-seoul-hotel-lotte-seoul-seoul-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/357864568.jpg?k=8a4eeec6a2cbadbc6112d96fd6d6ab7945eb57e6fc4d2ef596d70f7098ab8714",
+  "alt": "The Grand Lotte Seoul (3)",
+  "credit": "Photo: The Grand Lotte Seoul",
+  "hotel": true
+ },
+ "hotel-le-meridien-seoul-myeongdong": {
+  "file": "luxury-hotels-in-seoul-hotel-le-meridien-seoul-myeongdong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/459599650.jpg?k=a5995067ff666e603cc2b18260325fa53c5094d8a1717a38c7f7c42bf914707a",
+  "alt": "A guest room with floor-to-ceiling windows at Le Méridien Seoul Myeongdong",
+  "credit": "Photo: Le Méridien Seoul Myeongdong",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-le-meridien-seoul-myeongdong-g1": {
+  "file": "luxury-hotels-in-seoul-hotel-le-meridien-seoul-myeongdong-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/742317159.jpg?k=a7befc4cdeff67a5b67ee0052312b1122b3eed33057f108ce2ea6d98bf0fcf86",
+  "alt": "Le Méridien Seoul Myeongdong (1)",
+  "credit": "Photo: Le Méridien Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-le-meridien-seoul-myeongdong-g2": {
+  "file": "luxury-hotels-in-seoul-hotel-le-meridien-seoul-myeongdong-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/742317209.jpg?k=8402c47313313d99a9c8cc59987059f6f82373ca577e78c2d0065a5d26028b26",
+  "alt": "Le Méridien Seoul Myeongdong (2)",
+  "credit": "Photo: Le Méridien Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-le-meridien-seoul-myeongdong-g3": {
+  "file": "luxury-hotels-in-seoul-hotel-le-meridien-seoul-myeongdong-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/459599643.jpg?k=fdc39867aaed29f5bc8cc1f5e74a07a3e5fa2301200ea6bbbe23e0e69c1edc7c",
+  "alt": "Le Méridien Seoul Myeongdong (3)",
+  "credit": "Photo: Le Méridien Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-josun-palace-a-luxury-collection-seoul-gangnam": {
+  "file": "luxury-hotels-in-seoul-hotel-josun-palace-a-luxury-collection-seoul-gangnam.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/433372206.jpg?k=9143cf088932bce8db761c506932d99bc4016fc4d6b64c094e960273966f6933",
+  "alt": "A king room with floor-to-ceiling city views at Josun Palace Seoul Gangnam",
+  "credit": "Photo: Josun Palace, a Luxury Collection Hotel, Seoul Gangnam",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-josun-palace-a-luxury-collection-seoul-gangnam-g1": {
+  "file": "luxury-hotels-in-seoul-hotel-josun-palace-a-luxury-collection-seoul-gangnam-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/433372182.jpg?k=9b615d5bc8c994e02ac2076b0b049eb63de3d656e8b129c869264d211d551629",
+  "alt": "Josun Palace, a Luxury Collection Hotel, Seoul Gangnam (1)",
+  "credit": "Photo: Josun Palace, a Luxury Collection Hotel, Seoul Gangnam",
+  "hotel": true
+ },
+ "hotel-josun-palace-a-luxury-collection-seoul-gangnam-g2": {
+  "file": "luxury-hotels-in-seoul-hotel-josun-palace-a-luxury-collection-seoul-gangnam-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/433372203.jpg?k=a7711d298221bd73a74abd6b30e08a35171cb25a0cd077f2897b02573b5bbc71",
+  "alt": "Josun Palace, a Luxury Collection Hotel, Seoul Gangnam (2)",
+  "credit": "Photo: Josun Palace, a Luxury Collection Hotel, Seoul Gangnam",
+  "hotel": true
+ },
+ "hotel-josun-palace-a-luxury-collection-seoul-gangnam-g3": {
+  "file": "luxury-hotels-in-seoul-hotel-josun-palace-a-luxury-collection-seoul-gangnam-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/433372219.jpg?k=6101b849825c39487e84f56780f4c2124f13efb3c76d3177c90cd198a8058a1f",
+  "alt": "Josun Palace, a Luxury Collection Hotel, Seoul Gangnam (3)",
+  "credit": "Photo: Josun Palace, a Luxury Collection Hotel, Seoul Gangnam",
+  "hotel": true
+ },
+ "hotel-grand-intercontinental-seoul": {
+  "file": "luxury-hotels-in-seoul-hotel-grand-intercontinental-seoul.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/308912504.jpg?k=bf2f73160f2fb1b459fcdf5cb57a900d996aeee7eb8b43b402bbdf18dd1a732e",
+  "alt": "A modern king room with a window seat at Grand InterContinental Seoul Parnas",
+  "credit": "Photo: Grand InterContinental Seoul Parnas",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-grand-intercontinental-seoul-g1": {
+  "file": "luxury-hotels-in-seoul-hotel-grand-intercontinental-seoul-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/613330264.jpg?k=457db642a4c8c5c3f51e3f7d08635aa676c4a4fe2f6d2b60374639ef014dad6c",
+  "alt": "Grand InterContinental Seoul Parnas (1)",
+  "credit": "Photo: Grand InterContinental Seoul Parnas",
+  "hotel": true
+ },
+ "hotel-grand-intercontinental-seoul-g2": {
+  "file": "luxury-hotels-in-seoul-hotel-grand-intercontinental-seoul-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/623911109.jpg?k=b2997321b24688920aaf46fd066f1565f39f1dd0a6b2da1e1b650a19dc21edbf",
+  "alt": "Grand InterContinental Seoul Parnas (2)",
+  "credit": "Photo: Grand InterContinental Seoul Parnas",
+  "hotel": true
+ },
+ "hotel-grand-intercontinental-seoul-g3": {
+  "file": "luxury-hotels-in-seoul-hotel-grand-intercontinental-seoul-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/330992208.jpg?k=6f0bb07618c22fe1a0fd586402e2e85dabe14138757eac8c237b38373e784e6d",
+  "alt": "Grand InterContinental Seoul Parnas (3)",
+  "credit": "Photo: Grand InterContinental Seoul Parnas",
+  "hotel": true
+ },
+ "hotel-park-hyatt-seoul": {
+  "file": "luxury-hotels-in-seoul-hotel-park-hyatt-seoul.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/480143584.jpg?k=68f81ec15bd3d5e9f58fe305360a503bfb371b868de71d6fa2fa08609f8ea33c",
+  "alt": "A king room with a city view at dusk at Park Hyatt Seoul",
+  "credit": "Photo: Park Hyatt Seoul",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-park-hyatt-seoul-g1": {
+  "file": "luxury-hotels-in-seoul-hotel-park-hyatt-seoul-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/551857915.jpg?k=3fa06a95250ea6aeff26f3e98979b4f137a7894c029c94ed259a0759837518be",
+  "alt": "Park Hyatt Seoul (1)",
+  "credit": "Photo: Park Hyatt Seoul",
+  "hotel": true
+ },
+ "hotel-park-hyatt-seoul-g2": {
+  "file": "luxury-hotels-in-seoul-hotel-park-hyatt-seoul-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/807827009.jpg?k=5b7fb7262518e4e1caa544cb83969c8a95a5d622d41dd88d09561355869d8fdc",
+  "alt": "Park Hyatt Seoul (2)",
+  "credit": "Photo: Park Hyatt Seoul",
+  "hotel": true
+ },
+ "hotel-park-hyatt-seoul-g3": {
+  "file": "luxury-hotels-in-seoul-hotel-park-hyatt-seoul-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/406664624.jpg?k=fde68c16749856eb5a0ea85dfd11427b6186db7c3f223d17ae7af81f44e996bd",
+  "alt": "Park Hyatt Seoul (3)",
+  "credit": "Photo: Park Hyatt Seoul",
+  "hotel": true
+ },
+ "hotel-andaz-seoul-gangnam": {
+  "file": "luxury-hotels-in-seoul-hotel-andaz-seoul-gangnam.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/488890065.jpg?k=e5ddd03fe3256d9eed29ce3a43d7abe79e089d2a20c1289bb81e325440e436c0",
+  "alt": "A bright, design-led king room with a yellow desk at Andaz Seoul Gangnam",
+  "credit": "Photo: Andaz Seoul Gangnam",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-andaz-seoul-gangnam-g1": {
+  "file": "luxury-hotels-in-seoul-hotel-andaz-seoul-gangnam-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/267596965.jpg?k=af21d72d8f9d66e1be2b7eda6c2bec7a68544b991368617ef6e92e785f45cd1a",
+  "alt": "Andaz Seoul Gangnam (1)",
+  "credit": "Photo: Andaz Seoul Gangnam",
+  "hotel": true
+ },
+ "hotel-andaz-seoul-gangnam-g2": {
+  "file": "luxury-hotels-in-seoul-hotel-andaz-seoul-gangnam-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/488889759.jpg?k=ed0e75d68f8acc6ba0dd12c5de60244e1c28840d9376a918852bbc0475176fd5",
+  "alt": "Andaz Seoul Gangnam (2)",
+  "credit": "Photo: Andaz Seoul Gangnam",
+  "hotel": true
+ },
+ "hotel-andaz-seoul-gangnam-g3": {
+  "file": "luxury-hotels-in-seoul-hotel-andaz-seoul-gangnam-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/488889949.jpg?k=8a3c0ba992c105cc8556c7e6e6497fc7efa22814fb70512b43976880d0f00016",
+  "alt": "Andaz Seoul Gangnam (3)",
+  "credit": "Photo: Andaz Seoul Gangnam",
+  "hotel": true
+ },
+ "hotel-signiel-seoul": {
+  "file": "luxury-hotels-in-seoul-hotel-signiel-seoul.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/594198945.jpg?k=20dc6c7b0efd264ee4578f7558a75001ea9c5234c8854e51a3c09aecb6937104",
+  "alt": "A sky-high king room with city views at Signiel Seoul",
+  "credit": "Photo: Signiel Seoul",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-signiel-seoul-g1": {
+  "file": "luxury-hotels-in-seoul-hotel-signiel-seoul-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/632329680.jpg?k=36d31bafa7480e2d2d7a66b47256152f800c8666bcc3f2f1fe9ec09495d9ff8e",
+  "alt": "Signiel Seoul (1)",
+  "credit": "Photo: Signiel Seoul",
+  "hotel": true
+ },
+ "hotel-signiel-seoul-g2": {
+  "file": "luxury-hotels-in-seoul-hotel-signiel-seoul-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/721476428.jpg?k=e08b6650ea6ff31c1d34bc7a65be11db1735de7e4b99260073a9005e52d30b18",
+  "alt": "Signiel Seoul (2)",
+  "credit": "Photo: Signiel Seoul",
+  "hotel": true
+ },
+ "hotel-signiel-seoul-g3": {
+  "file": "luxury-hotels-in-seoul-hotel-signiel-seoul-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/324646810.jpg?k=0f2e4c5bc9d44ea38f1c2d8f3f8da0e0de9293902606acb00d77bb932db5114c",
+  "alt": "Signiel Seoul (3)",
+  "credit": "Photo: Signiel Seoul",
+  "hotel": true
+ },
+ "hotel-conrad-seoul": {
+  "file": "luxury-hotels-in-seoul-hotel-conrad-seoul.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/584929297.jpg?k=518af7654699205f76205c0748eed2b9be9ca373946edef6838437d9735ac4d8",
+  "alt": "A twin room with city views at Conrad Seoul in Yeouido",
+  "credit": "Photo: Conrad Seoul",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-conrad-seoul-g1": {
+  "file": "luxury-hotels-in-seoul-hotel-conrad-seoul-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/590904787.jpg?k=fc3a055117b45594091f5f59304fd450ed806a55a265d9c5917eecd7e7175695",
+  "alt": "Conrad Seoul (1)",
+  "credit": "Photo: Conrad Seoul",
+  "hotel": true
+ },
+ "hotel-conrad-seoul-g2": {
+  "file": "luxury-hotels-in-seoul-hotel-conrad-seoul-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/583606897.jpg?k=7681738747507d91846abb6872e2d1f8534f6abbf701bd87ebf24e0b92e4b143",
+  "alt": "Conrad Seoul (2)",
+  "credit": "Photo: Conrad Seoul",
+  "hotel": true
+ },
+ "hotel-conrad-seoul-g3": {
+  "file": "luxury-hotels-in-seoul-hotel-conrad-seoul-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/638800164.jpg?k=96e9ee61fb1d5b4b4e25cebc8d9d34248aec56eb73ddbc2f504dfe994c65e539",
+  "alt": "Conrad Seoul (3)",
+  "credit": "Photo: Conrad Seoul",
+  "hotel": true
+ },
+ "hotel-the-shilla": {
+  "file": "luxury-hotels-in-seoul-hotel-the-shilla.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/893616764.jpg?k=ad1f28b908f67ad11fb7f524aa88183427ad00e715f8853b08055ba44405a847",
+  "alt": "A guest room with a garden view at The Shilla Seoul",
+  "credit": "Photo: The Shilla Seoul",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-the-shilla-g1": {
+  "file": "luxury-hotels-in-seoul-hotel-the-shilla-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/520676172.jpg?k=9d8131b3b2e0138958e3a2a31a9260d5b5ab310b8bebd5744c926b2cd47a4a3b",
+  "alt": "The Shilla Seoul (1)",
+  "credit": "Photo: The Shilla Seoul",
+  "hotel": true
+ },
+ "hotel-the-shilla-g2": {
+  "file": "luxury-hotels-in-seoul-hotel-the-shilla-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/763425252.jpg?k=3839405da04b6b2d0f7310f018935be0fb78845be14b8b740b48efe62dd2c5c2",
+  "alt": "The Shilla Seoul (2)",
+  "credit": "Photo: The Shilla Seoul",
+  "hotel": true
+ },
+ "hotel-the-shilla-g3": {
+  "file": "luxury-hotels-in-seoul-hotel-the-shilla-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/21202297.jpg?k=0e5b12b1d5628b6c2492df6845678838d7c40e5a1bc2f6b84c398078c09e2c47",
+  "alt": "The Shilla Seoul (3)",
+  "credit": "Photo: The Shilla Seoul",
+  "hotel": true
+ },
+ "hotel-grand-hyatt-seoul": {
+  "file": "luxury-hotels-in-seoul-hotel-grand-hyatt-seoul.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/168484050.jpg?k=5f772afc85bca1e39e3bee62e11c730d542832e0ba68ded333e2fae2c15d1413",
+  "alt": "A twin room with Namsan views at Grand Hyatt Seoul",
+  "credit": "Photo: Grand Hyatt Seoul",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-grand-hyatt-seoul-g1": {
+  "file": "luxury-hotels-in-seoul-hotel-grand-hyatt-seoul-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/946143003.jpg?k=aed93d54c79fde96bdbfdd660e716c116f33600a6c64f9f24251eb820cebd244",
+  "alt": "Grand Hyatt Seoul (1)",
+  "credit": "Photo: Grand Hyatt Seoul",
+  "hotel": true
+ },
+ "hotel-grand-hyatt-seoul-g2": {
+  "file": "luxury-hotels-in-seoul-hotel-grand-hyatt-seoul-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/326510650.jpg?k=967b943e53077369339b97e5a9dc3b8cb463a40b07b29a2097d2c49d44099908",
+  "alt": "Grand Hyatt Seoul (2)",
+  "credit": "Photo: Grand Hyatt Seoul",
+  "hotel": true
+ },
+ "hotel-grand-hyatt-seoul-g3": {
+  "file": "luxury-hotels-in-seoul-hotel-grand-hyatt-seoul-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/195554406.jpg?k=3cbec5bf168de30fba4dc6024a3987de8c1c5502a0703e36940d93d9c3012308",
+  "alt": "Grand Hyatt Seoul (3)",
+  "credit": "Photo: Grand Hyatt Seoul",
+  "hotel": true
+ },
+ "hotel-jw-marriott-dongdaemun-square-seoul": {
+  "file": "luxury-hotels-in-seoul-hotel-jw-marriott-dongdaemun-square-seoul.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/446558672.jpg?k=5504a943f9900e1c2007d5db683f607267ee86d00525d095f8cfe2d788ff8bed",
+  "alt": "A king room with big windows at JW Marriott Dongdaemun Square Seoul",
+  "credit": "Photo: JW Marriott Dongdaemun Square Seoul",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-jw-marriott-dongdaemun-square-seoul-g1": {
+  "file": "luxury-hotels-in-seoul-hotel-jw-marriott-dongdaemun-square-seoul-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/774417408.jpg?k=c4a190947101944113975641d98754cb848ca8f4a7a41b0fddfde8b74b1d2768",
+  "alt": "JW Marriott Dongdaemun Square Seoul (1)",
+  "credit": "Photo: JW Marriott Dongdaemun Square Seoul",
+  "hotel": true
+ },
+ "hotel-jw-marriott-dongdaemun-square-seoul-g2": {
+  "file": "luxury-hotels-in-seoul-hotel-jw-marriott-dongdaemun-square-seoul-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/446558706.jpg?k=e2fa2630879864a0b7adda228f0d31fdf511b0f17deea07960aa093f1e38327f",
+  "alt": "JW Marriott Dongdaemun Square Seoul (2)",
+  "credit": "Photo: JW Marriott Dongdaemun Square Seoul",
+  "hotel": true
+ },
+ "hotel-jw-marriott-dongdaemun-square-seoul-g3": {
+  "file": "luxury-hotels-in-seoul-hotel-jw-marriott-dongdaemun-square-seoul-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/430871396.jpg?k=27cf0af542cdde88311c9730f8c26d71d269496bddcb127711e29df9f3d08d4e",
+  "alt": "JW Marriott Dongdaemun Square Seoul (3)",
+  "credit": "Photo: JW Marriott Dongdaemun Square Seoul",
+  "hotel": true
+ },
+ "hotel-jw-marriott-seoul": {
+  "file": "luxury-hotels-in-seoul-hotel-jw-marriott-seoul.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/766275481.jpg?k=a9e8dc85cad8af7ba26c52b262f10b336c404d603f92734925c7c74ee28d1622",
+  "alt": "A king room with a sitting area at JW Marriott Hotel Seoul",
+  "credit": "Photo: JW Marriott Hotel Seoul",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-jw-marriott-seoul-g1": {
+  "file": "luxury-hotels-in-seoul-hotel-jw-marriott-seoul-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/879905700.jpg?k=d926a0ab161765a3bc84a72a787d54508bcd3213fb32e36d29ba59431713c223",
+  "alt": "JW Marriott Hotel Seoul (1)",
+  "credit": "Photo: JW Marriott Hotel Seoul",
+  "hotel": true
+ },
+ "hotel-jw-marriott-seoul-g2": {
+  "file": "luxury-hotels-in-seoul-hotel-jw-marriott-seoul-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/426605893.jpg?k=c258fe980d9109ddfef0e44ee144a20c4deed54e6b01d476b5d6245f13679653",
+  "alt": "JW Marriott Hotel Seoul (2)",
+  "credit": "Photo: JW Marriott Hotel Seoul",
+  "hotel": true
+ },
+ "hotel-jw-marriott-seoul-g3": {
+  "file": "luxury-hotels-in-seoul-hotel-jw-marriott-seoul-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/426605894.jpg?k=dd26bc4a8ca24026a069d22b65b2b9843e7addd9b7122e4d5c6f7d6d5a4eaf1e",
+  "alt": "JW Marriott Hotel Seoul (3)",
+  "credit": "Photo: JW Marriott Hotel Seoul",
+  "hotel": true
+ },
+ "hotel-nostalgia-hanok": {
+  "file": "luxury-hotels-in-seoul-hotel-nostalgia-hanok.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/646420100.jpg?k=94cdf2dd8255263f1b0afdddb764a276bc160877206ddfc773a975a797b29599",
+  "alt": "A floor-bed room with wooden beams at Nostalgia Hanok Hotel in Bukchon",
+  "credit": "Photo: Nostalgia Hanok Hotel",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-nostalgia-hanok-g1": {
+  "file": "luxury-hotels-in-seoul-hotel-nostalgia-hanok-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/682782277.jpg?k=4ca6c1490187bd60c5cdd825d8c3ff76c3c0bdd8c7f3471c16003a67fd2d764e",
+  "alt": "Nostalgia Hanok Hotel (1)",
+  "credit": "Photo: Nostalgia Hanok Hotel",
+  "hotel": true
+ },
+ "hotel-nostalgia-hanok-g2": {
+  "file": "luxury-hotels-in-seoul-hotel-nostalgia-hanok-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/646420151.jpg?k=7e4105503f1aabffee01f066f02f337ecfe70bd067a22276969a97f77ba3de6f",
+  "alt": "Nostalgia Hanok Hotel (2)",
+  "credit": "Photo: Nostalgia Hanok Hotel",
+  "hotel": true
+ },
+ "hotel-nostalgia-hanok-g3": {
+  "file": "luxury-hotels-in-seoul-hotel-nostalgia-hanok-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/646420112.jpg?k=61004169fa080efbf8d7d7acc43b77a78ea69e0140f4b6112231bff2d728819e",
+  "alt": "Nostalgia Hanok Hotel (3)",
+  "credit": "Photo: Nostalgia Hanok Hotel",
+  "hotel": true
+ },
+ "featured": {
+  "file": "luxury-hotels-in-seoul-featured-632329680.webp",
+  "query": "",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/632329680.jpg?k=36d31bafa7480e2d2d7a66b47256152f800c8666bcc3f2f1fe9ec09495d9ff8e",
+  "alt": "Lotte World Tower, home of Signiel Seoul, at dusk",
+  "credit": "Photo: Signiel Seoul",
+  "source": "chosen",
+  "title": "Lotte World Tower, home of Signiel Seoul, at dusk",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-myeong-dong": {
+  "file": "luxury-hotels-in-seoul-img-myeong-dong.webp",
+  "query": "Myeong-dong|명동",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/01/2546301.jpg",
+  "alt": "Shoppers on a street in Myeongdong, central Seoul",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "명동거리"
+ },
+ "img-lotte-world-tower": {
+  "file": "luxury-hotels-in-seoul-img-lotte-world-tower.webp",
+  "query": "Lotte World Tower|롯데월드타워",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/02/3092402_image2_1.jpg",
+  "alt": "Lotte World Tower, the tallest building in Korea, in Jamsil",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+  "link": "",
+  "license": "KOGL Type1",
+  "modifiable": true,
+  "source": "kto-tour",
+  "title": "롯데월드타워 서울스카이"
+ },
+ "img-yeouido-hangang-park": {
+  "file": "luxury-hotels-in-seoul-img-yeouido-hangang-park.webp",
+  "query": "Yeouido Hangang Park|여의도한강공원",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/91/3544391_image2_1.jpg",
+  "alt": "Yeouido Hangang Park on the Han River",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+  "link": "",
+  "license": "KOGL Type1",
+  "modifiable": true,
+  "source": "kto-tour",
+  "title": "여의도한강공원"
+ },
+ "img-heunginjimun": {
+  "file": "luxury-hotels-in-seoul-img-heunginjimun.webp",
+  "query": "Heunginjimun|흥인지문",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/45/3538145.jpg",
+  "alt": "Heunginjimun Gate in Dongdaemun, lit up at night",
+  "credit": "Photo: Korea Tourism Organization / 서문교",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "흥인지문(동대문)"
+ },
+ "img-bukchon-hanok-village": {
+  "file": "luxury-hotels-in-seoul-img-bukchon-hanok-village.webp",
+  "query": "Bukchon Hanok Village|북촌한옥마을",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/96/4134196.JPG",
+  "alt": "Traditional hanok roofs in Bukchon Hanok Village",
+  "credit": "Photo: Korea Tourism Organization / 김창수",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "북촌한옥마을"
+ },
+ "img-namsan-seoul-tower": {
+  "file": "luxury-hotels-in-seoul-img-namsan-seoul-tower.webp",
+  "query": "Namsan Seoul Tower|남산서울타워",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/28/4151828_image2_1.jpg",
+  "alt": "N Seoul Tower on Namsan, above central Seoul",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+  "link": "",
+  "license": "KOGL Type1",
+  "modifiable": true,
+  "source": "kto-tour",
+  "title": "남산서울타워"
+ }
+}

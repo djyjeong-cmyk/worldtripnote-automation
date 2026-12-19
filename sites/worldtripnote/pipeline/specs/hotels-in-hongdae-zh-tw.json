@@ -1,0 +1,934 @@
+{
+ "slug": "hotels-in-hongdae-zh-tw",
+ "title": "弘大住宿推薦12間｜依預算與區域比較飯店【2026最新】",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "seoul",
+ "keyword": "弘大 住宿 推薦",
+ "checked": "2026-12-19",
+ "excerpt": "弘大飯店依預算推薦：住哪一區最適合、從仁川和金浦機場怎麼去，附即時價格地圖。",
+ "summary": [
+  "想住得有設計感選 RYSE 傲途格精選；不知道怎麼選，L7 弘大是最平衡的選擇。",
+  "弘大首爾快捷假日酒店幾乎就在弘大入口站正上方，機場鐵路下車就到。",
+  "預算有限推薦 Parkavenue 民宿和 Dream House，兩間評分都在 9 分以上。"
+ ],
+ "cta": {
+  "label": "比較弘大飯店",
+  "search": "Hongdae, Seoul",
+  "button": "查看弘大飯店",
+  "note": "價格每天變動，請輸入日期確認。"
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/138487927.jpg?k=33e48a4f8b861c01f239ac0c93607415af235462398c3ea2122af426f6f61be5",
+  "alt": "夜晚點亮弘大街頭的 L7 弘大樂天飯店",
+  "credit": "Photo: L7 HONGDAE by LOTTE HOTELS",
+  "photo_crop": [
+   0,
+   0,
+   0,
+   0.07
+  ]
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>想要夜生活、街頭表演、咖啡廳和便宜美食都在走路範圍內，弘大是首爾最適合的住宿區。</strong>交通也是首爾數一數二方便：機場鐵路（AREX）普通列車從仁川機場和金浦機場都能直達弘大入口站，不用轉車。"
+  },
+  {
+   "t": "p",
+   "text": "這篇依預算整理弘大推薦飯店，從設計飯店到溫馨民宿都有，也告訴你哪一區最適合你。弘大到深夜都很熱鬧，所以「住在哪條街」比首爾其他地方更重要。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "我們怎麼選",
+   "text": "我們比較了到弘大入口站的步行時間、Booking.com 的住客評價與各項分數、飯店實際列出的設施，以及價位。飯店無法付費上榜。價格每天變動，所以不寫固定金額，下方地圖可以查看即時價格。"
+  },
+  {
+   "t": "picks",
+   "title": "沒時間看完？弘大推薦飯店",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "綜合第一",
+     "hotel": "L7 弘大樂天飯店"
+    },
+    {
+     "icon": "💎",
+     "label": "最佳設計飯店",
+     "hotel": "RYSE 傲途格精選酒店"
+    },
+    {
+     "icon": "🚇",
+     "label": "離機場鐵路最近",
+     "hotel": "弘大首爾快捷假日酒店"
+    },
+    {
+     "icon": "🛏️",
+     "label": "最好睡的中價位飯店",
+     "hotel": "弘大大使美居酒店"
+    },
+    {
+     "icon": "🌿",
+     "label": "最佳小型飯店",
+     "hotel": "弘大溫氣飯店"
+    },
+    {
+     "icon": "👨‍👩‍👧",
+     "label": "最適合家庭",
+     "hotel": "Oasis Y Stay 弘大"
+    },
+    {
+     "icon": "💰",
+     "label": "CP值最高民宿",
+     "hotel": "Parkavenue 民宿"
+    },
+    {
+     "icon": "👩",
+     "label": "女生獨旅首選",
+     "hotel": "Slowon 弘大"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "弘大飯店一覽"
+  },
+  {
+   "t": "p",
+   "text": "這篇介紹的所有飯店整理在一張表裡。點名稱就能查看你日期的即時價格。"
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "弘大",
+   "hotels": "all",
+   "zoom": "15",
+   "height": "560",
+   "lead": "本篇所有飯店都在這張地圖上，附照片、評分和即時價格："
+  },
+  {
+   "t": "h2",
+   "text": "弘大住哪一區最好？"
+  },
+  {
+   "t": "p",
+   "text": "「弘大」原本是弘益大學周邊的簡稱，但旅客通常把北邊的延南洞、南邊的合井和上水也算進去。每一區都能走路到，但晚上的氣氛差很多。"
+  },
+  {
+   "t": "compare",
+   "title": "弘大分區比較",
+   "items": [
+    {
+     "name": "弘大入口站周邊",
+     "label": "第一次來首爾最推薦",
+     "specs": {
+      "地鐵": "弘大入口站（2號線、機場快線、京義中央線）",
+      "機場交通": "機場鐵路普通列車",
+      "氣氛": "熱鬧、購物、夜生活"
+     },
+     "pros": [
+      "從機場直達不用轉車",
+      "飯店選擇最多"
+     ],
+     "cons": [
+      "週末晚上比較吵"
+     ],
+     "button": "查看車站周邊飯店",
+     "search": "Hongik University Station, Seoul",
+     "best": true
+    },
+    {
+     "name": "延南洞",
+     "label": "喜歡咖啡廳、想睡得安靜",
+     "specs": {
+      "地鐵": "弘大入口站3號出口一帶",
+      "機場交通": "機場鐵路到弘大入口站",
+      "氣氛": "咖啡廳、公園、住宅區"
+     },
+     "pros": [
+      "京義線林道就在旁邊",
+      "街道比較安靜"
+     ],
+     "cons": [
+      "大型飯店少，以小型住宿為主"
+     ],
+     "button": "查看延南洞飯店",
+     "search": "Yeonnam-dong, Seoul"
+    },
+    {
+     "name": "合井、上水",
+     "label": "最適合情侶",
+     "specs": {
+      "地鐵": "合井站（2、6號線）、上水站（6號線）",
+      "機場交通": "機場巴士，或機場鐵路轉2號線",
+      "氣氛": "酒吧、咖啡廳、漢江"
+     },
+     "pros": [
+      "走路就能到漢江",
+      "店家氣氛比較成熟"
+     ],
+     "cons": [
+      "離弘大入口站步行10到15分鐘"
+     ],
+     "button": "查看合井飯店",
+     "search": "Hapjeong, Seoul"
+    },
+    {
+     "name": "望遠",
+     "label": "想體驗在地生活",
+     "specs": {
+      "地鐵": "望遠站（6號線）",
+      "機場交通": "機場鐵路再轉乘",
+      "氣氛": "市場、住宅區"
+     },
+     "pros": [
+      "望遠市場小吃",
+      "離漢江公園近"
+     ],
+     "cons": [
+      "離主要街道稍遠"
+     ],
+     "button": "查看望遠飯店",
+     "search": "Mangwon-dong, Seoul"
+    }
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Hongdae|홍대거리",
+   "alt": "商店和招牌林立的弘大熱鬧街道"
+  },
+  {
+   "t": "h2",
+   "text": "從仁川機場、金浦機場到弘大"
+  },
+  {
+   "t": "p",
+   "text": "弘大是首爾少數有機場直達鐵路的熱鬧商圈。搭<strong>機場鐵路（AREX）普通列車</strong>，在弘大入口站下車就好。直達列車一路不停開到首爾站，不會停弘大入口站，千萬別搭錯。從仁川機場不到一小時；從松山機場飛金浦機場的話更近，都可以用 T-money 卡搭乘。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>機場鐵路普通列車：</strong>最便宜、時間也最好掌握。從入境大廳跟著「機場鐵路」指標走就能到月台，大約從清晨營運到午夜。",
+    "<strong>機場巴士：</strong>也有開往弘大一帶的路線，行李多的時候很方便。出發前請到仁川機場官網確認最新路線和站牌。",
+    "<strong>計程車：</strong>深夜抵達或全家出遊最輕鬆，但比鐵路貴很多。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "機場鐵路的月台就在弘大入口站，所以選靠近1到3號出口的飯店，拖著行李就不用走太遠。離車站最近的大型飯店是弘大首爾快捷假日酒店和 L7 弘大樂天飯店。"
+  },
+  {
+   "t": "h3",
+   "text": "從弘大出發的交通"
+  },
+  {
+   "t": "p",
+   "text": "弘大最大的優勢是地鐵2號線。2號線繞首爾一圈，不用轉車就能到市廳、靠近明洞的乙支路入口、東大門、江南和蠶室。同一站的京義中央線可以到龍山，合井站的6號線可以到梨泰院。"
+  },
+  {
+   "t": "p",
+   "text": "計程車很好叫，用 Kakao T 可以切換英文介面叫車。不過週末過了午夜，弘大一帶計程車很難叫，最好先想好怎麼回去，或住在走路就能回飯店的地方。"
+  },
+  {
+   "t": "h2",
+   "text": "弘大高級與中價位飯店"
+  },
+  {
+   "t": "p",
+   "text": "弘大沒有像首爾市中心那種老字號五星飯店，取而代之的是較新的設計飯店和中高價位飯店，都在弘大入口站走路幾分鐘內。想住有健身房、餐廳和酒吧的「正規飯店」，就看這一組。"
+  },
+  {
+   "t": "img",
+   "query": "Hongik University|홍익대학교",
+   "alt": "弘大中心的弘大入口站出口"
+  },
+  {
+   "t": "hotel",
+   "badge": "設計飯店",
+   "name": "RYSE 傲途格精選酒店",
+   "booking": "ryse-autograph-collection-korea",
+   "hcid": 242501,
+   "lat": 37.55406,
+   "lng": 126.92103,
+   "price": "$$$",
+   "rating": "9.0",
+   "highlight": "設計飯店、健身房、酒吧",
+   "area": "楊花路，弘大中心",
+   "reasons": [
+    "萬豪傲途格精選系列，大廳充滿藝術感，客房明亮現代",
+    "健身房、餐廳、酒吧和客房服務",
+    "Booking.com 清潔和舒適度都是 9.4"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/426598412.jpg?k=19c4c02618abd4dd69f74af9cfe24ef56e56884ee1c65584a60f6b4e1e68b7f8",
+   "photo_alt": "RYSE 傲途格精選酒店藍色牆面、附沙發的大床房",
+   "name_en": "RYSE, Autograph Collection",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/426598388.jpg?k=9533aa15e6f40040cc64108c9d42b0c8953764de4990f8fcb83610a7495cbcc4",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/426598415.jpg?k=203b999e8a6429fe0f17c03688c600b1b2adba121db3b0ed409bb2ae397f6ae3",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/426598413.jpg?k=73d5d3a89dcfea2e0a519c2ccd5f19edb515f409d9edd3045c1a91ae973a8a41"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "RYSE 傲途格精選酒店是弘大最有型的飯店，也是本篇大型飯店中評分最高的一間（9.0）。它屬於萬豪傲途格精選系列，可以累積和使用 Bonvoy 點數，位在車站和夜店區之間的大馬路上，走路幾分鐘就到弘大入口站。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>清潔和舒適度都是 9.4，住客常稱讚現代感的客房、親切的員工，以及去哪都方便的地點。缺點方面，員工少的時段入住會等比較久，有些房間插座不多。它也是本篇最貴的飯店。"
+  },
+  {
+   "t": "take",
+   "text": "想在弘大住得特別一點，就選這間。記得帶延長線，有在累積 Bonvoy 點數的話，也比較一下萬豪官網的價格。"
+  },
+  {
+   "t": "hotel",
+   "badge": "中價位",
+   "name": "L7 弘大樂天飯店",
+   "booking": "l7-hongdae",
+   "hcid": 2924478,
+   "lat": 37.55544,
+   "lng": 126.92151,
+   "price": "$$$",
+   "rating": "8.7",
+   "highlight": "近車站、樓下有 Olive Young",
+   "area": "楊花路，弘大入口站旁",
+   "reasons": [
+    "樂天旗下大型現代飯店，離弘大入口站走路幾分鐘",
+    "健身房、餐廳、酒吧和家庭房",
+    "近 4,000 則評價，地點分數 9.6"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/131113700.jpg?k=145a55aa035461ce3b301fdc192602a09bf9be1416c1920d8e0df5c82fca2375",
+   "photo_alt": "L7 弘大樂天飯店藍色主牆和書桌的雙人房",
+   "name_en": "L7 Hongdae by Lotte Hotels",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/138487927.jpg?k=33e48a4f8b861c01f239ac0c93607415af235462398c3ea2122af426f6f61be5",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/563561809.jpg?k=2d4bea0a5565aa81578ed9f3d1402dad521015be791b080bc81b49a4981ceaf8",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/131114081.jpg?k=1ad3260361526353776b29e202a9cdd85b8773e814dc74f9b16914efd5299d47"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "L7 弘大樂天飯店是本篇的綜合第一。它是樂天旗下年輕的設計品牌，玻璃帷幕大樓就在大馬路旁，也是弘大評價數最多的飯店，分數很有參考價值。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>地點 9.6，住客很喜歡地鐵、餐廳、藥局，還有大樓內和旁邊就有 Olive Young。舒適和清潔都是 9.0。缺點是三人房偏擠，有人說窗簾擋不住全部街燈，長住時備品補充比較少。"
+  },
+  {
+   "t": "take",
+   "text": "第一次來首爾，想住在弘大正中心又不想放棄飯店舒適度，我會選這間。淺眠的人記得帶眼罩。"
+  },
+  {
+   "t": "hotel",
+   "badge": "中價位",
+   "name": "弘大首爾快捷假日酒店",
+   "booking": "holiday-inn-express-seoul-hongdae",
+   "hcid": 3606104,
+   "lat": 37.5575,
+   "lng": 126.92677,
+   "price": "$$",
+   "rating": "8.8",
+   "highlight": "機場鐵路站上方、附早餐",
+   "area": "弘大入口站正上方",
+   "reasons": [
+    "幾乎就在弘大入口站和機場鐵路正上方",
+    "地點 9.7，大型飯店中最高",
+    "有早餐和健身房，也有家庭房"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/399689132.jpg?k=7f56f75723c710fcbef51e7e352b555ee389020a973e84c5333f60c57cfda743",
+   "photo_alt": "弘大首爾快捷假日酒店有城市景觀窗戶的雙人房",
+   "name_en": "Holiday Inn Express Seoul Hongdae",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/246278891.jpg?k=eaa6b13e500d8e354e815ad157e140eb1f091d9c6a74cb436999710ad44e11ad",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/667507032.jpg?k=50039f6527c9c6f72f7bc8c4c57a5111200240653847aa5ce388900180d69e94"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "弘大首爾快捷假日酒店是弘大往返機場最方便的飯店。它幾乎就在弘大入口站正上方，下了機場鐵路幾分鐘就到大廳。屬於 IHG 集團，可以累積 IHG 優悅會點數。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>地點 9.7，住客常提到早餐、乾淨的房間和高樓層的景色。最大的抱怨是空間：標準房比較小，有人覺得悶，後來跟櫃檯借了空氣清淨機。丟棄舊行李箱之類的服務要另外收費。"
+  },
+  {
+   "t": "take",
+   "text": "短天數或深夜抵達、最在意離機場鐵路近的人最適合。帶大行李箱的情侶建議訂大一點的房型。"
+  },
+  {
+   "t": "hotel",
+   "badge": "中價位",
+   "name": "弘大大使美居酒店",
+   "booking": "mercure-ambassador-seoul-hongdae",
+   "hcid": 6358690,
+   "lat": 37.55513,
+   "lng": 126.92251,
+   "price": "$$",
+   "rating": "8.8",
+   "highlight": "床很好睡、近車站",
+   "area": "楊花路旁巷內，弘大中心",
+   "reasons": [
+    "雅高集團飯店，走路幾分鐘到弘大入口站",
+    "健身房、餐廳、酒吧和家庭房",
+    "舒適度 9.2，在中價位飯店中名列前茅"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/947639341.jpg?k=e1052749d8f1f44b16ea14ebca9fbf2468c5b3527e299f58f3251468c34bcff4",
+   "photo_alt": "弘大大使美居酒店木質床頭板和街頭攝影作品的客房",
+   "name_en": "Mercure Ambassador Seoul Hongdae",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/947639299.jpg?k=cac4c3938112c678948fedf07164958887b4048f52daf6c50b5703c85d795058",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/947639342.jpg?k=b71f16f2874c2dbe73912ecd0ea1693ca3b0da37982dff9fd86bde8cde92c592",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/947639340.jpg?k=a7f73b9e7b292857d056d364eda278594d8a0ff1002ad90aa4dc55bb7f6a4f84"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "弘大大使美居酒店是雅高集團較新的飯店，位在大馬路旁的巷子裡，離車站近，但又避開最吵的街道。客房掛著黑白街頭攝影，很有弘大的藝術氣息。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>舒適度（9.2）和地點（9.6）是強項，住客常稱讚床很軟、員工親切，房間準備好時還能提早入住。缺點是小陽台幾乎只是裝飾、早餐評價兩極，第一次來不太容易從大馬路找到入口。"
+  },
+  {
+   "t": "take",
+   "text": "最在意睡眠品質的情侶很適合。早餐不如去弘大的咖啡廳吃。"
+  },
+  {
+   "t": "hotel",
+   "badge": "中價位",
+   "name": "弘大阿曼蒂酒店",
+   "booking": "amanti-seoul",
+   "hcid": 1777818,
+   "lat": 37.55706,
+   "lng": 126.91855,
+   "price": "$$",
+   "rating": "8.8",
+   "highlight": "房間寬敞、免費停車",
+   "area": "弘大西側，西橋洞",
+   "reasons": [
+    "房間比一般寬敞，豪華房有浴缸，部分可看夜景",
+    "健身房、家庭房和免費停車",
+    "Booking.com 清潔和舒適度都是 9.2"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/752095284.jpg?k=c1968eee39d15dd5d87895866b5d71face997645cd753f0d0a6634d77d191609",
+   "photo_alt": "弘大阿曼蒂酒店可看城市夜景的雙人房",
+   "name_en": "Amanti Hotel Seoul Hongdae",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/72522279.jpg?k=42cff8b35d1fa1a6c28ec865a7ad61f75d1ca47609ac72c508a82580cbb846eb",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/752095301.jpg?k=e157d890d3a0b930070b1330eec185e3cdcf3903e7e8003920bad9f608a689af"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "弘大阿曼蒂酒店位在弘大比較安靜的西側，走到弘大入口站大約8分鐘。想要大一點的房間攤開行李、晚上街道安靜，又想走路去酒吧的人很適合。豪華房有浴缸，喜歡泡澡的人可以考慮。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>清潔和舒適度都是 9.2，住客說房間寬敞乾淨、員工親切。少數人提到沒有韓國飯店常見的免治馬桶。飯店有列出戶外泳池，但 Booking.com 顯示「暫停開放」，不要為了泳池而訂。"
+  },
+  {
+   "t": "take",
+   "text": "適合家庭或自駕旅客的中價位選擇，因為有免費停車。如果泳池對你很重要，請確認入住日期是否開放。"
+  },
+  {
+   "t": "p",
+   "text": "怎麼選要看你最想靠近什麼。離機場鐵路最近的是弘大首爾快捷假日酒店，最不會出錯的是 L7 弘大樂天飯店，最有特別感的是 RYSE 傲途格精選酒店。"
+  },
+  {
+   "t": "map",
+   "name": "弘大中心",
+   "zoom": "16",
+   "hotels": "section"
+  },
+  {
+   "t": "h2",
+   "text": "弘大精品與小型飯店"
+  },
+  {
+   "t": "p",
+   "text": "弘大的小型飯店通常比大品牌划算，有些評分甚至更高。它們多半在離車站5到10分鐘的安靜巷子裡。"
+  },
+  {
+   "t": "img",
+   "query": "Gyeongui Line Forest Park|경의선숲길",
+   "alt": "延南洞京義線林道兩旁的林蔭步道"
+  },
+  {
+   "t": "hotel",
+   "badge": "精品飯店",
+   "name": "弘大溫氣飯店",
+   "booking": "hongdae-ongi-hongdae-ongi",
+   "hcid": 16050543,
+   "lat": 37.55379,
+   "lng": 126.92023,
+   "price": "$$",
+   "rating": "8.9",
+   "highlight": "溫馨客房、員工高分",
+   "area": "弘大中心南側",
+   "reasons": [
+    "以木頭和米白色打造的新開小型飯店",
+    "員工分數 9.6，有洗衣設備和早餐",
+    "CP值 8.9，在弘大中心算很高"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/848126451.jpg?k=d7eece73ed0177980b0ad70b3652cda8b7e3022da68466c91be124015180ceca",
+   "photo_alt": "弘大溫氣飯店木質床架和書桌的溫馨雙人房",
+   "name_en": "Hongdae Ongi Hotel",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/854106122.jpg?k=a841ea95a06cec8bf11257726f989c6b65be2131c45b888dc3167fddd5914db9",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/848126459.jpg?k=4e555d9601e07600d2ed80ffcb724e377648c8493d325c9b806b7002cb6cda64",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/865032353.jpg?k=3e248899c50b09811c4ab360bf2f91ae8300ab11d09aeefff50704fb8a1f014c"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "弘大溫氣飯店是弘大中心南側新開的小型飯店，走到弘大入口站大約7分鐘。「온기」在韓文是「溫暖」的意思，木頭家具、柔和燈光和韓式小擺設，讓房間就像名字一樣溫暖。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>員工（9.6）和舒適度（9.3）最受好評，住客喜歡好睡的床、順暢的入住，以及離機場巴士站很近。缺點是沒有電梯，行李要自己扛上兩層樓梯，附的早餐很簡單，浴室設備偏小。"
+  },
+  {
+   "t": "take",
+   "text": "行李不多的情侶，這是我在弘大最喜歡的小型飯店。行李很重的話，請選有電梯的大型飯店。"
+  },
+  {
+   "t": "hotel",
+   "badge": "精品飯店",
+   "name": "9 Brick 飯店",
+   "booking": "9brick",
+   "hcid": 2313062,
+   "lat": 37.55378,
+   "lng": 126.9205,
+   "price": "$$",
+   "rating": "8.6",
+   "highlight": "豪華房附浴缸",
+   "area": "弘大中心南側",
+   "reasons": [
+    "復古工業風的精品飯店",
+    "部分豪華房有大浴缸",
+    "餐廳、洗衣設備和免費停車"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/96390321.jpg?k=87805381d7e014e3861985d20187002ac4497537e5ae23c4d539c980eb84d524",
+   "photo_alt": "9 Brick 飯店附皮革扶手椅的豪華雙人房",
+   "name_en": "9 Brick Hotel",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/96390380.jpg?k=1c58956aa8480b7b3cab8fc264192675a2413bf25734f1c4c1c1c20bb2182ff5",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/96390359.jpg?k=250ddd369874b61501805863f2d25ab577d32d772e9fa0032c2b98da6332bfc1",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/96390355.jpg?k=5383db63bae2bc8dffaee9285de114270d8b5ee281b31b610822c60da8577921"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "9 Brick 飯店是位在弘大主要街道南側巷弄的精品飯店，走到車站大約7分鐘。深色木頭、皮革椅和裸露紅磚，營造出復古工業風。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>地點 9.4、舒適度 9.0，住客常提到有大浴缸的寬敞豪華房。比較負面的是，少數人覺得泡澡水不夠熱、浴室偶爾有排水味，裝潢也開始有點舊。"
+  },
+  {
+   "t": "take",
+   "text": "想用中價位住到有個性、有浴缸的房間就選這間。入住時可以要求已翻新的房間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "家庭",
+   "name": "Oasis Y Stay 弘大",
+   "booking": "oasis-yeonnam",
+   "hcid": 14407569,
+   "lat": 37.562,
+   "lng": 126.92394,
+   "price": "$$$",
+   "rating": "8.8",
+   "highlight": "適合家庭的公寓式住宿",
+   "area": "延南洞",
+   "reasons": [
+    "公寓式住宿，有餐桌和獨立臥室",
+    "家庭房、洗衣設備和客房服務",
+    "位在京義線林道附近安靜的延南洞"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/768537266.jpg?k=bdc94500fdcac93e76580478de02c91d39e0463756d129eb18c39b7fe4f2891d",
+   "photo_alt": "Oasis Y Stay 弘大有雙人床的明亮臥室",
+   "name_en": "Oasis Y Stay Hongdae",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/765650874.jpg?k=edb137695debe9eccbb962b0cb5b70cf49f64a83ce086ab7c26a489e9b55fa6a",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/765650488.jpg?k=8e0c69ad73d36b89823016c5aa6d3635fccaa330d63dbc054f9e8d02b39a4a68",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/765650958.jpg?k=744b76d7666c110ccc73103da5ff18385fb772a65d4169fa8b418f4382f85a45"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Oasis Y Stay 弘大是位在延南洞的公寓式住宿，延南洞是弘大入口站北邊的咖啡廳街區。房內有客廳、餐廳和獨立臥室，在弘大很少見。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客很多是家庭，稱讚空間大、入住簡單、晚上街道安靜，也有人說實際比照片更好。不過缺點也很明顯：沒有電梯，高樓層要爬很多樓梯，退房後找不到寄放行李的地方，也有人覺得水溫不好調。"
+  },
+  {
+   "t": "take",
+   "text": "一家四口想住得寬敞，這是本篇最推薦的選擇。如果有人不方便爬樓梯，記得要求低樓層。"
+  },
+  {
+   "t": "p",
+   "text": "只能選一間的話，舒適和CP值最平衡的是弘大溫氣飯店。家庭旅遊直接選 Oasis Y Stay 弘大。"
+  },
+  {
+   "t": "map",
+   "name": "延南洞",
+   "zoom": "15",
+   "hotels": "section"
+  },
+  {
+   "t": "h2",
+   "text": "弘大平價飯店與民宿"
+  },
+  {
+   "t": "p",
+   "text": "弘大一直很受學生和背包客歡迎，是首爾好民宿最多的區域之一。最好的幾間有獨立房間、浴室很乾淨，員工分數甚至比很多大飯店還高。"
+  },
+  {
+   "t": "hotel",
+   "badge": "民宿",
+   "name": "Parkavenue 民宿",
+   "booking": "parkavenue-guesthouse",
+   "hcid": 11174238,
+   "lat": 37.56247,
+   "lng": 126.92299,
+   "price": "$",
+   "rating": "9.2",
+   "highlight": "員工 9.8、附早餐",
+   "area": "延南洞",
+   "reasons": [
+    "本篇評分最高，9.2/10",
+    "員工 9.8、CP值 9.3，有早餐和洗衣設備",
+    "位在安靜的延南洞街道，一樓是咖啡廳"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/526198446.jpg?k=ea6441d622f436f2b55df9cd083a5c2c1bed13dabcd431f56be091ef79dd4c25",
+   "photo_alt": "Parkavenue 民宿兩張單人床的雙床房",
+   "name_en": "Parkavenue Guesthouse",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/527793827.jpg?k=a96668df19d361206494322b91daad56e44cce047eaf6ed7070b98d0d167cb21",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/510894084.jpg?k=ae2b79b3da313ebe1d2402662e1ebf4c2233b044e1648e8cd04a0fce78974ae2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/510849136.jpg?k=d7026531af58ff7a47305ddec2f66b82d548351ca01852b5ba30c935f3c5f96c"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Parkavenue 民宿是本篇評分最高的住宿（近 1,000 則評價、9.2 分）。位在延南洞安靜的街上，走到弘大入口站大約11分鐘，一樓是咖啡廳。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>員工分數 9.8，在首爾也算頂尖，CP值 9.3。住客形容員工特別親切熱心、房間很乾淨、晚上很安靜。比較常見的抱怨只有浴室小又有點舊，不過有重新裝修過。"
+  },
+  {
+   "t": "take",
+   "text": "想要親切的主人和安靜的夜晚，這是弘大CP值最高的住宿。離主要街道要走一小段，這也是它的優點。"
+  },
+  {
+   "t": "hotel",
+   "badge": "民宿",
+   "name": "Dream House 民宿",
+   "booking": "dream-house",
+   "hcid": 682833,
+   "lat": 37.55448,
+   "lng": 126.9164,
+   "price": "$",
+   "rating": "9.1",
+   "highlight": "舒適度 9.5、有電梯、庭院",
+   "area": "合井和望遠之間",
+   "reasons": [
+    "評分 9.1，舒適度高達 9.5",
+    "有電梯、洗衣設備和小庭院",
+    "弘大中心西側的安靜住宅區"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/20612049.jpg?k=396bbeac36e7e870be247e441b837d6c1039cc0651706452a9dff3ce34aa8d40",
+   "photo_alt": "Dream House 民宿白色寢具和韓紙風窗戶的雙人房",
+   "name_en": "Dream House",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/20612519.jpg?k=6bbd5ffc308750470de91713dc6abcb5a616a8e16371a09e02657213dde40ba0",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/20611450.jpg?k=a9d75198a66429ae2552fb56d9fb17273c6867de2dbca11325c4a1d80125d187",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/20612479.jpg?k=64c784e638c1f5aee6b27e55d54347ec0d668933acbf0700d9bf0a436c3fc28c"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Dream House 民宿是弘大西側、合井和望遠之間的人氣民宿。走到6號線望遠站大約10分鐘，到弘大中心再遠一點。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>舒適（9.5）、清潔（9.4）和員工（9.4）分數都很高，住客提到房間寬敞整潔，街道安靜但離熱鬧區不遠。跟很多民宿不同，這裡有電梯。缺點是有些房間偏熱、溫控不好找，比起車站旁的飯店也要多走一點路。"
+  },
+  {
+   "t": "take",
+   "text": "比起住在夜生活正中間，更在意好好睡覺的人，這是很棒的平價選擇。也有女生獨旅的住客說住起來很安心。"
+  },
+  {
+   "t": "hotel",
+   "badge": "青年旅館",
+   "name": "Slowon 弘大",
+   "booking": "seulrouon-yeoseongjeonyong-hoseutel-hongdaejeom",
+   "hcid": 13832185,
+   "lat": 37.55382,
+   "lng": 126.92022,
+   "price": "$",
+   "rating": "8.7",
+   "highlight": "女性專用、自助入住",
+   "area": "弘大中心南側",
+   "reasons": [
+    "有小型單人房的女性專用青年旅館",
+    "數位自助入住，深夜抵達也方便",
+    "地點 9.6，有洗衣設備和早餐"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/867325312.jpg?k=b4de939a768fd4e932100bf8665d21ae97727de2e04cf8268f24b5296cc15c65",
+   "photo_alt": "Slowon 弘大低矮木床的小單人房",
+   "name_en": "Slowon Hongdae",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/889436961.jpg?k=56f407928f4323ae5b0b9e8796421e3dc2a310ad31d835f38427b7958862f12a",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/869659160.jpg?k=3fb3cf1bf79c9ac3a4ff8b25323ec8dcb4a6587f0826e338f7dd3af7b6e55854",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/876978367.jpg?k=281e64a285406d1692ba2bcdf3492ad92a4e1282ce8078d8b8db9a54f1443d70"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Slowon 弘大是和弘大溫氣飯店在同一個街區的女性專用青年旅館，走到車站大約7分鐘。房間小巧、簡單又明亮，數位自助入住，深夜抵達也沒問題。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>地點（9.6）和員工（9.6）分數最高，還有住客說員工幫忙把行李搬上樓。房間很小，淋浴多半是整間浴室都會濕的設計，而且在沒有電梯的高樓層。"
+  },
+  {
+   "t": "take",
+   "text": "預算有限的女生獨旅，這是安全又管理良好的住宿。行李盡量輕便。"
+  },
+  {
+   "t": "hotel",
+   "badge": "民宿",
+   "name": "Dawoo House 1 弘大",
+   "booking": "huayuan-house-2-in-hongdae",
+   "hcid": 4036399,
+   "lat": 37.55473,
+   "lng": 126.92816,
+   "price": "$",
+   "rating": "8.2",
+   "highlight": "便宜、近中心、家庭房",
+   "area": "弘大東側，往新村方向",
+   "reasons": [
+    "車站附近最便宜的獨立房之一",
+    "有家庭房和小庭院",
+    "地點 9.3"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/161837298.jpg?k=8e45ee5fb3aad7a6d5346fcef8e6cb9de52e65655ec218b7d119d9340d0544e5",
+   "photo_alt": "Dawoo House 1 弘大木床的簡單雙人房",
+   "name_en": "Dawoo House 1 in Hongdae",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/162072038.jpg?k=0554f1ea8a178cb479ef7c72947c098c28b1a33cd6374670f748f836e02e3c7a",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/162068529.jpg?k=0d33b850af4a00f2a34bad4962e97689d0a88ce20baea44adc845660966cca53",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/941884016.jpg?k=104557beacf33741758d72741673920c1d8c2d9bbf4c86570e3ee6029861b1d8"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Dawoo House 1 弘大是弘大東側的簡單民宿，走到弘大入口站大約6分鐘。在離中心這麼近的地方，是最便宜的獨立房之一，主人也很熱心。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>地點（9.3）和CP值（8.6）是強項，住客說以這個價格來說很划算。清潔和舒適度是本篇最低，沒有電梯，房間也沒有書桌，有人覺得入住說明不太清楚。"
+  },
+  {
+   "t": "take",
+   "text": "只需要乾淨的床和方便的地點就夠的人可以考慮。抵達前請仔細看入住說明。"
+  },
+  {
+   "t": "p",
+   "text": "大部分小資旅客選 Parkavenue 民宿最好。想要舒適安靜選 Dream House 民宿，想住女性專用選 Slowon 弘大，價格優先就選 Dawoo House 1 弘大。"
+  },
+  {
+   "t": "map",
+   "name": "弘大平價住宿",
+   "zoom": "15",
+   "hotels": "section"
+  },
+  {
+   "t": "img",
+   "query": "Mangwon Market|망원시장",
+   "alt": "望遠市場內掛著燈和韓國國旗"
+  },
+  {
+   "t": "h2",
+   "text": "從弘大飯店走路可到的地方"
+  },
+  {
+   "t": "p",
+   "text": "弘大最好玩的方式就是走路。從本篇任何一間飯店出發，幾分鐘就能到主要街道、公園和很多咖啡廳，漢江也只要走一段路或搭公車就到。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>弘大步行街和街頭表演區：</strong>車站附近的徒步街，幾乎每晚都有音樂和舞蹈表演。",
+    "<strong>京義線林道：</strong>由舊鐵道改建的綠色步道，穿過延南洞的路段兩旁都是咖啡廳。",
+    "<strong>延南洞咖啡廳：</strong>車站北邊幾分鐘，聚集了首爾最好的獨立咖啡廳和麵包店。",
+    "<strong>望遠市場：</strong>往西走約15分鐘的傳統市場，有便宜的街頭小吃。",
+    "<strong>望遠漢江公園：</strong>離弘大最近的漢江公園，很適合傍晚散步或野餐。"
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Mangwon Hangang Park|망원한강공원",
+   "alt": "通往望遠漢江公園的通道，有漢江巴士的指標"
+  },
+  {
+   "t": "img",
+   "query": "Hapjeong|합정",
+   "alt": "弘大南邊合井站的2號線月台"
+  },
+  {
+   "t": "h2",
+   "text": "住在弘大是什麼感覺？"
+  },
+  {
+   "t": "p",
+   "text": "弘大的早上很安靜。很多店很晚才開，中午以前街上幾乎沒什麼人，很適合去京義線林道散步，或到延南洞找早午餐。"
+  },
+  {
+   "t": "p",
+   "text": "傍晚開始，學生、街頭藝人和逛街人潮湧入，週五和週六晚上夜店周邊熱鬧到天亮。淺眠的人請選巷子裡或延南洞的飯店，不要住在大馬路旁。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>隨時都有東西吃：</strong>便利商店、韓式烤肉、炸雞和深夜麵店到處都是。",
+    "<strong>購物：</strong>車站周邊有獨立品牌服飾、古著、美妝和角色周邊商店。",
+    "<strong>夜生活：</strong>Live 音樂展演、夜店、精釀啤酒吧和 KTV，很多營業到很晚。"
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Sangsu-dong|상수동",
+   "alt": "上水洞咖啡街上的鐘塔地標"
+  },
+  {
+   "t": "h2",
+   "text": "依旅行類型推薦的弘大飯店"
+  },
+  {
+   "t": "p",
+   "text": "適合哪間飯店，跟預算一樣取決於你的旅行方式。以下是本篇飯店的分類整理。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>第一次來首爾：</strong>L7 弘大樂天飯店。現代、離車站近，不容易出錯。",
+    "<strong>深夜從機場抵達：</strong>弘大首爾快捷假日酒店，就在機場鐵路月台正上方。",
+    "<strong>紀念日或特別的旅行：</strong>RYSE 傲途格精選酒店。",
+    "<strong>情侶：</strong>弘大大使美居酒店或弘大溫氣飯店。",
+    "<strong>家庭：</strong>要空間選 Oasis Y Stay 弘大，要大一點的飯店客房和免費停車選弘大阿曼蒂酒店。",
+    "<strong>小資獨旅：</strong>Parkavenue 民宿，女生可選 Slowon 弘大。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "不管選哪間，訂房前都用地圖比較同一間飯店在你日期的即時價格。弘大的房價在週末、大學慶典和連假期間會明顯上漲。"
+  },
+  {
+   "t": "h2",
+   "text": "什麼時候訂弘大飯店？"
+  },
+  {
+   "t": "p",
+   "text": "弘大飯店最熱門的時期是春天（3月下旬到5月）、秋天（9到11月）和韓國連假前後。台灣的春節和連假期間，台灣旅客也會變多。弘大也是當地人的夜生活熱點，所以週末晚上明顯比平日貴。"
+  },
+  {
+   "t": "p",
+   "text": "價格每天都在變，所以我們不寫固定金額，而是把每間飯店連到即時價格。一般來說，春秋的週末建議提前4到8週訂，並選可以免費取消的方案，看到更好的價格還能換。"
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "分兩段住也很推薦",
+   "text": "弘大和明洞都在地鐵2號線上（乙支路入口站）。很多旅客前幾晚住弘大，享受機場鐵路和夜生活的方便，後半段再搬到東邊逛宮殿和購物。也可以看看我們的<a href=\"/zh-tw/hotels-in-myeongdong/\">明洞住宿推薦</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "弘大適合當你的住宿據點嗎？"
+  },
+  {
+   "t": "p",
+   "text": "弘大適合喜歡熱鬧的人：年輕情侶、朋友出遊、獨旅，還有喜歡音樂、咖啡廳和夜生活的人。如果主要想逛宮殿和老首爾，搭地鐵要20到30分鐘，就沒那麼理想。"
+  },
+  {
+   "t": "img",
+   "query": "Ewha Campus Complex|이화여대 ECC",
+   "alt": "離弘大一站的梨花女子大學 ECC 校園綜合大樓"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>適合：</strong>想搭機場鐵路直達的第一次首爾旅行、夜生活、購物、咖啡廳巡禮、小資旅行。",
+    "<strong>比較不適合：</strong>訂到大馬路旁房間的淺眠者，以及以宮殿和北村為主的行程。",
+    "<strong>附近其他選擇：</strong>往東一站的新村和梨大比較便宜也比較安靜；以觀光為主的話，明洞比較方便。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "弘大訂房小提醒"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>在地圖上確認實際位置：</strong>很多住宿名稱有「弘大」，其實離車站15分鐘以上。",
+    "<strong>確認有沒有電梯：</strong>很多小型飯店和民宿沒有電梯，帶大行李箱會很辛苦。",
+    "<strong>想睡好就選巷子裡：</strong>面向大馬路或夜店街的房間，週末可能很吵。",
+    "<strong>機場鐵路搭普通列車：</strong>直達列車不停弘大入口站。",
+    "<strong>確認入住日期的設施：</strong>泳池和餐廳有時會因維修暫停，像阿曼蒂的戶外泳池目前就是這樣。"
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Seonyudo Park|선유도공원",
+   "alt": "從空中看合井附近漢江上的島嶼公園：仙遊島公園"
+  },
+  {
+   "t": "faq",
+   "title": "弘大住宿常見問題",
+   "items": [
+    {
+     "q": "弘大適合住宿嗎？",
+     "a": "適合，特別是喜歡夜生活、咖啡廳和購物的人。從仁川和金浦機場都有機場鐵路直達，2號線可以到首爾大部分地方，也有很多CP值高的飯店和民宿。"
+    },
+    {
+     "q": "弘大最推薦哪間飯店？",
+     "a": "地點和舒適度最平衡的是 L7 弘大樂天飯店。最有型、在大型飯店中評分最高的是 RYSE 傲途格精選酒店，搭機場鐵路最方便的是弘大首爾快捷假日酒店。"
+    },
+    {
+     "q": "弘大會不會太吵睡不著？",
+     "a": "大馬路和夜店區週末晚上很熱鬧。選巷子裡的飯店或住延南洞，並要求遠離街道的高樓層。"
+    },
+    {
+     "q": "從仁川或金浦機場怎麼到弘大？",
+     "a": "搭機場鐵路（AREX）普通列車到弘大入口站。從仁川機場不到一小時，從金浦機場更近。直達列車不停弘大入口站。也可以搭機場巴士或計程車。"
+    },
+    {
+     "q": "女生一個人住弘大安全嗎？",
+     "a": "弘大整體很安全，到深夜都有人潮。女生獨旅常選女性專用的 Slowon 弘大，或評價很高的 Dream House 民宿。"
+    },
+    {
+     "q": "第一次去首爾，住弘大還是明洞好？",
+     "a": "想要夜生活、咖啡廳和機場鐵路直達選弘大；想購物、走路到宮殿和南山選明洞。兩邊都在2號線上，去另一邊很方便。"
+    },
+    {
+     "q": "弘大有便宜的住宿嗎？",
+     "a": "有。弘大有很多附獨立房的民宿，Parkavenue 民宿和 Dream House 民宿評分特別高，Dawoo House 1 弘大則是車站附近最便宜的之一。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "zh-tw",
+ "translation_of": "hotels-in-hongdae",
+ "year": 2026
+}

@@ -1,0 +1,744 @@
+{
+ "hotel-lotte-seoul-seoul": {
+  "file": "hotels-in-myeongdong-ja-hotel-lotte-seoul-seoul.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/906381867.jpg?k=b33c0544148c9b2e8c715654b716c9c8e3fad24f9d333633542c344601a6c70b",
+  "alt": "ザ・グランド・ロッテ・ソウルのシティビューの客室",
+  "credit": "Photo: ザ・グランド・ロッテ・ソウル",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-lotte-seoul-seoul-g1": {
+  "file": "hotels-in-myeongdong-ja-hotel-lotte-seoul-seoul-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/906400309.jpg?k=d6ab39a1098c48cb690582321f21c358d1789fbd9f1d43971b382f2ea3775679",
+  "alt": "ザ・グランド・ロッテ・ソウル (1)",
+  "credit": "Photo: The Grand Lotte Seoul",
+  "hotel": true
+ },
+ "hotel-lotte-seoul-seoul-g2": {
+  "file": "hotels-in-myeongdong-ja-hotel-lotte-seoul-seoul-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/909733005.jpg?k=28dd0bf1b7a0bc571949f152b8ae215b3c1869e7164a8937c73b7c530ced10b5",
+  "alt": "ザ・グランド・ロッテ・ソウル (2)",
+  "credit": "Photo: The Grand Lotte Seoul",
+  "hotel": true
+ },
+ "hotel-lotte-seoul-seoul-g3": {
+  "file": "hotels-in-myeongdong-ja-hotel-lotte-seoul-seoul-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/357864568.jpg?k=8a4eeec6a2cbadbc6112d96fd6d6ab7945eb57e6fc4d2ef596d70f7098ab8714",
+  "alt": "ザ・グランド・ロッテ・ソウル (3)",
+  "credit": "Photo: The Grand Lotte Seoul",
+  "hotel": true
+ },
+ "hotel-le-meridien-seoul-myeongdong": {
+  "file": "hotels-in-myeongdong-ja-hotel-le-meridien-seoul-myeongdong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/459599650.jpg?k=a5995067ff666e603cc2b18260325fa53c5094d8a1717a38c7f7c42bf914707a",
+  "alt": "ル・メリディアン・ソウル明洞の床から天井までの窓がある客室",
+  "credit": "Photo: ル・メリディアン・ソウル明洞",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-le-meridien-seoul-myeongdong-g1": {
+  "file": "hotels-in-myeongdong-ja-hotel-le-meridien-seoul-myeongdong-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/742317159.jpg?k=a7befc4cdeff67a5b67ee0052312b1122b3eed33057f108ce2ea6d98bf0fcf86",
+  "alt": "ル・メリディアン・ソウル明洞 (1)",
+  "credit": "Photo: Le Méridien Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-le-meridien-seoul-myeongdong-g2": {
+  "file": "hotels-in-myeongdong-ja-hotel-le-meridien-seoul-myeongdong-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/742317209.jpg?k=8402c47313313d99a9c8cc59987059f6f82373ca577e78c2d0065a5d26028b26",
+  "alt": "ル・メリディアン・ソウル明洞 (2)",
+  "credit": "Photo: Le Méridien Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-le-meridien-seoul-myeongdong-g3": {
+  "file": "hotels-in-myeongdong-ja-hotel-le-meridien-seoul-myeongdong-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/459599643.jpg?k=fdc39867aaed29f5bc8cc1f5e74a07a3e5fa2301200ea6bbbe23e0e69c1edc7c",
+  "alt": "ル・メリディアン・ソウル明洞 (3)",
+  "credit": "Photo: Le Méridien Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-westin-chosun-seoul": {
+  "file": "hotels-in-myeongdong-ja-hotel-westin-chosun-seoul.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/933540061.jpg?k=da2454a4cc129fa62716bc87ab08e4fb13ebc66d46e2eecfbd2d8880a04cdec3",
+  "alt": "ウェスティン朝鮮ソウルのシティビューのキングルーム",
+  "credit": "Photo: ウェスティン朝鮮ソウル",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-westin-chosun-seoul-g1": {
+  "file": "hotels-in-myeongdong-ja-hotel-westin-chosun-seoul-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/430818518.jpg?k=d664a3e098c2f9a5804edfb3822eda94c58437527b61e274d1b00b9bb85bf964",
+  "alt": "ウェスティン朝鮮ソウル (1)",
+  "credit": "Photo: The Westin Josun Seoul",
+  "hotel": true
+ },
+ "hotel-westin-chosun-seoul-g2": {
+  "file": "hotels-in-myeongdong-ja-hotel-westin-chosun-seoul-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/719974704.jpg?k=41b122e54d84ce4091dc5416d979f1c2a79343b11243e6315700e9d0764901a7",
+  "alt": "ウェスティン朝鮮ソウル (2)",
+  "credit": "Photo: The Westin Josun Seoul",
+  "hotel": true
+ },
+ "hotel-westin-chosun-seoul-g3": {
+  "file": "hotels-in-myeongdong-ja-hotel-westin-chosun-seoul-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/430818635.jpg?k=168e30c74276fa6354f0b7b4077029f618d72c7b2d4a0b57f4d7f29d48e269e5",
+  "alt": "ウェスティン朝鮮ソウル (3)",
+  "credit": "Photo: The Westin Josun Seoul",
+  "hotel": true
+ },
+ "hotel-l-39-escape": {
+  "file": "hotels-in-myeongdong-ja-hotel-l-39-escape.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/843458592.jpg?k=1da8942e89ea45864c665279e0e332e041bd0d076916cd59cea096e84bc29080",
+  "alt": "レスケープホテルの深い赤を基調にしたパリ風の客室",
+  "credit": "Photo: レスケープホテル",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-l-39-escape-g1": {
+  "file": "hotels-in-myeongdong-ja-hotel-l-39-escape-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/881342703.jpg?k=84df5b1e7c7b9203a270304ac165f84cf2faeaf63026abdca9703e7ecfea27c6",
+  "alt": "レスケープホテル (1)",
+  "credit": "Photo: L'Escape Hotel",
+  "hotel": true
+ },
+ "hotel-l-39-escape-g2": {
+  "file": "hotels-in-myeongdong-ja-hotel-l-39-escape-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/843458611.jpg?k=852831c0ae70c183616b5fa2174387cff7584037c1dd11195b08c79fe4d4c871",
+  "alt": "レスケープホテル (2)",
+  "credit": "Photo: L'Escape Hotel",
+  "hotel": true
+ },
+ "hotel-l-39-escape-g3": {
+  "file": "hotels-in-myeongdong-ja-hotel-l-39-escape-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/812962324.jpg?k=b9cba354db02b6e304010305f25fc5ceadbe919bb774cdb49c71c889f803a3ae",
+  "alt": "レスケープホテル (3)",
+  "credit": "Photo: L'Escape Hotel",
+  "hotel": true
+ },
+ "hotel-l7-myeongdong-by-lotte": {
+  "file": "hotels-in-myeongdong-ja-hotel-l7-myeongdong-by-lotte.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/537971601.jpg?k=1a36f49fc4c7392977ed12064aacb00a3c105ce9e253942430cef0067ad6d409",
+  "alt": "L7明洞 by LOTTEのダブルルーム",
+  "credit": "Photo: L7明洞 by LOTTE",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-l7-myeongdong-by-lotte-g1": {
+  "file": "hotels-in-myeongdong-ja-hotel-l7-myeongdong-by-lotte-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/391030109.jpg?k=85b1f168948fb175c1abfc4ada616085282d1d3c5b5f8d6786057f0b297f87f2",
+  "alt": "L7明洞 by LOTTE (1)",
+  "credit": "Photo: L7 Myeongdong by Lotte",
+  "hotel": true
+ },
+ "hotel-l7-myeongdong-by-lotte-g2": {
+  "file": "hotels-in-myeongdong-ja-hotel-l7-myeongdong-by-lotte-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/756009212.jpg?k=8ccab417ed20ddd0b4d8ddec1bfecaa066b0bbda1326d150b7f42c58bdfa8afc",
+  "alt": "L7明洞 by LOTTE (2)",
+  "credit": "Photo: L7 Myeongdong by Lotte",
+  "hotel": true
+ },
+ "hotel-l7-myeongdong-by-lotte-g3": {
+  "file": "hotels-in-myeongdong-ja-hotel-l7-myeongdong-by-lotte-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/607064907.jpg?k=fbdad8e7f12278ee08e2a1ea0544bc283d43fbb77432ad79ea83e5ee8acac89a",
+  "alt": "L7明洞 by LOTTE (3)",
+  "credit": "Photo: L7 Myeongdong by Lotte",
+  "hotel": true
+ },
+ "hotel-hotel28-myeongdong": {
+  "file": "hotels-in-myeongdong-ja-hotel-hotel28-myeongdong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/249464497.jpg?k=61dfcaaa93b624096cd77d551fe917362739a02e413877da588d29939687ef94",
+  "alt": "ホテル28明洞のソファのあるスイート",
+  "credit": "Photo: ホテル28明洞",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-hotel28-myeongdong-g1": {
+  "file": "hotels-in-myeongdong-ja-hotel-hotel28-myeongdong-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/72734450.jpg?k=4de203de04e423cd4bb04f230ba93f4da6b8ac3189a9cd31db3ab1d7cd6fe78c",
+  "alt": "ホテル28明洞 (1)",
+  "credit": "Photo: Hotel28 Myeongdong",
+  "hotel": true
+ },
+ "hotel-hotel28-myeongdong-g2": {
+  "file": "hotels-in-myeongdong-ja-hotel-hotel28-myeongdong-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/72734463.jpg?k=02042ef7a3387bd5ea633ecb14919008dffdb9ea573c37a7c9f44688bbaeed43",
+  "alt": "ホテル28明洞 (2)",
+  "credit": "Photo: Hotel28 Myeongdong",
+  "hotel": true
+ },
+ "hotel-four-points-by-sheraton-seoul-myeongdong": {
+  "file": "hotels-in-myeongdong-ja-hotel-four-points-by-sheraton-seoul-myeongdong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/439519194.jpg?k=3bfb8b7734e14c4ca069f60ee47a5b41282b3f21b1156c702d5e3f3f55c4dd09",
+  "alt": "フォーポイント・バイ・シェラトン朝鮮ソウル明洞のNソウルタワーが見える客室",
+  "credit": "Photo: フォーポイント・バイ・シェラトン朝鮮ソウル明洞",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-four-points-by-sheraton-seoul-myeongdong-g1": {
+  "file": "hotels-in-myeongdong-ja-hotel-four-points-by-sheraton-seoul-myeongdong-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/560784967.jpg?k=6841a7840bf05cf5ab3e55eb0794347f451b8e4404f1b5b2795fc1f2e3a64b70",
+  "alt": "フォーポイント・バイ・シェラトン朝鮮ソウル明洞 (1)",
+  "credit": "Photo: Four Points by Sheraton Josun, Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-four-points-by-sheraton-seoul-myeongdong-g2": {
+  "file": "hotels-in-myeongdong-ja-hotel-four-points-by-sheraton-seoul-myeongdong-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/439519205.jpg?k=e6de3130e0366e47f7678059f614a13734a76a28741d61de9ccfbc0c0844d056",
+  "alt": "フォーポイント・バイ・シェラトン朝鮮ソウル明洞 (2)",
+  "credit": "Photo: Four Points by Sheraton Josun, Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-four-points-by-sheraton-seoul-myeongdong-g3": {
+  "file": "hotels-in-myeongdong-ja-hotel-four-points-by-sheraton-seoul-myeongdong-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/439519167.jpg?k=0a71d6a8a676b62009557785fafc1fdd5f14f540115130700acf994f219c17f4",
+  "alt": "フォーポイント・バイ・シェラトン朝鮮ソウル明洞 (3)",
+  "credit": "Photo: Four Points by Sheraton Josun, Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-moxy-seoul-myeongdong": {
+  "file": "hotels-in-myeongdong-ja-hotel-moxy-seoul-myeongdong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/587048345.jpg?k=ecb5bd9acdac62e3c3995c636a68c29b2109cf25af9e00b95c806d52d7a388a0",
+  "alt": "モクシー・ソウル明洞のカラフルな客室",
+  "credit": "Photo: モクシー・ソウル明洞",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-moxy-seoul-myeongdong-g1": {
+  "file": "hotels-in-myeongdong-ja-hotel-moxy-seoul-myeongdong-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/456064536.jpg?k=758f5e7bff0737851e49fa2b2fedd31991926e2ed77bc8822a231e6645ae7497",
+  "alt": "モクシー・ソウル明洞 (1)",
+  "credit": "Photo: Moxy Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-moxy-seoul-myeongdong-g2": {
+  "file": "hotels-in-myeongdong-ja-hotel-moxy-seoul-myeongdong-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/456064510.jpg?k=6e056548ff7301e553f5bc457de63368473fd0d4676b7474cdf48359a42a37d3",
+  "alt": "モクシー・ソウル明洞 (2)",
+  "credit": "Photo: Moxy Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-moxy-seoul-myeongdong-g3": {
+  "file": "hotels-in-myeongdong-ja-hotel-moxy-seoul-myeongdong-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/467885928.jpg?k=925ab4c6ac55a71e2d052038c4c90e26db64fc9b406cd134bcf06c2962e3af84",
+  "alt": "モクシー・ソウル明洞 (3)",
+  "credit": "Photo: Moxy Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-aloft-seoul-myeongdong": {
+  "file": "hotels-in-myeongdong-ja-hotel-aloft-seoul-myeongdong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/520967458.jpg?k=aa95351b2c7442c3366af47791da1300fb7d59942f434f7b2943ab75a5c44814",
+  "alt": "アロフト・ソウル明洞の明るい客室",
+  "credit": "Photo: アロフト・ソウル明洞",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-aloft-seoul-myeongdong-g1": {
+  "file": "hotels-in-myeongdong-ja-hotel-aloft-seoul-myeongdong-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/643525333.jpg?k=76ad03e8c3436a95994568e1567b3e64e8a1346ca1f758b1fc16b165c3130c0c",
+  "alt": "アロフト・ソウル明洞 (1)",
+  "credit": "Photo: Aloft Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-aloft-seoul-myeongdong-g2": {
+  "file": "hotels-in-myeongdong-ja-hotel-aloft-seoul-myeongdong-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/643525358.jpg?k=c355ade7dca76b9772f66a0ba95730e6b51d1243410a750c0f14babb72b52cc9",
+  "alt": "アロフト・ソウル明洞 (2)",
+  "credit": "Photo: Aloft Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-aloft-seoul-myeongdong-g3": {
+  "file": "hotels-in-myeongdong-ja-hotel-aloft-seoul-myeongdong-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/520968946.jpg?k=8765a9f7a640b3c130fcedb618da0e994a94593c001cd90c14ef48cf0c6431b0",
+  "alt": "アロフト・ソウル明洞 (3)",
+  "credit": "Photo: Aloft Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-lotte-city-seoul-myeongdong": {
+  "file": "hotels-in-myeongdong-ja-hotel-lotte-city-seoul-myeongdong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/122934508.jpg?k=062212743411788efb3d9f9166b0277d44814db9d55b3235392ed1106a68304a",
+  "alt": "ロッテシティホテル明洞の夜景が見えるダブルルーム",
+  "credit": "Photo: ロッテシティホテル明洞",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-lotte-city-seoul-myeongdong-g1": {
+  "file": "hotels-in-myeongdong-ja-hotel-lotte-city-seoul-myeongdong-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/60661791.jpg?k=fe8d4f9118e6f3eb6f38f42f5c79ad1930a0c544ded819d4820b5b57256dc3e1",
+  "alt": "ロッテシティホテル明洞 (1)",
+  "credit": "Photo: Lotte City Hotel Myeongdong",
+  "hotel": true
+ },
+ "hotel-lotte-city-seoul-myeongdong-g2": {
+  "file": "hotels-in-myeongdong-ja-hotel-lotte-city-seoul-myeongdong-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/931377433.jpg?k=a0f24cda77806f9c2dcf66e376347048becf2d6f5f523ea9d807eb3917ff3700",
+  "alt": "ロッテシティホテル明洞 (2)",
+  "credit": "Photo: Lotte City Hotel Myeongdong",
+  "hotel": true
+ },
+ "hotel-lotte-city-seoul-myeongdong-g3": {
+  "file": "hotels-in-myeongdong-ja-hotel-lotte-city-seoul-myeongdong-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/371815987.jpg?k=bb7faab051558ff7941c46633d94b9338c82fcacfbe1a303c76c0eb465834608",
+  "alt": "ロッテシティホテル明洞 (3)",
+  "credit": "Photo: Lotte City Hotel Myeongdong",
+  "hotel": true
+ },
+ "hotel-nine-tree": {
+  "file": "hotels-in-myeongdong-ja-hotel-nine-tree.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/617159953.jpg?k=7aef749f6d3d8428988e4beb17d2cdeebf17ecf2d1deaed8e5a41ff126d52be3",
+  "alt": "ナインツリー・バイ・パルナス・ソウル明洞1のツインルーム",
+  "credit": "Photo: ナインツリー・バイ・パルナス・ソウル明洞1",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-nine-tree-g1": {
+  "file": "hotels-in-myeongdong-ja-hotel-nine-tree-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/809534497.jpg?k=97011d71f1cc0a1ea7568d6ecce5ef38d1d7fc239718a1df89c7a40295262e10",
+  "alt": "ナインツリー・バイ・パルナス・ソウル明洞1 (1)",
+  "credit": "Photo: Nine Tree by Parnas Seoul Myeongdong 1",
+  "hotel": true
+ },
+ "hotel-nine-tree-g2": {
+  "file": "hotels-in-myeongdong-ja-hotel-nine-tree-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/344867960.jpg?k=643c6eb2c823592d5c33b4f7c8f7cdab7cbce5f711b2c268368db079a9616d63",
+  "alt": "ナインツリー・バイ・パルナス・ソウル明洞1 (2)",
+  "credit": "Photo: Nine Tree by Parnas Seoul Myeongdong 1",
+  "hotel": true
+ },
+ "hotel-nine-tree-g3": {
+  "file": "hotels-in-myeongdong-ja-hotel-nine-tree-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/617155987.jpg?k=eed00ca03db72f06cce423ef65648d4eb101fce4171eb3956c42ed37f0334eed",
+  "alt": "ナインツリー・バイ・パルナス・ソウル明洞1 (3)",
+  "credit": "Photo: Nine Tree by Parnas Seoul Myeongdong 1",
+  "hotel": true
+ },
+ "hotel-sotetsu-fresa-inn-seoul-myeong-dong": {
+  "file": "hotels-in-myeongdong-ja-hotel-sotetsu-fresa-inn-seoul-myeong-dong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/216146969.jpg?k=4b4dcd605d095da552c41aa784b73cdf8044ea98c68db3b78caa8bfc0e39ab60",
+  "alt": "相鉄フレッサイン ソウル明洞のダブルルーム",
+  "credit": "Photo: 相鉄フレッサイン ソウル明洞",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-sotetsu-fresa-inn-seoul-myeong-dong-g1": {
+  "file": "hotels-in-myeongdong-ja-hotel-sotetsu-fresa-inn-seoul-myeong-dong-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/221265753.jpg?k=f49c21f8fb57a0c8f14a0db197fc0e3934fac29538be3990d6f610cee58db5bc",
+  "alt": "相鉄フレッサイン ソウル明洞 (1)",
+  "credit": "Photo: Sotetsu Fresa Inn Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-sotetsu-fresa-inn-seoul-myeong-dong-g2": {
+  "file": "hotels-in-myeongdong-ja-hotel-sotetsu-fresa-inn-seoul-myeong-dong-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/216148542.jpg?k=d1935fcc4cf1aa46e27da88d5d29bca2fbb253e8fa58ee62ad8851b096fce71d",
+  "alt": "相鉄フレッサイン ソウル明洞 (2)",
+  "credit": "Photo: Sotetsu Fresa Inn Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-sotetsu-fresa-inn-seoul-myeong-dong-g3": {
+  "file": "hotels-in-myeongdong-ja-hotel-sotetsu-fresa-inn-seoul-myeong-dong-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/534016719.jpg?k=a6b57e0af92f0e7a51df95dad521a0208dadeebbf6d778b8097161a4a71c5755",
+  "alt": "相鉄フレッサイン ソウル明洞 (3)",
+  "credit": "Photo: Sotetsu Fresa Inn Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-solaria-nishitetsu-seoul": {
+  "file": "hotels-in-myeongdong-ja-hotel-solaria-nishitetsu-seoul.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/769963994.jpg?k=466fe59015d7332fca25533f86be20553ddcbac18809293bb31079059aab6173",
+  "alt": "ソラリア西鉄ホテルソウル明洞のダブルルーム",
+  "credit": "Photo: ソラリア西鉄ホテルソウル明洞",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-solaria-nishitetsu-seoul-g1": {
+  "file": "hotels-in-myeongdong-ja-hotel-solaria-nishitetsu-seoul-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/57803272.jpg?k=450b26c6d110f539e237181af193327f1a81ae402bb895fbd1089f0eaee7977f",
+  "alt": "ソラリア西鉄ホテルソウル明洞 (1)",
+  "credit": "Photo: Solaria Nishitetsu Hotel Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-solaria-nishitetsu-seoul-g2": {
+  "file": "hotels-in-myeongdong-ja-hotel-solaria-nishitetsu-seoul-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/710998342.jpg?k=1ab9e9c88a55dd00a496f0c431c0433c47efc3e699585c3085c9c9b3ea014fb9",
+  "alt": "ソラリア西鉄ホテルソウル明洞 (2)",
+  "credit": "Photo: Solaria Nishitetsu Hotel Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-solaria-nishitetsu-seoul-g3": {
+  "file": "hotels-in-myeongdong-ja-hotel-solaria-nishitetsu-seoul-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/711001236.jpg?k=3cb1778dedd336416ed851ac80f13a04092cd372c3fc69a2aaebacdaa3cb096f",
+  "alt": "ソラリア西鉄ホテルソウル明洞 (3)",
+  "credit": "Photo: Solaria Nishitetsu Hotel Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-ibis-styles-seoul-myeongdong": {
+  "file": "hotels-in-myeongdong-ja-hotel-ibis-styles-seoul-myeongdong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/946646716.jpg?k=8065a01bdd3e5818a3da0917e118cdd0f4cd1965049810434db178b83cfe477d",
+  "alt": "イビス・スタイルズ・アンバサダー・ソウル明洞のダブルルーム",
+  "credit": "Photo: イビス・スタイルズ・アンバサダー・ソウル明洞",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-ibis-styles-seoul-myeongdong-g1": {
+  "file": "hotels-in-myeongdong-ja-hotel-ibis-styles-seoul-myeongdong-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/946646705.jpg?k=07ebf1dbc9cceb2370025520b36d6da008ac372a88d524b717362153d9f6252b",
+  "alt": "イビス・スタイルズ・アンバサダー・ソウル明洞 (1)",
+  "credit": "Photo: ibis Styles Ambassador Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-ibis-styles-seoul-myeongdong-g2": {
+  "file": "hotels-in-myeongdong-ja-hotel-ibis-styles-seoul-myeongdong-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/946646717.jpg?k=f9395cffbee590630371cd277c53b86f2e19b0f9cfc3a96853fc34bc93f9e60e",
+  "alt": "イビス・スタイルズ・アンバサダー・ソウル明洞 (2)",
+  "credit": "Photo: ibis Styles Ambassador Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-ibis-styles-seoul-myeongdong-g3": {
+  "file": "hotels-in-myeongdong-ja-hotel-ibis-styles-seoul-myeongdong-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/946646707.jpg?k=a8150edf9c4af515dbdc943c1cc77b1a1999b638203731ef4dc9d41d31fdf494",
+  "alt": "イビス・スタイルズ・アンバサダー・ソウル明洞 (3)",
+  "credit": "Photo: ibis Styles Ambassador Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-ara125": {
+  "file": "hotels-in-myeongdong-ja-hotel-ara125.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/440834250.jpg?k=d54a5a0689665b46219ac3205137f8cea3a978bad00faf75ea509815e3d43dc1",
+  "alt": "明洞のARA125のツインルーム",
+  "credit": "Photo: ARA125",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-ara125-g1": {
+  "file": "hotels-in-myeongdong-ja-hotel-ara125-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/440832078.jpg?k=050cda52fc81c75f355c29f0be418a1401d4ab6d57a4bb86e5fba8ae70daa4b2",
+  "alt": "ARA125 (1)",
+  "credit": "Photo: ARA125",
+  "hotel": true
+ },
+ "hotel-ara125-g2": {
+  "file": "hotels-in-myeongdong-ja-hotel-ara125-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/440832044.jpg?k=18f0177c4efe15cafc74d114fe5dbdb6c3a79daf6f9d770c3953c059d433ce3f",
+  "alt": "ARA125 (2)",
+  "credit": "Photo: ARA125",
+  "hotel": true
+ },
+ "hotel-ara125-g3": {
+  "file": "hotels-in-myeongdong-ja-hotel-ara125-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/440832042.jpg?k=ef4214454d225c17cea9db41d7f4cde6c8c8fc49072d7896ca928897a3988270",
+  "alt": "ARA125 (3)",
+  "credit": "Photo: ARA125",
+  "hotel": true
+ },
+ "hotel-seoul-tower": {
+  "file": "hotels-in-myeongdong-ja-hotel-seoul-tower.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/487000802.jpg?k=2a7631aa241231432ef7becf6e5a965f8837c5b2c51778dfcef015757fb929c8",
+  "alt": "明洞のスターリアホステルのツインルーム",
+  "credit": "Photo: スターリアホステル",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-seoul-tower-g1": {
+  "file": "hotels-in-myeongdong-ja-hotel-seoul-tower-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/487003911.jpg?k=d2bbcf689930f169d5079f93ec34ffc003390b9944b7ac56c5cb3dd9bd18f6b7",
+  "alt": "スターリアホステル (1)",
+  "credit": "Photo: Starria Hostel",
+  "hotel": true
+ },
+ "hotel-seoul-tower-g2": {
+  "file": "hotels-in-myeongdong-ja-hotel-seoul-tower-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/487000783.jpg?k=67c805c8cd556acc1bee411af2effdf8435d93af8bfd5a8a1e11c7b06ac5f29f",
+  "alt": "スターリアホステル (2)",
+  "credit": "Photo: Starria Hostel",
+  "hotel": true
+ },
+ "hotel-seoul-tower-g3": {
+  "file": "hotels-in-myeongdong-ja-hotel-seoul-tower-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/487000784.jpg?k=c38425a2b6c61fcce02fa531924e5000bd2bbb6b915d36f1fedee3af9d70c54c",
+  "alt": "スターリアホステル (3)",
+  "credit": "Photo: Starria Hostel",
+  "hotel": true
+ },
+ "hotel-slow-vibe-myeongdong": {
+  "file": "hotels-in-myeongdong-ja-hotel-slow-vibe-myeongdong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/468224919.jpg?k=5d427cdf8661bb988577269c8f5e9d464185e731168d41ce60c649c32ede6e61",
+  "alt": "スローバイブ明洞の庭が見える窓のあるツインルーム",
+  "credit": "Photo: スローバイブ明洞",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-slow-vibe-myeongdong-g1": {
+  "file": "hotels-in-myeongdong-ja-hotel-slow-vibe-myeongdong-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/468225172.jpg?k=dde0afab9c793e798597c446e9164f06f0cf08a780b5a0918db80ebb5316fc7e",
+  "alt": "スローバイブ明洞 (1)",
+  "credit": "Photo: Slow Vibe Myeongdong",
+  "hotel": true
+ },
+ "hotel-slow-vibe-myeongdong-g2": {
+  "file": "hotels-in-myeongdong-ja-hotel-slow-vibe-myeongdong-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/468224882.jpg?k=aa4b9244c8065d7e38e40bcfdcbdea1424ca0c380d125638560d8445e35af529",
+  "alt": "スローバイブ明洞 (2)",
+  "credit": "Photo: Slow Vibe Myeongdong",
+  "hotel": true
+ },
+ "hotel-slow-vibe-myeongdong-g3": {
+  "file": "hotels-in-myeongdong-ja-hotel-slow-vibe-myeongdong-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/518084851.jpg?k=1c74a41b54e77dad726a5c044e9f551a725fb1ecc47d7160d360895c0abf5981",
+  "alt": "スローバイブ明洞 (3)",
+  "credit": "Photo: Slow Vibe Myeongdong",
+  "hotel": true
+ },
+ "featured": {
+  "file": "hotels-in-myeongdong-ja-featured-430818518.webp",
+  "query": "Westin Josun",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/430818518.jpg?k=d664a3e098c2f9a5804edfb3822eda94c58437527b61e274d1b00b9bb85bf964",
+  "alt": "夕暮れのウェスティン朝鮮ソウルと、明洞のビル群の奥に見えるNソウルタワー",
+  "credit": "Photo: The Westin Josun Seoul",
+  "source": "chosen",
+  "title": "夕暮れのウェスティン朝鮮ソウルと、明洞のビル群の奥に見えるNソウルタワー",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-myeongdong-cathedral": {
+  "file": "hotels-in-myeongdong-ja-img-myeongdong-cathedral.webp",
+  "query": "Myeongdong Cathedral|명동성당",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/34/4135034.jpg",
+  "alt": "ソウル中心部の街並みの上に建つ明洞聖堂",
+  "credit": "Photo: Korea Tourism Organization / 김형민",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "명동성당"
+ },
+ "img-seoul-station": {
+  "file": "hotels-in-myeongdong-ja-img-seoul-station.webp",
+  "query": "Seoul Station|서울역",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/00/3344100.jpg",
+  "alt": "AREX空港鉄道と4号線が乗り入れるソウル駅",
+  "credit": "Photo: Korea Tourism Organization / 안영관",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "서울역"
+ },
+ "img-deoksugung": {
+  "file": "hotels-in-myeongdong-ja-img-deoksugung.webp",
+  "query": "Deoksugung|덕수궁",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/51/2643851.jpg",
+  "alt": "市庁近くの徳寿宮石垣道に並ぶ紅葉",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "덕수궁"
+ },
+ "img-myeongdong": {
+  "file": "hotels-in-myeongdong-ja-img-myeongdong.webp",
+  "query": "Myeongdong|명동",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/01/2546301.jpg",
+  "alt": "明洞の通りに並ぶコスメショップと看板",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "명동거리"
+ },
+ "img-namdaemun-market": {
+  "file": "hotels-in-myeongdong-ja-img-namdaemun-market.webp",
+  "query": "Namdaemun Market|남대문시장",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/87/2569287.jpg",
+  "alt": "明洞のすぐ隣、南大門市場の露店と買い物客",
+  "credit": "Photo: Korea Tourism Organization / 라이브스튜디오",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "남대문시장"
+ },
+ "img-namsan-cable-car": {
+  "file": "hotels-in-myeongdong-ja-img-namsan-cable-car.webp",
+  "query": "Namsan cable car|남산케이블카",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/47/3590447_image2_1.jpg",
+  "alt": "Nソウルタワーに向かって登る南山ケーブルカー",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+  "link": "",
+  "license": "KOGL Type1",
+  "modifiable": true,
+  "source": "kto-tour",
+  "title": "남산케이블카"
+ },
+ "img-namdaemun": {
+  "file": "hotels-in-myeongdong-ja-img-namdaemun.webp",
+  "query": "Namdaemun|숭례문",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/22/3344122.jpg",
+  "alt": "南大門市場の近くにある崇礼門（南大門）",
+  "credit": "Photo: Korea Tourism Organization / 안영관",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "숭례문(남대문)"
+ },
+ "img-cheonggyecheon": {
+  "file": "hotels-in-myeongdong-ja-img-cheonggyecheon.webp",
+  "query": "Cheonggyecheon|청계천",
+  "url": "https://tong.visitkorea.or.kr/cms/resource_photo/35/3538135_image2_1.jpg",
+  "alt": "ソウル中心部の清渓川沿いの遊歩道",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+  "link": "",
+  "license": "KOGL Type1",
+  "modifiable": true,
+  "source": "kto-tour",
+  "title": "청계천"
+ },
+ "img-namsangol-hanok-village": {
+  "file": "hotels-in-myeongdong-ja-img-namsangol-hanok-village.webp",
+  "query": "Namsangol Hanok Village|남산골한옥마을",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/61/3037861.jpg",
+  "alt": "忠武路近くの南山コル韓屋村の伝統家屋",
+  "credit": "Photo: Korea Tourism Organization / 최린",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "남산골한옥마을"
+ },
+ "img-hongdae": {
+  "file": "hotels-in-myeongdong-ja-img-hongdae.webp",
+  "query": "Hongdae|홍대거리",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/52/2553352.jpg",
+  "alt": "明洞とはひと味違うナイトライフの街、弘大のにぎやかな通り",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "홍대거리"
+ },
+ "img-gwanghwamun": {
+  "file": "hotels-in-myeongdong-ja-img-gwanghwamun.webp",
+  "query": "Gwanghwamun|광화문광장",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/40/4150340.jpg",
+  "alt": "上から見た光化門広場。明洞から地下鉄ですぐです",
+  "credit": "Photo: Korea Tourism Organization / 김형민",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "광화문광장"
+ },
+ "img-seoul-plaza": {
+  "file": "hotels-in-myeongdong-ja-img-seoul-plaza.webp",
+  "query": "Seoul Plaza|서울광장",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/96/3344096.jpg",
+  "alt": "明洞の近く、市庁前のソウル広場",
+  "credit": "Photo: Korea Tourism Organization / 안영관",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "서울광장"
+ },
+ "img-myeongdong-night": {
+  "file": "hotels-in-myeongdong-ja-img-myeongdong-night.webp",
+  "query": "Myeongdong night|명동 야경",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Myeongdong_night_market_seoul_4.jpg/1920px-Myeongdong_night_market_seoul_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "夜の明かりがともる明洞のショッピング街",
+  "credit": "Photo: Sgroey / CC BY-SA 4.0 via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Myeongdong_night_market_seoul_4.jpg",
+  "license": "CC BY-SA 4.0",
+  "modifiable": true,
+  "source": "commons",
+  "title": "Myeongdong night market seoul 4.jpg"
+ }
+}

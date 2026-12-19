@@ -1,0 +1,408 @@
+{
+ "media": {
+  "hotel-josun-palace-a-luxury-collection-seoul-gangnam": {
+   "id": 229,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-josun-palace-a-luxury-collection-seoul-gangnam.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-grand-intercontinental-seoul": {
+   "id": 230,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-grand-intercontinental-seoul.webp",
+   "w": 2048,
+   "h": 1369
+  },
+  "hotel-coex-intercontinental-seoul": {
+   "id": 231,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-coex-intercontinental-seoul.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-andaz-seoul-gangnam": {
+   "id": 232,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-andaz-seoul-gangnam.webp",
+   "w": 2048,
+   "h": 1371
+  },
+  "hotel-park-hyatt-seoul": {
+   "id": 233,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-park-hyatt-seoul.webp",
+   "w": 2048,
+   "h": 1602
+  },
+  "hotel-l7-gangnam": {
+   "id": 234,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-l7-gangnam.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-voco-seoul-gangnam-an-ihg": {
+   "id": 235,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-voco-seoul-gangnam-an-ihg.webp",
+   "w": 2048,
+   "h": 1468
+  },
+  "hotel-ac-hotel-by-marriott-seoul-gangnam": {
+   "id": 236,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-ac-hotel-by-marriott-seoul-gangnam.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-dormyinn-seoul-gangnam": {
+   "id": 237,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-dormyinn-seoul-gangnam.webp",
+   "w": 2048,
+   "h": 1170
+  },
+  "hotel-glad-gangnam-coex-center": {
+   "id": 238,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-glad-gangnam-coex-center.webp",
+   "w": 2048,
+   "h": 1348
+  },
+  "hotel-elriena": {
+   "id": 239,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-elriena.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-aiden-by-best-western-cheongdam": {
+   "id": 240,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-aiden-by-best-western-cheongdam.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-goyoo-inn-amp-homes": {
+   "id": 241,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-goyoo-inn-amp-homes.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-ibis-seoul": {
+   "id": 242,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-ibis-seoul.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "featured": {
+   "id": 243,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-featured-409143054.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "img-gangnam-station": {
+   "id": 244,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-img-gangnam-station.webp",
+   "w": 1280,
+   "h": 959
+  },
+  "img-coex": {
+   "id": 245,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-img-coex.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "img-starfield-library": {
+   "id": 246,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-img-starfield-library.webp",
+   "w": 1600,
+   "h": 1205
+  },
+  "img-bongeunsa": {
+   "id": 247,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-img-bongeunsa.webp",
+   "w": 1280,
+   "h": 854
+  },
+  "img-seonjeongneung": {
+   "id": 248,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-img-seonjeongneung.webp",
+   "w": 1600,
+   "h": 900
+  },
+  "img-garosu-gil": {
+   "id": 249,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-img-garosu-gil.webp",
+   "w": 940,
+   "h": 619
+  },
+  "img-apgujeong": {
+   "id": 250,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-img-apgujeong.webp",
+   "w": 940,
+   "h": 529
+  },
+  "img--2": {
+   "id": 251,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-img-2.webp",
+   "w": 1600,
+   "h": 1063
+  },
+  "img-seolleung-royal-tomb": {
+   "id": 252,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-img-seolleung-royal-tomb.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "img-gangnam-daero": {
+   "id": 253,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-img-gangnam-daero.webp",
+   "w": 1600,
+   "h": 1200
+  },
+  "hotel-josun-palace-a-luxury-collection-seoul-gangnam-g1": {
+   "id": 261,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-josun-palace-a-luxury-collection-seoul-gangnam-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-josun-palace-a-luxury-collection-seoul-gangnam-g2": {
+   "id": 262,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-josun-palace-a-luxury-collection-seoul-gangnam-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-josun-palace-a-luxury-collection-seoul-gangnam-g3": {
+   "id": 263,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-josun-palace-a-luxury-collection-seoul-gangnam-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-grand-intercontinental-seoul-g1": {
+   "id": 264,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-grand-intercontinental-seoul-g1.webp",
+   "w": 900,
+   "h": 593
+  },
+  "hotel-grand-intercontinental-seoul-g2": {
+   "id": 265,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-grand-intercontinental-seoul-g2.webp",
+   "w": 900,
+   "h": 606
+  },
+  "hotel-grand-intercontinental-seoul-g3": {
+   "id": 266,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-grand-intercontinental-seoul-g3.webp",
+   "w": 900,
+   "h": 614
+  },
+  "hotel-coex-intercontinental-seoul-g1": {
+   "id": 267,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-coex-intercontinental-seoul-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-coex-intercontinental-seoul-g2": {
+   "id": 268,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-coex-intercontinental-seoul-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-coex-intercontinental-seoul-g3": {
+   "id": 269,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-coex-intercontinental-seoul-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-andaz-seoul-gangnam-g1": {
+   "id": 270,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-andaz-seoul-gangnam-g1.webp",
+   "w": 900,
+   "h": 654
+  },
+  "hotel-andaz-seoul-gangnam-g2": {
+   "id": 271,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-andaz-seoul-gangnam-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-andaz-seoul-gangnam-g3": {
+   "id": 272,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-andaz-seoul-gangnam-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-park-hyatt-seoul-g1": {
+   "id": 273,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-park-hyatt-seoul-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-park-hyatt-seoul-g2": {
+   "id": 274,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-park-hyatt-seoul-g2.webp",
+   "w": 900,
+   "h": 718
+  },
+  "hotel-park-hyatt-seoul-g3": {
+   "id": 275,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-park-hyatt-seoul-g3.webp",
+   "w": 900,
+   "h": 738
+  },
+  "hotel-l7-gangnam-g1": {
+   "id": 276,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-l7-gangnam-g1.webp",
+   "w": 900,
+   "h": 661
+  },
+  "hotel-l7-gangnam-g2": {
+   "id": 277,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-l7-gangnam-g2.webp",
+   "w": 512,
+   "h": 768
+  },
+  "hotel-l7-gangnam-g3": {
+   "id": 278,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-l7-gangnam-g3.webp",
+   "w": 900,
+   "h": 577
+  },
+  "hotel-voco-seoul-gangnam-an-ihg-g1": {
+   "id": 279,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-voco-seoul-gangnam-an-ihg-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-voco-seoul-gangnam-an-ihg-g2": {
+   "id": 280,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-voco-seoul-gangnam-an-ihg-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-voco-seoul-gangnam-an-ihg-g3": {
+   "id": 281,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-voco-seoul-gangnam-an-ihg-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-ac-hotel-by-marriott-seoul-gangnam-g1": {
+   "id": 282,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-ac-hotel-by-marriott-seoul-gangnam-g1.webp",
+   "w": 900,
+   "h": 711
+  },
+  "hotel-ac-hotel-by-marriott-seoul-gangnam-g2": {
+   "id": 283,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-ac-hotel-by-marriott-seoul-gangnam-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-ac-hotel-by-marriott-seoul-gangnam-g3": {
+   "id": 284,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-ac-hotel-by-marriott-seoul-gangnam-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-dormyinn-seoul-gangnam-g1": {
+   "id": 285,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-dormyinn-seoul-gangnam-g1.webp",
+   "w": 513,
+   "h": 768
+  },
+  "hotel-dormyinn-seoul-gangnam-g2": {
+   "id": 286,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-dormyinn-seoul-gangnam-g2.webp",
+   "w": 900,
+   "h": 599
+  },
+  "hotel-dormyinn-seoul-gangnam-g3": {
+   "id": 287,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-dormyinn-seoul-gangnam-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-glad-gangnam-coex-center-g1": {
+   "id": 288,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-glad-gangnam-coex-center-g1.webp",
+   "w": 900,
+   "h": 517
+  },
+  "hotel-glad-gangnam-coex-center-g2": {
+   "id": 289,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-glad-gangnam-coex-center-g2.webp",
+   "w": 900,
+   "h": 592
+  },
+  "hotel-glad-gangnam-coex-center-g3": {
+   "id": 290,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-glad-gangnam-coex-center-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-elriena-g1": {
+   "id": 291,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-elriena-g1.webp",
+   "w": 614,
+   "h": 768
+  },
+  "hotel-elriena-g2": {
+   "id": 292,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-elriena-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-elriena-g3": {
+   "id": 293,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-elriena-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-aiden-by-best-western-cheongdam-g1": {
+   "id": 294,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-aiden-by-best-western-cheongdam-g1.webp",
+   "w": 512,
+   "h": 768
+  },
+  "hotel-aiden-by-best-western-cheongdam-g2": {
+   "id": 295,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-aiden-by-best-western-cheongdam-g2.webp",
+   "w": 523,
+   "h": 768
+  },
+  "hotel-aiden-by-best-western-cheongdam-g3": {
+   "id": 296,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-aiden-by-best-western-cheongdam-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-goyoo-inn-amp-homes-g1": {
+   "id": 297,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-goyoo-inn-amp-homes-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-goyoo-inn-amp-homes-g2": {
+   "id": 298,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-goyoo-inn-amp-homes-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-goyoo-inn-amp-homes-g3": {
+   "id": 299,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-goyoo-inn-amp-homes-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-ibis-seoul-g1": {
+   "id": 300,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-ibis-seoul-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-ibis-seoul-g2": {
+   "id": 301,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-ibis-seoul-g2.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-ibis-seoul-g3": {
+   "id": 302,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hotels-in-gangnam-hotel-ibis-seoul-g3.webp",
+   "w": 900,
+   "h": 675
+  }
+ },
+ "translation_of_id": 254,
+ "post_id": 255
+}

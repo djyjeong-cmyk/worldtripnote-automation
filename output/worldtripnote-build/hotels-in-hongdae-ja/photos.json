@@ -1,0 +1,495 @@
+{
+ "hotel-ryse-autograph-collection-korea": {
+  "file": "hotels-in-hongdae-ja-hotel-ryse-autograph-collection-korea.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/426598412.jpg?k=19c4c02618abd4dd69f74af9cfe24ef56e56884ee1c65584a60f6b4e1e68b7f8",
+  "alt": "ライズ オートグラフ コレクションの青い壁とソファのあるキングルーム",
+  "credit": "Photo: ライズ オートグラフ コレクション",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-ryse-autograph-collection-korea-g1": {
+  "file": "hotels-in-hongdae-ja-hotel-ryse-autograph-collection-korea-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/426598388.jpg?k=9533aa15e6f40040cc64108c9d42b0c8953764de4990f8fcb83610a7495cbcc4",
+  "alt": "ライズ オートグラフ コレクション (1)",
+  "credit": "Photo: RYSE, Autograph Collection",
+  "hotel": true
+ },
+ "hotel-ryse-autograph-collection-korea-g2": {
+  "file": "hotels-in-hongdae-ja-hotel-ryse-autograph-collection-korea-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/426598415.jpg?k=203b999e8a6429fe0f17c03688c600b1b2adba121db3b0ed409bb2ae397f6ae3",
+  "alt": "ライズ オートグラフ コレクション (2)",
+  "credit": "Photo: RYSE, Autograph Collection",
+  "hotel": true
+ },
+ "hotel-ryse-autograph-collection-korea-g3": {
+  "file": "hotels-in-hongdae-ja-hotel-ryse-autograph-collection-korea-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/426598413.jpg?k=73d5d3a89dcfea2e0a519c2ccd5f19edb515f409d9edd3045c1a91ae973a8a41",
+  "alt": "ライズ オートグラフ コレクション (3)",
+  "credit": "Photo: RYSE, Autograph Collection",
+  "hotel": true
+ },
+ "hotel-l7-hongdae": {
+  "file": "hotels-in-hongdae-ja-hotel-l7-hongdae.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/131113700.jpg?k=145a55aa035461ce3b301fdc192602a09bf9be1416c1920d8e0df5c82fca2375",
+  "alt": "L7弘大 by ロッテホテルズの青いアクセントウォールとデスクのあるダブルルーム",
+  "credit": "Photo: L7弘大 by ロッテホテルズ",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-l7-hongdae-g1": {
+  "file": "hotels-in-hongdae-ja-hotel-l7-hongdae-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/138487927.jpg?k=33e48a4f8b861c01f239ac0c93607415af235462398c3ea2122af426f6f61be5",
+  "alt": "L7弘大 by ロッテホテルズ (1)",
+  "credit": "Photo: L7 Hongdae by Lotte Hotels",
+  "hotel": true
+ },
+ "hotel-l7-hongdae-g2": {
+  "file": "hotels-in-hongdae-ja-hotel-l7-hongdae-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/563561809.jpg?k=2d4bea0a5565aa81578ed9f3d1402dad521015be791b080bc81b49a4981ceaf8",
+  "alt": "L7弘大 by ロッテホテルズ (2)",
+  "credit": "Photo: L7 Hongdae by Lotte Hotels",
+  "hotel": true
+ },
+ "hotel-l7-hongdae-g3": {
+  "file": "hotels-in-hongdae-ja-hotel-l7-hongdae-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/131114081.jpg?k=1ad3260361526353776b29e202a9cdd85b8773e814dc74f9b16914efd5299d47",
+  "alt": "L7弘大 by ロッテホテルズ (3)",
+  "credit": "Photo: L7 Hongdae by Lotte Hotels",
+  "hotel": true
+ },
+ "hotel-holiday-inn-express-seoul-hongdae": {
+  "file": "hotels-in-hongdae-ja-hotel-holiday-inn-express-seoul-hongdae.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/399689132.jpg?k=7f56f75723c710fcbef51e7e352b555ee389020a973e84c5333f60c57cfda743",
+  "alt": "ホリデイ・イン・エクスプレス・ソウル弘大の街が見える窓のあるダブルルーム",
+  "credit": "Photo: ホリデイ・イン・エクスプレス・ソウル弘大",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-holiday-inn-express-seoul-hongdae-g1": {
+  "file": "hotels-in-hongdae-ja-hotel-holiday-inn-express-seoul-hongdae-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/246278891.jpg?k=eaa6b13e500d8e354e815ad157e140eb1f091d9c6a74cb436999710ad44e11ad",
+  "alt": "ホリデイ・イン・エクスプレス・ソウル弘大 (1)",
+  "credit": "Photo: Holiday Inn Express Seoul Hongdae",
+  "hotel": true
+ },
+ "hotel-holiday-inn-express-seoul-hongdae-g2": {
+  "file": "hotels-in-hongdae-ja-hotel-holiday-inn-express-seoul-hongdae-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/667507032.jpg?k=50039f6527c9c6f72f7bc8c4c57a5111200240653847aa5ce388900180d69e94",
+  "alt": "ホリデイ・イン・エクスプレス・ソウル弘大 (2)",
+  "credit": "Photo: Holiday Inn Express Seoul Hongdae",
+  "hotel": true
+ },
+ "hotel-mercure-ambassador-seoul-hongdae": {
+  "file": "hotels-in-hongdae-ja-hotel-mercure-ambassador-seoul-hongdae.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/947639341.jpg?k=e1052749d8f1f44b16ea14ebca9fbf2468c5b3527e299f58f3251468c34bcff4",
+  "alt": "メルキュール・アンバサダー・ソウル弘大の木のヘッドボードとストリートアートの写真がある客室",
+  "credit": "Photo: メルキュール・アンバサダー・ソウル弘大",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-mercure-ambassador-seoul-hongdae-g1": {
+  "file": "hotels-in-hongdae-ja-hotel-mercure-ambassador-seoul-hongdae-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/947639299.jpg?k=cac4c3938112c678948fedf07164958887b4048f52daf6c50b5703c85d795058",
+  "alt": "メルキュール・アンバサダー・ソウル弘大 (1)",
+  "credit": "Photo: Mercure Ambassador Seoul Hongdae",
+  "hotel": true
+ },
+ "hotel-mercure-ambassador-seoul-hongdae-g2": {
+  "file": "hotels-in-hongdae-ja-hotel-mercure-ambassador-seoul-hongdae-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/947639342.jpg?k=b71f16f2874c2dbe73912ecd0ea1693ca3b0da37982dff9fd86bde8cde92c592",
+  "alt": "メルキュール・アンバサダー・ソウル弘大 (2)",
+  "credit": "Photo: Mercure Ambassador Seoul Hongdae",
+  "hotel": true
+ },
+ "hotel-mercure-ambassador-seoul-hongdae-g3": {
+  "file": "hotels-in-hongdae-ja-hotel-mercure-ambassador-seoul-hongdae-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/947639340.jpg?k=a7f73b9e7b292857d056d364eda278594d8a0ff1002ad90aa4dc55bb7f6a4f84",
+  "alt": "メルキュール・アンバサダー・ソウル弘大 (3)",
+  "credit": "Photo: Mercure Ambassador Seoul Hongdae",
+  "hotel": true
+ },
+ "hotel-amanti-seoul": {
+  "file": "hotels-in-hongdae-ja-hotel-amanti-seoul.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/752095284.jpg?k=c1968eee39d15dd5d87895866b5d71face997645cd753f0d0a6634d77d191609",
+  "alt": "アマンティ・ホテル・ソウル弘大の夜景が見えるダブルルーム",
+  "credit": "Photo: アマンティ・ホテル・ソウル弘大",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-amanti-seoul-g1": {
+  "file": "hotels-in-hongdae-ja-hotel-amanti-seoul-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/72522279.jpg?k=42cff8b35d1fa1a6c28ec865a7ad61f75d1ca47609ac72c508a82580cbb846eb",
+  "alt": "アマンティ・ホテル・ソウル弘大 (1)",
+  "credit": "Photo: Amanti Hotel Seoul Hongdae",
+  "hotel": true
+ },
+ "hotel-amanti-seoul-g2": {
+  "file": "hotels-in-hongdae-ja-hotel-amanti-seoul-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/752095301.jpg?k=e157d890d3a0b930070b1330eec185e3cdcf3903e7e8003920bad9f608a689af",
+  "alt": "アマンティ・ホテル・ソウル弘大 (2)",
+  "credit": "Photo: Amanti Hotel Seoul Hongdae",
+  "hotel": true
+ },
+ "hotel-hongdae-ongi-hongdae-ongi": {
+  "file": "hotels-in-hongdae-ja-hotel-hongdae-ongi-hongdae-ongi.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/848126451.jpg?k=d7eece73ed0177980b0ad70b3652cda8b7e3022da68466c91be124015180ceca",
+  "alt": "弘大オンギホテルの木のベッドとデスクがある居心地のいいダブルルーム",
+  "credit": "Photo: 弘大オンギホテル",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-hongdae-ongi-hongdae-ongi-g1": {
+  "file": "hotels-in-hongdae-ja-hotel-hongdae-ongi-hongdae-ongi-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/854106122.jpg?k=a841ea95a06cec8bf11257726f989c6b65be2131c45b888dc3167fddd5914db9",
+  "alt": "弘大オンギホテル (1)",
+  "credit": "Photo: Hongdae Ongi Hotel",
+  "hotel": true
+ },
+ "hotel-hongdae-ongi-hongdae-ongi-g2": {
+  "file": "hotels-in-hongdae-ja-hotel-hongdae-ongi-hongdae-ongi-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/848126459.jpg?k=4e555d9601e07600d2ed80ffcb724e377648c8493d325c9b806b7002cb6cda64",
+  "alt": "弘大オンギホテル (2)",
+  "credit": "Photo: Hongdae Ongi Hotel",
+  "hotel": true
+ },
+ "hotel-hongdae-ongi-hongdae-ongi-g3": {
+  "file": "hotels-in-hongdae-ja-hotel-hongdae-ongi-hongdae-ongi-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/865032353.jpg?k=3e248899c50b09811c4ab360bf2f91ae8300ab11d09aeefff50704fb8a1f014c",
+  "alt": "弘大オンギホテル (3)",
+  "credit": "Photo: Hongdae Ongi Hotel",
+  "hotel": true
+ },
+ "hotel-9brick": {
+  "file": "hotels-in-hongdae-ja-hotel-9brick.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/96390321.jpg?k=87805381d7e014e3861985d20187002ac4497537e5ae23c4d539c980eb84d524",
+  "alt": "9ブリック・ホテルの革のアームチェアがあるデラックスダブルルーム",
+  "credit": "Photo: 9ブリック・ホテル",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-9brick-g1": {
+  "file": "hotels-in-hongdae-ja-hotel-9brick-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/96390380.jpg?k=1c58956aa8480b7b3cab8fc264192675a2413bf25734f1c4c1c1c20bb2182ff5",
+  "alt": "9ブリック・ホテル (1)",
+  "credit": "Photo: 9 Brick Hotel",
+  "hotel": true
+ },
+ "hotel-9brick-g2": {
+  "file": "hotels-in-hongdae-ja-hotel-9brick-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/96390359.jpg?k=250ddd369874b61501805863f2d25ab577d32d772e9fa0032c2b98da6332bfc1",
+  "alt": "9ブリック・ホテル (2)",
+  "credit": "Photo: 9 Brick Hotel",
+  "hotel": true
+ },
+ "hotel-9brick-g3": {
+  "file": "hotels-in-hongdae-ja-hotel-9brick-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/96390355.jpg?k=5383db63bae2bc8dffaee9285de114270d8b5ee281b31b610822c60da8577921",
+  "alt": "9ブリック・ホテル (3)",
+  "credit": "Photo: 9 Brick Hotel",
+  "hotel": true
+ },
+ "hotel-oasis-yeonnam": {
+  "file": "hotels-in-hongdae-ja-hotel-oasis-yeonnam.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/768537266.jpg?k=bdc94500fdcac93e76580478de02c91d39e0463756d129eb18c39b7fe4f2891d",
+  "alt": "オアシスYステイ弘大のダブルベッドがある明るい寝室",
+  "credit": "Photo: オアシスYステイ弘大",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-oasis-yeonnam-g1": {
+  "file": "hotels-in-hongdae-ja-hotel-oasis-yeonnam-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/765650874.jpg?k=edb137695debe9eccbb962b0cb5b70cf49f64a83ce086ab7c26a489e9b55fa6a",
+  "alt": "オアシスYステイ弘大 (1)",
+  "credit": "Photo: Oasis Y Stay Hongdae",
+  "hotel": true
+ },
+ "hotel-oasis-yeonnam-g2": {
+  "file": "hotels-in-hongdae-ja-hotel-oasis-yeonnam-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/765650488.jpg?k=8e0c69ad73d36b89823016c5aa6d3635fccaa330d63dbc054f9e8d02b39a4a68",
+  "alt": "オアシスYステイ弘大 (2)",
+  "credit": "Photo: Oasis Y Stay Hongdae",
+  "hotel": true
+ },
+ "hotel-oasis-yeonnam-g3": {
+  "file": "hotels-in-hongdae-ja-hotel-oasis-yeonnam-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/765650958.jpg?k=744b76d7666c110ccc73103da5ff18385fb772a65d4169fa8b418f4382f85a45",
+  "alt": "オアシスYステイ弘大 (3)",
+  "credit": "Photo: Oasis Y Stay Hongdae",
+  "hotel": true
+ },
+ "hotel-parkavenue-guesthouse": {
+  "file": "hotels-in-hongdae-ja-hotel-parkavenue-guesthouse.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/526198446.jpg?k=ea6441d622f436f2b55df9cd083a5c2c1bed13dabcd431f56be091ef79dd4c25",
+  "alt": "パークアベニューゲストハウスのシングルベッド2台のツインルーム",
+  "credit": "Photo: パークアベニューゲストハウス",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-parkavenue-guesthouse-g1": {
+  "file": "hotels-in-hongdae-ja-hotel-parkavenue-guesthouse-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/527793827.jpg?k=a96668df19d361206494322b91daad56e44cce047eaf6ed7070b98d0d167cb21",
+  "alt": "パークアベニューゲストハウス (1)",
+  "credit": "Photo: Parkavenue Guesthouse",
+  "hotel": true
+ },
+ "hotel-parkavenue-guesthouse-g2": {
+  "file": "hotels-in-hongdae-ja-hotel-parkavenue-guesthouse-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/510894084.jpg?k=ae2b79b3da313ebe1d2402662e1ebf4c2233b044e1648e8cd04a0fce78974ae2",
+  "alt": "パークアベニューゲストハウス (2)",
+  "credit": "Photo: Parkavenue Guesthouse",
+  "hotel": true
+ },
+ "hotel-parkavenue-guesthouse-g3": {
+  "file": "hotels-in-hongdae-ja-hotel-parkavenue-guesthouse-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/510849136.jpg?k=d7026531af58ff7a47305ddec2f66b82d548351ca01852b5ba30c935f3c5f96c",
+  "alt": "パークアベニューゲストハウス (3)",
+  "credit": "Photo: Parkavenue Guesthouse",
+  "hotel": true
+ },
+ "hotel-dream-house": {
+  "file": "hotels-in-hongdae-ja-hotel-dream-house.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/20612049.jpg?k=396bbeac36e7e870be247e441b837d6c1039cc0651706452a9dff3ce34aa8d40",
+  "alt": "ドリームハウスの白い寝具と韓紙風の窓があるダブルルーム",
+  "credit": "Photo: ドリームハウス",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-dream-house-g1": {
+  "file": "hotels-in-hongdae-ja-hotel-dream-house-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/20612519.jpg?k=6bbd5ffc308750470de91713dc6abcb5a616a8e16371a09e02657213dde40ba0",
+  "alt": "ドリームハウス (1)",
+  "credit": "Photo: Dream House",
+  "hotel": true
+ },
+ "hotel-dream-house-g2": {
+  "file": "hotels-in-hongdae-ja-hotel-dream-house-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/20611450.jpg?k=a9d75198a66429ae2552fb56d9fb17273c6867de2dbca11325c4a1d80125d187",
+  "alt": "ドリームハウス (2)",
+  "credit": "Photo: Dream House",
+  "hotel": true
+ },
+ "hotel-dream-house-g3": {
+  "file": "hotels-in-hongdae-ja-hotel-dream-house-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/20612479.jpg?k=64c784e638c1f5aee6b27e55d54347ec0d668933acbf0700d9bf0a436c3fc28c",
+  "alt": "ドリームハウス (3)",
+  "credit": "Photo: Dream House",
+  "hotel": true
+ },
+ "hotel-seulrouon-yeoseongjeonyong-hoseutel-hongdaejeom": {
+  "file": "hotels-in-hongdae-ja-hotel-seulrouon-yeoseongjeonyong-hoseutel-hongdaejeom.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/867325312.jpg?k=b4de939a768fd4e932100bf8665d21ae97727de2e04cf8268f24b5296cc15c65",
+  "alt": "スロウォン弘大の低い木のベッドがある小さなシングルルーム",
+  "credit": "Photo: スロウォン弘大",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-seulrouon-yeoseongjeonyong-hoseutel-hongdaejeom-g1": {
+  "file": "hotels-in-hongdae-ja-hotel-seulrouon-yeoseongjeonyong-hoseutel-hongdaejeom-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/889436961.jpg?k=56f407928f4323ae5b0b9e8796421e3dc2a310ad31d835f38427b7958862f12a",
+  "alt": "スロウォン弘大 (1)",
+  "credit": "Photo: Slowon Hongdae",
+  "hotel": true
+ },
+ "hotel-seulrouon-yeoseongjeonyong-hoseutel-hongdaejeom-g2": {
+  "file": "hotels-in-hongdae-ja-hotel-seulrouon-yeoseongjeonyong-hoseutel-hongdaejeom-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/869659160.jpg?k=3fb3cf1bf79c9ac3a4ff8b25323ec8dcb4a6587f0826e338f7dd3af7b6e55854",
+  "alt": "スロウォン弘大 (2)",
+  "credit": "Photo: Slowon Hongdae",
+  "hotel": true
+ },
+ "hotel-seulrouon-yeoseongjeonyong-hoseutel-hongdaejeom-g3": {
+  "file": "hotels-in-hongdae-ja-hotel-seulrouon-yeoseongjeonyong-hoseutel-hongdaejeom-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/876978367.jpg?k=281e64a285406d1692ba2bcdf3492ad92a4e1282ce8078d8b8db9a54f1443d70",
+  "alt": "スロウォン弘大 (3)",
+  "credit": "Photo: Slowon Hongdae",
+  "hotel": true
+ },
+ "hotel-huayuan-house-2-in-hongdae": {
+  "file": "hotels-in-hongdae-ja-hotel-huayuan-house-2-in-hongdae.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/161837298.jpg?k=8e45ee5fb3aad7a6d5346fcef8e6cb9de52e65655ec218b7d119d9340d0544e5",
+  "alt": "ダウハウス1 弘大の木のベッドがあるシンプルなダブルルーム",
+  "credit": "Photo: ダウハウス1 弘大",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-huayuan-house-2-in-hongdae-g1": {
+  "file": "hotels-in-hongdae-ja-hotel-huayuan-house-2-in-hongdae-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/162072038.jpg?k=0554f1ea8a178cb479ef7c72947c098c28b1a33cd6374670f748f836e02e3c7a",
+  "alt": "ダウハウス1 弘大 (1)",
+  "credit": "Photo: Dawoo House 1 in Hongdae",
+  "hotel": true
+ },
+ "hotel-huayuan-house-2-in-hongdae-g2": {
+  "file": "hotels-in-hongdae-ja-hotel-huayuan-house-2-in-hongdae-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/162068529.jpg?k=0d33b850af4a00f2a34bad4962e97689d0a88ce20baea44adc845660966cca53",
+  "alt": "ダウハウス1 弘大 (2)",
+  "credit": "Photo: Dawoo House 1 in Hongdae",
+  "hotel": true
+ },
+ "hotel-huayuan-house-2-in-hongdae-g3": {
+  "file": "hotels-in-hongdae-ja-hotel-huayuan-house-2-in-hongdae-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/941884016.jpg?k=104557beacf33741758d72741673920c1d8c2d9bbf4c86570e3ee6029861b1d8",
+  "alt": "ダウハウス1 弘大 (3)",
+  "credit": "Photo: Dawoo House 1 in Hongdae",
+  "hotel": true
+ },
+ "featured": {
+  "file": "hotels-in-hongdae-ja-featured-138487927.webp",
+  "query": "",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/138487927.jpg?k=33e48a4f8b861c01f239ac0c93607415af235462398c3ea2122af426f6f61be5",
+  "alt": "夜の弘大の街に明かりがともるL7弘大 by ロッテホテルズ",
+  "credit": "Photo: L7 HONGDAE by LOTTE HOTELS",
+  "source": "chosen",
+  "title": "夜の弘大の街に明かりがともるL7弘大 by ロッテホテルズ",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.07
+  ]
+ },
+ "img-hongdae": {
+  "file": "hotels-in-hongdae-ja-img-hongdae.webp",
+  "query": "Hongdae|홍대거리",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/52/2553352.jpg",
+  "alt": "店や看板が並ぶにぎやかな弘大の通り",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "홍대거리"
+ },
+ "img-hongik-university": {
+  "file": "hotels-in-hongdae-ja-img-hongik-university.webp",
+  "query": "Hongik University|홍익대학교",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Hongik-university-station-entrance-9-20181121-083316.jpg/1920px-Hongik-university-station-entrance-9-20181121-083316.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "弘大の中心、弘大入口駅の出入口",
+  "credit": "Photo: LERK / CC BY-SA 4.0 via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Hongik-university-station-entrance-9-20181121-083316.jpg",
+  "license": "CC BY-SA 4.0",
+  "modifiable": true,
+  "source": "commons",
+  "title": "Hongik-university-station-entrance-9-20181121-083316.jpg"
+ },
+ "img-gyeongui-line-forest-park": {
+  "file": "hotels-in-hongdae-ja-img-gyeongui-line-forest-park.webp",
+  "query": "Gyeongui Line Forest Park|경의선숲길",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/11/2553211.jpg",
+  "alt": "延南洞の京義線森の道公園の並木道",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "연남동 경의선숲길"
+ },
+ "img-mangwon-market": {
+  "file": "hotels-in-hongdae-ja-img-mangwon-market.webp",
+  "query": "Mangwon Market|망원시장",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/68/4150368.jpg",
+  "alt": "望遠市場の中に下がる照明と韓国の国旗",
+  "credit": "Photo: Korea Tourism Organization / 이지윤",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "망원시장"
+ },
+ "img-mangwon-hangang-park": {
+  "file": "hotels-in-hongdae-ja-img-mangwon-hangang-park.webp",
+  "query": "Mangwon Hangang Park|망원한강공원",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/17/4150417.jpg",
+  "alt": "漢江バスの案内がある望遠漢江公園への通路",
+  "credit": "Photo: Korea Tourism Organization / 이지윤",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "망원한강공원"
+ },
+ "img-sangsu-dong": {
+  "file": "hotels-in-hongdae-ja-img-sangsu-dong.webp",
+  "query": "Sangsu-dong|상수동",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/89/4127289_image2_1.jpg",
+  "alt": "上水洞のカフェ通りにある時計塔のモニュメント",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+  "link": "",
+  "license": "KOGL Type1",
+  "modifiable": true,
+  "source": "kto-tour",
+  "title": "상수동 카페거리"
+ },
+ "img-seonyudo-park": {
+  "file": "hotels-in-hongdae-ja-img-seonyudo-park.webp",
+  "query": "Seonyudo Park|선유도공원",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/26/3551126.jpg",
+  "alt": "合井近くの漢江に浮かぶ島の公園、仙遊島公園を上から見たところ",
+  "credit": "Photo: Korea Tourism Organization / 서문교",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "선유도공원"
+ }
+}

@@ -78,12 +78,18 @@ STATION_NAMES = {
            'Hoehyeon': '会賢', 'Chungmuro': '忠武路', 'City Hall': '市庁', 'Seoul Station': 'ソウル駅',
            'Jonggak': '鐘閣', 'Gwanghwamun': '光化門', 'Anguk': '安国', 'Jongno 3-ga': '鍾路3街',
            "Incheon Int'l Airport Terminal 1": '仁川空港第1ターミナル', "Incheon Int'l Airport Terminal 2": '仁川空港第2ターミナル',
-           'Airport Cargo Terminal': '空港貨物ターミナル', 'Unseo': '雲西', 'Yeongjong': '永宗'},
+           'Airport Cargo Terminal': '空港貨物ターミナル', 'Unseo': '雲西', 'Yeongjong': '永宗',
+           'Hongik University': '弘大入口', 'Hapjeong': '合井', 'Sangsu': '上水',
+           'Mangwon': '望遠', 'Sinchon': '新村', 'Gajwa': '加佐',
+           'Gangnam': '江南', 'Yeoksam': '駅三', 'Seolleung': '宣陵', 'Samseong': '三成', 'Bongeunsa': '奉恩寺', 'Samseong Jungang': '三成中央', 'Seonjeongneung': '宣靖陵', 'Eonju': '彦州', 'Sinnonhyeon': '新論峴', 'Nonhyeon': '論峴', 'Hak-dong': '鶴洞', 'Gangnam-gu Office': '江南区庁', 'Cheongdam': '清潭', 'Sinsa': '新沙', 'Apgujeong': '狎鴎亭', 'Express Bus Terminal': '高速ターミナル', 'Dongdaemun History & Culture Park': '東大門歴史文化公園', 'Dongdaemun': '東大門', 'Jamsil': '蚕室', 'Dongguk Univ.': '東大入口', 'Yeouido': '汝矣島', 'Hangangjin': '漢江鎮', 'Itaewon': '梨泰院', 'Apgujeong Rodeo': '狎鴎亭ロデオ', 'Hanti': '漢峙'},
     'zh-tw': {'Myeongdong': '明洞', 'Euljiro 1-ga': '乙支路入口', 'Euljiro 3-ga': '乙支路3街', 'Euljiro 4-ga': '乙支路4街',
               'Hoehyeon': '會賢', 'Chungmuro': '忠武路', 'City Hall': '市廳', 'Seoul Station': '首爾站',
               'Jonggak': '鐘閣', 'Gwanghwamun': '光化門', 'Anguk': '安國', 'Jongno 3-ga': '鍾路3街',
               "Incheon Int'l Airport Terminal 1": '仁川機場第一航廈', "Incheon Int'l Airport Terminal 2": '仁川機場第二航廈',
-              'Airport Cargo Terminal': '機場貨運站', 'Unseo': '雲西', 'Yeongjong': '永宗'},
+              'Airport Cargo Terminal': '機場貨運站', 'Unseo': '雲西', 'Yeongjong': '永宗',
+              'Hongik University': '弘大入口', 'Hapjeong': '合井', 'Sangsu': '上水',
+              'Mangwon': '望遠', 'Sinchon': '新村', 'Gajwa': '加佐',
+              'Gangnam': '江南', 'Yeoksam': '驛三', 'Seolleung': '宣陵', 'Samseong': '三成', 'Bongeunsa': '奉恩寺', 'Samseong Jungang': '三成中央', 'Seonjeongneung': '宣靖陵', 'Eonju': '彥州', 'Sinnonhyeon': '新論峴', 'Nonhyeon': '論峴', 'Hak-dong': '鶴洞', 'Gangnam-gu Office': '江南區廳', 'Cheongdam': '清潭', 'Sinsa': '新沙', 'Apgujeong': '狎鷗亭', 'Express Bus Terminal': '高速巴士客運站', 'Dongdaemun History & Culture Park': '東大門歷史文化公園', 'Dongdaemun': '東大門', 'Jamsil': '蠶室', 'Dongguk Univ.': '東大入口', 'Yeouido': '汝矣島', 'Hangangjin': '漢江鎮', 'Itaewon': '梨泰院', 'Apgujeong Rodeo': '狎鷗亭羅德奧', 'Hanti': '漢峙'},
 }
 L10N = {
     'ja': {'lines_sep': '・', 'lines': '{n}号線', 'walk': '{st}駅（{ln}）まで徒歩{m}分', 'table_st': '{st}駅まで{m}分（{ln}）',
@@ -107,7 +113,11 @@ def local_station(st):
     """('Euljiro 3-ga', 'Lines 2, 3') -> ('乙支路3街', '2・3号線') in the spec's language."""
     L = L10N[LANG]
     nums = re.findall(r'\d+', st['lines'])
-    lines = L['lines'].format(n=L['lines_sep'].join(nums)) if nums else st['lines']
+    lines = L['lines'].format(n=L['lines_sep'].join(nums)) if nums else ''
+    extra = {'ja': {'AREX': '空港鉄道', 'Gyeongui-Jungang': '京義中央線', 'Suin-Bundang': '水仁・盆唐線', 'Sinbundang': '新盆唐線'},
+             'zh-tw': {'AREX': '機場快線', 'Gyeongui-Jungang': '京義中央線', 'Suin-Bundang': '水仁盆唐線', 'Sinbundang': '新盆唐線'}}[LANG]
+    more = [v for k, v in extra.items() if k in st['lines']]
+    lines = L['lines_sep'].join([x for x in [lines] + more if x]) or st['lines']
     return STATION_NAMES[LANG].get(st['name'], st['name']), lines
 
 
@@ -245,6 +255,18 @@ def walk_text(b):
     return f"{s['min']} min walk to {s['name']} Station ({s['lines']})"
 
 
+def short_walk(b):
+    """'3 min to Samseong' for the picks list (access text for airport hotels)."""
+    if b.get('access'):
+        return b['access']
+    if not (b.get('lat') and b.get('lng')):
+        return ''
+    s = nearest_stations(b['lat'], b['lng'])[0]
+    name = local_station(s)[0] if LANG != 'en' else s['name']
+    return {'en': '{m} min to {st}', 'ja': '{st}駅まで徒歩{m}分', 'zh-tw': '步行{m}分鐘到{st}站'}[LANG].format(st=name, m=s['min'])
+
+
+
 def month_label(spec):
     import datetime
     try:
@@ -332,6 +354,18 @@ def hotel_photos(spec, d, picks):
             img.save(f, 'WEBP', quality=90, method=6)
         picks[key] = {'file': f.name, 'url': b['photo'], 'alt': b.get('photo_alt') or f"A guest room at {b['name']}",
                       'credit': f"Photo: {b['name']}", 'hotel': True, 'crop': crop}
+        # "gallery": up to 3 more of the hotel's own photos (bathroom, lobby, pool) shown as a strip under the main one
+        for n, g in enumerate(b.get('gallery', [])[:3], 1):
+            url, alt = (g, '') if isinstance(g, str) else (g['url'], g.get('alt', ''))
+            gk = f'{key}-g{n}'
+            gf = d / 'img' / f'{spec["slug"]}-{gk}.webp'
+            if gk not in picks or picks[gk]['url'] != url or not gf.exists():
+                req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+                im = Image.open(io.BytesIO(urllib.request.urlopen(req, timeout=30).read())).convert('RGB')
+                im.thumbnail((900, 900))
+                im.save(gf, 'WEBP', quality=85, method=6)
+            picks[gk] = {'file': gf.name, 'url': url, 'alt': alt or f"{b['name']} ({n})",
+                         'credit': f"Photo: {b.get('name_en') or b['name']}", 'hotel': True}
 
 
 def cmd_photos(spec, quiet=False):
@@ -345,15 +379,20 @@ def cmd_photos(spec, quiet=False):
     for slot, b in image_slots(spec):
         if b.get('url'):  # a chosen photo (e.g. the hotel's own photo for the featured image)
             f = f"{spec['slug'][:40]}-{slot}-{slugify(b['url'].split('/')[-1].split('.')[0])[:12]}.webp"
-            if not (slot in picks and picks[slot]['url'] == b['url'] and (d / 'img' / f).exists()):
+            crop = [float(x) for x in (b.get('photo_crop') or [0, 0, 0, 0])]  # cut text badges / logos
+            if not (slot in picks and picks[slot]['url'] == b['url'] and picks[slot].get('crop', [0, 0, 0, 0]) == crop
+                    and (d / 'img' / f).exists()):
                 from PIL import Image
                 req = urllib.request.Request(b['url'], headers={'User-Agent': 'Mozilla/5.0'})
                 img = Image.open(io.BytesIO(urllib.request.urlopen(req, timeout=30).read())).convert('RGB')
+                if any(crop):
+                    W, H = img.size
+                    img = img.crop((round(W * crop[0]), round(H * crop[1]), round(W * (1 - crop[2])), round(H * (1 - crop[3]))))
                 if img.width > 2400:
                     img = img.resize((2400, round(img.height * 2400 / img.width)), Image.LANCZOS)
                 img.save(d / 'img' / f, 'WEBP', quality=88, method=6)
             picks[slot] = {'file': f, 'query': b.get('query', ''), 'url': b['url'], 'alt': b['alt'],
-                           'credit': b.get('credit', ''), 'source': 'chosen', 'title': b['alt']}
+                           'credit': b.get('credit', ''), 'source': 'chosen', 'title': b['alt'], 'crop': crop}
             continue
         if slot in picks and (d / 'img' / picks[slot]['file']).exists():
             if b.get('alt'):
@@ -448,6 +487,14 @@ def link_hotels(text, hotels, done):
     return text
 
 
+def partner_of(url):
+    for host, name in (('getyourguide.', 'GetYourGuide'), ('klook.', 'Klook'), ('agoda.', 'Agoda'), ('trip.com', 'Trip.com'),
+                       ('booking.', 'Booking.com')):
+        if host in url:
+            return name
+    return 'Partner'
+
+
 def render_block(b, ctx):
     t = b['t']
     hotels, done = ctx['hotels'], ctx['linked']
@@ -466,8 +513,14 @@ def render_block(b, ctx):
     if t == 'picks':
         lines = []
         for it in b['items']:
-            url = hotels.get(it['hotel']) or booking_url(it.get('search') or it['hotel'])
-            lines.append(f'{it.get("icon","")} | {it["label"]} | {it["hotel"]} | {url} | Booking.com')
+            name = it.get('hotel') or it.get('name')
+            url = it.get('url') or hotels.get(name) or booking_url(it.get('search') or name)
+            line = f'{it.get("icon","")} | {it["label"]} | {name} | {url} | {it.get("partner") or ("Booking.com" if not it.get("url") else partner_of(url))}'
+            hb = next((x for x in ctx['spec']['blocks'] if x.get('t') == 'hotel' and x['name'] == name), None)
+            if hb and hb.get('photo'):  # photo, rating and walk time in the list itself
+                meta = ' · '.join(x for x in (f"★ {hb['rating']}" if hb.get('rating') else '', short_walk(hb)) if x)
+                line += f' | __MID_hotel-{slugify(hb.get("booking") or hb["name"])}__ | {meta.replace("|", "/")}'
+            lines.append(line)
         return block('shortcode', f'[wtn_picks title="{sc_attr(b.get("title","Short on time? Our top picks"))}"]\n' + '\n'.join(lines) + '\n[/wtn_picks]')
     if t == 'compare':
         rows = []
@@ -477,7 +530,8 @@ def render_block(b, ctx):
                 f'[wtn_item name="{sc_attr(it["name"])}" label="{sc_attr(it.get("label",""))}"'
                 + (' best="yes"' if it.get('best') else '')
                 + f' specs="{sc_attr(specs)}" pros="{sc_attr("|".join(it.get("pros", [])))}" cons="{sc_attr("|".join(it.get("cons", [])))}"'
-                + f' url="{esc(booking_url(it.get("search") or it["name"]))}" partner="Booking.com" button="{sc_attr(it.get("button","See hotels"))}"]')
+                + f' url="{esc(it.get("url") or booking_url(it.get("search") or it["name"]))}"'
+                + f' partner="{sc_attr(it.get("partner") or (partner_of(it["url"]) if it.get("url") else "Booking.com"))}" button="{sc_attr(it.get("button","See hotels"))}"]')
         return block('shortcode', f'[wtn_compare title="{sc_attr(b.get("title",""))}"]\n' + '\n'.join(rows) + '\n[/wtn_compare]')
     if t == 'hotel':
         done.add(b['name'])
@@ -487,6 +541,9 @@ def render_block(b, ctx):
         if b.get('photo'):
             attrs['imageId'] = '__MEDIA_hotel-' + slugify(b.get('booking') or b['name']) + '__'
             attrs['imageAlt'] = b.get('photo_alt') or (L10N[LANG]['alt'].format(name=b['name']) if LANG != 'en' else f"A guest room at {b['name']}")
+        if b.get('gallery'):
+            k0 = 'hotel-' + slugify(b.get('booking') or b['name'])
+            attrs['gallery'] = [f'__MEDIA_{k0}-g{n}__' for n in range(1, min(3, len(b['gallery'])) + 1)]
         ag = agoda_url(b.get('name_en') or b['name'], b.get('agoda'), ctx['spec'].get('agoda_city', 'seoul-kr'))
         if ag:
             attrs['agodaUrl'] = ag  # Agoda first: often cheaper for Korean hotels
@@ -560,6 +617,25 @@ def render_block(b, ctx):
         lab = L10N[LANG]['take'] if LANG != 'en' else 'My take:'
         return (f'<!-- wp:paragraph {{"className":"wtn-take"}} -->\n<p class="wtn-take"><strong>{lab}</strong> {text}</p>\n'
                 '<!-- /wp:paragraph -->')
+    TOUR_BTN = {'en': 'Check availability', 'ja': '空き状況を確認', 'zh-tw': '查看可預訂日期'}
+    if t == 'tour':  # a bookable tour: GetYourGuide / Klook card plus an optional second-provider button
+        desc = ' · '.join(x for x in (b.get('duration', ''), b.get('rating', '')) if x)
+        out = (f'[wtn_product name="{sc_attr(b["name"])}" desc="{sc_attr(desc)}" badge="{sc_attr(b.get("badge", ""))}"'
+               f' partner="{sc_attr(partner_of(b["url"]))}" url="{esc(b["url"])}" button="{sc_attr(b.get("button", TOUR_BTN[LANG]))}"]')
+        tid = re.search(r'getyourguide\.com/.*-t(\d+)/?', b['url'])
+        if tid:  # GetYourGuide's official partner widget: the tour's own photos, rating and live price
+            loc = {'en': 'en-US', 'ja': 'ja-JP', 'zh-tw': 'zh-TW'}[LANG]
+            first = not ctx.setdefault('gyg_script', False); ctx['gyg_script'] = True
+            out += (f'\n<div class="wtn-gyg-widget" data-gyg-widget="activities" data-gyg-number-of-items="1" data-gyg-tour-ids="{tid.group(1)}"'
+                    f' data-gyg-locale-code="{loc}" data-gyg-partner-id="9GA45EE" data-gyg-cmp="{ctx["spec"]["slug"]}"></div>')
+            if first:
+                out += '\n<script async defer src="https://widget.getyourguide.com/dist/pa.umd.production.min.js" data-gyg-partner-id="9GA45EE"></script>'
+        if b.get('reasons'):
+            out += '\n<ul class="wtn-tour-reasons">' + ''.join(f'<li>{x}</li>' for x in b['reasons']) + '</ul>'
+        if b.get('alt_url'):
+            out += (f'\n[wtn_button url="{esc(b["alt_url"])}" partner="{sc_attr(partner_of(b["alt_url"]))}"'
+                    f' button="{sc_attr(b.get("alt_button", "Compare on " + partner_of(b["alt_url"])))}" style="line"]')
+        return block('shortcode', out)
     if t == 'toolkit':
         return block('shortcode', '[wtn_toolkit]')
     if t == 'html':
@@ -815,6 +891,7 @@ def cmd_publish(spec):
         return image_block(s['id'], s['src'], photos_[k], s.get('w'), s.get('h')) if s else ''
     content = re.sub(r'\{\{IMG:([\w-]+)\}\}', sub, body)
     content = re.sub(r'"__MEDIA_([\w-]+)__"', lambda mt: str(state['media'][mt.group(1)]['id']) if mt.group(1) in state['media'] else '0', content)
+    content = re.sub(r'__MID_([\w-]+)__', lambda mt: str(state['media'][mt.group(1)]['id']) if mt.group(1) in state['media'] else '0', content)
 
     meta = {'_wtn_summary': '\n'.join(spec.get('summary', [])), '_wtn_checked': spec.get('checked', '')}
     if LANG != 'en':

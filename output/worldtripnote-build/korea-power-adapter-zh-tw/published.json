@@ -1,0 +1,54 @@
+{
+ "media": {
+  "img-seoul-station": {
+   "id": 585,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/korea-power-adapter-img-seoul-station.webp",
+   "w": 1600,
+   "h": 1067
+  },
+  "img-seoul-skyline": {
+   "id": 586,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/korea-power-adapter-img-seoul-skyline.webp",
+   "w": 1600,
+   "h": 781
+  },
+  "img-yongsan-electronics": {
+   "id": 587,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/korea-power-adapter-img-yongsan-electronics.webp",
+   "w": 1600,
+   "h": 901
+  },
+  "img-myeongdong": {
+   "id": 588,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/korea-power-adapter-img-myeongdong.webp",
+   "w": 1600,
+   "h": 1069
+  },
+  "featured": {
+   "id": 589,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/korea-power-adapter-featured.webp",
+   "w": 1600,
+   "h": 1067
+  },
+  "img-gangnam": {
+   "id": 590,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/korea-power-adapter-img-gangnam.webp",
+   "w": 1600,
+   "h": 1018
+  },
+  "img-gimpo-international-airport": {
+   "id": 591,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/korea-power-adapter-img-gimpo-international-airport.webp",
+   "w": 1600,
+   "h": 1098
+  },
+  "img-incheon-international-airport": {
+   "id": 592,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/korea-power-adapter-img-incheon-international-airport.webp",
+   "w": 1600,
+   "h": 1200
+  }
+ },
+ "translation_of_id": 593,
+ "post_id": 595
+}

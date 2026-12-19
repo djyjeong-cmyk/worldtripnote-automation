@@ -1,0 +1,98 @@
+{
+ "img-seoul-station": {
+  "file": "korea-power-adapter-img-seoul-station.webp",
+  "query": "Seoul Station|서울역",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Seoul_Station_20220502_003.jpg/1920px-Seoul_Station_20220502_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "A train platform at Seoul Station",
+  "credit": "Photo: Mobius6 / CC BY-SA 4.0 via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Seoul_Station_20220502_003.jpg",
+  "license": "CC BY-SA 4.0",
+  "modifiable": true,
+  "source": "commons",
+  "title": "Seoul Station 20220502 003.jpg"
+ },
+ "img-seoul-skyline": {
+  "file": "korea-power-adapter-img-seoul-skyline.webp",
+  "query": "Seoul skyline|서울 스카이라인",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Han_River_Seoul_skyline_Pixabay_1214950.jpg/1920px-Han_River_Seoul_skyline_Pixabay_1214950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "The Yeouido skyline across the Han River in Seoul",
+  "credit": "Photo: USAGI_POST / CC0 via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Han_River_Seoul_skyline_Pixabay_1214950.jpg",
+  "license": "CC0",
+  "modifiable": true,
+  "source": "commons",
+  "title": "Han River Seoul skyline Pixabay 1214950.jpg"
+ },
+ "img-yongsan-electronics": {
+  "file": "korea-power-adapter-img-yongsan-electronics.webp",
+  "query": "Yongsan Electronics|용산전자상가",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Yongsan_Electronics_Market.jpg/1920px-Yongsan_Electronics_Market.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Electronics market buildings beside the railway at Yongsan, Seoul",
+  "credit": "Photo: Ox1997cow / CC BY-SA 3.0 via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Yongsan_Electronics_Market.jpg",
+  "license": "CC BY-SA 3.0",
+  "modifiable": true,
+  "source": "commons",
+  "title": "Yongsan Electronics Market.jpg"
+ },
+ "img-myeongdong": {
+  "file": "korea-power-adapter-img-myeongdong.webp",
+  "query": "Myeongdong|명동",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Myeongdong_Cathedral_6.jpg/1920px-Myeongdong_Cathedral_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Myeongdong Cathedral and the streets around it in central Seoul",
+  "credit": "Photo: kallerna / CC BY-SA 4.0 via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Myeongdong_Cathedral_6.jpg",
+  "license": "CC BY-SA 4.0",
+  "modifiable": true,
+  "source": "commons",
+  "title": "Myeongdong Cathedral 6.jpg"
+ },
+ "featured": {
+  "file": "korea-power-adapter-featured.webp",
+  "query": "Gwanghwamun|광화문",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Gwanghwamun_20240413.jpg/1920px-Gwanghwamun_20240413.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Gwanghwamun, the main gate of Gyeongbokgung Palace in central Seoul",
+  "credit": "Photo: *Youngjin / CC BY-SA 4.0 via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Gwanghwamun_20240413.jpg",
+  "license": "CC BY-SA 4.0",
+  "modifiable": true,
+  "source": "commons",
+  "title": "Gwanghwamun 20240413.jpg"
+ },
+ "img-gangnam": {
+  "file": "korea-power-adapter-img-gangnam.webp",
+  "query": "Gangnam|강남",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Gangnam_from_Yeoksam_1.jpg/1920px-Gangnam_from_Yeoksam_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Gangnam's office towers and apartment blocks seen from Yeoksam, Seoul",
+  "credit": "Photo: kallerna / CC BY-SA 4.0 via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Gangnam_from_Yeoksam_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "modifiable": true,
+  "source": "commons",
+  "title": "Gangnam from Yeoksam 1.jpg"
+ },
+ "img-gimpo-international-airport": {
+  "file": "korea-power-adapter-img-gimpo-international-airport.webp",
+  "query": "Gimpo International Airport|김포국제공항",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Gimpo_International_Airport.jpg/1920px-Gimpo_International_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "An aerial view of Gimpo International Airport beside the Han River",
+  "credit": "Photo: Brücke-Osteuropa / CC0 via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Gimpo_International_Airport.jpg",
+  "license": "CC0",
+  "modifiable": true,
+  "source": "commons",
+  "title": "Gimpo International Airport.jpg"
+ },
+ "img-incheon-international-airport": {
+  "file": "korea-power-adapter-img-incheon-international-airport.webp",
+  "query": "Incheon International Airport|인천국제공항",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/2023-01-27_Incheon_International_Airport.jpg/1920px-2023-01-27_Incheon_International_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Planes parked at the terminal of Incheon International Airport on a winter day",
+  "credit": "Photo: Maksym Kozlenko / CC BY-SA 4.0 via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:2023-01-27_Incheon_International_Airport.jpg",
+  "license": "CC BY-SA 4.0",
+  "modifiable": true,
+  "source": "commons",
+  "title": "2023-01-27 Incheon International Airport.jpg"
+ }
+}

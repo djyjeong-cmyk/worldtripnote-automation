@@ -179,7 +179,13 @@
    "volume": 2940,
    "kd": "0",
    "cpc": "0.45",
-   "status": "queued"
+   "status": "published",
+   "post_ids": [
+    593,
+    594,
+    595
+   ],
+   "date": "2026-12-19"
   },
   {
    "keyword": "wowpass vs tmoney",

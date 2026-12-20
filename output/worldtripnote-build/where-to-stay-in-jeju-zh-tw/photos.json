@@ -1,0 +1,599 @@
+{
+ "hotel-parnas-hotel-jeju": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-parnas-hotel-jeju.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/501438163.jpg?k=bb216f4e16a9d55cf27129c3bbc09d892fbe3fe782a2867f400a28df97177e97",
+  "alt": "中文海灘上方的濟州帕納斯飯店空拍",
+  "credit": "Photo: 濟州帕納斯飯店（Parnas Hotel Jeju）",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-parnas-hotel-jeju-g1": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-parnas-hotel-jeju-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/501438803.jpg?k=356ecda2bb5e51b5b760e1c713e304e2a72e772747f3928c2c02abc16d2331bb",
+  "alt": "濟州帕納斯飯店（Parnas Hotel Jeju） (1)",
+  "credit": "Photo: Parnas Hotel Jeju",
+  "hotel": true
+ },
+ "hotel-parnas-hotel-jeju-g2": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-parnas-hotel-jeju-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/501434446.jpg?k=d89833239ac58cff272ce905e0fa36d35119dfb735a92d9f924ccff0d941810d",
+  "alt": "濟州帕納斯飯店（Parnas Hotel Jeju） (2)",
+  "credit": "Photo: Parnas Hotel Jeju",
+  "hotel": true
+ },
+ "hotel-parnas-hotel-jeju-g3": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-parnas-hotel-jeju-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/501438847.jpg?k=0764f09c17a4e53e7c861fa8ea20d8f335ff3b6042d25aa2fef733de1c272af1",
+  "alt": "濟州帕納斯飯店（Parnas Hotel Jeju） (3)",
+  "credit": "Photo: Parnas Hotel Jeju",
+  "hotel": true
+ },
+ "hotel-the-shilla-jeju": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-the-shilla-jeju.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/260997076.jpg?k=f1971daaf53668b34e4baaa14ed11bc96b80c187ad7eeb82f7c7db3b1bc28317",
+  "alt": "濟州新羅飯店被棕櫚樹環繞的戶外泳池",
+  "credit": "Photo: 濟州新羅飯店（The Shilla Jeju）",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-the-shilla-jeju-g1": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-the-shilla-jeju-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/325242825.jpg?k=e05c061071807c14cf2021a92528077df9782cdd6c075114a5dc57a1d34d1e39",
+  "alt": "濟州新羅飯店（The Shilla Jeju） (1)",
+  "credit": "Photo: The Shilla Jeju",
+  "hotel": true
+ },
+ "hotel-the-shilla-jeju-g2": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-the-shilla-jeju-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/185346784.jpg?k=8373c8a2f26898d907d182aac6a0603002cd00cd8886fe596c049e53ee9c4432",
+  "alt": "濟州新羅飯店（The Shilla Jeju） (2)",
+  "credit": "Photo: The Shilla Jeju",
+  "hotel": true
+ },
+ "hotel-the-shilla-jeju-g3": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-the-shilla-jeju-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/459464323.jpg?k=a5d1d4963b84a2f95969806a9b526bc820049829421a4d9e4e0733019236546d",
+  "alt": "濟州新羅飯店（The Shilla Jeju） (3)",
+  "credit": "Photo: The Shilla Jeju",
+  "hotel": true
+ },
+ "hotel-lotte-jeju": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-lotte-jeju.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/626207166.jpg?k=6455eb05e77db3bb7e2cbe69fceeb08066380d8bb1eb063920d46546f5ded66c",
+  "alt": "中文的濟州樂天飯店和戶外泳池",
+  "credit": "Photo: 濟州樂天飯店",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-lotte-jeju-g1": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-lotte-jeju-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/845784087.jpg?k=48e174337f772d898ef27cb00f3dd0e68970760655a734aece9df30c71f8b7fd",
+  "alt": "濟州樂天飯店 (1)",
+  "credit": "Photo: Lotte Hotel Jeju",
+  "hotel": true
+ },
+ "hotel-lotte-jeju-g2": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-lotte-jeju-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/596216850.jpg?k=8ba601b1730b31288033b12dc5a6c76d60361619aef2d3f61c154a3cb1edfb94",
+  "alt": "濟州樂天飯店 (2)",
+  "credit": "Photo: Lotte Hotel Jeju",
+  "hotel": true
+ },
+ "hotel-lotte-jeju-g3": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-lotte-jeju-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/308904762.jpg?k=d209df3aaa78b334ba56d13e30fc02bd7a5af1b73cd50912d5eb5374dbfaa44c",
+  "alt": "濟州樂天飯店 (3)",
+  "credit": "Photo: Lotte Hotel Jeju",
+  "hotel": true
+ },
+ "hotel-hotelyeon": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-hotelyeon.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/565112386.jpg?k=0f359479eccc23005c74b287fe04f77e396b616db03d17c39be03667fbcebf12",
+  "alt": "Yeon飯店俯瞰西歸浦港的陽台和早餐籃",
+  "credit": "Photo: Yeon飯店（Hotel Yeon）",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-hotelyeon-g1": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-hotelyeon-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/576066728.jpg?k=be743b0dc610ec11d880a3821f413071db495c522e4e402786bf6da83ae02912",
+  "alt": "Yeon飯店（Hotel Yeon） (1)",
+  "credit": "Photo: Hotel Yeon",
+  "hotel": true
+ },
+ "hotel-hotelyeon-g2": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-hotelyeon-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/565112553.jpg?k=30da1fb8660d9c9cef0884158fc6aff24f1a3957a787d3184fd01a4cd884e6a2",
+  "alt": "Yeon飯店（Hotel Yeon） (2)",
+  "credit": "Photo: Hotel Yeon",
+  "hotel": true
+ },
+ "hotel-hotelyeon-g3": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-hotelyeon-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/565112414.jpg?k=195259bb4a9e1d91b4954cad285fd06392c89232cbd0c567ed993e8ccfcfdb5c",
+  "alt": "Yeon飯店（Hotel Yeon） (3)",
+  "credit": "Photo: Hotel Yeon",
+  "hotel": true
+ },
+ "hotel-sumorum": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-sumorum.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/458347079.jpg?k=4bef89af5aeba9a19a4cc1cd0c1676252984c8ce60e1413badba54b8cbf81516",
+  "alt": "西歸浦海邊The Grand Sumorum的泳池平台",
+  "credit": "Photo: The Grand Sumorum度假飯店",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-sumorum-g1": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-sumorum-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/448006007.jpg?k=552bb6b438162ae415dbf48eac7d67d61c90f2a4e901d617efe96d256f051ef5",
+  "alt": "The Grand Sumorum度假飯店 (1)",
+  "credit": "Photo: The Grand Sumorum",
+  "hotel": true
+ },
+ "hotel-sumorum-g2": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-sumorum-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514926838.jpg?k=4fecb1ee45c4eee438a771c375a782816595ff65b43d91ad3c6f8a33c07d1479",
+  "alt": "The Grand Sumorum度假飯店 (2)",
+  "credit": "Photo: The Grand Sumorum",
+  "hotel": true
+ },
+ "hotel-sumorum-g3": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-sumorum-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/266577050.jpg?k=9fa4e1e0967c02a36c0d33416f3827102d504596c4a5a5a146ec56dc98470fa8",
+  "alt": "The Grand Sumorum度假飯店 (3)",
+  "credit": "Photo: The Grand Sumorum",
+  "hotel": true
+ },
+ "hotel-seogwipo-kal": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-seogwipo-kal.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/145255564.jpg?k=81be481131fc161e9b7bc3af1ea4d7d870437fe85ac2351d51e5306515cf1814",
+  "alt": "俯瞰大海的西歸浦KAL飯店和花園",
+  "credit": "Photo: 西歸浦KAL飯店",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-seogwipo-kal-g1": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-seogwipo-kal-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/110334253.jpg?k=734a9c1661f205e0e71b872a40623fcf66474784a1666ec8ed2fc51c359dc40f",
+  "alt": "西歸浦KAL飯店 (1)",
+  "credit": "Photo: Seogwipo KAL Hotel",
+  "hotel": true
+ },
+ "hotel-seogwipo-kal-g2": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-seogwipo-kal-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/110266212.jpg?k=21b46ab129ec50ed0ceb9cb0a53fb1f9ce81f598920b51d1fed01d82a2ec0826",
+  "alt": "西歸浦KAL飯店 (2)",
+  "credit": "Photo: Seogwipo KAL Hotel",
+  "hotel": true
+ },
+ "hotel-seogwipo-kal-g3": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-seogwipo-kal-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/171419218.jpg?k=4acb856c988e772f262fdab5f8bce29ba0f27f4e4c724329caacb5bff52f586b",
+  "alt": "西歸浦KAL飯店 (3)",
+  "credit": "Photo: Seogwipo KAL Hotel",
+  "hotel": true
+ },
+ "hotel-lotte-city-jeju": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-lotte-city-jeju.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/235842067.jpg?k=469c9462e039fff032ea8a523700d69a8bab67c79c763d66d10bec1bf11b7d5b",
+  "alt": "濟州機場樂天城市飯店附陽台的客房",
+  "credit": "Photo: 濟州機場樂天城市飯店",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-lotte-city-jeju-g1": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-lotte-city-jeju-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/467900645.jpg?k=aec097e39649c4789574ba0dd3f88200b7b12b36c56f7a379be46d973af7d7aa",
+  "alt": "濟州機場樂天城市飯店 (1)",
+  "credit": "Photo: LOTTE CITY HOTEL Jeju Airport",
+  "hotel": true
+ },
+ "hotel-lotte-city-jeju-g2": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-lotte-city-jeju-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/211745533.jpg?k=dd63810fe2a420b02f5636d356d47a3068c325e7cd00373b64c0c2f8473fa7a2",
+  "alt": "濟州機場樂天城市飯店 (2)",
+  "credit": "Photo: LOTTE CITY HOTEL Jeju Airport",
+  "hotel": true
+ },
+ "hotel-lotte-city-jeju-g3": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-lotte-city-jeju-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/211745450.jpg?k=4c1d54a8f6713a0e3d780453d93577538f06b8dbec9ed87f2eb7773506e40ea9",
+  "alt": "濟州機場樂天城市飯店 (3)",
+  "credit": "Photo: LOTTE CITY HOTEL Jeju Airport",
+  "hotel": true
+ },
+ "hotel-grand-hyatt-jeju": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-grand-hyatt-jeju.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/640259990.jpg?k=98cf0d7371335a34a04173963bd3ab298e2326246bff047fc918fb09c46c098a",
+  "alt": "濟州君悅飯店可看海的戶外泳池",
+  "credit": "Photo: 濟州君悅飯店（Grand Hyatt Jeju）",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-grand-hyatt-jeju-g1": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-grand-hyatt-jeju-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/587375032.jpg?k=823e172fdae468b7933874f210976dcde805236cf1c9d63da099a5672a2b153c",
+  "alt": "濟州君悅飯店（Grand Hyatt Jeju） (1)",
+  "credit": "Photo: Grand Hyatt Jeju",
+  "hotel": true
+ },
+ "hotel-grand-hyatt-jeju-g2": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-grand-hyatt-jeju-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/640259993.jpg?k=9a86b292860e3bcd742395c86c3a05e4e92f7bd28aa6b9ac5e08d97a60c22585",
+  "alt": "濟州君悅飯店（Grand Hyatt Jeju） (2)",
+  "credit": "Photo: Grand Hyatt Jeju",
+  "hotel": true
+ },
+ "hotel-grand-hyatt-jeju-g3": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-grand-hyatt-jeju-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/640259996.jpg?k=b90a28ec41ca4d05069fd08454484227141248693e42c94312abbc3e9f29796a",
+  "alt": "濟州君悅飯店（Grand Hyatt Jeju） (3)",
+  "credit": "Photo: Grand Hyatt Jeju",
+  "hotel": true
+ },
+ "hotel-bentimo-aen-rejideonseu-jeju": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-bentimo-aen-rejideonseu-jeju.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/512530183.jpg?k=320004a09bb694f2b65da094f81ebf9854344f52d8256bfc1f2587d75f2c2c53",
+  "alt": "Ventimo飯店＆公寓的雙床房",
+  "credit": "Photo: Ventimo飯店＆公寓（Ventimo）",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-bentimo-aen-rejideonseu-jeju-g1": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-bentimo-aen-rejideonseu-jeju-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/284600543.jpg?k=72ffad00dc26256b579a8ebec83be62946f0556fad89ca451117f665d2e64a70",
+  "alt": "Ventimo飯店＆公寓（Ventimo） (1)",
+  "credit": "Photo: Ventimo Hotel & Residence Jeju",
+  "hotel": true
+ },
+ "hotel-bentimo-aen-rejideonseu-jeju-g2": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-bentimo-aen-rejideonseu-jeju-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/677155924.jpg?k=d840474f840af89e6705adfd620c01387c293c739466a482e7788542a29dbd65",
+  "alt": "Ventimo飯店＆公寓（Ventimo） (2)",
+  "credit": "Photo: Ventimo Hotel & Residence Jeju",
+  "hotel": true
+ },
+ "hotel-bentimo-aen-rejideonseu-jeju-g3": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-bentimo-aen-rejideonseu-jeju-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/677155881.jpg?k=341112efe8f61f80deaa6742d4c2187b1b38542c414e815c035a3ca1c3ee9cc4",
+  "alt": "Ventimo飯店＆公寓（Ventimo） (3)",
+  "credit": "Photo: Ventimo Hotel & Residence Jeju",
+  "hotel": true
+ },
+ "hotel-urbanstay-jeju-yeondong": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-urbanstay-jeju-yeondong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/880107667.jpg?k=36f732c9fa93d045e21566ef4c7b269400cf7dc033b452410e9a9877945d04fe",
+  "alt": "Urbanstay濟州機場附廚房的套房",
+  "credit": "Photo: Urbanstay濟州機場",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-urbanstay-jeju-yeondong-g1": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-urbanstay-jeju-yeondong-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/379443666.jpg?k=ad6c745832ca4e97aea3f844edb32642e9eb44c13d72b3eec550f30aaad2dad0",
+  "alt": "Urbanstay濟州機場 (1)",
+  "credit": "Photo: Urbanstay Jeju Airport",
+  "hotel": true
+ },
+ "hotel-urbanstay-jeju-yeondong-g2": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-urbanstay-jeju-yeondong-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/397872854.jpg?k=7fe610e81f4d37d622aaf29d17800cdabbec2dbd6aaad8bcff4fb5635177cc46",
+  "alt": "Urbanstay濟州機場 (2)",
+  "credit": "Photo: Urbanstay Jeju Airport",
+  "hotel": true
+ },
+ "hotel-urbanstay-jeju-yeondong-g3": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-urbanstay-jeju-yeondong-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/459860307.jpg?k=26b055bb32b024727813dcc81c102bfe6c0e713a6e2824a598e240e9e9d117fc",
+  "alt": "Urbanstay濟州機場 (3)",
+  "credit": "Photo: Urbanstay Jeju Airport",
+  "hotel": true
+ },
+ "hotel-hanrimrijoteu": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-hanrimrijoteu.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/944205080.jpg?k=0c58794564cc53303f769b56f958565ec90eb07df7de23b8d48d3bcf2f14e223",
+  "alt": "濟州島西海岸附近的翰林度假村空拍",
+  "credit": "Photo: 翰林度假村（Hallim Resort）",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-hanrimrijoteu-g1": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-hanrimrijoteu-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/695253785.jpg?k=ec88f0a1c92b812de770ace4fffcf5a083bf6e912a6046189aee179dabdf5be6",
+  "alt": "翰林度假村（Hallim Resort） (1)",
+  "credit": "Photo: Hallim Resort",
+  "hotel": true
+ },
+ "hotel-hanrimrijoteu-g2": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-hanrimrijoteu-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/695263642.jpg?k=46e2e05adb507ad951957cf7163f41df86001e840f83f28d9ae8323a23bf4c85",
+  "alt": "翰林度假村（Hallim Resort） (2)",
+  "credit": "Photo: Hallim Resort",
+  "hotel": true
+ },
+ "hotel-hanrimrijoteu-g3": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-hanrimrijoteu-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/695272416.jpg?k=63644498ba666be8f85bb4fe7bdb5b0554a0a0da20fc0e2bf813dafdcd00368e",
+  "alt": "翰林度假村（Hallim Resort） (3)",
+  "credit": "Photo: Hallim Resort",
+  "hotel": true
+ },
+ "hotel-dainoseanohotel": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-dainoseanohotel.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/922760035.jpg?k=b586f1454807b893e091b0cb76368cb68d776ffa6bae2fcd52d3eebdec5497a1",
+  "alt": "夕陽下涯月海岸的Dyne Oceano飯店",
+  "credit": "Photo: Dyne Oceano飯店",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-dainoseanohotel-g1": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-dainoseanohotel-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/898420402.jpg?k=cdd8faf51eb2fa79455cdaae8355b67bec045411086e6497f35f57bb5574b99e",
+  "alt": "Dyne Oceano飯店 (1)",
+  "credit": "Photo: Dyne Oceano Hotel",
+  "hotel": true
+ },
+ "hotel-dainoseanohotel-g2": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-dainoseanohotel-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/898437426.jpg?k=6fe6e2d3704bd37477b5a322d53358fe433be0c51f9790638260634c24f5f99d",
+  "alt": "Dyne Oceano飯店 (2)",
+  "credit": "Photo: Dyne Oceano Hotel",
+  "hotel": true
+ },
+ "hotel-dainoseanohotel-g3": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-dainoseanohotel-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/898437046.jpg?k=ef585f67a20529d27b350e56fb577ee7c1db0befe4c4f02658798175dac8ef09",
+  "alt": "Dyne Oceano飯店 (3)",
+  "credit": "Photo: Dyne Oceano Hotel",
+  "hotel": true
+ },
+ "hotel-hyuseuteigeumho": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-hyuseuteigeumho.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/282429720.jpg?k=a84f814a635790e54b9b5479e6e3f4554589911ef564d878373c525254d591c8",
+  "alt": "城山HueStay錦湖飯店的客房",
+  "credit": "Photo: HueStay錦湖飯店（HueStay-KeumHo）",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-hyuseuteigeumho-g1": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-hyuseuteigeumho-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/282429804.jpg?k=fa39679576748dc3d56cf8fb63a8eeaf0166a0e24e35e9e768c8652cce90a381",
+  "alt": "HueStay錦湖飯店（HueStay-KeumHo） (1)",
+  "credit": "Photo: Hotel HueStay-KeumHo",
+  "hotel": true
+ },
+ "hotel-hyuseuteigeumho-g2": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-hyuseuteigeumho-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/282429723.jpg?k=83f153c405a5eab3976f3c025c626ad86a358a559351d1c2e445c9a1c9017c84",
+  "alt": "HueStay錦湖飯店（HueStay-KeumHo） (2)",
+  "credit": "Photo: Hotel HueStay-KeumHo",
+  "hotel": true
+ },
+ "hotel-hyuseuteigeumho-g3": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-hyuseuteigeumho-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/282429927.jpg?k=f56283418f159fa014074511a3bb7cf5f848ea8c6f959b6a61b76ee8a078e0b0",
+  "alt": "HueStay錦湖飯店（HueStay-KeumHo） (3)",
+  "credit": "Photo: Hotel HueStay-KeumHo",
+  "hotel": true
+ },
+ "hotel-playce-camp-jeju": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-playce-camp-jeju.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/610810251.jpg?k=a6c853c701cf3b9cf8d1dd6a4d68dcbe6a33ca1fc984c83c39071c105765c92d",
+  "alt": "海邊的城山鎮和Playce Camp濟州",
+  "credit": "Photo: Playce Camp濟州",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-playce-camp-jeju-g1": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-playce-camp-jeju-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/240086434.jpg?k=84443d898f735f841f0afab769fc6f2bb99261005c84398039cf8bc880b3850c",
+  "alt": "Playce Camp濟州 (1)",
+  "credit": "Photo: Playce Camp Jeju",
+  "hotel": true
+ },
+ "hotel-playce-camp-jeju-g2": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-playce-camp-jeju-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/240086445.jpg?k=b9042476c73d43de355b6e8e12e96ff27521236650073a10c5d9a4d125e68d3e",
+  "alt": "Playce Camp濟州 (2)",
+  "credit": "Photo: Playce Camp Jeju",
+  "hotel": true
+ },
+ "hotel-playce-camp-jeju-g3": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-playce-camp-jeju-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/240086440.jpg?k=c498ad6f814bf033f05f4503259129516931301e19361571eefbda39e9db3d52",
+  "alt": "Playce Camp濟州 (3)",
+  "credit": "Photo: Playce Camp Jeju",
+  "hotel": true
+ },
+ "hotel-haevichi": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-haevichi.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/918340999.jpg?k=261dd8d7b67d75274245348b8bbe27b1f1389c34e992126d539f7cdc0c0bbf57",
+  "alt": "海邊的濟州海比奇飯店度假村和泳池",
+  "credit": "Photo: 濟州海比奇飯店度假村（Haevichi）",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-haevichi-g1": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-haevichi-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/918341002.jpg?k=3f5d03d28427ae510c8eb637cca6b72598cfadaf7f7402d5ac7b018759ed2c97",
+  "alt": "濟州海比奇飯店度假村（Haevichi） (1)",
+  "credit": "Photo: Haevichi Hotel & Resort Jeju",
+  "hotel": true
+ },
+ "hotel-haevichi-g2": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-haevichi-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/870132264.jpg?k=0abe960df2e14639eb0394e67e87629c26a5bb4852a4535afd3e164f53b84a50",
+  "alt": "濟州海比奇飯店度假村（Haevichi） (2)",
+  "credit": "Photo: Haevichi Hotel & Resort Jeju",
+  "hotel": true
+ },
+ "hotel-haevichi-g3": {
+  "file": "where-to-stay-in-jeju-zh-tw-hotel-haevichi-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/870132381.jpg?k=99259c23b1828f022e4aafb2db35d4440a72be93e54e29bc130c57bd4503f1f1",
+  "alt": "濟州海比奇飯店度假村（Haevichi） (3)",
+  "credit": "Photo: Haevichi Hotel & Resort Jeju",
+  "hotel": true
+ },
+ "featured": {
+  "file": "where-to-stay-in-jeju-zh-tw-featured-458347079.webp",
+  "query": "",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/458347079.jpg?k=4bef89af5aeba9a19a4cc1cd0c1676252984c8ce60e1413badba54b8cbf81516",
+  "alt": "濟州島南海岸海邊The Grand Sumorum的泳池平台",
+  "credit": "Photo: The Grand Sumorum",
+  "source": "chosen",
+  "title": "濟州島南海岸海邊The Grand Sumorum的泳池平台",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-jungmun-saekdal-beach": {
+  "file": "where-to-stay-in-jeju-zh-tw-img-jungmun-saekdal-beach.webp",
+  "query": "Jungmun Saekdal Beach|중문색달해수욕장",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/12/3552512_image2_1.jpg",
+  "alt": "濟州島南海岸度假飯店下方的中文穡達海灘",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+  "link": "",
+  "license": "KOGL Type1",
+  "modifiable": true,
+  "source": "kto-tour",
+  "title": "중문색달해수욕장"
+ },
+ "img-cheonjiyeon-falls": {
+  "file": "where-to-stay-in-jeju-zh-tw-img-cheonjiyeon-falls.webp",
+  "query": "Cheonjiyeon Falls|천지연폭포",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/15/4156315.jpg",
+  "alt": "濟州島西歸浦的天地淵瀑布",
+  "credit": "Photo: Korea Tourism Organization / 이정수",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "천지연폭포"
+ },
+ "img-jeju-airport": {
+  "file": "where-to-stay-in-jeju-zh-tw-img-jeju-airport.webp",
+  "query": "Jeju Airport|제주국제공항",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Jeju_Airport.jpg/1920px-Jeju_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "濟州島的門戶：濟州國際機場",
+  "credit": "Photo: 螺钉 / CC BY-SA 3.0 via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Jeju_Airport.jpg",
+  "license": "CC BY-SA 3.0",
+  "modifiable": true,
+  "source": "commons",
+  "title": "Jeju Airport.jpg"
+ },
+ "img-hyeopjae-beach": {
+  "file": "where-to-stay-in-jeju-zh-tw-img-hyeopjae-beach.webp",
+  "query": "Hyeopjae Beach|협재해수욕장",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/53/4178453.JPG",
+  "alt": "濟州島西海岸挾才海灘清澈的藍綠色海水",
+  "credit": "Photo: Korea Tourism Organization / 김찬영",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "협재해수욕장"
+ },
+ "img-seongsan-ilchulbong": {
+  "file": "where-to-stay-in-jeju-zh-tw-img-seongsan-ilchulbong.webp",
+  "query": "Seongsan Ilchulbong|성산일출봉",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/12/2390012.jpg",
+  "alt": "濟州島東海岸從海中聳立的城山日出峰",
+  "credit": "Photo: Korea Tourism Organization / 김지호",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "성산일출봉 (광치기해변)"
+ },
+ "img-jeju-canola-flower-field": {
+  "file": "where-to-stay-in-jeju-zh-tw-img-jeju-canola-flower-field.webp",
+  "query": "Jeju canola flower field|유채꽃",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/70/3588470_image2_1.jpg",
+  "alt": "春天濟州島的黃色油菜花田",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+  "link": "",
+  "license": "KOGL Type1",
+  "modifiable": true,
+  "source": "kto-tour",
+  "title": "녹산로 유채꽃도로"
+ }
+}

@@ -7,3 +7,6 @@ output/worldtripnote-build/*/img/
 output/worldtripnote-build/*/post.html
 output/worldtripnote-build/*/picks.jpg
 .DS_Store
+output/japanstaypicks-build/*/img/
+output/japanstaypicks-build/*/post.html
+output/japanstaypicks-build/*/picks.jpg

@@ -1,0 +1,213 @@
+{
+ "_note": "Japan Stay Picks queue. The cloud runner takes the first queued item WITHOUT \"needs\"; items with \"needs\" (hotel lists, Booking data via Chrome) are written in local sessions. \"langs\": [] = English only while the site is new; set [\"zh-tw\"] once the first posts are indexed.",
+ "langs": [],
+ "queue": [
+  {
+   "keyword": "hakone itinerary 2 days",
+   "slug": "hakone-itinerary-2-days",
+   "type": "itinerary",
+   "category": "itineraries",
+   "destination": "hakone",
+   "angle": "Classic Hakone loop over 2 days (Tozan train, cable car, Owakudani, Lake Ashi, Open-Air Museum); where to stay = Gora/Yumoto compare cards; link /ryokan-with-private-onsen-hakone/ and the Freepass",
+   "tier": "support",
+   "status": "queued"
+  },
+  {
+   "keyword": "tokyo to hakone",
+   "slug": "tokyo-to-hakone",
+   "type": "how-to",
+   "category": "transport",
+   "destination": "hakone",
+   "angle": "Romancecar vs Shinkansen via Odawara vs highway bus: time, fare (official Odakyu/JR sources), luggage, which to pick; link ryokan guide",
+   "tier": "support",
+   "status": "queued"
+  },
+  {
+   "keyword": "kawaguchiko ryokan with mt fuji view",
+   "slug": "kawaguchiko-ryokan-mt-fuji-view",
+   "type": "hotel-list",
+   "category": "stay",
+   "destination": "kawaguchiko",
+   "angle": "Ryokan/hotels with Fuji-view rooms and private onsen around Lake Kawaguchi; which room faces Fuji",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)"
+  },
+  {
+   "keyword": "hakone freepass",
+   "slug": "hakone-freepass",
+   "type": "how-to",
+   "category": "transport",
+   "destination": "hakone",
+   "angle": "What the Hakone Freepass covers, 2 vs 3 day, when it pays off (official Odakyu source), how to buy; tour block for the GYG pass",
+   "tier": "support",
+   "status": "queued"
+  },
+  {
+   "keyword": "tattoo friendly onsen hakone",
+   "slug": "tattoo-friendly-ryokan-hakone",
+   "type": "hotel-list",
+   "category": "stay",
+   "destination": "hakone",
+   "angle": "Ryokan where tattooed guests can bathe: private in-room baths and reservable private baths; rules explained",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)"
+  },
+  {
+   "keyword": "hakone day trip from tokyo",
+   "slug": "hakone-day-trip-from-tokyo",
+   "type": "itinerary",
+   "category": "itineraries",
+   "destination": "hakone",
+   "angle": "One-day Hakone loop from Tokyo by yourself vs guided tours (GYG tour blocks); timing, luggage; staying overnight as the upgrade",
+   "tier": "support",
+   "status": "queued"
+  },
+  {
+   "keyword": "things to do in hakone",
+   "slug": "things-to-do-in-hakone",
+   "type": "list",
+   "category": "things-to-do",
+   "destination": "hakone",
+   "angle": "Top 15 sights by area (Yumoto, Miyanoshita, Gora, Owakudani, Lake Ashi, Sengokuhara); link ryokan guide and Freepass",
+   "tier": "support",
+   "status": "queued"
+  },
+  {
+   "keyword": "ryokan etiquette",
+   "slug": "ryokan-etiquette",
+   "type": "how-to",
+   "category": "essentials",
+   "destination": "japan",
+   "angle": "How a ryokan stay works: check-in, yukata, dinner times, onsen rules, private baths, tipping; links to ryokan guides",
+   "tier": "support",
+   "status": "queued"
+  },
+  {
+   "keyword": "best ryokan in hakone for families",
+   "slug": "hakone-ryokan-for-families",
+   "type": "hotel-list",
+   "category": "stay",
+   "destination": "hakone",
+   "angle": "Family rooms, kids meals, buffets, rooms with private baths for families",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)"
+  },
+  {
+   "keyword": "tokyo to kawaguchiko",
+   "slug": "tokyo-to-kawaguchiko",
+   "type": "how-to",
+   "category": "transport",
+   "destination": "kawaguchiko",
+   "angle": "Highway bus vs Fuji Excursion train vs JR + Fujikyu: time, fare (official sources), reservations; link Kawaguchiko ryokan guide",
+   "tier": "support",
+   "status": "queued"
+  },
+  {
+   "keyword": "things to do in kawaguchiko",
+   "slug": "things-to-do-in-kawaguchiko",
+   "type": "list",
+   "category": "things-to-do",
+   "destination": "kawaguchiko",
+   "angle": "Best Fuji viewpoints (Chureito Pagoda, Oishi Park, ropeway), lakes, seasonal events; where to stay",
+   "tier": "support",
+   "status": "queued"
+  },
+  {
+   "keyword": "best time to see mount fuji",
+   "slug": "best-time-to-see-mount-fuji",
+   "type": "attraction",
+   "category": "essentials",
+   "destination": "fuji",
+   "angle": "Month-by-month visibility, time of day, where to stay for a morning view; link Kawaguchiko and Hakone guides",
+   "tier": "support",
+   "status": "queued"
+  },
+  {
+   "keyword": "hakone in winter",
+   "slug": "hakone-in-winter",
+   "type": "attraction",
+   "category": "things-to-do",
+   "destination": "hakone",
+   "angle": "Why winter is onsen season: weather, Fuji views, illuminations, New Year crowds, what is closed; link ryokan guide",
+   "tier": "support",
+   "status": "queued"
+  },
+  {
+   "keyword": "hakone vs kawaguchiko",
+   "slug": "hakone-vs-kawaguchiko",
+   "type": "comparison",
+   "category": "itineraries",
+   "destination": "japan",
+   "angle": "Onsen and museums vs Fuji views: who should pick which, doing both, where to stay in each",
+   "tier": "support",
+   "status": "queued"
+  },
+  {
+   "keyword": "luxury ryokan hakone",
+   "slug": "luxury-ryokan-hakone",
+   "type": "hotel-list",
+   "category": "stay",
+   "destination": "hakone",
+   "angle": "5-star ryokan and suites in Hakone with balcony baths and kaiseki",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)"
+  },
+  {
+   "keyword": "owakudani",
+   "slug": "owakudani-guide",
+   "type": "attraction",
+   "category": "things-to-do",
+   "destination": "hakone",
+   "angle": "Owakudani volcanic valley: how to get there by ropeway, black eggs, closures due to volcanic gas (official source), timing",
+   "tier": "support",
+   "status": "queued"
+  },
+  {
+   "keyword": "takayama ryokan",
+   "slug": "takayama-ryokan",
+   "type": "hotel-list",
+   "category": "stay",
+   "destination": "takayama",
+   "angle": "Best ryokan in Takayama old town, with private onsen options",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)"
+  },
+  {
+   "keyword": "takayama itinerary",
+   "slug": "takayama-itinerary",
+   "type": "itinerary",
+   "category": "itineraries",
+   "destination": "takayama",
+   "angle": "2 days in Takayama + Shirakawa-go day trip; buses (official Nohi bus source); where to stay",
+   "tier": "support",
+   "status": "queued"
+  },
+  {
+   "keyword": "where to stay in fukuoka",
+   "slug": "where-to-stay-in-fukuoka",
+   "type": "hotel-list",
+   "category": "stay",
+   "destination": "fukuoka",
+   "angle": "Hakata vs Tenjin vs Nakasu; best hotels by budget",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)"
+  },
+  {
+   "keyword": "kanazawa ryokan",
+   "slug": "kanazawa-ryokan",
+   "type": "hotel-list",
+   "category": "stay",
+   "destination": "kanazawa",
+   "angle": "Best ryokan and hotels in Kanazawa near Higashi Chaya and the station",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)"
+  }
+ ]
+}

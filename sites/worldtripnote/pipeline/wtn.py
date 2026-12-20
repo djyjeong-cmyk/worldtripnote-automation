@@ -35,6 +35,45 @@ BUILD = ROOT / 'output' / 'worldtripnote-build'
 WP = 'https://worldtripnote.com'
 STAY22_AID = 'worldtripnote'
 MAP_COLOR = '0052a4'
+CAPTION_EN = ("walk times estimated from map distance. Price level per night: $ under about $80 (₩110,000), $$ about $80-150 "
+              "(₩110,000-210,000), $$$ about $150-250 (₩210,000-350,000), $$$$ above $250 (₩350,000).")
+AGODA_CITY = 'seoul-kr'
+ENV_KEYS = ('WTN_WP_USER', 'WTN_WP_APP_PASSWORD')
+ENV_FILE = SITE / '.env'
+SITE_NAME = 'worldtripnote'
+# Other sites that share this pipeline: "site" in the spec picks one.
+SITES = {
+    'japanstaypicks': {
+        'BUILD': ROOT / 'output' / 'japanstaypicks-build', 'WP': 'https://japanstaypicks.com',
+        'STAY22_AID': 'worldtripnote', 'MAP_COLOR': '2b4c7e', 'AGODA_CITY': 'tokyo-jp',
+        'ENV_KEYS': ('JSP_WP_USER', 'JSP_WP_APP_PASSWORD'), 'ENV_FILE': ROOT / 'sites' / 'japanstaypicks' / '.env',
+        'CAPTION_EN': ("ryokan prices usually include dinner and breakfast for two. Price level per room per night: "
+                       "$ under about $100 (¥15,000), $$ about $100-200 (¥15,000-30,000), $$$ about $200-400 "
+                       "(¥30,000-60,000), $$$$ above $400 (¥60,000)."),
+        'L10N': {'zh-tw': {'head': ['旅館', '類型', '價位', '評分', '位置', '特色'],
+                           'caption': '評分來自Booking.com住客評價（{mon}）。日本旅館的價格通常含兩人的晚餐和早餐。'
+                                      '每房每晚價位參考：$ 約NT$3,200（¥15,000）以下、$$ 約NT$3,200–6,400、'
+                                      '$$$ 約NT$6,400–12,800、$$$$ 約NT$12,800（¥60,000）以上。實際依匯率變動。',
+                           'map_group': '地圖上的{name}推薦旅館（附照片、評分和即時價格）：', 'map_live': '{name}周邊旅館的即時價格：',
+                           'alt': '{name}的客房'}},
+    },
+}
+
+
+def set_site(name):
+    """Point the module globals at another site (World Trip Note is the default)."""
+    global SITE_NAME, BUILD, WP, STAY22_AID, MAP_COLOR, CAPTION_EN, AGODA_CITY, ENV_KEYS, ENV_FILE, AGODA_CACHE
+    if not name or name == SITE_NAME:
+        return
+    cfg = SITES.get(name)
+    if not cfg:
+        raise SystemExit(f'unknown site {name}; use one of worldtripnote, {", ".join(SITES)}')
+    SITE_NAME = name
+    BUILD, WP, STAY22_AID, MAP_COLOR = cfg['BUILD'], cfg['WP'], cfg['STAY22_AID'], cfg['MAP_COLOR']
+    CAPTION_EN, AGODA_CITY, ENV_KEYS, ENV_FILE = cfg['CAPTION_EN'], cfg['AGODA_CITY'], cfg['ENV_KEYS'], cfg['ENV_FILE']
+    AGODA_CACHE = BUILD / 'agoda-urls.json'
+    for lang, over in cfg.get('L10N', {}).items():
+        L10N[lang] = {**L10N[lang], **over}
 
 # Minimum bar per article type (from the top-site benchmark, 레퍼런스-수익구조.md).
 RULES = {
@@ -58,16 +97,17 @@ FAKE_EXPERIENCE_JA = re.compile(r"(私|僕|筆者|私たち)(が|は|も)[^。]{
 # ---------------------------------------------------------------- helpers
 def load_env():
     env = {}
-    p = SITE / '.env'
+    p = ENV_FILE
     if p.exists():
         for line in p.read_text(encoding='utf-8').splitlines():
             if '=' in line and not line.lstrip().startswith('#'):
                 k, v = line.split('=', 1)
                 env[k.strip()] = v.strip().strip('"\'')
     import os
-    for k in ('WTN_WP_USER', 'WTN_WP_APP_PASSWORD', 'TOURAPI_KEY'):  # GitHub Actions secrets
+    for k in (*ENV_KEYS, 'TOURAPI_KEY'):  # GitHub Actions secrets
         if os.environ.get(k):
             env[k] = os.environ[k]
+    env['WP_USER'], env['WP_APP_PASSWORD'] = env.get(ENV_KEYS[0]), env.get(ENV_KEYS[1])
     return env
 
 
@@ -189,6 +229,7 @@ def load_spec(path):
             raise SystemExit(f'spec missing "{k}"')
     if spec['type'] not in RULES:
         raise SystemExit(f'unknown type {spec["type"]}; use one of {", ".join(RULES)}')
+    set_site(spec.get('site'))
     image_slots(spec)  # assign stable photo keys
     spec['_path'] = str(path)
     global LANG
@@ -228,8 +269,12 @@ def build_dir(spec):
 STATIONS = json.loads((HERE / 'stations.json').read_text(encoding='utf-8'))['stations']
 
 
+MAX_WALK = 30  # stations.json covers Seoul only: beyond this, a city has no listed station (Busan, Gyeongju, Jeju)
+
+
 def nearest_stations(lat, lng, n=1):
-    """Closest subway stations with an estimated walk (map distance x1.3 at 80 m/min, rounded up)."""
+    """Closest subway stations with an estimated walk (map distance x1.3 at 80 m/min, rounded up).
+    Stations more than MAX_WALK minutes away are dropped, so the list can be empty."""
     import math
 
     def dist(s):
@@ -239,7 +284,9 @@ def nearest_stations(lat, lng, n=1):
     out = []
     for m, st in sorted((dist(x), i) for i, x in enumerate(STATIONS))[:n]:
         x = STATIONS[st]
-        out.append({'name': x['name'], 'lines': x['lines'], 'min': max(2, math.ceil(m * 1.3 / 80))})
+        mins = max(2, math.ceil(m * 1.3 / 80))
+        if mins <= MAX_WALK:
+            out.append({'name': x['name'], 'lines': x['lines'], 'min': mins})
     return out
 
 
@@ -248,7 +295,10 @@ def walk_text(b):
         return b['access']
     if not (b.get('lat') and b.get('lng')):
         return ''
-    s = nearest_stations(b['lat'], b['lng'])[0]
+    near = nearest_stations(b['lat'], b['lng'])
+    if not near:
+        return ''
+    s = near[0]
     if LANG != 'en':
         name, lines = local_station(s)
         return L10N[LANG]['walk'].format(st=name, ln=lines, m=s['min'])
@@ -261,7 +311,10 @@ def short_walk(b):
         return b['access']
     if not (b.get('lat') and b.get('lng')):
         return ''
-    s = nearest_stations(b['lat'], b['lng'])[0]
+    near = nearest_stations(b['lat'], b['lng'])
+    if not near:
+        return ''
+    s = near[0]
     name = local_station(s)[0] if LANG != 'en' else s['name']
     return {'en': '{m} min to {st}', 'ja': '{st}駅まで徒歩{m}分', 'zh-tw': '步行{m}分鐘到{st}站'}[LANG].format(st=name, m=s['min'])
 
@@ -405,7 +458,8 @@ def cmd_photos(spec, quiet=False):
         en, ko = en.strip(), (ko.strip() or en.strip())
         min_w = 1200 if slot == 'featured' else 900
         cands = []
-        order = b.get('sources') or (['commons', 'kto-gallery', 'kto-tour'] if slot == 'featured'
+        order = b.get('sources') or (['commons'] if SITE_NAME != 'worldtripnote'  # KTO photos cover Korea only
+                                     else ['commons', 'kto-gallery', 'kto-tour'] if slot == 'featured'
                                      else ['kto-gallery', 'kto-tour', 'commons'])
         for src in order:
             try:
@@ -649,7 +703,7 @@ def render_block(b, ctx):
         if b.get('gallery'):
             k0 = 'hotel-' + slugify(b.get('booking') or b['name'])
             attrs['gallery'] = [f'__MEDIA_{k0}-g{n}__' for n in range(1, min(3, len(b['gallery'])) + 1)]
-        ag = agoda_url(b.get('name_en') or b['name'], b.get('agoda'), ctx['spec'].get('agoda_city', 'seoul-kr'))
+        ag = agoda_url(b.get('name_en') or b['name'], b.get('agoda'), ctx['spec'].get('agoda_city', AGODA_CITY))
         if ag:
             attrs['agodaUrl'] = ag  # Agoda first: often cheaper for Korean hotels
         else:
@@ -657,6 +711,8 @@ def render_block(b, ctx):
         return f'<!-- wp:wtn/hotel-card {json.dumps(attrs, ensure_ascii=False, separators=(",", ":"))} /-->'
     if t == 'map':
         params = {'aid': STAY22_AID, 'maincolor': MAP_COLOR, 'hidebrandlogo': 'true'}
+        if SITE_NAME != 'worldtripnote':
+            params['campaign'] = SITE_NAME  # same Stay22 account: tell the sites apart in reports
         group = ctx['map_groups'].get(id(b)) if b.get('hotels') else None
         lat, lng = b.get('lat'), b.get('lng')
         if group:
@@ -694,6 +750,8 @@ def render_block(b, ctx):
         for h in [x for x in ctx['spec']['blocks'] if x.get('t') == 'hotel']:
             if h.get('access'):
                 st = h['access']
+            elif not walk_text(h):  # no subway nearby: show the area instead
+                st = h.get('area', '')
             elif LANG != 'en' and h.get('lat'):
                 s0 = nearest_stations(h['lat'], h['lng'])[0]
                 nm, ln = local_station(s0)
@@ -704,17 +762,17 @@ def render_block(b, ctx):
                     f'data-wtn-partner="Booking.com" data-wtn-placement="table">{esc(h["name"])}</a>')
             rows.append(f'<tr><td>{name}</td><td>{esc(h.get("badge", ""))}</td><td>{esc(h.get("price", ""))}</td>'
                         f'<td>{esc(h.get("rating", ""))}</td><td>{esc(st)}</td><td>{esc(h.get("highlight", ""))}</td></tr>')
-        acc = any(x.get('access') for x in ctx['spec']['blocks'] if x.get('t') == 'hotel')
+        acc = any(x.get('access') or not walk_text(x) for x in ctx['spec']['blocks'] if x.get('t') == 'hotel')
         head = ('<tr><th>Hotel</th><th>Type</th><th>Price</th><th>Rating</th><th>'
-                + ('Getting there' if acc else 'Nearest subway') + '</th><th>Stand-out</th></tr>')
+                + ('Getting there' if acc else ('Nearest station' if SITE_NAME != 'worldtripnote' else 'Nearest subway')) + '</th><th>Stand-out</th></tr>')
         if LANG != 'en':
             hd = list(L10N[LANG]['head'])
             if acc:
                 hd[4] = {'ja': 'アクセス', 'zh-tw': '交通方式'}.get(LANG, hd[4])
             head = '<tr>' + ''.join(f'<th>{x}</th>' for x in hd) + '</tr>'
             b = dict(b, caption=b.get('caption') or L10N[LANG]['caption'].format(mon=month_label(ctx['spec'])))
-        cap = esc(b.get('caption') or f"Ratings from Booking.com guest reviews ({month_label(ctx['spec'])}); "
-                  "walk times estimated from map distance. Price level per night: $ under about $80 (₩110,000), $$ about $80-150 (₩110,000-210,000), $$$ about $150-250 (₩210,000-350,000), $$$$ above $250 (₩350,000).")
+        cap = esc(b.get('caption') or f"Ratings from Booking.com guest reviews ({month_label(ctx['spec'])}); " 
+                  + CAPTION_EN)
         return block('table', f'<figure class="wp-block-table wtn-hotel-table"><table><thead>{head}</thead><tbody>{"".join(rows)}</tbody></table>'
                      f'<figcaption class="wp-element-caption">{cap}</figcaption></figure>')
     if t == 'take':  # the author's verdict on a hotel, shown as a highlighted box
@@ -895,7 +953,10 @@ def cmd_qa(spec, body=None):
     for b in spec['blocks']:
         if b.get('t') == 'hotel' and b.get('lat'):
             # a reason that names minutes to a station must agree with the computed walk time
-            st = nearest_stations(b['lat'], b['lng'])[0]
+            near = nearest_stations(b['lat'], b['lng'])
+            if not near:
+                continue
+            st = near[0]
             numw = {'two': 2, 'three': 3, 'four': 4, 'five': 5, 'six': 6, 'seven': 7, 'eight': 8, 'ten': 10}
             for r in b.get('reasons', []):
                 mt = re.search(r'\b(\d+|two|three|four|five|six|seven|eight|ten)[ -]min(?:ute)?s?\b[^.]*\bStation', r, re.I)
@@ -942,9 +1003,9 @@ def cmd_qa(spec, body=None):
 class WPClient:
     def __init__(self):
         env = load_env()
-        user, pw = env.get('WTN_WP_USER'), env.get('WTN_WP_APP_PASSWORD')
+        user, pw = env.get('WP_USER'), env.get('WP_APP_PASSWORD')
         if not user or not pw:
-            raise SystemExit('Add WTN_WP_USER and WTN_WP_APP_PASSWORD to sites/worldtripnote/.env '
+            raise SystemExit(f'Add {ENV_KEYS[0]} and {ENV_KEYS[1]} to {ENV_FILE} '
                              '(WordPress > Users > Profile > Application Passwords).')
         self.auth = 'Basic ' + base64.b64encode(f'{user}:{pw.replace(" ", "")}'.encode()).decode()
 

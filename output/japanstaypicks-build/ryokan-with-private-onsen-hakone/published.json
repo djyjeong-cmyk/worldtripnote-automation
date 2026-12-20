@@ -1,0 +1,425 @@
+{
+ "media": {
+  "hotel-qiang-luo-wen-quan-xue-yue-hua-bie-di-cui-yun": {
+   "id": 17,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-qiang-luo-wen-quan-xue-yue-hua-bie-di-cui-yun.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-qiang-luo-wen-quan-xue-yue-hua-bie-di-cui-yun-g1": {
+   "id": 18,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-qiang-luo-wen-quan-xue-yue-hua-bie-di-cui-yun-g1.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-qiang-luo-wen-quan-xue-yue-hua-bie-di-cui-yun-g2": {
+   "id": 19,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-qiang-luo-wen-quan-xue-yue-hua-bie-di-cui-yun-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-qiang-luo-wen-quan-xue-yue-hua-bie-di-cui-yun-g3": {
+   "id": 20,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-qiang-luo-wen-quan-xue-yue-hua-bie-di-cui-yun-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-xuan-xiang-gen-qiang-luo": {
+   "id": 21,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-xuan-xiang-gen-qiang-luo.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-xuan-xiang-gen-qiang-luo-g1": {
+   "id": 22,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-xuan-xiang-gen-qiang-luo-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-xuan-xiang-gen-qiang-luo-g2": {
+   "id": 23,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-xuan-xiang-gen-qiang-luo-g2.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-xuan-xiang-gen-qiang-luo-g3": {
+   "id": 24,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-xuan-xiang-gen-qiang-luo-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-xiang-gen-qiang-luo-jia-rajiu": {
+   "id": 25,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-xiang-gen-qiang-luo-jia-rajiu.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-xiang-gen-qiang-luo-jia-rajiu-g1": {
+   "id": 26,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-xiang-gen-qiang-luo-jia-rajiu-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-xiang-gen-qiang-luo-jia-rajiu-g2": {
+   "id": 27,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-xiang-gen-qiang-luo-jia-rajiu-g2.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-xiang-gen-qiang-luo-jia-rajiu-g3": {
+   "id": 28,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-xiang-gen-qiang-luo-jia-rajiu-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-gora-kansuiro-moto-hakone": {
+   "id": 31,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-gora-kansuiro-moto-hakone-2.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-gora-kansuiro-moto-hakone-g1": {
+   "id": 32,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-gora-kansuiro-moto-hakone-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-gora-kansuiro-moto-hakone-g2": {
+   "id": 33,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-gora-kansuiro-moto-hakone-g2.webp",
+   "w": 512,
+   "h": 768
+  },
+  "hotel-gora-kansuiro-moto-hakone-g3": {
+   "id": 34,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-gora-kansuiro-moto-hakone-g3.webp",
+   "w": 900,
+   "h": 509
+  },
+  "hotel-tensui-saryo": {
+   "id": 35,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-tensui-saryo.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-tensui-saryo-g1": {
+   "id": 36,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-tensui-saryo-g1.webp",
+   "w": 900,
+   "h": 599
+  },
+  "hotel-tensui-saryo-g2": {
+   "id": 37,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-tensui-saryo-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-tensui-saryo-g3": {
+   "id": 38,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-tensui-saryo-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hakone-setsugetsuka": {
+   "id": 40,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-hakone-setsugetsuka-1.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-hakone-setsugetsuka-g1": {
+   "id": 41,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-hakone-setsugetsuka-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hakone-setsugetsuka-g2": {
+   "id": 42,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-hakone-setsugetsuka-g2.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-hakone-setsugetsuka-g3": {
+   "id": 43,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-hakone-setsugetsuka-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hakone-kowakudani-onsen-mizunoto": {
+   "id": 44,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-hakone-kowakudani-onsen-mizunoto.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-hakone-kowakudani-onsen-mizunoto-g1": {
+   "id": 45,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-hakone-kowakudani-onsen-mizunoto-g1.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-hakone-kowakudani-onsen-mizunoto-g2": {
+   "id": 46,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-hakone-kowakudani-onsen-mizunoto-g2.webp",
+   "w": 900,
+   "h": 602
+  },
+  "hotel-hakone-kowakudani-onsen-mizunoto-g3": {
+   "id": 47,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-hakone-kowakudani-onsen-mizunoto-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-hakone-kowakien-tenyu": {
+   "id": 48,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-hakone-kowakien-tenyu.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-hakone-kowakien-tenyu-g1": {
+   "id": 49,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-hakone-kowakien-tenyu-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hakone-kowakien-tenyu-g2": {
+   "id": 50,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-hakone-kowakien-tenyu-g2.webp",
+   "w": 900,
+   "h": 610
+  },
+  "hotel-hakone-kowakien-tenyu-g3": {
+   "id": 51,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-hakone-kowakien-tenyu-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hakone-kyuan": {
+   "id": 52,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-hakone-kyuan.webp",
+   "w": 800,
+   "h": 520
+  },
+  "hotel-hakone-kyuan-g1": {
+   "id": 53,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-hakone-kyuan-g1.webp",
+   "w": 800,
+   "h": 600
+  },
+  "hotel-hakone-kyuan-g2": {
+   "id": 54,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-hakone-kyuan-g2.webp",
+   "w": 768,
+   "h": 768
+  },
+  "hotel-hakone-kyuan-g3": {
+   "id": 55,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-hakone-kyuan-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-kakumeikan-matsuzakaya-honten": {
+   "id": 56,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-kakumeikan-matsuzakaya-honten.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-kakumeikan-matsuzakaya-honten-g1": {
+   "id": 57,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-kakumeikan-matsuzakaya-honten-g1.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-kakumeikan-matsuzakaya-honten-g2": {
+   "id": 58,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-kakumeikan-matsuzakaya-honten-g2.webp",
+   "w": 900,
+   "h": 599
+  },
+  "hotel-kakumeikan-matsuzakaya-honten-g3": {
+   "id": 59,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-kakumeikan-matsuzakaya-honten-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-kinnotake-tonosawa": {
+   "id": 60,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-kinnotake-tonosawa.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-kinnotake-tonosawa-g1": {
+   "id": 61,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-kinnotake-tonosawa-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-kinnotake-tonosawa-g2": {
+   "id": 62,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-kinnotake-tonosawa-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-kinnotake-tonosawa-g3": {
+   "id": 63,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-kinnotake-tonosawa-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-gyokutei-hakone": {
+   "id": 64,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-gyokutei-hakone.webp",
+   "w": 2048,
+   "h": 1360
+  },
+  "hotel-gyokutei-hakone-g1": {
+   "id": 65,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-gyokutei-hakone-g1.webp",
+   "w": 900,
+   "h": 605
+  },
+  "hotel-gyokutei-hakone-g2": {
+   "id": 66,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-gyokutei-hakone-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-gyokutei-hakone-g3": {
+   "id": 68,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-gyokutei-hakone-g3-1.webp",
+   "w": 900,
+   "h": 598
+  },
+  "hotel-aura-tachibana": {
+   "id": 69,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-aura-tachibana.webp",
+   "w": 1280,
+   "h": 900
+  },
+  "hotel-aura-tachibana-g1": {
+   "id": 70,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-aura-tachibana-g1.webp",
+   "w": 900,
+   "h": 633
+  },
+  "hotel-aura-tachibana-g2": {
+   "id": 71,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-aura-tachibana-g2.webp",
+   "w": 900,
+   "h": 599
+  },
+  "hotel-aura-tachibana-g3": {
+   "id": 72,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-aura-tachibana-g3.webp",
+   "w": 511,
+   "h": 768
+  },
+  "hotel-yoshiike-ryokan": {
+   "id": 73,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-yoshiike-ryokan.webp",
+   "w": 1300,
+   "h": 975
+  },
+  "hotel-yoshiike-ryokan-g1": {
+   "id": 74,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-yoshiike-ryokan-g1.webp",
+   "w": 900,
+   "h": 597
+  },
+  "hotel-yoshiike-ryokan-g2": {
+   "id": 75,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-yoshiike-ryokan-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-yoshiike-ryokan-g3": {
+   "id": 76,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-yoshiike-ryokan-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hakone-ashinoko-hanaori": {
+   "id": 77,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-hakone-ashinoko-hanaori.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-hakone-ashinoko-hanaori-g1": {
+   "id": 78,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-hakone-ashinoko-hanaori-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hakone-ashinoko-hanaori-g2": {
+   "id": 79,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-hakone-ashinoko-hanaori-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hakone-ashinoko-hanaori-g3": {
+   "id": 80,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-hakone-ashinoko-hanaori-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-sengokuhara-shinanoki-ichinoyu": {
+   "id": 82,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-sengokuhara-shinanoki-ichinoyu-1.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-sengokuhara-shinanoki-ichinoyu-g1": {
+   "id": 83,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-sengokuhara-shinanoki-ichinoyu-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-sengokuhara-shinanoki-ichinoyu-g2": {
+   "id": 84,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-sengokuhara-shinanoki-ichinoyu-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-sengokuhara-shinanoki-ichinoyu-g3": {
+   "id": 85,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-hotel-sengokuhara-shinanoki-ichinoyu-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "featured": {
+   "id": 86,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-featured-298477168.webp",
+   "w": 2400,
+   "h": 1800
+  },
+  "img-owakudani-hakone": {
+   "id": 87,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-img-owakudani-hakone.webp",
+   "w": 1600,
+   "h": 1200
+  },
+  "img-hakone-yumoto": {
+   "id": 88,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-img-hakone-yumoto.webp",
+   "w": 1600,
+   "h": 1200
+  },
+  "img-hakone-autumn": {
+   "id": 90,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-img-hakone-autumn-1.webp",
+   "w": 1600,
+   "h": 1067
+  },
+  "img-hakone-tozan-railway": {
+   "id": 91,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-img-hakone-tozan-railway.webp",
+   "w": 1600,
+   "h": 1071
+  },
+  "img-hakone-shrine": {
+   "id": 92,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/ryokan-with-private-onsen-hakone-img-hakone-shrine.webp",
+   "w": 1600,
+   "h": 1142
+  }
+ },
+ "post_id": 93
+}

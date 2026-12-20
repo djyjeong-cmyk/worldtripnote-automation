@@ -1,0 +1,407 @@
+{
+ "media": {
+  "hotel-parnas-hotel-jeju": {
+   "id": 833,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-parnas-hotel-jeju.webp",
+   "w": 2048,
+   "h": 1533
+  },
+  "hotel-parnas-hotel-jeju-g1": {
+   "id": 834,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-parnas-hotel-jeju-g1.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-parnas-hotel-jeju-g2": {
+   "id": 835,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-parnas-hotel-jeju-g2.webp",
+   "w": 900,
+   "h": 653
+  },
+  "hotel-parnas-hotel-jeju-g3": {
+   "id": 836,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-parnas-hotel-jeju-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-the-shilla-jeju": {
+   "id": 837,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-the-shilla-jeju.webp",
+   "w": 2048,
+   "h": 1364
+  },
+  "hotel-the-shilla-jeju-g1": {
+   "id": 838,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-the-shilla-jeju-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-the-shilla-jeju-g2": {
+   "id": 839,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-the-shilla-jeju-g2.webp",
+   "w": 900,
+   "h": 599
+  },
+  "hotel-the-shilla-jeju-g3": {
+   "id": 840,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-the-shilla-jeju-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-lotte-jeju": {
+   "id": 841,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-lotte-jeju.webp",
+   "w": 1365,
+   "h": 2048
+  },
+  "hotel-lotte-jeju-g1": {
+   "id": 842,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-lotte-jeju-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-lotte-jeju-g2": {
+   "id": 843,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-lotte-jeju-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-lotte-jeju-g3": {
+   "id": 844,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-lotte-jeju-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hotelyeon": {
+   "id": 845,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-hotelyeon.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-hotelyeon-g1": {
+   "id": 846,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-hotelyeon-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hotelyeon-g2": {
+   "id": 847,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-hotelyeon-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hotelyeon-g3": {
+   "id": 848,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-hotelyeon-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-sumorum": {
+   "id": 849,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-sumorum.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-sumorum-g1": {
+   "id": 850,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-sumorum-g1.webp",
+   "w": 900,
+   "h": 599
+  },
+  "hotel-sumorum-g2": {
+   "id": 851,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-sumorum-g2.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-sumorum-g3": {
+   "id": 852,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-sumorum-g3.webp",
+   "w": 900,
+   "h": 579
+  },
+  "hotel-seogwipo-kal": {
+   "id": 853,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-seogwipo-kal.webp",
+   "w": 2048,
+   "h": 1566
+  },
+  "hotel-seogwipo-kal-g1": {
+   "id": 854,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-seogwipo-kal-g1.webp",
+   "w": 900,
+   "h": 472
+  },
+  "hotel-seogwipo-kal-g2": {
+   "id": 855,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-seogwipo-kal-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-seogwipo-kal-g3": {
+   "id": 856,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-seogwipo-kal-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-lotte-city-jeju": {
+   "id": 857,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-lotte-city-jeju.webp",
+   "w": 2048,
+   "h": 1152
+  },
+  "hotel-lotte-city-jeju-g1": {
+   "id": 858,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-lotte-city-jeju-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-lotte-city-jeju-g2": {
+   "id": 859,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-lotte-city-jeju-g2.webp",
+   "w": 900,
+   "h": 599
+  },
+  "hotel-lotte-city-jeju-g3": {
+   "id": 860,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-lotte-city-jeju-g3.webp",
+   "w": 900,
+   "h": 506
+  },
+  "hotel-grand-hyatt-jeju": {
+   "id": 861,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-grand-hyatt-jeju.webp",
+   "w": 2048,
+   "h": 1638
+  },
+  "hotel-grand-hyatt-jeju-g1": {
+   "id": 862,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-grand-hyatt-jeju-g1.webp",
+   "w": 461,
+   "h": 768
+  },
+  "hotel-grand-hyatt-jeju-g2": {
+   "id": 863,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-grand-hyatt-jeju-g2.webp",
+   "w": 900,
+   "h": 720
+  },
+  "hotel-grand-hyatt-jeju-g3": {
+   "id": 864,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-grand-hyatt-jeju-g3.webp",
+   "w": 900,
+   "h": 720
+  },
+  "hotel-bentimo-aen-rejideonseu-jeju": {
+   "id": 865,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-bentimo-aen-rejideonseu-jeju.webp",
+   "w": 2048,
+   "h": 1318
+  },
+  "hotel-bentimo-aen-rejideonseu-jeju-g1": {
+   "id": 866,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-bentimo-aen-rejideonseu-jeju-g1.webp",
+   "w": 900,
+   "h": 579
+  },
+  "hotel-bentimo-aen-rejideonseu-jeju-g2": {
+   "id": 867,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-bentimo-aen-rejideonseu-jeju-g2.webp",
+   "w": 900,
+   "h": 579
+  },
+  "hotel-bentimo-aen-rejideonseu-jeju-g3": {
+   "id": 868,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-bentimo-aen-rejideonseu-jeju-g3.webp",
+   "w": 900,
+   "h": 579
+  },
+  "hotel-urbanstay-jeju-yeondong": {
+   "id": 869,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-urbanstay-jeju-yeondong.webp",
+   "w": 2048,
+   "h": 1143
+  },
+  "hotel-urbanstay-jeju-yeondong-g1": {
+   "id": 870,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-urbanstay-jeju-yeondong-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-urbanstay-jeju-yeondong-g2": {
+   "id": 871,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-urbanstay-jeju-yeondong-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-urbanstay-jeju-yeondong-g3": {
+   "id": 872,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-urbanstay-jeju-yeondong-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-hanrimrijoteu": {
+   "id": 873,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-hanrimrijoteu.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-hanrimrijoteu-g1": {
+   "id": 874,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-hanrimrijoteu-g1.webp",
+   "w": 900,
+   "h": 540
+  },
+  "hotel-hanrimrijoteu-g2": {
+   "id": 875,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-hanrimrijoteu-g2.webp",
+   "w": 900,
+   "h": 570
+  },
+  "hotel-hanrimrijoteu-g3": {
+   "id": 876,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-hanrimrijoteu-g3.webp",
+   "w": 900,
+   "h": 609
+  },
+  "hotel-dainoseanohotel": {
+   "id": 877,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-dainoseanohotel.webp",
+   "w": 1279,
+   "h": 800
+  },
+  "hotel-dainoseanohotel-g1": {
+   "id": 878,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-dainoseanohotel-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-dainoseanohotel-g2": {
+   "id": 879,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-dainoseanohotel-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-dainoseanohotel-g3": {
+   "id": 880,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-dainoseanohotel-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hyuseuteigeumho": {
+   "id": 881,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-hyuseuteigeumho.webp",
+   "w": 540,
+   "h": 960
+  },
+  "hotel-hyuseuteigeumho-g1": {
+   "id": 882,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-hyuseuteigeumho-g1.webp",
+   "w": 900,
+   "h": 506
+  },
+  "hotel-hyuseuteigeumho-g2": {
+   "id": 883,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-hyuseuteigeumho-g2.webp",
+   "w": 432,
+   "h": 768
+  },
+  "hotel-hyuseuteigeumho-g3": {
+   "id": 884,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-hyuseuteigeumho-g3.webp",
+   "w": 900,
+   "h": 507
+  },
+  "hotel-playce-camp-jeju": {
+   "id": 885,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-playce-camp-jeju.webp",
+   "w": 1919,
+   "h": 1080
+  },
+  "hotel-playce-camp-jeju-g1": {
+   "id": 886,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-playce-camp-jeju-g1.webp",
+   "w": 900,
+   "h": 633
+  },
+  "hotel-playce-camp-jeju-g2": {
+   "id": 887,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-playce-camp-jeju-g2.webp",
+   "w": 900,
+   "h": 633
+  },
+  "hotel-playce-camp-jeju-g3": {
+   "id": 888,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-playce-camp-jeju-g3.webp",
+   "w": 900,
+   "h": 633
+  },
+  "hotel-haevichi": {
+   "id": 889,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-haevichi.webp",
+   "w": 2048,
+   "h": 1540
+  },
+  "hotel-haevichi-g1": {
+   "id": 890,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-haevichi-g1.webp",
+   "w": 900,
+   "h": 610
+  },
+  "hotel-haevichi-g2": {
+   "id": 891,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-haevichi-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-haevichi-g3": {
+   "id": 892,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-hotel-haevichi-g3.webp",
+   "w": 900,
+   "h": 684
+  },
+  "featured": {
+   "id": 893,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-featured-458347079.webp",
+   "w": 2400,
+   "h": 1600
+  },
+  "img-jungmun-saekdal-beach": {
+   "id": 894,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-img-jungmun-saekdal-beach.webp",
+   "w": 940,
+   "h": 626
+  },
+  "img-jeju-airport": {
+   "id": 895,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-img-jeju-airport.webp",
+   "w": 1600,
+   "h": 1200
+  },
+  "img-hyeopjae-beach": {
+   "id": 896,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-img-hyeopjae-beach.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "img-seongsan-ilchulbong": {
+   "id": 897,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-img-seongsan-ilchulbong.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "img-cheonjiyeon-falls": {
+   "id": 899,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-img-cheonjiyeon-falls.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "img-jeju-canola-flower-field": {
+   "id": 900,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/where-to-stay-in-jeju-img-jeju-canola-flower-field.webp",
+   "w": 940,
+   "h": 626
+  }
+ },
+ "post_id": 898
+}

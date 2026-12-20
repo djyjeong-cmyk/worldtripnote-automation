@@ -4,6 +4,7 @@
     python3 sites/worldtripnote/automation/daily.py build <slug>      # photos/render/qa for <slug>, -ja, -zh-tw
     python3 sites/worldtripnote/automation/daily.py publish <slug>    # upload all built editions, update calendar
     python3 sites/worldtripnote/automation/daily.py fail <slug> <why> # mark a topic failed (skipped next time)
+    Add --site japanstaypicks (first argument) to work on Japan Stay Picks instead (its own calendar, specs and briefs).
 
 Publishing needs WTN_WP_USER and WTN_WP_APP_PASSWORD (environment or sites/worldtripnote/.env); photos use TOURAPI_KEY.
 AUTO_PUBLISH=true makes the posts live; otherwise they stay drafts for a person to check. Output never prints secrets.
@@ -20,13 +21,28 @@ HERE = Path(__file__).resolve().parent
 SITE = HERE.parent
 ROOT = HERE.parents[2]
 PIPE = SITE / 'pipeline'
-SPECS = PIPE / 'specs'
-CAL = HERE / 'calendar.json'
-LANGS = ('ja', 'zh-tw')
+# Sites that share this runner. Each has its own topic calendar, spec folder, briefs and translated editions.
+SITES = {
+    'worldtripnote': {'specs': PIPE / 'specs', 'cal': HERE / 'calendar.json', 'langs': ('ja', 'zh-tw'), 'briefs': HERE,
+                      'always': ['hotels-in-myeongdong', 'hotels-near-incheon-airport'],
+                      'languages': '<Japanese | Traditional Chinese (Taiwan)>'},
+    'japanstaypicks': {'specs': ROOT / 'sites/japanstaypicks/pipeline/specs', 'cal': ROOT / 'sites/japanstaypicks/automation/calendar.json',
+                       'langs': ('zh-tw',), 'briefs': ROOT / 'sites/japanstaypicks/automation',
+                       'always': ['ryokan-with-private-onsen-hakone'], 'languages': 'Traditional Chinese (Taiwan)'},
+}
+SITE_KEY = 'worldtripnote'
+if len(sys.argv) > 2 and sys.argv[1] == '--site':
+    SITE_KEY = sys.argv[2]
+    del sys.argv[1:3]
+CFG = SITES[SITE_KEY]
+SPECS, CAL, BRIEFS = CFG['specs'], CFG['cal'], CFG['briefs']
+# Translated editions to build and publish; a site's calendar can switch them off ("langs": []) while it is new.
+_cal_langs = json.loads(CAL.read_text(encoding='utf-8')).get('langs') if CAL.exists() else None
+LANGS = tuple(_cal_langs) if _cal_langs is not None else CFG['langs']
 
 
 def say(msg):
-    print(f'[wtn] {msg}', flush=True)
+    print(f'[{SITE_KEY}] {msg}', flush=True)
 
 
 def load_cal():
@@ -38,7 +54,7 @@ def save_cal(cal):
 
 
 def published_slugs(cal):
-    return ['hotels-in-myeongdong', 'hotels-near-incheon-airport'] + [
+    return CFG['always'] + [
         x['slug'] for x in cal['queue'] if x.get('status') in ('drafted', 'published')]
 
 
@@ -54,13 +70,16 @@ def cmd_next():
     if not item:
         say('calendar is empty: nothing to write today')
         return 0
-    brief = (HERE / 'prompt-write.md').read_text(encoding='utf-8').format(
+    brief = (BRIEFS / 'prompt-write.md').read_text(encoding='utf-8').format(
         **item, today=datetime.date.today().isoformat(), published=', '.join(published_slugs(cal)))
     print(json.dumps(item, ensure_ascii=False))
     print('\n' + brief)
-    print('\n--- translation brief (for each of ja, zh-tw) ---\n')
-    print((HERE / 'prompt-translate.md').read_text(encoding='utf-8').format(slug=item['slug'], lang='<lang>',
-                                                                            language='<Japanese | Traditional Chinese (Taiwan)>'))
+    if not LANGS:
+        print('\n--- no translated editions for this site yet: write the English spec only ---')
+        return 0
+    print(f'\n--- translation brief (for each of {", ".join(LANGS)}) ---\n')
+    print((BRIEFS / 'prompt-translate.md').read_text(encoding='utf-8').format(
+        slug=item['slug'], lang=LANGS[0] if len(LANGS) == 1 else '<lang>', language=CFG['languages']))
     return 0
 
 
@@ -107,6 +126,7 @@ def cmd_publish(slug):
     if live:
         sys.path.insert(0, str(PIPE))
         import wtn as w  # noqa: E402
+        w.set_site(SITE_KEY)  # the other site's WordPress, not World Trip Note's
         wp = w.WPClient()
         for pid in ids:
             p = wp.req('POST', f'/wp/v2/posts/{pid}', {'status': 'publish'})

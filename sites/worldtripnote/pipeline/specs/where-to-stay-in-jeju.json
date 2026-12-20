@@ -1,0 +1,1013 @@
+{
+ "slug": "where-to-stay-in-jeju",
+ "title": "Where to Stay in Jeju: Best Areas & 15 Best Hotels by Budget (2027)",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "jeju",
+ "keyword": "where to stay in jeju",
+ "checked": "2026-12-20",
+ "agoda_city": "jeju-island-kr",
+ "excerpt": "Where to stay in Jeju: Jungmun, Jeju City, Seogwipo, Aewol and Seongsan compared, plus the 15 best hotels in Jeju for every budget.",
+ "summary": [
+  "Jungmun is the best area to stay in Jeju for most first-time visitors; Jeju City is best for short trips and no car.",
+  "Parnas Hotel Jeju is the best hotel overall; The Shilla Jeju is the best luxury stay; Hotel Yeon is the highest rated.",
+  "Stay in Seongsan for the sunrise and Udo Island, and in Aewol or Hyeopjae for cafes and beaches."
+ ],
+ "cta": {
+  "label": "Compare hotels in Jeju",
+  "search": "Jungmun Tourist Complex, Jeju",
+  "button": "See hotels in Jungmun",
+  "note": "Resorts fill up first in summer and on Korean holidays."
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/458347079.jpg?k=4bef89af5aeba9a19a4cc1cd0c1676252984c8ce60e1413badba54b8cbf81516",
+  "alt": "The Grand Sumorum pool deck above the sea on the south coast of Jeju",
+  "credit": "Photo: The Grand Sumorum"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>The best place to stay in Jeju for most first-time visitors is Jungmun on the south coast, for its beach resorts and nearby sights, or Jeju City if you have a short trip, an early flight or no car.</strong> Our top picks are Parnas Hotel Jeju for a beachfront resort in Jungmun, Hotel Yeon for a small, top-rated stay above Seogwipo harbor, and LOTTE CITY HOTEL Jeju Airport for an easy first or last night by the airport. Head to Seongsan in the east for the sunrise peak, and to Aewol or Hyeopjae in the west for cafes and the island's clearest water."
+  },
+  {
+   "t": "p",
+   "text": "Jeju is a volcanic island about an hour's flight from Seoul, and it is much bigger than most visitors expect: driving from the airport in the north to Seongsan in the east or Jungmun in the south takes about an hour. Where you sleep decides how much of your trip you spend in the car, so this guide compares the five areas that matter, then picks the 15 best hotels in Jeju across every budget, all rated 8 or higher by guests with hundreds of reviews."
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "How we chose",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "Short on time? Where to stay in Jeju",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "Best overall",
+     "hotel": "Parnas Hotel Jeju"
+    },
+    {
+     "icon": "💎",
+     "label": "Best luxury",
+     "hotel": "The Shilla Jeju"
+    },
+    {
+     "icon": "👨‍👩‍👧",
+     "label": "Best for families",
+     "hotel": "Lotte Hotel Jeju"
+    },
+    {
+     "icon": "⭐",
+     "label": "Highest rated",
+     "hotel": "Hotel Yeon"
+    },
+    {
+     "icon": "✈️",
+     "label": "Best near the airport",
+     "hotel": "LOTTE CITY HOTEL Jeju Airport"
+    },
+    {
+     "icon": "🌅",
+     "label": "Best for Seongsan sunrise",
+     "hotel": "Hotel HueStay-KeumHo"
+    },
+    {
+     "icon": "💰",
+     "label": "Best on a budget",
+     "hotel": "Urbanstay Jeju Airport"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Jeju hotels at a glance"
+  },
+  {
+   "t": "p",
+   "text": "All 15 hotels in one table. Tap a name to check live prices and availability for your dates."
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "Jeju",
+   "hotels": "all",
+   "lat": 33.37,
+   "lng": 126.58,
+   "zoom": "10",
+   "height": "560",
+   "lead": "Every hotel in this guide on one map, with photos, guest ratings and live prices. Jeju City and the airport are at the top, Aewol and Hyeopjae on the left, Jungmun and Seogwipo along the bottom and Seongsan on the right:"
+  },
+  {
+   "t": "h2",
+   "text": "Where to stay in Jeju: the best areas compared"
+  },
+  {
+   "t": "p",
+   "text": "Jeju has two cities, Jeju City in the north and Seogwipo in the south, with Mount Hallasan in the middle and small towns and beaches all around the coast. There is no subway, so most visitors rent a car or join tours. The simple rule: stay near the part of the island you most want to see, and move once if your trip is longer than three nights."
+  },
+  {
+   "t": "compare",
+   "title": "Jeju City, Jungmun, Seogwipo, the west or the east?",
+   "items": [
+    {
+     "name": "Jungmun",
+     "label": "Best for first visits and resorts",
+     "best": true,
+     "search": "Jungmun Tourist Complex, Jeju",
+     "specs": {
+      "Vibe": "Resort hotels above a surf beach",
+      "Hotels": "Mostly luxury resorts",
+      "From the airport": "About 50 min by car"
+     },
+     "pros": [
+      "Jeju's best big resorts, pools and beach",
+      "Close to waterfalls, cliffs and the south coast"
+     ],
+     "cons": [
+      "Few cheap options",
+      "Quiet at night; you will eat at hotels or drive"
+     ],
+     "button": "See hotels in Jungmun"
+    },
+    {
+     "name": "Jeju City",
+     "label": "Best for short trips and no car",
+     "search": "Jeju City, Jeju",
+     "specs": {
+      "Vibe": "Busy city by the airport",
+      "Hotels": "Every budget, many new builds",
+      "From the airport": "5 to 15 min"
+     },
+     "pros": [
+      "Closest to the airport and the main bus terminal",
+      "Lots of restaurants, markets and shops"
+     ],
+     "cons": [
+      "No beach resort feel",
+      "About an hour from the south and east coasts"
+     ],
+     "button": "See hotels in Jeju City"
+    },
+    {
+     "name": "Seogwipo",
+     "label": "Best for value on the south coast",
+     "search": "Seogwipo City, Jeju",
+     "specs": {
+      "Vibe": "Small harbor town with waterfalls",
+      "Hotels": "Boutique stays and older resorts",
+      "From the airport": "About 1 hour"
+     },
+     "pros": [
+      "Walk to Olle Market and waterfalls",
+      "Good mid-range and boutique hotels"
+     ],
+     "cons": [
+      "Far from the airport",
+      "Fewer big resorts than Jungmun"
+     ],
+     "button": "See hotels in Seogwipo"
+    },
+    {
+     "name": "Aewol and Hyeopjae (west)",
+     "label": "Best for cafes and beaches",
+     "search": "Aewol, Jeju",
+     "specs": {
+      "Vibe": "Seaside cafes and white-sand beaches",
+      "Hotels": "Small hotels and pensions",
+      "From the airport": "25 to 45 min"
+     },
+     "pros": [
+      "Hyeopjae and Geumneung beaches",
+      "Sunset views and the coastal road"
+     ],
+     "cons": [
+      "A car is close to essential",
+      "Few full-service hotels"
+     ],
+     "button": "See hotels in Aewol"
+    },
+    {
+     "name": "Seongsan and Pyoseon (east)",
+     "label": "Best for sunrise and nature",
+     "search": "Seongsan, Jeju",
+     "specs": {
+      "Vibe": "Fishing towns, volcanic peaks and quiet beaches",
+      "Hotels": "Budget hotels and a few resorts",
+      "From the airport": "About 1 hour"
+     },
+     "pros": [
+      "Walk to Seongsan Ilchulbong for sunrise",
+      "Ferry to Udo Island nearby"
+     ],
+     "cons": [
+      "Far from everything else",
+      "Limited dining at night"
+     ],
+     "button": "See hotels in Seongsan"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Our advice for a first visit: with three nights or fewer, pick one base, Jungmun if you want a resort and Jeju City if you want convenience. With four nights or more, split your stay between the north or east and the south, so no day starts with a long drive. Stay in Seongsan for one night if watching the sunrise from Seongsan Ilchulbong is on your list."
+  },
+  {
+   "t": "img",
+   "query": "Jungmun Saekdal Beach|중문색달해수욕장",
+   "alt": "Jungmun Saekdal Beach below the resort hotels on the south coast of Jeju"
+  },
+  {
+   "t": "h2",
+   "text": "Best hotels in Jungmun"
+  },
+  {
+   "t": "p",
+   "text": "Jungmun Tourist Complex is Jeju's resort zone: a row of big hotels on a cliff above Jungmun Saekdal Beach, with Cheonjeyeon Falls, the Jusangjeolli basalt cliffs and the Teddy Bear Museum all within a short drive or walk. These three are the best of them."
+  },
+  {
+   "t": "hotel",
+   "badge": "Top pick",
+   "booking": "parnas-hotel-jeju",
+   "price": "$$$$",
+   "rating": "9.1",
+   "highlight": "Beachfront, cleanliness 9.5",
+   "area": "Jungmun, short walk to Jungmun Beach",
+   "reasons": [
+    "Rated 9.1 across 700+ reviews; cleanliness and comfort 9.5",
+    "Indoor and outdoor pools, spa and seven restaurants",
+    "Private terrace in every room, sea or mountain views"
+   ],
+   "name": "Parnas Hotel Jeju",
+   "hcid": 855838,
+   "lat": 33.24494,
+   "lng": 126.40575,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/501438163.jpg?k=bb216f4e16a9d55cf27129c3bbc09d892fbe3fe782a2867f400a28df97177e97",
+   "photo_alt": "Parnas Hotel Jeju from the air, above Jungmun Beach",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/501438803.jpg?k=356ecda2bb5e51b5b760e1c713e304e2a72e772747f3928c2c02abc16d2331bb",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/501434446.jpg?k=d89833239ac58cff272ce905e0fa36d35119dfb735a92d9f924ccff0d941810d",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/501438847.jpg?k=0764f09c17a4e53e7c861fa8ea20d8f335ff3b6042d25aa2fef733de1c272af1"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Parnas Hotel Jeju is our top pick for where to stay in Jeju. It sits right above Jungmun Beach, under five minutes on foot from the sand, and every room has its own terrace with a sea or mountain view. The hotel has large indoor and outdoor pools, a spa, a bakery and a convenience store, and guests single out the breakfast buffet and the modern West Building."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests rate cleanliness and comfort 9.5 and the staff and facilities 9.4, and they keep mentioning the pool and the views. The weak spot is value for money (8.4): it is one of the most expensive hotels on the island, so compare rates on your dates and look for offers that include breakfast."
+  },
+  {
+   "t": "take",
+   "text": "the best all-round hotel in Jeju, with a beachfront setting and excellent facilities."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best luxury",
+   "booking": "the-shilla-jeju",
+   "price": "$$$$",
+   "rating": "8.9",
+   "highlight": "Staff 9.4, cliffside gardens",
+   "area": "Jungmun, 10 min walk to Jungmun Beach",
+   "reasons": [
+    "Rated 8.9 across 380+ reviews; staff, cleanliness and comfort 9.4",
+    "Indoor and outdoor pools open year-round, plus a hot tub",
+    "Free kids' playroom and stroller rental"
+   ],
+   "name": "The Shilla Jeju",
+   "hcid": 263159,
+   "lat": 33.24774,
+   "lng": 126.40786,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/260997076.jpg?k=f1971daaf53668b34e4baaa14ed11bc96b80c187ad7eeb82f7c7db3b1bc28317",
+   "photo_alt": "The palm-lined outdoor pool at The Shilla Jeju",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/325242825.jpg?k=e05c061071807c14cf2021a92528077df9782cdd6c075114a5dc57a1d34d1e39",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/185346784.jpg?k=8373c8a2f26898d907d182aac6a0603002cd00cd8886fe596c049e53ee9c4432",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/459464323.jpg?k=a5d1d4963b84a2f95969806a9b526bc820049829421a4d9e4e0733019236546d"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "The Shilla Jeju is the island's classic luxury resort, set in gardens on the cliff above Jungmun Beach with paths down to the sand. It has six restaurants, heated pools that stay open all year and a kids' playroom, and guests describe the service, from the front door to the concierge, as the best they have had in Korea."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Staff, cleanliness and comfort are all 9.4, and reviews praise the food, the walking paths and the English-speaking concierge. The downsides: value for money is 8.1, and some guests found the pool area small for such a big resort."
+  },
+  {
+   "t": "take",
+   "text": "the best luxury hotel in Jeju if service matters most to you."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best for families",
+   "booking": "lotte-jeju",
+   "price": "$$$",
+   "rating": "9.1",
+   "highlight": "Kids' pool and playroom, staff 9.3",
+   "area": "Jungmun, next to the beach path",
+   "reasons": [
+    "Rated 9.1 across 730+ reviews; comfort 9.4, staff and cleanliness 9.3",
+    "Outdoor pool free for guests, kids' pool and playroom",
+    "Balconies with ocean or mountain views; airport shuttle"
+   ],
+   "name": "Lotte Hotel Jeju",
+   "hcid": 235139,
+   "lat": 33.24811,
+   "lng": 126.41055,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/626207166.jpg?k=6455eb05e77db3bb7e2cbe69fceeb08066380d8bb1eb063920d46546f5ded66c",
+   "photo_alt": "Lotte Hotel Jeju and its outdoor pool in Jungmun",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/845784087.jpg?k=48e174337f772d898ef27cb00f3dd0e68970760655a734aece9df30c71f8b7fd",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/596216850.jpg?k=8ba601b1730b31288033b12dc5a6c76d60361619aef2d3f61c154a3cb1edfb94",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/308904762.jpg?k=d209df3aaa78b334ba56d13e30fc02bd7a5af1b73cd50912d5eb5374dbfaa44c"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Lotte Hotel Jeju is the most family-friendly of the Jungmun resorts. Its outdoor pool is free for guests, there is a kids' pool, a playroom and free stroller rental, and the grounds are big enough to keep children busy on a rainy day. Rooms are spacious, with balconies, bathrobes and free bottled water."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests rate comfort 9.4 and praise the breakfast, the restaurants and the grounds. Things to know: the indoor pool, gym and sauna cost extra, and value for money is the lowest score at 8.5."
+  },
+  {
+   "t": "take",
+   "text": "the best resort in Jeju for families with young children."
+  },
+  {
+   "t": "map",
+   "name": "Jungmun",
+   "lat": 33.247,
+   "lng": 126.41,
+   "zoom": 15
+  },
+  {
+   "t": "img",
+   "query": "Cheonjiyeon Falls|천지연폭포",
+   "alt": "Cheonjiyeon Falls in Seogwipo, Jeju"
+  },
+  {
+   "t": "h2",
+   "text": "Best hotels in Seogwipo"
+  },
+  {
+   "t": "p",
+   "text": "Seogwipo is the small, friendly city on the south coast, about 20 minutes east of Jungmun by car. You can walk to Olle Market, Cheonjiyeon Falls, Jeongbang Falls and the harbor, and hotels here are better value than in Jungmun. It is also a good base for the east and south without a long drive."
+  },
+  {
+   "t": "hotel",
+   "badge": "Highest rated",
+   "booking": "hotelyeon",
+   "price": "$$",
+   "rating": "9.3",
+   "highlight": "Highest rated: staff 9.7, harbor views",
+   "area": "Seogwipo, above the harbor near Saeseom Bridge",
+   "reasons": [
+    "Rated 9.3 across 970+ reviews; staff 9.7, comfort 9.5",
+    "Breakfast basket delivered to your room",
+    "Balconies with harbor views, record players and snacks in rooms"
+   ],
+   "name": "Hotel Yeon",
+   "hcid": 12033382,
+   "lat": 33.24399,
+   "lng": 126.56215,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/565112386.jpg?k=0f359479eccc23005c74b287fe04f77e396b616db03d17c39be03667fbcebf12",
+   "photo_alt": "Breakfast basket on a balcony overlooking Seogwipo harbor at Hotel Yeon",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/576066728.jpg?k=be743b0dc610ec11d880a3821f413071db495c522e4e402786bf6da83ae02912",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/565112553.jpg?k=30da1fb8660d9c9cef0884158fc6aff24f1a3957a787d3184fd01a4cd884e6a2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/565112414.jpg?k=195259bb4a9e1d91b4954cad285fd06392c89232cbd0c567ed993e8ccfcfdb5c"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Hotel Yeon is a small boutique hotel on the hill above Seogwipo harbor and the highest-rated hotel in this guide. Rooms are cozy and full of thoughtful touches, including a record player, snacks and a balcony, and breakfast arrives in a basket you can eat looking out at the boats. The harbor, Saeseom Bridge and the waterfalls are a short walk away."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Staff 9.7 and comfort 9.5 are outstanding, and many guests say the view is the best in Seogwipo; several have come back. It is a small place without a pool, gym or restaurant, so it suits couples more than families, and guests recommend taking the ocean-view upgrade if it is offered."
+  },
+  {
+   "t": "take",
+   "text": "the best small hotel in Jeju, with a view and service that guests rave about."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best pool for the price",
+   "booking": "sumorum",
+   "price": "$$",
+   "rating": "8.8",
+   "highlight": "Infinity pool above the sea",
+   "area": "Gangjeong, on the coast west of Seogwipo",
+   "reasons": [
+    "Rated 8.8 across 1,200+ reviews; comfort 9.2, cleanliness 9.1",
+    "Warm infinity pool and hot tub facing the ocean",
+    "Sea-view rooms with big windows; restaurant with breakfast"
+   ],
+   "name": "The Grand Sumorum",
+   "hcid": 813326,
+   "lat": 33.23267,
+   "lng": 126.51019,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/458347079.jpg?k=4bef89af5aeba9a19a4cc1cd0c1676252984c8ce60e1413badba54b8cbf81516",
+   "photo_alt": "The Grand Sumorum pool deck above the sea in Seogwipo",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/448006007.jpg?k=552bb6b438162ae415dbf48eac7d67d61c90f2a4e901d617efe96d256f051ef5",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514926838.jpg?k=4fecb1ee45c4eee438a771c375a782816595ff65b43d91ad3c6f8a33c07d1479",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/266577050.jpg?k=9fa4e1e0967c02a36c0d33416f3827102d504596c4a5a5a146ec56dc98470fa8"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "The Grand Sumorum is a resort on the coast between Jungmun and Seogwipo, best known for its warm infinity pool that looks straight out to sea. Rooms are spacious with large windows, many facing the ocean, and the Olle trail runs along the waterfront outside."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests love the pool, the views and the breakfast, with comfort 9.2 and Wi-Fi 9.6. The location score (8.8) reflects that it is not in a town: you will need a car or taxi for most restaurants and sights."
+  },
+  {
+   "t": "take",
+   "text": "the best value pool resort on the south coast."
+  },
+  {
+   "t": "hotel",
+   "badge": "Classic resort",
+   "booking": "seogwipo-kal",
+   "price": "$$",
+   "rating": "8.4",
+   "highlight": "Sea-view gardens, staff 9.2",
+   "area": "Seogwipo, on the coast east of the harbor",
+   "reasons": [
+    "Rated 8.4 across 630+ reviews; staff 9.2, comfort 8.9",
+    "Indoor and outdoor pools, sauna and gardens by the sea",
+    "8 min drive to Cheonjiyeon Falls"
+   ],
+   "name": "Seogwipo KAL Hotel",
+   "hcid": 486990,
+   "lat": 33.24612,
+   "lng": 126.58167,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/145255564.jpg?k=81be481131fc161e9b7bc3af1ea4d7d870437fe85ac2351d51e5306515cf1814",
+   "photo_alt": "Seogwipo KAL Hotel and its gardens above the sea",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/110334253.jpg?k=734a9c1661f205e0e71b872a40623fcf66474784a1666ec8ed2fc51c359dc40f",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/110266212.jpg?k=21b46ab129ec50ed0ceb9cb0a53fb1f9ce81f598920b51d1fed01d82a2ec0826",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/171419218.jpg?k=4acb856c988e772f262fdab5f8bce29ba0f27f4e4c724329caacb5bff52f586b"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Seogwipo KAL Hotel is an older resort with one of the best settings in the city: big gardens running down to the sea, with views of Hallasan on the other side. It has indoor and outdoor pools and a sauna, and guests often mention free upgrades to ocean-view rooms."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests praise the staff (9.2), the gardens and the views at a fair price. The building is not new, and facilities score only 7.8, so expect dated rooms; one guest also found the buffet the only, and pricey, dining choice."
+  },
+  {
+   "t": "take",
+   "text": "a good-value classic resort in Seogwipo if the setting matters more than modern rooms."
+  },
+  {
+   "t": "map",
+   "name": "Seogwipo",
+   "lat": 33.244,
+   "lng": 126.562,
+   "zoom": 14
+  },
+  {
+   "t": "img",
+   "query": "Jeju Airport|제주국제공항",
+   "alt": "Jeju International Airport, the main gateway to Jeju Island"
+  },
+  {
+   "t": "h2",
+   "text": "Best hotels in Jeju City and near the airport"
+  },
+  {
+   "t": "p",
+   "text": "Jeju City is where you land, and the Yeon-dong and Nohyeong-dong districts 5 to 15 minutes from the airport have the island's best choice of hotels, restaurants and shops. Stay here on your first or last night, or for the whole trip if you plan to use buses and tours instead of a car."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best near the airport",
+   "booking": "lotte-city-jeju",
+   "price": "$$",
+   "rating": "8.6",
+   "highlight": "Airport drop-off, rooftop pool",
+   "area": "Yeon-dong, about 10 min from the airport",
+   "reasons": [
+    "Rated 8.6 across 2,000+ reviews; location 9.2, comfort 9.1",
+    "Rooftop outdoor pool, sauna and fitness center",
+    "Drop-off service to the airport; tour pickups from the hotel"
+   ],
+   "name": "LOTTE CITY HOTEL Jeju Airport",
+   "hcid": 894485,
+   "lat": 33.49062,
+   "lng": 126.48658,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/235842067.jpg?k=469c9462e039fff032ea8a523700d69a8bab67c79c763d66d10bec1bf11b7d5b",
+   "photo_alt": "A guest room with a balcony at LOTTE CITY HOTEL Jeju Airport",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/467900645.jpg?k=aec097e39649c4789574ba0dd3f88200b7b12b36c56f7a379be46d973af7d7aa",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/211745533.jpg?k=dd63810fe2a420b02f5636d356d47a3068c325e7cd00373b64c0c2f8473fa7a2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/211745450.jpg?k=4c1d54a8f6713a0e3d780453d93577538f06b8dbec9ed87f2eb7773506e40ea9"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "LOTTE CITY HOTEL Jeju Airport is the most-reviewed hotel in Jeju City and the easiest first or last night on the island. It offers a drop-off to the airport, many day tours pick up at the hotel, and breakfast is served on the 22nd floor with views of the sea. Restaurants and shops are all around."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests praise the location (9.2), the friendly staff and the view from the breakfast room. The pool area and steam room cost extra, and value for money is 8.4."
+  },
+  {
+   "t": "take",
+   "text": "the best hotel near Jeju Airport for an easy arrival or departure."
+  },
+  {
+   "t": "hotel",
+   "badge": "City luxury",
+   "booking": "grand-hyatt-jeju",
+   "price": "$$$",
+   "rating": "8.9",
+   "highlight": "Pools, spa, casino and mall",
+   "area": "Nohyeong-dong, about 10 min from the airport",
+   "reasons": [
+    "Rated 8.9 across 1,200+ reviews; comfort 9.4, cleanliness 9.3",
+    "Indoor pool and year-round outdoor pool, spa and gym",
+    "Mall, restaurants and casino in the same complex"
+   ],
+   "name": "Grand Hyatt Jeju",
+   "hcid": 6782322,
+   "lat": 33.48521,
+   "lng": 126.48164,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/640259990.jpg?k=98cf0d7371335a34a04173963bd3ab298e2326246bff047fc918fb09c46c098a",
+   "photo_alt": "The outdoor pool with ocean views at Grand Hyatt Jeju",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/587375032.jpg?k=823e172fdae468b7933874f210976dcde805236cf1c9d63da099a5672a2b153c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/640259993.jpg?k=9a86b292860e3bcd742395c86c3a05e4e92f7bd28aa6b9ac5e08d97a60c22585",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/640259996.jpg?k=b90a28ec41ca4d05069fd08454484227141248693e42c94312abbc3e9f29796a"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Grand Hyatt Jeju is the big luxury hotel in Jeju City, in a tower complex with a mall, a casino and many restaurants. Rooms are spacious with city or ocean views, there are indoor and outdoor pools, and the airport is about ten minutes away."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Comfort is 9.4, and guests like the room layout, the beds and the view from the upper floors. Value for money is the lowest score (8.6), and it is a city hotel rather than a beach resort."
+  },
+  {
+   "t": "take",
+   "text": "the best luxury hotel in Jeju City, ideal if you want resort facilities near the airport."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best value",
+   "booking": "bentimo-aen-rejideonseu-jeju",
+   "price": "$",
+   "rating": "8.9",
+   "highlight": "Value 9.2, 2,300+ reviews",
+   "area": "Yeon-dong, about 2 km from the airport",
+   "reasons": [
+    "Rated 8.9 across 2,300+ reviews; cleanliness 9.3, staff and value 9.2",
+    "Family rooms and residence units with a living room",
+    "Airport shuttle and free parking"
+   ],
+   "name": "Ventimo Hotel & Residence Jeju",
+   "hcid": 7035359,
+   "lat": 33.49346,
+   "lng": 126.4938,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/512530183.jpg?k=320004a09bb694f2b65da094f81ebf9854344f52d8256bfc1f2587d75f2c2c53",
+   "photo_alt": "A twin room at Ventimo Hotel & Residence Jeju",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/284600543.jpg?k=72ffad00dc26256b579a8ebec83be62946f0556fad89ca451117f665d2e64a70",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/677155924.jpg?k=d840474f840af89e6705adfd620c01387c293c739466a482e7788542a29dbd65",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/677155881.jpg?k=341112efe8f61f80deaa6742d4c2187b1b38542c414e815c035a3ca1c3ee9cc4"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Ventimo Hotel & Residence Jeju is the most-reviewed hotel on this list and one of the best values in Jeju City. It is a modern hotel close to the airport with family rooms and residence units, an airport shuttle and free parking, and plenty of restaurants nearby."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Cleanliness 9.3, staff 9.2 and value 9.2 are all strong. Guests note that standard rooms have only a small fridge, not a kitchen, and the towels are small."
+  },
+  {
+   "t": "take",
+   "text": "the best-value hotel near Jeju Airport, especially for families."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best budget",
+   "booking": "urbanstay-jeju-yeondong",
+   "price": "$",
+   "rating": "9.0",
+   "highlight": "Kitchen and washer in every unit",
+   "area": "Yeon-dong shopping street",
+   "reasons": [
+    "Rated 9.0 across 470+ reviews; comfort and location 9.4",
+    "Apartment-style studios with a kitchen, washer and dryer",
+    "Self check-in, free parking and a convenience store downstairs"
+   ],
+   "name": "Urbanstay Jeju Airport",
+   "hcid": 8859842,
+   "lat": 33.48559,
+   "lng": 126.48947,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/880107667.jpg?k=36f732c9fa93d045e21566ef4c7b269400cf7dc033b452410e9a9877945d04fe",
+   "photo_alt": "A studio with a kitchen at Urbanstay Jeju Airport",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/379443666.jpg?k=ad6c745832ca4e97aea3f844edb32642e9eb44c13d72b3eec550f30aaad2dad0",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/397872854.jpg?k=7fe610e81f4d37d622aaf29d17800cdabbec2dbd6aaad8bcff4fb5635177cc46",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/459860307.jpg?k=26b055bb32b024727813dcc81c102bfe6c0e713a6e2824a598e240e9e9d117fc"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Urbanstay Jeju Airport is an apartment-style stay on a busy shopping street in Yeon-dong, with studios that include a kitchen and a washer and dryer, which makes laundry easy in the middle of a trip. Check-in is self-service, and buses stop nearby."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Comfort and location are both 9.4, and guests like the well-equipped rooms and the shops and restaurants downstairs. Staff (8.8) is its lowest score, since there is no full front desk."
+  },
+  {
+   "t": "take",
+   "text": "the best budget choice in Jeju City, with a kitchen and laundry."
+  },
+  {
+   "t": "img",
+   "query": "Hyeopjae Beach|협재해수욕장",
+   "alt": "Clear turquoise water at Hyeopjae Beach on the west coast of Jeju"
+  },
+  {
+   "t": "h2",
+   "text": "Best hotels in the west: Aewol and Hyeopjae"
+  },
+  {
+   "t": "p",
+   "text": "The west coast is Jeju's cafe coast. Aewol, 25 minutes from the airport, is lined with seaside cafes and sunset views, and Hyeopjae and Geumneung beaches further west have white sand and the clearest water on the island. Hallim Park and the green tea fields of O'sulloc are nearby. Most places to stay are small, so these two are the best larger hotels."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best for Hyeopjae",
+   "booking": "hanrimrijoteu",
+   "price": "$",
+   "rating": "8.7",
+   "highlight": "Spacious rooms, staff 9.5",
+   "area": "Hallim, about 2 km from Hyeopjae Beach",
+   "reasons": [
+    "Rated 8.7 across 220+ reviews; staff 9.5, cleanliness and comfort 9.2",
+    "Seasonal outdoor pool, restaurant and minimarket",
+    "Large rooms with a dining area and fridge; free parking"
+   ],
+   "name": "Hallim Resort",
+   "hcid": 8117947,
+   "lat": 33.3893,
+   "lng": 126.2498,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/944205080.jpg?k=0c58794564cc53303f769b56f958565ec90eb07df7de23b8d48d3bcf2f14e223",
+   "photo_alt": "Hallim Resort from the air, near the west coast of Jeju",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/695253785.jpg?k=ec88f0a1c92b812de770ace4fffcf5a083bf6e912a6046189aee179dabdf5be6",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/695263642.jpg?k=46e2e05adb507ad951957cf7163f41df86001e840f83f28d9ae8323a23bf4c85",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/695272416.jpg?k=63644498ba666be8f85bb4fe7bdb5b0554a0a0da20fc0e2bf813dafdcd00368e"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Hallim Resort is a good-value base near Hyeopjae Beach, with big, bright rooms that have a dining area, fridge and microwave, a seasonal outdoor pool and a minimarket on site. Hallim Park is close by."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Staff 9.5 and cleanliness 9.2 stand out, and guests call the rooms spacious and the breakfast good value. Location scores 8.4: the beach is about 2 km away, so you will want a car."
+  },
+  {
+   "t": "take",
+   "text": "the best value base for Hyeopjae Beach and the west coast."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best for Aewol",
+   "booking": "dainoseanohotel",
+   "price": "$$",
+   "rating": "8.3",
+   "highlight": "Rooftop pool on the Aewol coast",
+   "area": "Aewol coastal road",
+   "reasons": [
+    "Rated 8.3 across 210+ reviews; location 8.9, staff 8.8",
+    "Rooftop pool, fitness room and kids' club",
+    "Sea-view rooms, some with hot tubs"
+   ],
+   "name": "Dyne Oceano Hotel",
+   "hcid": 3298309,
+   "lat": 33.47822,
+   "lng": 126.36656,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/922760035.jpg?k=b586f1454807b893e091b0cb76368cb68d776ffa6bae2fcd52d3eebdec5497a1",
+   "photo_alt": "Dyne Oceano Hotel on the Aewol coast at sunset",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/898420402.jpg?k=cdd8faf51eb2fa79455cdaae8355b67bec045411086e6497f35f57bb5574b99e",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/898437426.jpg?k=6fe6e2d3704bd37477b5a322d53358fe433be0c51f9790638260634c24f5f99d",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/898437046.jpg?k=ef585f67a20529d27b350e56fb577ee7c1db0befe4c4f02658798175dac8ef09"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Dyne Oceano Hotel is a modern hotel on the Aewol coastal road with a rooftop pool and sea-view rooms, some with their own hot tub. It is about 25 minutes from the airport, which makes it a good first night if you pick up a rental car."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests like the views, the rooftop pool and the big bathrooms, with location rated 8.9. Its scores are the lowest in this guide (cleanliness and facilities 8.3), so read recent reviews before you book."
+  },
+  {
+   "t": "take",
+   "text": "the best hotel for Aewol's cafes and sunsets."
+  },
+  {
+   "t": "img",
+   "query": "Seongsan Ilchulbong|성산일출봉",
+   "alt": "Seongsan Ilchulbong crater rising from the sea on the east coast of Jeju"
+  },
+  {
+   "t": "h2",
+   "text": "Best hotels in the east: Seongsan and Pyoseon"
+  },
+  {
+   "t": "p",
+   "text": "The east is Jeju's wildest corner. Seongsan Ilchulbong, a crater rising from the sea, is the island's famous sunrise spot, ferries leave from Seongsan Port for Udo Island, and the haenyeo women divers still work the coast. Pyoseon, 25 minutes south, has a wide, shallow beach and Seongeup Folk Village nearby."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best for sunrise",
+   "booking": "hyuseuteigeumho",
+   "price": "$",
+   "rating": "8.7",
+   "highlight": "Location 9.8, walk to Ilchulbong",
+   "area": "Seongsan town, short walk to Seongsan Ilchulbong",
+   "reasons": [
+    "Rated 8.7 across 340+ reviews; location 9.8, value 9.3",
+    "Adults-only rooms with kettle and coffee maker",
+    "Restaurant on site; free parking and EV charging"
+   ],
+   "name": "Hotel HueStay-KeumHo",
+   "hcid": 6908518,
+   "lat": 33.46223,
+   "lng": 126.93384,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/282429720.jpg?k=a84f814a635790e54b9b5479e6e3f4554589911ef564d878373c525254d591c8",
+   "photo_alt": "A guest room at Hotel HueStay-KeumHo in Seongsan",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/282429804.jpg?k=fa39679576748dc3d56cf8fb63a8eeaf0166a0e24e35e9e768c8652cce90a381",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/282429723.jpg?k=83f153c405a5eab3976f3c025c626ad86a358a559351d1c2e445c9a1c9017c84",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/282429927.jpg?k=f56283418f159fa014074511a3bb7cf5f848ea8c6f959b6a61b76ee8a078e0b0"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Hotel HueStay-KeumHo is a simple, clean hotel in Seongsan town, within walking distance of the Seongsan Ilchulbong entrance, so you can be on the crater for sunrise without driving. Restaurants, supermarkets and the bus stop are close by."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Location scores 9.8 and value 9.3, and guests call it quiet and clean. Facilities (8.6) are basic, with no pool or gym, and the hotel is adults-only, so it does not work for families with children."
+  },
+  {
+   "t": "take",
+   "text": "the best budget hotel in Seongsan for watching the sunrise."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best for young travelers",
+   "booking": "playce-camp-jeju",
+   "price": "$",
+   "rating": "8.6",
+   "highlight": "Staff 9.4, views of Ilchulbong",
+   "area": "Seongsan, 2 km from Seongsan Ilchulbong",
+   "reasons": [
+    "Rated 8.6 across 350+ reviews; staff 9.4, value 9.0",
+    "Three restaurants, cafe, bar and laundry on site",
+    "Some rooms look out to Seongsan Ilchulbong"
+   ],
+   "name": "Playce Camp Jeju",
+   "hcid": 2313211,
+   "lat": 33.44984,
+   "lng": 126.91832,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/610810251.jpg?k=a6c853c701cf3b9cf8d1dd6a4d68dcbe6a33ca1fc984c83c39071c105765c92d",
+   "photo_alt": "Playce Camp Jeju and Seongsan town by the sea",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/240086434.jpg?k=84443d898f735f841f0afab769fc6f2bb99261005c84398039cf8bc880b3850c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/240086445.jpg?k=b9042476c73d43de355b6e8e12e96ff27521236650073a10c5d9a4d125e68d3e",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/240086440.jpg?k=c498ad6f814bf033f05f4503259129516931301e19361571eefbda39e9db3d52"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Playce Camp Jeju is a lively, design-led hotel in Seongsan with an industrial style, a cafe, restaurants, a bar and events, popular with younger travelers. Some rooms look out to Seongsan Ilchulbong, and bike rental is available."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Staff 9.4 and Wi-Fi 9.5 lead the scores, and guests love the atmosphere and the projector in the rooms. It can be lively, so light sleepers may prefer a quieter hotel."
+  },
+  {
+   "t": "take",
+   "text": "the most fun place to stay in Seongsan."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best east coast resort",
+   "booking": "haevichi",
+   "price": "$$$",
+   "rating": "8.8",
+   "highlight": "Beachfront, heated pools",
+   "area": "Pyoseon, beside Pyoseon Beach",
+   "reasons": [
+    "Rated 8.8 across 310+ reviews; comfort 9.4, staff and cleanliness 9.3",
+    "Three pools including a heated outdoor pool, plus spa",
+    "About 70% of rooms face the ocean; five restaurants"
+   ],
+   "name": "Haevichi Hotel & Resort Jeju",
+   "hcid": 543850,
+   "lat": 33.32162,
+   "lng": 126.84438,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/918340999.jpg?k=261dd8d7b67d75274245348b8bbe27b1f1389c34e992126d539f7cdc0c0bbf57",
+   "photo_alt": "Haevichi Hotel & Resort Jeju and its pools beside the sea",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/918341002.jpg?k=3f5d03d28427ae510c8eb637cca6b72598cfadaf7f7402d5ac7b018759ed2c97",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/870132264.jpg?k=0abe960df2e14639eb0394e67e87629c26a5bb4852a4535afd3e164f53b84a50",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/870132381.jpg?k=99259c23b1828f022e4aafb2db35d4440a72be93e54e29bc130c57bd4503f1f1"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Haevichi Hotel & Resort Jeju is the only big luxury resort on the east coast, on the beach at Pyoseon, about 25 minutes south of Seongsan. Most rooms face the ocean, the outdoor pool is heated, and there are five restaurants, a spa and a golf course."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Comfort is 9.4, and guests praise the pools, the room size and the renovated rooms, which make it good for families. Value (8.1) and location (8.6) are the low points: it is far from the airport and the south coast."
+  },
+  {
+   "t": "take",
+   "text": "the best resort in eastern Jeju for a relaxing beach stay."
+  },
+  {
+   "t": "h2",
+   "text": "Best place to stay in Jeju for your type of trip"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>First visit:</strong> Parnas Hotel Jeju or Lotte Hotel Jeju in Jungmun.",
+    "<strong>Couples:</strong> Hotel Yeon in Seogwipo, or The Shilla Jeju for a luxury treat.",
+    "<strong>On a budget:</strong> Urbanstay Jeju Airport, Ventimo Hotel & Residence Jeju or Hallim Resort.",
+    "<strong>Families with kids:</strong> Lotte Hotel Jeju, The Shilla Jeju or Haevichi Hotel & Resort Jeju.",
+    "<strong>No car:</strong> LOTTE CITY HOTEL Jeju Airport, near the airport bus and tour pickups.",
+    "<strong>Sunrise at Seongsan Ilchulbong:</strong> Hotel HueStay-KeumHo or Playce Camp Jeju.",
+    "<strong>Beaches and cafes:</strong> Hallim Resort near Hyeopjae or Dyne Oceano Hotel in Aewol.",
+    "<strong>Early flight:</strong> Ventimo Hotel & Residence Jeju or LOTTE CITY HOTEL Jeju Airport."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "How many nights do you need in Jeju?"
+  },
+  {
+   "t": "p",
+   "text": "Three to four nights is ideal for a first visit. Spend one day in the east (Seongsan Ilchulbong, Udo Island and the haenyeo), one in the south (Cheonjiyeon and Jeongbang falls, Jusangjeolli cliffs and Olle Market), and one in the west (Hyeopjae Beach, Hallim Park and O'sulloc tea fields). Add a day for hiking Hallasan if you are fit."
+  },
+  {
+   "t": "p",
+   "text": "A good split for four nights: one night in Seongsan, two in Jungmun or Seogwipo, and a last night in Jeju City before your flight. With only two nights, stay in Jungmun or Seogwipo and join one tour of each coast."
+  },
+  {
+   "t": "h2",
+   "text": "How to get to Jeju and around"
+  },
+  {
+   "t": "p",
+   "text": "<strong>Getting there:</strong> Jeju International Airport has dozens of flights a day from Seoul Gimpo, one of the busiest air routes in the world, and the trip takes about an hour; Busan and other Korean cities have direct flights too. If you fly in from Japan or Taiwan, check for direct flights to Jeju, which can save a connection through Seoul."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Renting a car:</strong> a car is the easiest way to see Jeju, and most visitors drive. Most rental companies run free shuttle buses from the airport to their offices nearby. You need a license that is valid in Korea, usually your home license plus an International Driving Permit; check the rules for your country before you go."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Without a car:</strong> airport limousine buses link the airport with the Jungmun resort hotels and Seogwipo, and regular buses cover the coast, though they are slow. Day tours with hotel pickup, or a private taxi tour, are the best way to see the east and west in a day. Check current bus routes and times with Visit Jeju before you travel."
+  },
+  {
+   "t": "h2",
+   "text": "Jeju tours worth booking"
+  },
+  {
+   "t": "p",
+   "text": "Jeju's highlights are spread around the coast, and buses between them can take hours. If you are not renting a car, these well-reviewed tours cover each side of the island in a day with pickup."
+  },
+  {
+   "t": "tour",
+   "badge": "Most popular day tour",
+   "name": "Jeju: Eastern UNESCO Day Tour with Seongsan and Haenyeo",
+   "duration": "10 hours",
+   "rating": "2,300+ reviews on GetYourGuide",
+   "url": "https://www.getyourguide.com/jeju-province-l32347/jeju-eastern-jeju-unesco-spots-day-tour-t608456/",
+   "reasons": [
+    "Seongsan Ilchulbong, haenyeo divers and the east coast in one day",
+    "Pickup available, so no car needed",
+    "The most-reviewed Jeju tour on GetYourGuide"
+   ]
+  },
+  {
+   "t": "tour",
+   "badge": "Best for the west and south",
+   "name": "Jeju: Western and Southern Sightseeing Day Tour",
+   "duration": "10 hours",
+   "rating": "1,400+ reviews on GetYourGuide",
+   "url": "https://www.getyourguide.com/jeju-province-l32347/jeju-western-and-southern-sightseeing-day-tour-t517264/",
+   "reasons": [
+    "Beaches, waterfalls and cliffs of the west and south coasts",
+    "Pickup available",
+    "Pairs well with the east tour for a full island loop"
+   ]
+  },
+  {
+   "t": "tour",
+   "badge": "Best private option",
+   "name": "Jeju: Private Taxi Tour with an English-Speaking Driver Guide",
+   "duration": "8 hours",
+   "rating": "200+ reviews on GetYourGuide",
+   "url": "https://www.getyourguide.com/jeju-island-l247946/jeju-private-taxi-tour-with-english-speaking-guide-driver-t1093482/",
+   "reasons": [
+    "Your own car and driver, up to four people",
+    "Choose your own stops and pace",
+    "A good alternative to renting a car for families"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Traveling on from Jeju? See our guides to <a href=\"/where-to-stay-in-busan/\">where to stay in Busan</a> and <a href=\"/where-to-stay-in-gyeongju/\">where to stay in Gyeongju</a>. Starting or ending in Seoul? See our <a href=\"/cheap-hotels-in-seoul/\">cheap hotels in Seoul</a> and <a href=\"/hotels-in-myeongdong/\">Myeongdong hotels</a> guides."
+  },
+  {
+   "t": "img",
+   "query": "Jeju canola flower field|유채꽃",
+   "alt": "Yellow canola flower fields in spring on Jeju Island"
+  },
+  {
+   "t": "h2",
+   "text": "When to visit Jeju"
+  },
+  {
+   "t": "p",
+   "text": "Spring (April to May) and autumn (September to November) are the best times to visit Jeju, with mild weather, canola flowers in spring and silver grass in autumn. Summer is beach season, hot and humid, with the busiest and most expensive hotels in late July and August and a risk of typhoons into September."
+  },
+  {
+   "t": "p",
+   "text": "Winter is windy and cool but often clear, with snow on Hallasan and citrus season in full swing, and it is the cheapest time for resort rooms. Korean holidays, especially Chuseok in autumn and summer weekends, fill hotels fast, so book a refundable rate early if your dates are fixed."
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "Split your stay",
+   "text": "Jeju is about an hour across in most directions, so a split stay saves hours in the car. A good plan for four nights: one night in Seongsan for the sunrise and Udo, two in Jungmun or Seogwipo for the south coast, and one in Jeju City near the airport before your flight."
+  },
+  {
+   "t": "faq",
+   "title": "Where to stay in Jeju: FAQ",
+   "items": [
+    {
+     "q": "What is the best area to stay in Jeju?",
+     "a": "Jungmun is the best area for most first-time visitors, with Jeju's best resorts and the south coast sights nearby. Jeju City is best for short trips, early flights and travel without a car."
+    },
+    {
+     "q": "What is the best hotel in Jeju?",
+     "a": "Parnas Hotel Jeju, rated 9.1 above Jungmun Beach, is our top pick. The Shilla Jeju is the best luxury resort, and Hotel Yeon in Seogwipo is the highest rated at 9.3."
+    },
+    {
+     "q": "Is it better to stay in Jeju City or Seogwipo?",
+     "a": "Stay in Jeju City for convenience, the airport and lots of restaurants. Stay in Seogwipo or Jungmun for the beaches, waterfalls and resort hotels of the south coast."
+    },
+    {
+     "q": "Do I need a car in Jeju?",
+     "a": "A car makes Jeju much easier, because sights are spread around the coast. Without one, stay in Jeju City or Jungmun, and use airport buses, taxis and day tours with pickup."
+    },
+    {
+     "q": "Where should I stay in Jeju for Seongsan Ilchulbong?",
+     "a": "Stay in Seongsan town. Hotel HueStay-KeumHo is within walking distance of the entrance, and Playce Camp Jeju is about 2 km away."
+    },
+    {
+     "q": "Where should I stay near Jeju Airport?",
+     "a": "LOTTE CITY HOTEL Jeju Airport offers an airport drop-off, Ventimo Hotel & Residence Jeju has an airport shuttle, and Grand Hyatt Jeju is the luxury choice, all about 10 minutes away."
+    },
+    {
+     "q": "How many days do you need in Jeju?",
+     "a": "Three to four days is ideal: one each for the east, south and west coasts, and an extra day for Hallasan or Udo Island."
+    },
+    {
+     "q": "What is the cheapest good area to stay in Jeju?",
+     "a": "Jeju City and Seogwipo have the best-value hotels. Urbanstay Jeju Airport and Ventimo Hotel & Residence Jeju are our budget picks near the airport."
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

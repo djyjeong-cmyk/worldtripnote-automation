@@ -18,13 +18,18 @@ FILES = [
     f'{W}/automation/daily.py', f'{W}/automation/prompt-write.md', f'{W}/automation/prompt-translate.md',
     f'{W}/automation/calendar.json', f'{W}/automation/secret_scan.py', f'{W}/automation/sync_public.py',
     'output/worldtripnote-build/agoda-urls.json',
+    'sites/japanstaypicks/automation/calendar.json', 'sites/japanstaypicks/automation/prompt-write.md',
+    'sites/japanstaypicks/automation/prompt-translate.md',
 ]
 GLOBS = [f'{W}/pipeline/specs/*.json', 'output/worldtripnote-build/*/published.json',
-         'output/worldtripnote-build/*/photos.json']
+         'output/worldtripnote-build/*/photos.json',
+         'sites/japanstaypicks/pipeline/specs/*.json', 'output/japanstaypicks-build/*/published.json',
+         'output/japanstaypicks-build/*/photos.json']
 EXTRA = {  # generated files: path in repo -> content
     'requirements.txt': 'Pillow>=10\n',
     '.gitignore': '.env\n*.env\n**/auth.json\n__pycache__/\noutput/wtn-daily/\noutput/worldtripnote-build/*/img/\n'
-                  'output/worldtripnote-build/*/post.html\noutput/worldtripnote-build/*/picks.jpg\n.DS_Store\n',
+                  'output/worldtripnote-build/*/post.html\noutput/worldtripnote-build/*/picks.jpg\n.DS_Store\n'
+                  'output/japanstaypicks-build/*/img/\noutput/japanstaypicks-build/*/post.html\noutput/japanstaypicks-build/*/picks.jpg\n',
     'README.md': '# World Trip Note automation\n\nDaily post pipeline for worldtripnote.com: a topic calendar, '
                  'a Claude cloud scheduled task that writes JSON specs, and a Python renderer/QA/publisher.\n'
                  'Secrets live only in the cloud environment variables, never in this repository. See sites/worldtripnote/pipeline/WRITER.md.\n',
@@ -34,15 +39,20 @@ EXTRA = {  # generated files: path in repo -> content
 def merge_calendar():
     """The cloud runner updates calendar.json in the repo; pull its statuses back before copying over it."""
     import json
-    src, dst = SRC / W / 'automation/calendar.json', DST / W / 'automation/calendar.json'
-    if not dst.exists():
+    for rel in (f'{W}/automation/calendar.json', 'sites/japanstaypicks/automation/calendar.json'):
+        merge_one(SRC / rel, DST / rel)
+
+
+def merge_one(src, dst):
+    import json
+    if not dst.exists() or not src.exists():
         return
     remote = {x['slug']: x for x in json.loads(dst.read_text(encoding='utf-8')).get('queue', [])}
     cal = json.loads(src.read_text(encoding='utf-8'))
     for x in cal['queue']:
         r = remote.get(x['slug'])
         if r and x.get('status') == 'queued' and r.get('status') != 'queued':
-            x.update({k: v for k, v in r.items() if k in ('status', 'date', 'ids', 'reason', 'by')})
+            x.update({k: v for k, v in r.items() if k in ('status', 'date', 'ids', 'post_ids', 'published', 'reason', 'by')})
     src.write_text(json.dumps(cal, ensure_ascii=False, indent=1), encoding='utf-8')
 
 

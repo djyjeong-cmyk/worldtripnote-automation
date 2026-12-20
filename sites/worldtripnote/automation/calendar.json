@@ -269,7 +269,13 @@
    "angle": "Top 25 things to do in Seoul for first-timers: palaces, markets, Han River, N Seoul Tower, K-culture; link tickets/tours; covers top ten and fun things to do in seoul",
    "volume": 9900,
    "kd": "0",
-   "status": "queued"
+   "status": "published",
+   "post_ids": [
+    827,
+    828,
+    829
+   ],
+   "date": "2026-12-20"
   },
   {
    "keyword": "cherry blossom in korea",

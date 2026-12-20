@@ -286,7 +286,13 @@
    "volume": 2190,
    "kd": "0",
    "cpc": "1.31",
-   "status": "queued"
+   "status": "published",
+   "post_ids": [
+    926,
+    927,
+    928
+   ],
+   "date": "2026-12-20"
   },
   {
    "keyword": "t-money card",

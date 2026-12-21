@@ -1,0 +1,607 @@
+{
+ "hotel-sokokurawen-quan-tutayalu-guan": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-sokokurawen-quan-tutayalu-guan.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/229369502.jpg?k=27a3b9a858089a2dcfcc99662d392d254f26bda096598931b5c772ab827ce1cf",
+  "alt": "A tatami room with a low table at Onsen Guest House Tsutaya",
+  "credit": "Photo: Onsen Guest House Tsutaya",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-sokokurawen-quan-tutayalu-guan-g1": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-sokokurawen-quan-tutayalu-guan-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/795434762.jpg?k=a262ab79a14771923f4d93b4005e287857e096e3453318999c82b974b06f00f3",
+  "alt": "Onsen Guest House Tsutaya (1)",
+  "credit": "Photo: Onsen Guest House Tsutaya",
+  "hotel": true
+ },
+ "hotel-sokokurawen-quan-tutayalu-guan-g2": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-sokokurawen-quan-tutayalu-guan-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/240165913.jpg?k=3c135e25dfcd8fdd4eb1bdda104ec56f0e057339ef8b2e39a2c199806cea6ae9",
+  "alt": "Onsen Guest House Tsutaya (2)",
+  "credit": "Photo: Onsen Guest House Tsutaya",
+  "hotel": true
+ },
+ "hotel-sokokurawen-quan-tutayalu-guan-g3": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-sokokurawen-quan-tutayalu-guan-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/229369725.jpg?k=f65bd657e46f49d5a1fb61ff22985ab1adac3c36b27d0c968b7a485e8710c2c2",
+  "alt": "Onsen Guest House Tsutaya (3)",
+  "credit": "Photo: Onsen Guest House Tsutaya",
+  "hotel": true
+ },
+ "hotel-chou-tsumugi": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-chou-tsumugi.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/574551924.jpg?k=ae1badbe485300c63092d6d4f8dca036951277fb52a6ec7158545bb1c5e43951",
+  "alt": "A twin room with a mountain view at Hakone Gora Onsen Tsumugi",
+  "credit": "Photo: Hakone Gora Onsen Tsumugi",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-chou-tsumugi-g1": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-chou-tsumugi-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/216162309.jpg?k=9f872ea833c0912a9d0881588cc6fe10243463dc6e8a434d4f15ff317e1c11e5",
+  "alt": "Hakone Gora Onsen Tsumugi (1)",
+  "credit": "Photo: Hakone Gora Onsen Tsumugi",
+  "hotel": true
+ },
+ "hotel-chou-tsumugi-g2": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-chou-tsumugi-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/574670676.jpg?k=bda11993e0963217ca80cf44a94592902bbc0967d89e8603707737c925137682",
+  "alt": "Hakone Gora Onsen Tsumugi (2)",
+  "credit": "Photo: Hakone Gora Onsen Tsumugi",
+  "hotel": true
+ },
+ "hotel-chou-tsumugi-g3": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-chou-tsumugi-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/216162105.jpg?k=886c9bacbd6e73234318f1d2a7181bc5e6787275bbc1428c74c881d352a631d5",
+  "alt": "Hakone Gora Onsen Tsumugi (3)",
+  "credit": "Photo: Hakone Gora Onsen Tsumugi",
+  "hotel": true
+ },
+ "hotel-kasansui": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-kasansui.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/545829002.jpg?k=217fa73b53dd9db43fd9df0664af917879fd94962cc6855e244e9647d52f44cf",
+  "alt": "The indoor hot spring bath with big windows at Hotel Kasansui",
+  "credit": "Photo: Hakone Gora Onsen Hotel Kasansui",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-kasansui-g1": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-kasansui-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/408489670.jpg?k=f60e80dbe92c6b31ceea66523cb3d1beca181f8212a75fec74f4256480838f4d",
+  "alt": "Hakone Gora Onsen Hotel Kasansui (1)",
+  "credit": "Photo: Hakone Gora Onsen Hotel Kasansui",
+  "hotel": true
+ },
+ "hotel-kasansui-g2": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-kasansui-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/191762791.jpg?k=33d9fe615444cf82454da92a70770e7213bd07fa42e09fa3ff3b7cdebcb83847",
+  "alt": "Hakone Gora Onsen Hotel Kasansui (2)",
+  "credit": "Photo: Hakone Gora Onsen Hotel Kasansui",
+  "hotel": true
+ },
+ "hotel-kasansui-g3": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-kasansui-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/408489498.jpg?k=69f68b3b30c63f12f6237d2d096b4e16787d85f182e39e1ddea8ec86ef627ba8",
+  "alt": "Hakone Gora Onsen Hotel Kasansui (3)",
+  "credit": "Photo: Hakone Gora Onsen Hotel Kasansui",
+  "hotel": true
+ },
+ "hotel-hakone-sengokuhara-kougen-tenkei-hakone-sengokuhara-kougen-tian-jing": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-hakone-sengokuhara-kougen-tenkei-hakone-sengokuhara-kougen-tian-jing.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/910965229.jpg?k=31b01b7d5b11b0947aee1c5ec3a28c153c06033355ef950578c925e04568c87d",
+  "alt": "A tatami room with a balcony at Hakone Sengokuhara Kougen Tenkei",
+  "credit": "Photo: Hakone Sengokuhara Kougen Tenkei",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-hakone-sengokuhara-kougen-tenkei-hakone-sengokuhara-kougen-tian-jing-g1": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-hakone-sengokuhara-kougen-tenkei-hakone-sengokuhara-kougen-tian-jing-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/928555789.jpg?k=b75b39c233963c0d6d6f19bc83e8fc3e1ce2dd29f27d256afa5c75b10369adf0",
+  "alt": "Hakone Sengokuhara Kougen Tenkei (1)",
+  "credit": "Photo: Hakone Sengokuhara Kougen Tenkei",
+  "hotel": true
+ },
+ "hotel-hakone-sengokuhara-kougen-tenkei-hakone-sengokuhara-kougen-tian-jing-g2": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-hakone-sengokuhara-kougen-tenkei-hakone-sengokuhara-kougen-tian-jing-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/910965224.jpg?k=e6588149809b1359826739521d8b2efd5a779a24c3d72f2ef936f0afe5c5d342",
+  "alt": "Hakone Sengokuhara Kougen Tenkei (2)",
+  "credit": "Photo: Hakone Sengokuhara Kougen Tenkei",
+  "hotel": true
+ },
+ "hotel-hakone-sengokuhara-kougen-tenkei-hakone-sengokuhara-kougen-tian-jing-g3": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-hakone-sengokuhara-kougen-tenkei-hakone-sengokuhara-kougen-tian-jing-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/910965235.jpg?k=dfc9899b9c65df7dfb8a20a27354cd20d1d5c82a3d5ba7823903d4e00ea71ab7",
+  "alt": "Hakone Sengokuhara Kougen Tenkei (3)",
+  "credit": "Photo: Hakone Sengokuhara Kougen Tenkei",
+  "hotel": true
+ },
+ "hotel-indigo-hakone-gora": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-indigo-hakone-gora.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/626204976.jpg?k=257737b19ce72e861b8508e3a59ac0a3d8467b0d4feaaa697307d3ce54c8b422",
+  "alt": "A private hot spring bath on a balcony at Hotel Indigo Hakone Gora",
+  "credit": "Photo: Hotel Indigo Hakone Gora",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-indigo-hakone-gora-g1": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-indigo-hakone-gora-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/626206778.jpg?k=120331bed41f797215781ae41fb67a19df989d96b1944a9bd018f5a4e57dc3eb",
+  "alt": "Hotel Indigo Hakone Gora (1)",
+  "credit": "Photo: Hotel Indigo Hakone Gora",
+  "hotel": true
+ },
+ "hotel-indigo-hakone-gora-g2": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-indigo-hakone-gora-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/524700965.jpg?k=8e7e9be45dddc063880eb2cea20756e8817a6f709cb1d40837a84050918d3b14",
+  "alt": "Hotel Indigo Hakone Gora (2)",
+  "credit": "Photo: Hotel Indigo Hakone Gora",
+  "hotel": true
+ },
+ "hotel-indigo-hakone-gora-g3": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-indigo-hakone-gora-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/525024811.jpg?k=bfbe50922a2a7f8b9342e831ec064c9a886da3dd3eed7404fee98600afa09f7d",
+  "alt": "Hotel Indigo Hakone Gora (3)",
+  "credit": "Photo: Hotel Indigo Hakone Gora",
+  "hotel": true
+ },
+ "hotel-mizu-no-kaori": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-mizu-no-kaori.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/327912691.jpg?k=36e43165f74aa03195514e78b0323a384b3e3a8ba649b687c200bfa07da55f95",
+  "alt": "The open-air hot spring bath under a wooden roof at Mizu no Kaori",
+  "credit": "Photo: Mizu no Kaori",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-mizu-no-kaori-g1": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-mizu-no-kaori-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/120182534.jpg?k=023c1a2ef1446e87d269847400cdbdac889d20c675a23137fe92d162b32119e0",
+  "alt": "Mizu no Kaori (1)",
+  "credit": "Photo: Mizu no Kaori",
+  "hotel": true
+ },
+ "hotel-mizu-no-kaori-g2": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-mizu-no-kaori-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/120182484.jpg?k=e182d710f35934c6b1c4254bc4cbf018797cf02acff2a043c60196b1e995dedb",
+  "alt": "Mizu no Kaori (2)",
+  "credit": "Photo: Mizu no Kaori",
+  "hotel": true
+ },
+ "hotel-mizu-no-kaori-g3": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-mizu-no-kaori-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/327912840.jpg?k=78efa5b1042f3370bf521d4da11aef6580f3f236b518f367d5168f83ae595376",
+  "alt": "Mizu no Kaori (3)",
+  "credit": "Photo: Mizu no Kaori",
+  "hotel": true
+ },
+ "hotel-yuan-tang-huan-cui-lou-ben-guan-xiang-gen-ting1": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-yuan-tang-huan-cui-lou-ben-guan-xiang-gen-ting1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/877589773.jpg?k=c1cc752dcdfc70ed558fe7a81bc6dbe96289ad5ac74f86cf2f934964ee46c808",
+  "alt": "A tatami room with a wooden veranda over the river at Motoyu Kansuiro",
+  "credit": "Photo: Motoyu Kansuiro (Adults Only)",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-yuan-tang-huan-cui-lou-ben-guan-xiang-gen-ting1-g1": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-yuan-tang-huan-cui-lou-ben-guan-xiang-gen-ting1-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/877589672.jpg?k=e14c42ebc9fc971d1920a3b104cc775e2077eed9b38ec33d8f61597feebd9053",
+  "alt": "Motoyu Kansuiro (Adults Only) (1)",
+  "credit": "Photo: Motoyu Kansuiro (Adults Only)",
+  "hotel": true
+ },
+ "hotel-yuan-tang-huan-cui-lou-ben-guan-xiang-gen-ting1-g2": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-yuan-tang-huan-cui-lou-ben-guan-xiang-gen-ting1-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/877589736.jpg?k=195f803ce8be39d2c3ac8e0a1bceaccf01e6e9468254d4ae8f4c0a04eab1c40c",
+  "alt": "Motoyu Kansuiro (Adults Only) (2)",
+  "credit": "Photo: Motoyu Kansuiro (Adults Only)",
+  "hotel": true
+ },
+ "hotel-yuan-tang-huan-cui-lou-ben-guan-xiang-gen-ting1-g3": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-yuan-tang-huan-cui-lou-ben-guan-xiang-gen-ting1-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/877589788.jpg?k=79d36bc1e32d98c06aeb11ad76bdf9ed95157328702e870c6780c46b20dfad9b",
+  "alt": "Motoyu Kansuiro (Adults Only) (3)",
+  "credit": "Photo: Motoyu Kansuiro (Adults Only)",
+  "hotel": true
+ },
+ "hotel-hakone-gora-kaika": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-hakone-gora-kaika.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/943528017.jpg?k=e7f20e59b043b39cda519009be864f973797a8a49b83a6bce6a042d954d7f0a9",
+  "alt": "A private open-air hot spring tub on a room balcony at Hakone Gora KAIKA",
+  "credit": "Photo: Hakone Gora KAIKA",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-hakone-gora-kaika-g1": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-hakone-gora-kaika-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/909276039.jpg?k=80bcbe4f02b7a166928ee5da03a9d7a2e75bc90b2cbd3b943ee72bf1651f8e28",
+  "alt": "Hakone Gora KAIKA (1)",
+  "credit": "Photo: Hakone Gora KAIKA",
+  "hotel": true
+ },
+ "hotel-hakone-gora-kaika-g2": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-hakone-gora-kaika-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/909277052.jpg?k=ef2fec9995fc5b91ebda58ccb8e977d70a1660944575ff8ffd9feec11d6949df",
+  "alt": "Hakone Gora KAIKA (2)",
+  "credit": "Photo: Hakone Gora KAIKA",
+  "hotel": true
+ },
+ "hotel-hakone-gora-kaika-g3": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-hakone-gora-kaika-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/943528614.jpg?k=14745e42b6555559c432fa94065446975cd2c1e80d1e7a80e0bc536e01399fcf",
+  "alt": "Hakone Gora KAIKA (3)",
+  "credit": "Photo: Hakone Gora KAIKA",
+  "hotel": true
+ },
+ "hotel-xiang-gen-xing-noakari": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-xiang-gen-xing-noakari.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/106844469.jpg?k=53475b96cd914ca7020dcf6205590ab39c452ac4cbe3452e16126fb198d84006",
+  "alt": "A private open-air bath overlooking the Sengokuhara valley at Hakone Hoshi no Akari",
+  "credit": "Photo: Hakone Hoshi no Akari",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-xiang-gen-xing-noakari-g1": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-xiang-gen-xing-noakari-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/137248633.jpg?k=b2d10ea163005848672c1e4d376f9b25fcaebad368fa0e5e9cc496600df776bb",
+  "alt": "Hakone Hoshi no Akari (1)",
+  "credit": "Photo: Hakone Hoshi no Akari",
+  "hotel": true
+ },
+ "hotel-xiang-gen-xing-noakari-g2": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-xiang-gen-xing-noakari-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/137248637.jpg?k=eeb4d40e335698ff8b488bf182dbec61e8058dd4094fecb4d88b6989f2d84b61",
+  "alt": "Hakone Hoshi no Akari (2)",
+  "credit": "Photo: Hakone Hoshi no Akari",
+  "hotel": true
+ },
+ "hotel-xiang-gen-xing-noakari-g3": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-xiang-gen-xing-noakari-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/137245636.jpg?k=d932fbd0aac5a8f6020041848ae27fe21cb5df56a4007642132f837e602d9b68",
+  "alt": "Hakone Hoshi no Akari (3)",
+  "credit": "Photo: Hakone Hoshi no Akari",
+  "hotel": true
+ },
+ "hotel-hakone-suishoen": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-hakone-suishoen.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/849474919.jpg?k=b56ceff1d69d14e93706c190689ba4aac5e967f85a74a0a0f453885ef05e9610",
+  "alt": "A suite with its own hot spring bath on the terrace at Hakone Suishoen",
+  "credit": "Photo: Hakone Suishoen",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-hakone-suishoen-g1": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-hakone-suishoen-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/412931046.jpg?k=983bc03cd6e82854349bb5627954f0138fc86ddf502c905684629129a450762f",
+  "alt": "Hakone Suishoen (1)",
+  "credit": "Photo: Hakone Suishoen",
+  "hotel": true
+ },
+ "hotel-hakone-suishoen-g2": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-hakone-suishoen-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/412935096.jpg?k=f193c404a2528aa26488c68528cbac2a14ab9262dd41f16839e7b48e7295efb3",
+  "alt": "Hakone Suishoen (2)",
+  "credit": "Photo: Hakone Suishoen",
+  "hotel": true
+ },
+ "hotel-hakone-suishoen-g3": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-hakone-suishoen-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/849475315.jpg?k=c58905ffdbffb40e79f09ee2014b4e9dd251cb046af393987cb7c9f7a4f888bb",
+  "alt": "Hakone Suishoen (3)",
+  "credit": "Photo: Hakone Suishoen",
+  "hotel": true
+ },
+ "hotel-hakone-tsukino-yado-sara": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-hakone-tsukino-yado-sara.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/564759373.jpg?k=7111a6ff1d6b546fd845c26b17eb947a3561f886e75e5645afb2aaa688101185",
+  "alt": "A private open-air bath facing the forest in a room at Tsukino Yado Sara",
+  "credit": "Photo: Tsukino Yado Sara",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-hakone-tsukino-yado-sara-g1": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-hakone-tsukino-yado-sara-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/73037901.jpg?k=c17960e66cd2777036dcafeae918b3703fc37ab857a37d50702d1fa95df0442b",
+  "alt": "Tsukino Yado Sara (1)",
+  "credit": "Photo: Tsukino Yado Sara",
+  "hotel": true
+ },
+ "hotel-hakone-tsukino-yado-sara-g2": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-hakone-tsukino-yado-sara-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/564760911.jpg?k=6ee0f843297a5c21ce7f7b6bcffb0e5958f0af9c2f15a5c87ea12503edf051b2",
+  "alt": "Tsukino Yado Sara (2)",
+  "credit": "Photo: Tsukino Yado Sara",
+  "hotel": true
+ },
+ "hotel-hakone-tsukino-yado-sara-g3": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-hakone-tsukino-yado-sara-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/564760485.jpg?k=9706ca5a08eb528f3887e8ea0c9327a593375bb4c3ddf92dcde1c7698d3da7d3",
+  "alt": "Tsukino Yado Sara (3)",
+  "credit": "Photo: Tsukino Yado Sara",
+  "hotel": true
+ },
+ "hotel-tsukinoya": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-tsukinoya.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/233312574.jpg?k=9bf2372d8aa31539b60b7a185b20b1ff98c90791c187cdbcc5e8a50a9613d05c",
+  "alt": "A rock-lined hot spring bath at Tsukinoya, reserved for private use",
+  "credit": "Photo: Tsukinoya",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-tsukinoya-g1": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-tsukinoya-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/233312598.jpg?k=fed24b5c5f1f71321d6dba302cd4330ce80ff1be2ce9dd52b5eacc50410161f1",
+  "alt": "Tsukinoya (1)",
+  "credit": "Photo: Tsukinoya",
+  "hotel": true
+ },
+ "hotel-tsukinoya-g2": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-tsukinoya-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/233312595.jpg?k=2efb8978b1feea86e2c78daaf7adccfd33e738e331cc30020761045597f973d6",
+  "alt": "Tsukinoya (2)",
+  "credit": "Photo: Tsukinoya",
+  "hotel": true
+ },
+ "hotel-tsukinoya-g3": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-tsukinoya-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/233312679.jpg?k=5d5d4a2c4a8274fc4f624b17321e76ab50cefb0cdadf65dcd8b0e024141c644a",
+  "alt": "Tsukinoya (3)",
+  "credit": "Photo: Tsukinoya",
+  "hotel": true
+ },
+ "hotel-yusakaso": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-yusakaso.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/46930683.jpg?k=b572e5cec9fb605fcd52fe119acbcba27238e2abc55599ceaf8ebc3e7e2a7553",
+  "alt": "A small wooden hot spring bath with a garden view at Yusakaso",
+  "credit": "Photo: Onsen Ryokan Yusakaso",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-yusakaso-g1": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-yusakaso-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/857668233.jpg?k=789f6b2ada03a430f1282b4646357aab9c6449dd44f63fbccf51520a731b500d",
+  "alt": "Onsen Ryokan Yusakaso (1)",
+  "credit": "Photo: Onsen Ryokan Yusakaso",
+  "hotel": true
+ },
+ "hotel-yusakaso-g2": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-yusakaso-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/46930678.jpg?k=df5aae298b4123f42e3ede599edc584daf8f8a469926e27670645f6f5aa69522",
+  "alt": "Onsen Ryokan Yusakaso (2)",
+  "credit": "Photo: Onsen Ryokan Yusakaso",
+  "hotel": true
+ },
+ "hotel-yusakaso-g3": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-yusakaso-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/46930689.jpg?k=42997573cad4f7e8013a8739e18f18e3ca63c22eb7ed1dd4b5ca891a2b23a8f9",
+  "alt": "Onsen Ryokan Yusakaso (3)",
+  "credit": "Photo: Onsen Ryokan Yusakaso",
+  "hotel": true
+ },
+ "hotel-ichinoyu-honkan": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-ichinoyu-honkan.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/443503618.jpg?k=9ae76819aa69a3db22fcefaa3773e6c18a353549d5b4c815d5d72777d9132c18",
+  "alt": "A riverside tatami room at Ichinoyu Honkan",
+  "credit": "Photo: Ichinoyu Honkan",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-ichinoyu-honkan-g1": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-ichinoyu-honkan-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/443503814.jpg?k=3b2900a1cddaa52953f3f11de17860fcbe067af3cfec48cadb3883fdd4981511",
+  "alt": "Ichinoyu Honkan (1)",
+  "credit": "Photo: Ichinoyu Honkan",
+  "hotel": true
+ },
+ "hotel-ichinoyu-honkan-g2": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-ichinoyu-honkan-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/909681401.jpg?k=94a98f045473242940c6a5abc5f874b91f1a0406d6c6918e3045d6aa0d3d8468",
+  "alt": "Ichinoyu Honkan (2)",
+  "credit": "Photo: Ichinoyu Honkan",
+  "hotel": true
+ },
+ "hotel-ichinoyu-honkan-g3": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-ichinoyu-honkan-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/443503777.jpg?k=79bca88e6be97ef3c0235c6b345ffde02d2b62523f6afa62771a5a63805c373c",
+  "alt": "Ichinoyu Honkan (3)",
+  "credit": "Photo: Ichinoyu Honkan",
+  "hotel": true
+ },
+ "hotel-fujiya": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-fujiya.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/262889723.jpg?k=1e66a4332390b61d637871bbbedf4f3d3e08a12504a3dfa8d1d2f29f4b7d422a",
+  "alt": "A bright twin room with arched windows at The Fujiya Hotel",
+  "credit": "Photo: The Fujiya Hotel",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-fujiya-g1": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-fujiya-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/899312614.jpg?k=72f6605ae1590ace67f0b711553ff9e07dfd4f83c5482332ca3f58fb9bf07264",
+  "alt": "The Fujiya Hotel (1)",
+  "credit": "Photo: The Fujiya Hotel",
+  "hotel": true
+ },
+ "hotel-fujiya-g2": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-fujiya-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/783398096.jpg?k=1e33c8e715fa6c6b0798445220f26c2e8b8efab2b4179ac1e45d606fd69c34f8",
+  "alt": "The Fujiya Hotel (2)",
+  "credit": "Photo: The Fujiya Hotel",
+  "hotel": true
+ },
+ "hotel-fujiya-g3": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-fujiya-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/262890274.jpg?k=d19d71f42090ddd80925802623f53d64a6dc45d655470cd82f9889ef8b74d06a",
+  "alt": "The Fujiya Hotel (3)",
+  "credit": "Photo: The Fujiya Hotel",
+  "hotel": true
+ },
+ "hotel-nest-inn-hakone": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-nest-inn-hakone.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/260993227.jpg?k=e2cfac95e152b57b480c97cfb9011b4fe7d036901e3ab24441aceca3911e42ae",
+  "alt": "A twin room with floor-to-ceiling windows onto the forest at Hakone Retreat Före",
+  "credit": "Photo: Hakone Retreat Före",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-nest-inn-hakone-g1": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-nest-inn-hakone-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/260992752.jpg?k=11ca69b1d970b1a645b86b169bb8fe23b8ffb369655f3a2ffdd8792162adc7fa",
+  "alt": "Hakone Retreat Före (1)",
+  "credit": "Photo: Hakone Retreat Före",
+  "hotel": true
+ },
+ "hotel-nest-inn-hakone-g2": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-nest-inn-hakone-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/260992916.jpg?k=ead468d05b7d41855dd0c7bff5a34e9fb40e14b14e731ecbc15df116eec8ea3d",
+  "alt": "Hakone Retreat Före (2)",
+  "credit": "Photo: Hakone Retreat Före",
+  "hotel": true
+ },
+ "hotel-nest-inn-hakone-g3": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-nest-inn-hakone-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/260992234.jpg?k=b507cbc7129f858325637b0dd7ae371650ce7a816b6e12f8676ba4ef35f0f51e",
+  "alt": "Hakone Retreat Före (3)",
+  "credit": "Photo: Hakone Retreat Före",
+  "hotel": true
+ },
+ "hotel-hakone-ashinoko-hanaori": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-hakone-ashinoko-hanaori.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/137124613.jpg?k=9d84a31cdede5ba041d6790e4660a676a8dbe9f36b5aac8a307b4561da72e84c",
+  "alt": "A private open-air tub on a balcony at Hakone Ashinoko Hanaori",
+  "credit": "Photo: Hakone Ashinoko Hanaori",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-hakone-ashinoko-hanaori-g1": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-hakone-ashinoko-hanaori-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/111921968.jpg?k=99eab3d63079e901592c53b62c67155042f2097ff4bc6e14ab433f42d860efc4",
+  "alt": "Hakone Ashinoko Hanaori (1)",
+  "credit": "Photo: Hakone Ashinoko Hanaori",
+  "hotel": true
+ },
+ "hotel-hakone-ashinoko-hanaori-g2": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-hakone-ashinoko-hanaori-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/180819070.jpg?k=5fc53bcc2850273f31a3a7107e399696a0b1426942ca86678598df20c3be1639",
+  "alt": "Hakone Ashinoko Hanaori (2)",
+  "credit": "Photo: Hakone Ashinoko Hanaori",
+  "hotel": true
+ },
+ "hotel-hakone-ashinoko-hanaori-g3": {
+  "file": "tattoo-friendly-ryokan-hakone-hotel-hakone-ashinoko-hanaori-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/211153479.jpg?k=c8de3fe5290069b1d2146a5ce8c3cc843d2731ebcc43d902a1fff2d186b122c6",
+  "alt": "Hakone Ashinoko Hanaori (3)",
+  "credit": "Photo: Hakone Ashinoko Hanaori",
+  "hotel": true
+ },
+ "featured": {
+  "file": "tattoo-friendly-ryokan-hakone-featured-106844469.webp",
+  "query": "",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/106844469.jpg?k=53475b96cd914ca7020dcf6205590ab39c452ac4cbe3452e16126fb198d84006",
+  "alt": "A private open-air bath overlooking the Sengokuhara valley at Hakone Hoshi no Akari",
+  "credit": "Photo: Hakone Hoshi no Akari",
+  "source": "chosen",
+  "title": "A private open-air bath overlooking the Sengokuhara valley at Hakone Hoshi no Akari",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-hakone-yumoto": {
+  "file": "tattoo-friendly-ryokan-hakone-img-hakone-yumoto.webp",
+  "query": "Hakone-Yumoto",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Hakone-Yumoto_station_entrance_20090604.jpg/1920px-Hakone-Yumoto_station_entrance_20090604.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "The hot spring town of Hakone-Yumoto along the Hayakawa River",
+  "credit": "Photo: ja:User:お口チャック / CC BY 3.0 via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Hakone-Yumoto_station_entrance_20090604.jpg",
+  "license": "CC BY 3.0",
+  "modifiable": true,
+  "source": "commons",
+  "title": "Hakone-Yumoto station entrance 20090604.jpg"
+ }
+}

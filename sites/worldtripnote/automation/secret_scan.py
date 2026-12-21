@@ -14,7 +14,7 @@ ROOT = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().pare
 BAD_NAMES = re.compile(r'(^|/)(\.env(\..*)?|auth\.json|id_rsa.*|.*\.pem|.*\.p12|credentials.*\.json)$')
 PATTERNS = [
     (re.compile(r'-----BEGIN [A-Z ]*PRIVATE KEY-----'), 'private key'),
-    (re.compile(r'\b[a-zA-Z0-9]{4}( [a-zA-Z0-9]{4}){5}\b'), 'WordPress application password'),
+    (re.compile(r'\b(?=[a-zA-Z0-9 ]{0,28}(?:[0-9]|[a-zA-Z][A-Z]))[a-zA-Z0-9]{4}( [a-zA-Z0-9]{4}){5}\b'), 'WordPress application password'),
     (re.compile(r'\bgh[pousr]_[A-Za-z0-9]{30,}\b|\bgithub_pat_[A-Za-z0-9_]{40,}\b'), 'GitHub token'),
     (re.compile(r'\bsk-[A-Za-z0-9_-]{20,}\b'), 'API key'),
     (re.compile(r'"refresh_token"\s*:\s*"[^"]{20,}"'), 'OAuth refresh token'),

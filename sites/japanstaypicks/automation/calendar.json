@@ -197,8 +197,9 @@
    "destination": "takayama",
    "angle": "Best ryokan in Takayama old town, with private onsen options",
    "tier": "money",
-   "status": "queued",
-   "needs": "chrome (Booking facts)"
+   "status": "published",
+   "needs": "chrome (Booking facts)",
+   "published": "2026-12-22"
   },
   {
    "keyword": "takayama itinerary",

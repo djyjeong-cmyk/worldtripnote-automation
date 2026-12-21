@@ -320,7 +320,13 @@
    "volume": 3810,
    "kd": "0",
    "cpc": "0.87",
-   "status": "queued"
+   "status": "published",
+   "post_ids": [
+    971,
+    972,
+    973
+   ],
+   "date": "2026-12-21"
   },
   {
    "keyword": "ktx from seoul to busan",

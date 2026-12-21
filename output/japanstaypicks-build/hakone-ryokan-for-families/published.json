@@ -1,0 +1,161 @@
+{
+ "media": {
+  "hotel-hakone-kowakien-tenyu": {
+   "id": 287,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/hakone-ryokan-for-families-hotel-hakone-kowakien-tenyu.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-hakone-kowakien-tenyu-g1": {
+   "id": 288,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/hakone-ryokan-for-families-hotel-hakone-kowakien-tenyu-g1.webp",
+   "w": 900,
+   "h": 610
+  },
+  "hotel-hakone-kowakien-tenyu-g2": {
+   "id": 289,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/hakone-ryokan-for-families-hotel-hakone-kowakien-tenyu-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hakone-kowakien-tenyu-g3": {
+   "id": 290,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/hakone-ryokan-for-families-hotel-hakone-kowakien-tenyu-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-emblem-flow-hakone": {
+   "id": 291,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/hakone-ryokan-for-families-hotel-emblem-flow-hakone.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-emblem-flow-hakone-g1": {
+   "id": 292,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/hakone-ryokan-for-families-hotel-emblem-flow-hakone-g1.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-emblem-flow-hakone-g2": {
+   "id": 293,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/hakone-ryokan-for-families-hotel-emblem-flow-hakone-g2.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-emblem-flow-hakone-g3": {
+   "id": 294,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/hakone-ryokan-for-families-hotel-emblem-flow-hakone-g3.webp",
+   "w": 512,
+   "h": 768
+  },
+  "hotel-hakone-suimeiso": {
+   "id": 295,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/hakone-ryokan-for-families-hotel-hakone-suimeiso.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-hakone-suimeiso-g1": {
+   "id": 296,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/hakone-ryokan-for-families-hotel-hakone-suimeiso-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hakone-suimeiso-g2": {
+   "id": 297,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/hakone-ryokan-for-families-hotel-hakone-suimeiso-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hakone-suimeiso-g3": {
+   "id": 298,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/hakone-ryokan-for-families-hotel-hakone-suimeiso-g3.webp",
+   "w": 900,
+   "h": 604
+  },
+  "hotel-nol-hakone-myojindai": {
+   "id": 299,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/hakone-ryokan-for-families-hotel-nol-hakone-myojindai.webp",
+   "w": 1999,
+   "h": 1334
+  },
+  "hotel-nol-hakone-myojindai-g1": {
+   "id": 300,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/hakone-ryokan-for-families-hotel-nol-hakone-myojindai-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-nol-hakone-myojindai-g2": {
+   "id": 301,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/hakone-ryokan-for-families-hotel-nol-hakone-myojindai-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-nol-hakone-myojindai-g3": {
+   "id": 302,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/hakone-ryokan-for-families-hotel-nol-hakone-myojindai-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hakone-ashinoko-hanaori": {
+   "id": 303,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/hakone-ryokan-for-families-hotel-hakone-ashinoko-hanaori.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-hakone-ashinoko-hanaori-g1": {
+   "id": 304,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/hakone-ryokan-for-families-hotel-hakone-ashinoko-hanaori-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hakone-ashinoko-hanaori-g2": {
+   "id": 305,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/hakone-ryokan-for-families-hotel-hakone-ashinoko-hanaori-g2.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-hakone-ashinoko-hanaori-g3": {
+   "id": 306,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/hakone-ryokan-for-families-hotel-hakone-ashinoko-hanaori-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-rakuten-stay-terrace-xiang-gen-xiao-yong-gu": {
+   "id": 307,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/hakone-ryokan-for-families-hotel-rakuten-stay-terrace-xiang-gen-xiao-yong-gu.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-rakuten-stay-terrace-xiang-gen-xiao-yong-gu-g1": {
+   "id": 308,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/hakone-ryokan-for-families-hotel-rakuten-stay-terrace-xiang-gen-xiao-yong-gu-g1.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-rakuten-stay-terrace-xiang-gen-xiao-yong-gu-g2": {
+   "id": 309,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/hakone-ryokan-for-families-hotel-rakuten-stay-terrace-xiang-gen-xiao-yong-gu-g2.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-rakuten-stay-terrace-xiang-gen-xiao-yong-gu-g3": {
+   "id": 310,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/hakone-ryokan-for-families-hotel-rakuten-stay-terrace-xiang-gen-xiao-yong-gu-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "featured": {
+   "id": 311,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/hakone-ryokan-for-families-featured-452229079.webp",
+   "w": 2400,
+   "h": 1600
+  },
+  "img-lake-ashi": {
+   "id": 312,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/hakone-ryokan-for-families-img-lake-ashi.webp",
+   "w": 1600,
+   "h": 900
+  }
+ },
+ "post_id": 313
+}

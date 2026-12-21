@@ -921,6 +921,9 @@ def cmd_qa(spec, body=None):
     body = body if body is not None else (d / 'post.html').read_text(encoding='utf-8')
     photos_ = load_photos(spec)
     r = RULES[spec['type']]
+    n_hotels = sum(b.get('t') == 'hotel' for b in spec.get('blocks', []))
+    if spec['type'] == 'hotel-list' and n_hotels <= 8:  # short-list format (owner decision Dec 2026): fewer, deeper picks
+        r = {**r, 'words': 2200, 'images': 10, 'aff': 25}
     txt = text_of(spec)
     words = len(re.findall(r"[A-Za-z0-9'’-]+", txt))
     if LANG != 'en':  # characters per English word: Japanese ~2.5 (kana), Chinese ~1.6 (denser)

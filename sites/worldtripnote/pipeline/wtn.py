@@ -20,6 +20,7 @@ import json
 import mimetypes
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -1012,7 +1013,7 @@ class WPClient:
                              '(WordPress > Users > Profile > Application Passwords).')
         self.auth = 'Basic ' + base64.b64encode(f'{user}:{pw.replace(" ", "")}'.encode()).decode()
 
-    def req(self, method, path, data=None, raw=None, headers=None):
+    def req(self, method, path, data=None, raw=None, headers=None, timeout=120):
         h = {'Authorization': self.auth, 'User-Agent': 'WorldTripNotePipeline/1.0', **(headers or {})}
         body = raw
         if data is not None:
@@ -1020,7 +1021,7 @@ class WPClient:
             h['Content-Type'] = 'application/json'
         rq = urllib.request.Request(WP + '/wp-json' + path, data=body, method=method, headers=h)
         try:
-            with urllib.request.urlopen(rq, timeout=120) as r:
+            with urllib.request.urlopen(rq, timeout=timeout) as r:
                 return json.loads(r.read() or b'null')
         except urllib.error.HTTPError as e:
             raise SystemExit(f'WordPress {method} {path} -> {e.code}: {e.read()[:300].decode("utf-8", "replace")}')
@@ -1033,9 +1034,28 @@ class WPClient:
 
     def upload(self, path, alt, caption):
         mime = mimetypes.guess_type(path.name)[0] or 'image/webp'
-        m = self.req('POST', '/wp/v2/media', raw=path.read_bytes(),
-                     headers={'Content-Type': mime, 'Content-Disposition': f'attachment; filename="{path.name}"'})
-        self.req('POST', f'/wp/v2/media/{m["id"]}', {'alt_text': alt, 'caption': caption, 'title': alt})
+        for attempt in range(4):
+            try:
+                m = self.req('POST', '/wp/v2/media', raw=path.read_bytes(), timeout=30,
+                             headers={'Content-Type': mime, 'Content-Disposition': f'attachment; filename="{path.name}"'})
+                break
+            except (OSError, ValueError) as e:  # the server sometimes saves the file but never answers: look before resending
+                time.sleep(3)
+                found = [x for x in self.req('GET', f'/wp/v2/media?search={urllib.parse.quote(path.stem)}&per_page=20&orderby=date', timeout=30)
+                         if x['source_url'].rsplit('/', 1)[-1] == path.name and x.get('media_details', {}).get('width')]
+                if found:
+                    m = found[0]
+                    break
+                print(f'  retry {path.name}: {e}')
+        else:
+            raise SystemExit(f'upload failed 4 times: {path.name}')
+        for attempt in range(3):
+            try:
+                self.req('POST', f'/wp/v2/media/{m["id"]}', {'alt_text': alt, 'caption': caption, 'title': alt}, timeout=30)
+                break
+            except OSError:
+                if attempt == 2:
+                    raise
         return m
 
 

@@ -1,0 +1,543 @@
+{
+ "site": "japanstaypicks",
+ "slug": "luxury-ryokan-hakone-zh-tw",
+ "title": "箱根奢華溫泉旅館推薦6間｜兩人實際房價、私人溫泉、住宿規定比較【2027】",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "hakone",
+ "keyword": "箱根 奢華 溫泉旅館",
+ "checked": "2026-12-22",
+ "agoda_city": "hakone-jp",
+ "excerpt": "箱根奢華溫泉旅館怎麼選？精選白檀、強羅花壇、吉松等6間，比較兩人實際房價、哪種房型有私人溫泉，以及晚餐時間、刺青和兒童規定。",
+ "summary": [
+  "箱根強羅 白檀（評分9.5）是箱根奢華溫泉旅館第一名：每種房型都有私人露天溫泉。",
+  "箱根 吉松（評分9.7）CP值最高，兩人含晚餐和早餐US$544起；強羅花壇名氣最大。",
+  "兩人一晚約US$540～1,350（含兩餐）。先確認晚餐時間：強羅花壇19:00後不供餐。"
+ ],
+ "cta": {
+  "label": "比較箱根奢華溫泉旅館",
+  "search": "Gora, Hakone",
+  "button": "查看箱根奢華溫泉旅館",
+  "note": "附私人溫泉的房間最先客滿。"
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/72490402.jpg?k=04fca4a34f385622f675e35ec149fa0e677857cc553e90eb77605bd2a30445dc",
+  "alt": "金乃竹塔之澤面向竹林的私人露天浴池",
+  "credit": "Photo: Kinnotake Tonosawa"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>箱根奢華溫泉旅館，多數情侶最推薦評分9.5的箱根強羅 白檀：每種房型都有自己的露天溫泉，房價含晚餐和早餐，我們查的3月平日兩人一晚US$803起。</strong>想住名氣最大的，選建在舊皇族別墅土地上的強羅花壇；想用最低的價格住到評分最高的，選蘆之湖附近的箱根 吉松，925則評論、評分9.7，兩人含兩餐US$544起。"
+  },
+  {
+   "t": "p",
+   "text": "到了這個等級，每間旅館的照片都很美。真正影響住宿體驗的事反而不好查：<em>你訂的房間</em>有沒有私人溫泉、最晚幾點要到才吃得到晚餐、廚房能不能配合你的飲食。所以這篇只選6間，把兩人的實際房價和住宿規定並排比較。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "我們怎麼選",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "沒時間看完？箱根奢華溫泉旅館推薦",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "綜合第一名",
+     "hotel": "箱根強羅 白檀"
+    },
+    {
+     "icon": "👑",
+     "label": "名氣最大、皇族歷史",
+     "hotel": "強羅花壇"
+    },
+    {
+     "icon": "💰",
+     "label": "CP值最高",
+     "hotel": "箱根 吉松"
+    },
+    {
+     "icon": "🌄",
+     "label": "景色最美、免費酒廊",
+     "hotel": "箱根強羅 佳ら久（KARAKU）"
+    },
+    {
+     "icon": "💑",
+     "label": "限成人的隱密旅館",
+     "hotel": "金乃竹 塔之澤"
+    },
+    {
+     "icon": "🏯",
+     "label": "全套房旅館",
+     "hotel": "箱根翠松園"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "還是不知道選哪間？",
+   "text": "就訂箱根強羅 白檀，任何房型都可以。每種房型都有私人露天溫泉，不會選錯房間。"
+  },
+  {
+   "t": "h2",
+   "text": "箱根奢華溫泉旅館一覽"
+  },
+  {
+   "t": "p",
+   "text": "6間整理成一張表。點旅館名稱，就能查看你日期的即時價格。"
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "箱根",
+   "hotels": "all",
+   "lat": 35.222,
+   "lng": 139.055,
+   "zoom": "12",
+   "height": "520",
+   "lead": "6間旅館都在這張地圖上。右邊靠近箱根湯本的是金乃竹 塔之澤，中間強羅和小涌谷一帶有4間，左下方蘆之湖附近的是箱根 吉松："
+  },
+  {
+   "t": "h2",
+   "text": "箱根奢華溫泉旅館一晚多少錢？"
+  },
+  {
+   "t": "p",
+   "text": "兩人一晚大約US$540～1,350，含懷石晚餐和早餐。下表是2026年12月22日在Booking.com查到的兩位成人含兩餐最低價，日期是2027年的三個平日："
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>旅館</th><th>2月2日（二）</th><th>3月9日（二）</th><th>4月13日（二）</th></tr></thead><tbody><tr><td>箱根 吉松</td><td>US$544</td><td>US$544</td><td>沒有顯示空房</td></tr><tr><td>箱根翠松園</td><td>US$762</td><td>US$762</td><td>US$857</td></tr><tr><td>箱根強羅 白檀</td><td>US$1,061</td><td>US$803</td><td>US$1,156</td></tr><tr><td>箱根強羅 佳ら久（KARAKU）</td><td>US$852</td><td>US$1,038</td><td>US$1,348</td></tr><tr><td>金乃竹 塔之澤</td><td>US$1,044</td><td>US$1,082</td><td>US$913</td></tr><tr><td>強羅花壇</td><td>US$953</td><td>沒有顯示空房</td><td>沒有顯示空房</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "這是一間房的價格，不是一個人的價格。價格會跟著剩下的房型變動，所以淡季只剩大房間時反而可能更貴。日期有彈性的話，建議多查兩三個平日再決定。沒有顯示空房不一定代表客滿：有些旅館會把房間留在自己的官網，非住不可的話也去官網看看。"
+  },
+  {
+   "t": "h2",
+   "text": "箱根奢華溫泉旅館推薦6間"
+  },
+  {
+   "t": "hotel",
+   "badge": "綜合第一名",
+   "booking": "hakone-gora-byakudan",
+   "price": "$$$$",
+   "rating": "9.5",
+   "highlight": "294則評論；舒適度和清潔9.8",
+   "area": "強羅和小涌谷之間，車站有接駁車",
+   "reasons": [
+    "每種房型都有私人露天溫泉",
+    "含懷石晚餐和早餐",
+    "小涌谷站接駁車，14:00～18:00"
+   ],
+   "name": "箱根強羅 白檀",
+   "hcid": 9243054,
+   "lat": 35.24288,
+   "lng": 139.04234,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/407401460.jpg?k=ce8261c9368dc0e13b19d4bc2cf68f3da488ae8eb87759c12f1506a061d0cb3e",
+   "photo_alt": "箱根強羅 白檀面向樹林的私人溫泉",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/560740246.jpg?k=b54618e54b3f154242f8d8cd507f00552ac56caa23cd5afe630d4c2077fcb845",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/407401461.jpg?k=8c5f6848a16e2df72e885191bbb4f04ac2f393738f210baee1b388d5f5b1f623",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/407401486.jpg?k=9da884d62e8d69c7e298003e6c4390cbed5406552bd633fd47527ac0149cf265"
+   ],
+   "name_en": "Hakone Gora Byakudan"
+  },
+  {
+   "t": "p",
+   "text": "箱根強羅 白檀是最不容易選錯的奢華旅館。Booking.com上的每種房型都有自己的露天浴池，旅館也說明用的是真正的溫泉水。房間結合榻榻米和雙床，不用睡地板也能享受和風旅館的氣氛。用餐在餐廳，不是在房間裡。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>度蜜月的住客對工作人員讚不絕口，很多評論還直接寫出名字，山景也很受好評。餐點非常傳統，有一家人覺得小孩不太吃得慣。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>附露天浴池的雙床房（Twin Room with Open-Air Bath）最便宜，而且已經有私人溫泉。想泡完湯坐在戶外休息，再加價選有庭園露台（Garden Deck）的房型。"
+  },
+  {
+   "t": "take",
+   "text": "第一次住奢華溫泉旅館，希望每個細節都到位，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "名氣最大",
+   "booking": "gora-kadan",
+   "price": "$$$$",
+   "rating": "9.2",
+   "highlight": "665則評論；工作人員9.6",
+   "area": "強羅，走路5分鐘到強羅站",
+   "reasons": [
+    "建在舊皇族別墅的土地上",
+    "Relais & Châteaux成員",
+    "住客免費使用室內泳池和健身房"
+   ],
+   "name": "強羅花壇",
+   "hcid": 1439220,
+   "lat": 35.24768,
+   "lng": 139.04833,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/528946120.jpg?k=de623f28065b36940ff49a1f0f9a92e131159099f8a7f90af7892e7a717269fe",
+   "photo_alt": "強羅花壇夜晚冒著熱氣的石造浴池",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/50694223.jpg?k=dbb498793e7aae6c6f4d9a7b297430197aa2f40f899d6d352e09aaab83529396",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/51108040.jpg?k=1ac78934fa47e76de13d6248b5697c3037715c7739ac8f1ca0469ad8a337fef5",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/50694241.jpg?k=f0214567bb131ba65af2f86aaa27e69046e4d8adfa35b0c8b40f65c50cdede83"
+   ],
+   "name_en": "Gora Kadan"
+  },
+  {
+   "t": "p",
+   "text": "說到箱根的奢華旅館，大家第一個想到的就是強羅花壇。它建在閑院宮別墅的土地上，這裡曾是皇族的避暑別墅，現在是Relais & Châteaux的成員。從強羅站走路5分鐘就到，還有溫泉旅館少見的室內泳池。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客形容服務非常貼心，很多人說是整趟旅行最棒的一晚。要注意兩件事：有些評論覺得房間需要翻新，性價比8.3分也是6間中最低。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>看房型名稱裡的浴池來選。每間房都有私人浴池，但旅館說可能是室內、半露天或露天。想要完整體驗，請找「with Open-Air Bath」，例如「葵（Aoi）」「藤（Fuji）」「松（Matsu）」。最便宜的是標準和室（Standard Japanese-Style Room），US$953。"
+  },
+  {
+   "t": "take",
+   "text": "重視歷史、服務和名氣，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "CP值最高",
+   "booking": "yoshimatsu",
+   "price": "$$$$",
+   "rating": "9.7",
+   "highlight": "925則評論；工作人員和清潔9.9",
+   "area": "蘆之湖、箱根町附近",
+   "reasons": [
+    "6間中住客評分最高",
+    "晚餐送到房間",
+    "有錦鯉池的庭園，看得到富士山"
+   ],
+   "name": "箱根 吉松",
+   "hcid": 345638,
+   "lat": 35.18975,
+   "lng": 139.02872,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/64124333.jpg?k=e8233818f86cb261cff80ee54886e981c0d1e1fac3bfa0eacb0be24d5e715437",
+   "photo_alt": "從箱根吉松的庭園遠望富士山",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/472333555.jpg?k=45c366adefafdb6c88923aea780a62507d5cf7ea01fffa85045e2adf53a402a5",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/581066047.jpg?k=7840e57c032f02a85112684cbd4d0fc2d51d8b8b5347a4d4b3e3c9a0b3ccea35",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/38704695.jpg?k=3455bdd60c4f8574dba295c17664ccea86e4869f1f575162a7de8b4ed95eef8e"
+   ],
+   "name_en": "Yoshimatsu"
+  },
+  {
+   "t": "p",
+   "text": "箱根 吉松是只有18間房左右的傳統旅館，在蘆之湖旁的竹林之間。它的評分是這份名單最高，價格卻最低。京都風懷石晚餐會送到房間，庭園裡有錦鯉池，天氣好時看得到富士山。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客稱讚庭園、溫泉和寬敞的房間，還開玩笑說餐點太多吃不完。缺點在廚房：旅館照片裡的公告寫明，無法配合素食、無麩質、海鮮過敏和清真飲食。它也是6間中離強羅最遠的，而且17:00就停止辦理入住，請早上就從東京出發。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>不是每間房都有私人溫泉。基本的和式雙床房（Japanese-Style Twin Room）沒有註明；房型名稱有「with Outdoor Hot Spring」的才有，我們查的2月日期是US$653，基本房型是US$544。多付的US$109，是這篇文章裡最值得的升級。"
+  },
+  {
+   "t": "take",
+   "text": "想要經典日本風情、富士山景色和最好的價格，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "景色最美",
+   "booking": "xiang-gen-qiang-luo-jia-rajiu",
+   "price": "$$$$",
+   "rating": "9.3",
+   "highlight": "753則評論；清潔和舒適度9.7",
+   "area": "強羅，強羅站附近",
+   "reasons": [
+    "房間陽台有露天溫泉",
+    "酒廊免費提供葡萄酒、啤酒和點心",
+    "小田原站免費接駁車，一天兩班"
+   ],
+   "name": "箱根強羅 佳ら久（KARAKU）",
+   "hcid": 8868082,
+   "lat": 35.24998,
+   "lng": 139.04974,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/389947344.jpg?k=2d365b06dd5b4d22360c13ed0b5cb375a2107cda089de3f463b653e354ecebc5",
+   "photo_alt": "箱根強羅 佳ら久黃昏時面向山景的露天浴池",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/924287092.jpg?k=407a212befadc4a0eabb123400bf1fba16a45a7010d3bb574d374b71e8846c29",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/599191983.jpg?k=2120f62c7d15b579aadfdc05fd7ddb8f4dc04421d22e5a83d8a727383c19c819",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/599194104.jpg?k=2d25491f3718cf0fcea89283fe8e1ce2e70417639efa8ef7b712a665ebb3cbbc"
+   ],
+   "name_en": "Hakone Gora KARAKU"
+  },
+  {
+   "t": "p",
+   "text": "箱根強羅 佳ら久（KARAKU）是現代度假風格的溫泉旅館，有真正的床、開闊的山景、SPA、三溫暖和露天浴池。旅館說房間浴池用的也是溫泉水。訂房時就要選晚餐：日式懷石或鐵板燒烤套餐，早場（17:00）或晚場（19:00）。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客最愛免費提供葡萄酒、啤酒和點心的酒廊，還有浴池的景色。它的規模比其他幾間大，感覺比較像飯店，也有住客希望房間再大一點。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>選東翼（East Wing）的高樓層。有人問哪一側比較好，旅館回答東翼高樓層的景色最美。不吃生魚片的話，選燒烤套餐（Grill Course）方案。"
+  },
+  {
+   "t": "take",
+   "text": "想要現代化的舒適、有床又有景色，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "情侶首選",
+   "booking": "kinnotake-tonosawa",
+   "price": "$$$$",
+   "rating": "9.3",
+   "highlight": "257則評論；工作人員和舒適度9.6",
+   "area": "塔之澤，距離箱根湯本站約10分鐘",
+   "reasons": [
+    "限成人：必須年滿18歲",
+    "每間房都有私人露天溫泉",
+    "6間中離箱根湯本站最近"
+   ],
+   "name": "金乃竹 塔之澤",
+   "hcid": 1048093,
+   "lat": 35.23384,
+   "lng": 139.08892,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/72490402.jpg?k=04fca4a34f385622f675e35ec149fa0e677857cc553e90eb77605bd2a30445dc",
+   "photo_alt": "金乃竹塔之澤面向竹林的私人露天浴池",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/494220347.jpg?k=f368b2f03fd1b560457cf0f6855b0b59ffaf8412f33db3817ad0933588d2c4c2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/494220352.jpg?k=e0c977af8e3d7ad09786f96e2e61d7c46895b9f38fcafb36cb26267e7b285e5d",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/48168892.jpg?k=82fde9d92825efc8bc522aba49e45e75499581aafb56c1651bd1a42356fe20d9"
+   ],
+   "name_en": "Kinnotake Tonosawa"
+  },
+  {
+   "t": "p",
+   "text": "金乃竹 塔之澤是最安靜的選擇。這裡限成人入住，藏在溪邊的竹林裡，每種房型都有寬敞的木造露台和自己的露天溫泉，還有可以預約包場的泳池。從東京來的電車停在箱根湯本，它是6間中離那裡最近的。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>很多情侶來這裡求婚或慶祝紀念日，稱讚房間很大、迎接很溫暖。有一位住客覺得浴室燈光太暗。它離觀光景點較遠，適合待在旅館好好享受房間。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>每間房都有私人溫泉，從最便宜的標準房（Standard Room with Open-Air Bath）看起就好。付款前請確認餐點：有些方案只含早餐，而且晚餐最晚要在入住前兩天預約。"
+  },
+  {
+   "t": "take",
+   "text": "度蜜月、求婚，或只想要沒有小孩的環境，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "最佳套房",
+   "booking": "hakone-suishoen",
+   "price": "$$$$",
+   "rating": "9.3",
+   "highlight": "171則評論；設施和舒適度9.7",
+   "area": "小涌谷，小涌谷站免費接駁車",
+   "reasons": [
+    "每間都是附私人溫泉的套房",
+    "餐廳在1925年的三井家別墅裡",
+    "晚餐最晚可以20:30開始"
+   ],
+   "name": "箱根翠松園",
+   "hcid": 316004,
+   "lat": 35.23984,
+   "lng": 139.04776,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/849474919.jpg?k=b56ceff1d69d14e93706c190689ba4aac5e967f85a74a0a0f453885ef05e9610",
+   "photo_alt": "箱根翠松園露台有私人浴池的套房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/849475315.jpg?k=c58905ffdbffb40e79f09ee2014b4e9dd251cb046af393987cb7c9f7a4f888bb",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/412933204.jpg?k=901103f2c0772cf4c674fca084db99645ca87c64617e5d3f2295fd84704aec93",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/412932454.jpg?k=39cb636d4daf64b3fb7112cc12e4e997ef28521d36a3a7665a2aa8accae00f4a"
+   ],
+   "name_en": "Hakone Suishoen"
+  },
+  {
+   "t": "p",
+   "text": "箱根翠松園每間房都是套房，室外有自己的溫泉。旅館的中心是1925年為三井家建造的別墅，是登錄有形文化財，現在是餐廳。它也是6間中對晚到的人最有彈性的：晚餐最晚可以20:30開始。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客說感覺像貴族，每一分錢都值得。樓中樓（Maisonette）套房分成兩層，浴室和客廳不在同一層；也有一位住客覺得懷石太傳統，建議改訂鐵板燒。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>想要所有空間都在同一層，選舒適套房雙床（Comfort Suite Twin）。不方便爬樓梯的話，避開樓中樓房型。"
+  },
+  {
+   "t": "take",
+   "text": "從東京或京都出發會比較晚到，或想用不到US$900住套房，就訂這間。"
+  },
+  {
+   "t": "h2",
+   "text": "訂房前必看：容易踩雷的住宿規定"
+  },
+  {
+   "t": "p",
+   "text": "這是多數推薦文沒寫的部分。以下規定來自各旅館的Booking.com頁面，以及旅館回覆住客的內容："
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>旅館</th><th>房間私人溫泉</th><th>有刺青能用大浴場嗎</th><th>兒童</th><th>入住和用餐時間</th></tr></thead><tbody><tr><td>箱根強羅 白檀</td><td>每間都有，露天</td><td>不行</td><td>各年齡都可以</td><td>在餐廳用餐</td></tr><tr><td>強羅花壇</td><td>每間都有浴池，但不一定露天</td><td>用貼布遮住才可以</td><td>各年齡都可以；13歲起算成人</td><td>18:00前入住；19:00後不供晚餐</td></tr><tr><td>箱根 吉松</td><td>只有「with Outdoor Hot Spring」房型</td><td>不行</td><td>請先詢問：頁面寫不接受，卻又列出兒童價</td><td>17:00前入住，6間中最早</td></tr><tr><td>箱根強羅 佳ら久（KARAKU）</td><td>每間都有，在陽台</td><td>不行</td><td>各年齡都可以</td><td>晚餐17:00或19:00；19:00前入住</td></tr><tr><td>金乃竹 塔之澤</td><td>每間都有，露天</td><td>可能被拒絕</td><td>限18歲以上</td><td>晚餐要提前2天預約；19:00前入住</td></tr><tr><td>箱根翠松園</td><td>每間都有，在室外</td><td>可能被拒絕；房內溫泉沒問題</td><td>各年齡都可以；13歲起算成人</td><td>晚餐最晚20:30開始</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "在自己房間的溫泉泡湯，有刺青也沒關係。如果也想使用大浴場，可以參考我們的<a href=\"https://japanstaypicks.com/tattoo-friendly-ryokan-hakone/\">箱根刺青友善溫泉旅館</a>（英文）。"
+  },
+  {
+   "t": "h2",
+   "text": "哪一間箱根奢華溫泉旅館適合你？"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>第一次住溫泉旅館、特別的一晚：</strong>箱根強羅 白檀。每間房都有私人溫泉，而且是床，不是地鋪。",
+    "<strong>度蜜月或求婚：</strong>想要隱私選金乃竹 塔之澤，想要名氣和服務選強羅花壇。",
+    "<strong>想看富士山：</strong>天氣晴朗的早晨，在箱根 吉松。冬天看到的機會最高。",
+    "<strong>吃素：</strong>強羅花壇說只要事先告知就能準備素食。佳ら久和翠松園只有在你能接受魚高湯時才能配合。",
+    "<strong>帶小孩：</strong>這6間都不是為家庭設計的，請改看我們的<a href=\"https://japanstaypicks.com/hakone-ryokan-for-families/\">箱根親子溫泉旅館</a>（英文）。",
+    "<strong>想用更低預算住私人溫泉：</strong>我們的<a href=\"https://japanstaypicks.com/zh-tw/ryokan-with-private-onsen-hakone/\">箱根附私人露天溫泉旅館推薦</a>，價格從低很多的地方開始。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "箱根奢華之旅住哪一區？"
+  },
+  {
+   "t": "compare",
+   "title": "強羅、蘆之湖還是塔之澤？",
+   "items": [
+    {
+     "name": "強羅、小涌谷",
+     "label": "最適合多數人",
+     "specs": {
+      "這區的旅館": "白檀、強羅花壇、佳ら久、翠松園",
+      "適合": "邊觀光邊休息",
+      "交通": "從箱根湯本搭登山電車"
+     },
+     "pros": [
+      "奢華旅館選擇最多",
+      "靠近登山纜車、空中纜車和美術館"
+     ],
+     "cons": [
+      "坡道很陡",
+      "晚上餐廳少"
+     ],
+     "button": "查看強羅的奢華旅館",
+     "search": "Gora, Hakone",
+     "best": true
+    },
+    {
+     "name": "蘆之湖（箱根町）",
+     "label": "看富士山和湖景",
+     "specs": {
+      "這區的旅館": "吉松",
+      "適合": "景色、庭園和遊船",
+      "交通": "搭巴士到箱根町，再轉免費接駁車"
+     },
+     "pros": [
+      "天氣好時看得到富士山",
+      "靠近蘆之湖遊船"
+     ],
+     "cons": [
+      "從箱根湯本搭巴士較久",
+      "離強羅較遠"
+     ],
+     "button": "查看蘆之湖的旅館",
+     "search": "Lake Ashi, Hakone"
+    },
+    {
+     "name": "塔之澤、箱根湯本",
+     "label": "只住一晚",
+     "specs": {
+      "這區的旅館": "金乃竹 塔之澤",
+      "適合": "離電車近的安靜一晚",
+      "交通": "距離箱根湯本站約10分鐘"
+     },
+     "pros": [
+      "從東京過來最快",
+      "竹林和溪流景色"
+     ],
+     "cons": [
+      "離空中纜車和蘆之湖遠"
+     ],
+     "button": "查看箱根湯本附近的旅館",
+     "search": "Hakone-Yumoto, Hakone"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "預訂箱根奢華溫泉旅館的訣竅"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>開放訂房就訂。</strong>強羅花壇和白檀都回覆住客，大約提前6個月開放訂房。最好的房間數量很少，記得設提醒。",
+    "<strong>17:00前抵達。</strong>你付的是整個旅館的體驗，不只是一張床。6間都從15:00開始入住，晚餐前還能先泡湯。箱根 吉松17:00停止辦理入住，強羅花壇19:00後不供晚餐，沒吃到也不退費。",
+    "<strong>過敏要早點說。</strong>吉松要求至少5天前告知，金乃竹至少1天前。",
+    "<strong>先預約接駁車。</strong>佳ら久的免費巴士12:00和15:00從小田原站出發（旅館2023年的回覆），吉松的接駁車14:30～17:00從箱根町出發。兩間都要事先告知。",
+    "<strong>大行李先寄。</strong>佳ら久和白檀都接受先寄送的行李，這樣搭登山電車只要帶一個小包。"
+   ]
+  },
+  {
+   "t": "faq",
+   "title": "箱根奢華溫泉旅館常見問題",
+   "items": [
+    {
+     "q": "箱根最推薦哪間奢華溫泉旅館？",
+     "a": "我們的首選是評分9.5的箱根強羅 白檀，每種房型都有私人露天溫泉，也含兩餐。名氣最大的是強羅花壇。"
+    },
+    {
+     "q": "箱根奢華溫泉旅館一晚多少錢？",
+     "a": "以2027年2月到4月的平日來看，兩人含晚餐和早餐約US$540～1,350。6間中最便宜的是箱根 吉松，US$544。"
+    },
+    {
+     "q": "強羅花壇值得住嗎？",
+     "a": "重視歷史和服務的話值得，住客給工作人員9.6分。請訂有露天浴池的房型。如果主要想要附私人溫泉的房間，白檀的評分更高。"
+    },
+    {
+     "q": "箱根奢華溫泉旅館有含晚餐嗎？",
+     "a": "多數方案含懷石晚餐和早餐。金乃竹 塔之澤也有只含早餐的方案，付款前請看清楚餐點說明。"
+    },
+    {
+     "q": "箱根哪間奢華溫泉旅館看得到富士山？",
+     "a": "蘆之湖附近的箱根 吉松，天氣好時從庭園看得到富士山。強羅的旅館看到的是箱根群山。"
+    },
+    {
+     "q": "從台灣去箱根的奢華溫泉旅館怎麼走？",
+     "a": "飛羽田機場最近。從羽田到品川搭新幹線到小田原，再轉箱根登山電車到箱根湯本；或從新宿搭浪漫特快直達箱根湯本。住箱根強羅 佳ら久（KARAKU）可以預約小田原站的免費接駁車，住強羅一帶就從箱根湯本再換登山電車上山。班次請在出發前確認。"
+    },
+    {
+     "q": "抵達日本當天就住箱根，來得及吃晚餐嗎？",
+     "a": "下午才降落的班機會很趕。箱根 吉松17:00就停止辦理入住，強羅花壇19:00後不供晚餐，建議第一晚先住東京，隔天早上再去箱根。一定要當天去的話，晚餐最晚可以20:30開始的箱根翠松園最保險，但還是要先告訴旅館預計抵達的時間。"
+    },
+    {
+     "q": "住箱根奢華溫泉旅館，一晚夠嗎？",
+     "a": "一晚就能享受晚餐、早餐和私人溫泉。預算有限的話，與其在普通房型住兩晚，不如把錢花在一晚有露天溫泉的房型。想慢慢逛美術館和蘆之湖，可以第一晚住平價旅館，第二晚再換到奢華旅館。"
+    },
+    {
+     "q": "不會日文，可以住這些旅館嗎？",
+     "a": "可以。這6間都能在Booking.com上訂房，也都用英文回覆過住客的問題。飲食限制、抵達時間和接駁車，建議訂房後就用Booking.com的訊息功能寫清楚，到了現場就不用再解釋。"
+    },
+    {
+     "q": "箱根哪間奢華溫泉旅館限成人入住？",
+     "a": "金乃竹 塔之澤只接受18歲以上的住客，每間房都有私人露天溫泉。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "zh-tw",
+ "translation_of": "luxury-ryokan-hakone",
+ "year": 2026
+}

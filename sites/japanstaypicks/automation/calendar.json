@@ -175,8 +175,9 @@
    "destination": "hakone",
    "angle": "5-star ryokan and suites in Hakone with balcony baths and kaiseki",
    "tier": "money",
-   "status": "queued",
-   "needs": "chrome (Booking facts)"
+   "status": "published",
+   "needs": "chrome (Booking facts)",
+   "published": "2026-12-22"
   },
   {
    "keyword": "owakudani",

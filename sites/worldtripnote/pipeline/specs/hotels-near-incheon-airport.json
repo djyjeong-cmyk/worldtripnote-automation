@@ -1,16 +1,16 @@
 {
  "slug": "hotels-near-incheon-airport",
- "title": "Best Hotels Near Incheon Airport: Transit, Shuttle and Budget Picks",
+ "title": "Hotels Near Incheon Airport With Free Shuttle: Bus Times Checked",
  "type": "hotel-list",
  "category": "stay",
  "destination": "incheon",
  "agoda_city": "incheon-kr",
  "keyword": "hotels near incheon airport",
- "checked": "2026-12-12",
- "excerpt": "The best hotels near Incheon Airport for layovers, late arrivals and early flights: transit hotels, free-shuttle hotels and budget stays near Unseo Station.",
+ "checked": "2026-12-22",
+ "excerpt": "The best hotels near Incheon Airport, with first and last free shuttle times, transit hotels for layovers and budget stays in Unseo.",
  "summary": [
   "On a layover without entering Korea? Book a transit hotel inside Terminal 1 or Terminal 2.",
-  "For a late arrival or early flight, Grand Hyatt Incheon, Hyatt Regency and Nest Hotel run free airport shuttles.",
+  "Landing late? Hyatt Regency Incheon Paradise City has the latest free shuttles: 23:10 from Terminal 1, 23:30 from Terminal 2.",
   "On a budget, Golden Tulip and the guesthouses around Unseo Station are one stop from the airport by train."
  ],
  "cta": {
@@ -100,6 +100,38 @@
    "zoom": 12,
    "height": 560,
    "lead": "All the hotels in this guide on one map, with photos, guest ratings and live prices:"
+  },
+  {
+   "t": "h2",
+   "text": "Hotels near Incheon Airport with a free shuttle: first and last bus",
+   "_shuttle": 1
+  },
+  {
+   "t": "p",
+   "text": "Nine hotels in this guide run a free shuttle. These are the first and last buses from the airport, from each hotel's own website on December 22, 2026. The bus stops are on the 1st floor (arrivals) unless we say otherwise.",
+   "_shuttle": 1
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Hotel</th><th>Airport T1 to hotel</th><th>Airport T2 to hotel</th><th>First bus to the airport</th><th>Reserve?</th></tr></thead><tbody><tr><td><a href=\"https://www.booking.com/hotel/kr/hyatt-regency-incheon.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">Grand Hyatt Incheon</a></td><td><strong>05:35 – 22:05</strong><br>every 30 min, stop 3C</td><td><strong>06:10 – 22:40</strong><br>every 30 min, stop 4A</td><td>T1 05:30<br>T2 05:40</td><td>No</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/hyatt-regency-incheon-paradise-city.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">Hyatt Regency Incheon Paradise City</a></td><td><strong>05:10 – 23:10</strong><br>every 20 min, stop 3C</td><td><strong>05:30 – 23:30</strong><br>every 60 min, stop 4A</td><td>T1 05:05<br>T2 05:10</td><td>No</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/paradise-city.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">Paradise City</a></td><td><strong>05:10 – 23:10</strong><br>every 20 min, stop 3C</td><td>No T2 bus: ride to T1 first</td><td>T1 05:00</td><td>No</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/best-western-premier-incheon-airport.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">Best Western Premier Incheon Airport Hotel</a></td><td><strong>06:10 – 22:10</strong><br>every 60 min, stop 14C</td><td><strong>06:00 – 22:30</strong><br>every 60-90 min, stop 8A</td><td>T1 06:00<br>T2 05:30</td><td>No</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/inseupaieo-enteoteinmeonteu-rijoteu.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">INSPIRE Entertainment Resort</a></td><td><strong>08:30 – 22:35</strong><br>every 30 min, stop 2C / 14C</td><td><strong>05:20 – 23:20</strong><br>every 30 min, stop 8A</td><td>T1 08:15<br>T2 05:00</td><td>No</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/nest-incheon.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">Nest Hotel Incheon</a></td><td><strong>06:15 – 22:45</strong><br>every 45 min, stop 14C</td><td><strong>06:30 – 22:30</strong><br>every 60 min, stop 8A</td><td>T1 06:00<br>T2 06:05</td><td>No</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/ibis-styles-ambassador-incheon-airport.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">ibis Styles Ambassador Incheon Airport</a></td><td><strong>05:40 – 20:20</strong><br>with gaps, stop 3C</td><td><strong>05:10 – 22:10</strong><br>with gaps, stop 4A</td><td>T1 05:20<br>T2 05:00</td><td>No</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/ora-incheon.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">Hotel ORA Incheon</a></td><td><strong>15:00 – 21:00</strong><br>every 120 min, 3F, across from Exit 5</td><td><strong>16:00 – 20:00</strong><br>every 120 min, 3F, across from Exit 5</td><td>T1 06:00<br>T2 05:30</td><td>Yes, by the day before</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/golden-tulip-incheon-airport.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">Golden Tulip Incheon Airport Hotel</a></td><td><strong>05:35 – 22:35</strong><br>every 60 min, stop 14C</td><td><strong>05:15 – 22:15</strong><br>every 60 min, stop 8A</td><td>T1 05:00<br>T2 05:00</td><td>Yes, by the day before</td></tr></tbody></table></figure>",
+   "_shuttle": 1
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Landing late?</strong> Hyatt Regency Incheon Paradise City has the latest buses of the nine: 23:10 from Terminal 1 and 23:30 from Terminal 2. Allow an hour or more from landing for immigration and bags, so if you land after about 10 pm, plan on a taxi as a backup.",
+    "<strong>Early flight?</strong> Every hotel here except Nest (06:00) has a bus to at least one terminal by 05:30. Check the column for your terminal: INSPIRE's first bus to Terminal 1 is not until 08:15.",
+    "<strong>Booking last minute?</strong> Skip Hotel ORA and Golden Tulip: both only take shuttle guests who reserved by the day before.",
+    "<strong>Buses pause.</strong> Golden Tulip has no 12:00 or 18:00 departure, and ibis Styles has no Terminal 1 bus between 09:20 and 12:30 or between 12:30 and 18:20."
+   ],
+   "_shuttle": 1
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "Not sure? Book this",
+   "text": "For a free shuttle that is hard to miss, book Hyatt Regency Incheon Paradise City: every 20 minutes from Terminal 1, hourly from Terminal 2, no reservation. For less money, ibis Styles is five minutes from Terminal 2.",
+   "_shuttle": 1
   },
   {
    "t": "h2",
@@ -259,7 +291,7 @@
   },
   {
    "t": "p",
-   "text": "Terminal 2 Transit Hotel Incheon Airport is the one to book if your flights use Terminal 2, which is where Korean Air and its SkyTeam partners fly from. It sits in the airside duty-free area near Gate 252. Rooms are compact, quiet and simply furnished, with their own bathrooms."
+   "text": "Terminal 2 Transit Hotel Incheon Airport is the one to book if your flights use Terminal 2, which is where Korean Air and, since January 2026, Asiana Airlines fly from. It sits in the airside duty-free area near Gate 252. Rooms are compact, quiet and simply furnished, with their own bathrooms."
   },
   {
    "t": "p",
@@ -362,7 +394,7 @@
   },
   {
    "t": "take",
-   "text": "this is the airport hotel I'd book for a first night in Korea after a long-haul flight. Check the last shuttle time if you land after 10 pm."
+   "text": "this is the airport hotel I'd book for a first night in Korea after a long-haul flight. The last shuttle leaves Terminal 1 at 22:05 and Terminal 2 at 22:40, so book a taxi for a later landing."
   },
   {
    "t": "hotel",
@@ -396,7 +428,7 @@
   },
   {
    "t": "p",
-   "text": "<strong>The good and the not-so-good:</strong> it has some of the strongest subscores in this guide: staff 9.3, comfort 9.3 and cleanliness 9.2. Reviewers mention fresh rooms, soft bedding and friendly concierge staff. The downsides are a limited restaurant menu and shuttle times that don't always suit Terminal 2 arrivals, so check the timetable before you land."
+   "text": "<strong>The good and the not-so-good:</strong> it has some of the strongest subscores in this guide: staff 9.3, comfort 9.3 and cleanliness 9.2. Reviewers mention fresh rooms, soft bedding and friendly concierge staff. The downsides are a limited restaurant menu and fewer shuttles from Terminal 2 (hourly) than from Terminal 1 (every 20 minutes)."
   },
   {
    "t": "take",
@@ -638,7 +670,7 @@
   },
   {
    "t": "p",
-   "text": "Hotel ORA Incheon is a newer hotel on the quiet south-west side of the island. Rooms are clean and minimalist, many with tall windows, and it has family rooms, a restaurant and a free airport shuttle."
+   "text": "Hotel ORA Incheon is a newer hotel on the quiet south-west side of the island. Rooms are clean and minimalist, many with tall windows, and it has family rooms, a restaurant and a free airport shuttle that you must reserve by the day before."
   },
   {
    "t": "p",
@@ -833,7 +865,7 @@
    "t": "ul",
    "items": [
     "<strong>Match the hotel to your flight times.</strong> Landing after 11 pm? Pick a hotel with a late shuttle or plan on a taxi. Flying before 8 am? Ask when the first shuttle leaves.",
-    "<strong>Know your terminal.</strong> Check your ticket: Korean Air and its SkyTeam partners use Terminal 2, and many other airlines use Terminal 1. The two terminals are several kilometres apart, linked by a free shuttle bus and the train.",
+    "<strong>Know your terminal.</strong> Check your ticket: Korean Air, Asiana Airlines (since January 14, 2026) and Jin Air use Terminal 2, and many other airlines use Terminal 1. The two terminals are several kilometres apart, linked by a free shuttle bus and the train.",
     "<strong>Allow time for the airport.</strong> Get to the terminal two and a half to three hours before an international flight, longer in holiday periods.",
     "<strong>Transit hotels need flight details.</strong> Have both flight numbers ready and make sure your bags are checked through.",
     "<strong>Visiting Seoul too?</strong> For a full trip, stay in the city and come back to the airport area only for your last night. See our guide to <a href=\"/hotels-in-myeongdong/\">hotels in Myeongdong</a>.",
@@ -854,7 +886,7 @@
     },
     {
      "q": "Which hotels near Incheon Airport have a free shuttle?",
-     "a": "Grand Hyatt Incheon, Hyatt Regency Incheon Paradise City, Paradise City, Best Western Premier Incheon Airport Hotel, INSPIRE Entertainment Resort, Nest Hotel Incheon, ibis Styles Ambassador Incheon Airport, Hotel ORA Incheon and Golden Tulip Incheon Airport Hotel all list a free airport shuttle. Golden Tulip asks you to reserve it online. Always check the timetable for your arrival time."
+     "a": "Grand Hyatt Incheon, Hyatt Regency Incheon Paradise City, Paradise City, Best Western Premier Incheon Airport Hotel, INSPIRE Entertainment Resort, Nest Hotel Incheon, ibis Styles Ambassador Incheon Airport, Hotel ORA Incheon and Golden Tulip Incheon Airport Hotel all list a free airport shuttle. Golden Tulip and Hotel ORA only take guests who reserve by the day before. The last buses from Terminal 1 leave between 20:20 (ibis Styles) and 23:10 (Hyatt Regency and Paradise City)."
     },
     {
      "q": "Is it worth staying near the airport or in Seoul?",

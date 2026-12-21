@@ -1,0 +1,221 @@
+{
+ "hotel-hakone-gora-byakudan": {
+  "file": "luxury-ryokan-hakone-zh-tw-hotel-hakone-gora-byakudan.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/407401460.jpg?k=ce8261c9368dc0e13b19d4bc2cf68f3da488ae8eb87759c12f1506a061d0cb3e",
+  "alt": "箱根強羅 白檀面向樹林的私人溫泉",
+  "credit": "Photo: 箱根強羅 白檀",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-hakone-gora-byakudan-g1": {
+  "file": "luxury-ryokan-hakone-zh-tw-hotel-hakone-gora-byakudan-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/560740246.jpg?k=b54618e54b3f154242f8d8cd507f00552ac56caa23cd5afe630d4c2077fcb845",
+  "alt": "箱根強羅 白檀 (1)",
+  "credit": "Photo: Hakone Gora Byakudan",
+  "hotel": true
+ },
+ "hotel-hakone-gora-byakudan-g2": {
+  "file": "luxury-ryokan-hakone-zh-tw-hotel-hakone-gora-byakudan-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/407401461.jpg?k=8c5f6848a16e2df72e885191bbb4f04ac2f393738f210baee1b388d5f5b1f623",
+  "alt": "箱根強羅 白檀 (2)",
+  "credit": "Photo: Hakone Gora Byakudan",
+  "hotel": true
+ },
+ "hotel-hakone-gora-byakudan-g3": {
+  "file": "luxury-ryokan-hakone-zh-tw-hotel-hakone-gora-byakudan-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/407401486.jpg?k=9da884d62e8d69c7e298003e6c4390cbed5406552bd633fd47527ac0149cf265",
+  "alt": "箱根強羅 白檀 (3)",
+  "credit": "Photo: Hakone Gora Byakudan",
+  "hotel": true
+ },
+ "hotel-gora-kadan": {
+  "file": "luxury-ryokan-hakone-zh-tw-hotel-gora-kadan.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/528946120.jpg?k=de623f28065b36940ff49a1f0f9a92e131159099f8a7f90af7892e7a717269fe",
+  "alt": "強羅花壇夜晚冒著熱氣的石造浴池",
+  "credit": "Photo: 強羅花壇",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-gora-kadan-g1": {
+  "file": "luxury-ryokan-hakone-zh-tw-hotel-gora-kadan-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/50694223.jpg?k=dbb498793e7aae6c6f4d9a7b297430197aa2f40f899d6d352e09aaab83529396",
+  "alt": "強羅花壇 (1)",
+  "credit": "Photo: Gora Kadan",
+  "hotel": true
+ },
+ "hotel-gora-kadan-g2": {
+  "file": "luxury-ryokan-hakone-zh-tw-hotel-gora-kadan-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/51108040.jpg?k=1ac78934fa47e76de13d6248b5697c3037715c7739ac8f1ca0469ad8a337fef5",
+  "alt": "強羅花壇 (2)",
+  "credit": "Photo: Gora Kadan",
+  "hotel": true
+ },
+ "hotel-gora-kadan-g3": {
+  "file": "luxury-ryokan-hakone-zh-tw-hotel-gora-kadan-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/50694241.jpg?k=f0214567bb131ba65af2f86aaa27e69046e4d8adfa35b0c8b40f65c50cdede83",
+  "alt": "強羅花壇 (3)",
+  "credit": "Photo: Gora Kadan",
+  "hotel": true
+ },
+ "hotel-yoshimatsu": {
+  "file": "luxury-ryokan-hakone-zh-tw-hotel-yoshimatsu.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/64124333.jpg?k=e8233818f86cb261cff80ee54886e981c0d1e1fac3bfa0eacb0be24d5e715437",
+  "alt": "從箱根吉松的庭園遠望富士山",
+  "credit": "Photo: 箱根 吉松",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-yoshimatsu-g1": {
+  "file": "luxury-ryokan-hakone-zh-tw-hotel-yoshimatsu-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/472333555.jpg?k=45c366adefafdb6c88923aea780a62507d5cf7ea01fffa85045e2adf53a402a5",
+  "alt": "箱根 吉松 (1)",
+  "credit": "Photo: Yoshimatsu",
+  "hotel": true
+ },
+ "hotel-yoshimatsu-g2": {
+  "file": "luxury-ryokan-hakone-zh-tw-hotel-yoshimatsu-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/581066047.jpg?k=7840e57c032f02a85112684cbd4d0fc2d51d8b8b5347a4d4b3e3c9a0b3ccea35",
+  "alt": "箱根 吉松 (2)",
+  "credit": "Photo: Yoshimatsu",
+  "hotel": true
+ },
+ "hotel-yoshimatsu-g3": {
+  "file": "luxury-ryokan-hakone-zh-tw-hotel-yoshimatsu-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/38704695.jpg?k=3455bdd60c4f8574dba295c17664ccea86e4869f1f575162a7de8b4ed95eef8e",
+  "alt": "箱根 吉松 (3)",
+  "credit": "Photo: Yoshimatsu",
+  "hotel": true
+ },
+ "hotel-xiang-gen-qiang-luo-jia-rajiu": {
+  "file": "luxury-ryokan-hakone-zh-tw-hotel-xiang-gen-qiang-luo-jia-rajiu.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/389947344.jpg?k=2d365b06dd5b4d22360c13ed0b5cb375a2107cda089de3f463b653e354ecebc5",
+  "alt": "箱根強羅 佳ら久黃昏時面向山景的露天浴池",
+  "credit": "Photo: 箱根強羅 佳ら久（KARAKU）",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-xiang-gen-qiang-luo-jia-rajiu-g1": {
+  "file": "luxury-ryokan-hakone-zh-tw-hotel-xiang-gen-qiang-luo-jia-rajiu-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/924287092.jpg?k=407a212befadc4a0eabb123400bf1fba16a45a7010d3bb574d374b71e8846c29",
+  "alt": "箱根強羅 佳ら久（KARAKU） (1)",
+  "credit": "Photo: Hakone Gora KARAKU",
+  "hotel": true
+ },
+ "hotel-xiang-gen-qiang-luo-jia-rajiu-g2": {
+  "file": "luxury-ryokan-hakone-zh-tw-hotel-xiang-gen-qiang-luo-jia-rajiu-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/599191983.jpg?k=2120f62c7d15b579aadfdc05fd7ddb8f4dc04421d22e5a83d8a727383c19c819",
+  "alt": "箱根強羅 佳ら久（KARAKU） (2)",
+  "credit": "Photo: Hakone Gora KARAKU",
+  "hotel": true
+ },
+ "hotel-xiang-gen-qiang-luo-jia-rajiu-g3": {
+  "file": "luxury-ryokan-hakone-zh-tw-hotel-xiang-gen-qiang-luo-jia-rajiu-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/599194104.jpg?k=2d25491f3718cf0fcea89283fe8e1ce2e70417639efa8ef7b712a665ebb3cbbc",
+  "alt": "箱根強羅 佳ら久（KARAKU） (3)",
+  "credit": "Photo: Hakone Gora KARAKU",
+  "hotel": true
+ },
+ "hotel-kinnotake-tonosawa": {
+  "file": "luxury-ryokan-hakone-zh-tw-hotel-kinnotake-tonosawa.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/72490402.jpg?k=04fca4a34f385622f675e35ec149fa0e677857cc553e90eb77605bd2a30445dc",
+  "alt": "金乃竹塔之澤面向竹林的私人露天浴池",
+  "credit": "Photo: 金乃竹 塔之澤",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-kinnotake-tonosawa-g1": {
+  "file": "luxury-ryokan-hakone-zh-tw-hotel-kinnotake-tonosawa-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/494220347.jpg?k=f368b2f03fd1b560457cf0f6855b0b59ffaf8412f33db3817ad0933588d2c4c2",
+  "alt": "金乃竹 塔之澤 (1)",
+  "credit": "Photo: Kinnotake Tonosawa",
+  "hotel": true
+ },
+ "hotel-kinnotake-tonosawa-g2": {
+  "file": "luxury-ryokan-hakone-zh-tw-hotel-kinnotake-tonosawa-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/494220352.jpg?k=e0c977af8e3d7ad09786f96e2e61d7c46895b9f38fcafb36cb26267e7b285e5d",
+  "alt": "金乃竹 塔之澤 (2)",
+  "credit": "Photo: Kinnotake Tonosawa",
+  "hotel": true
+ },
+ "hotel-kinnotake-tonosawa-g3": {
+  "file": "luxury-ryokan-hakone-zh-tw-hotel-kinnotake-tonosawa-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/48168892.jpg?k=82fde9d92825efc8bc522aba49e45e75499581aafb56c1651bd1a42356fe20d9",
+  "alt": "金乃竹 塔之澤 (3)",
+  "credit": "Photo: Kinnotake Tonosawa",
+  "hotel": true
+ },
+ "hotel-hakone-suishoen": {
+  "file": "luxury-ryokan-hakone-zh-tw-hotel-hakone-suishoen.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/849474919.jpg?k=b56ceff1d69d14e93706c190689ba4aac5e967f85a74a0a0f453885ef05e9610",
+  "alt": "箱根翠松園露台有私人浴池的套房",
+  "credit": "Photo: 箱根翠松園",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-hakone-suishoen-g1": {
+  "file": "luxury-ryokan-hakone-zh-tw-hotel-hakone-suishoen-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/849475315.jpg?k=c58905ffdbffb40e79f09ee2014b4e9dd251cb046af393987cb7c9f7a4f888bb",
+  "alt": "箱根翠松園 (1)",
+  "credit": "Photo: Hakone Suishoen",
+  "hotel": true
+ },
+ "hotel-hakone-suishoen-g2": {
+  "file": "luxury-ryokan-hakone-zh-tw-hotel-hakone-suishoen-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/412933204.jpg?k=901103f2c0772cf4c674fca084db99645ca87c64617e5d3f2295fd84704aec93",
+  "alt": "箱根翠松園 (2)",
+  "credit": "Photo: Hakone Suishoen",
+  "hotel": true
+ },
+ "hotel-hakone-suishoen-g3": {
+  "file": "luxury-ryokan-hakone-zh-tw-hotel-hakone-suishoen-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/412932454.jpg?k=39cb636d4daf64b3fb7112cc12e4e997ef28521d36a3a7665a2aa8accae00f4a",
+  "alt": "箱根翠松園 (3)",
+  "credit": "Photo: Hakone Suishoen",
+  "hotel": true
+ },
+ "featured": {
+  "file": "luxury-ryokan-hakone-zh-tw-featured-72490402.webp",
+  "query": "",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/72490402.jpg?k=04fca4a34f385622f675e35ec149fa0e677857cc553e90eb77605bd2a30445dc",
+  "alt": "金乃竹塔之澤面向竹林的私人露天浴池",
+  "credit": "Photo: Kinnotake Tonosawa",
+  "source": "chosen",
+  "title": "金乃竹塔之澤面向竹林的私人露天浴池",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

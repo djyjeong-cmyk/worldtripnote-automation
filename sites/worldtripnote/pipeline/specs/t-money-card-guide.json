@@ -1,0 +1,393 @@
+{
+ "slug": "t-money-card-guide",
+ "title": "T-money Card Guide: Where to Buy, Top Up, Apple Wallet and Refunds",
+ "type": "how-to",
+ "category": "transport",
+ "destination": "korea",
+ "keyword": "t-money card",
+ "checked": "2026-12-20",
+ "excerpt": "How to get a T-money card in Korea: where to buy one at the airport, how to top up with cash or a foreign card, Apple Wallet setup and refunds.",
+ "summary": [
+  "Buy a T-money card at any convenience store, including the ones at Incheon Airport, and top it up with cash at the counter or a subway machine.",
+  "With it, a Seoul subway ride costs ₩1,550 instead of ₩1,650, and you get free transfers between subway and bus (Seoul Metro, Dec 2026).",
+  "iPhone users can skip the plastic: the MobileTmoney app now takes Mastercard, Amex and UnionPay for top-ups, but not Visa."
+ ],
+ "cta": {
+  "label": "Find a hotel near a subway station in Seoul",
+  "search": "Seoul, South Korea",
+  "button": "See Seoul hotels",
+  "note": "Prices change daily; check your dates."
+ },
+ "featured": {
+  "query": "Seoul Station|서울역",
+  "alt": "Seoul Station, the main rail hub in central Seoul"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>Buy a T-money card at a convenience store as soon as you land, load it with cash, and tap it on every subway gate and bus in Korea.</strong> The <strong>T-money card</strong> is Korea's rechargeable transit card. It makes each ride cheaper than a single ticket, gives you free transfers in Seoul, and also works in taxis and convenience stores."
+  },
+  {
+   "t": "p",
+   "text": "This guide covers where to buy a T-money card (including at Incheon Airport), how to top it up, the new options for paying with a foreign credit card, how to put T-money in Apple Wallet on an iPhone, and how to get your leftover balance back before you fly home. Fares below come from Seoul Metro and the Seoul Metropolitan Government, checked in December 2026."
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "Quick answer",
+   "text": "Get a plastic T-money card at a CU, GS25 or 7-Eleven in the arrivals hall, hand over cash, and say how much to add. ₩20,000 to ₩30,000 covers a few days of subway and bus rides for most visitors. On an iPhone with a Mastercard, Amex or UnionPay card, you can use the MobileTmoney app instead. Tap in <em>and</em> tap out every time."
+  },
+  {
+   "t": "h2",
+   "text": "What is a T-money card and why get one?"
+  },
+  {
+   "t": "p",
+   "text": "T-money is a prepaid card with a chip. You load money onto it, then touch it to the reader when you enter the subway, board a bus or pay a taxi. The fare comes off the balance in a second, and the reader shows what's left."
+  },
+  {
+   "t": "p",
+   "text": "The main reason to get one is price. According to Seoul Metro's fare table, the basic adult subway fare is <strong>₩1,550 with a transit card</strong> and <strong>₩1,650 with a single-journey ticket</strong> for trips up to 10 km. Beyond 10 km you pay ₩100 more for every extra 5 km, up to 50 km. A single ticket also means a trip to the machine before every ride."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Subway:</strong> ₩1,550 per adult ride up to 10 km with T-money, ₩1,650 with a single ticket (Seoul Metro, Dec 2026).",
+    "<strong>Seoul city bus:</strong> ₩1,500 for blue (trunk) and green (branch) buses with a transit card, according to the Seoul Metropolitan Government.",
+    "<strong>Free transfers:</strong> switch between subway and bus within 30 minutes of tapping off and you only pay for the extra distance (60 minutes between 9 p.m. and 7 a.m.).",
+    "<strong>Early-bird discount:</strong> your first ride before 6:30 a.m. gets 20% off the base fare, says the Seoul Metropolitan Government.",
+    "<strong>Taxis and shops:</strong> most taxis and convenience stores take T-money as payment."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Where to buy a T-money card"
+  },
+  {
+   "t": "p",
+   "text": "You don't need to order a T-money card before your trip. Convenience stores sell them all over Korea, and the cashier can top it up at the same time. Look for the T-money logo near the register, or just ask for a \"T-money card\"; staff at stores near stations and airports hear this question all day."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Convenience stores:</strong> CU, GS25, 7-Eleven and emart24 sell plastic T-money cards. You pay for the card itself, then add money to it.",
+    "<strong>Card price:</strong> a basic card costs a few thousand won. Character and K-pop designs cost more. The card price is separate from the balance you load.",
+    "<strong>Subway stations:</strong> some stations sell cards from machines or at kiosks, but a convenience store is the most reliable option.",
+    "<strong>Payment for the card:</strong> bring Korean won in cash. Not every store accepts a foreign card for the card purchase or the top-up."
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "Buying T-money at Incheon Airport"
+  },
+  {
+   "t": "p",
+   "text": "The easiest place to buy a T-money card is the airport you land at. Both terminals of Incheon Airport have convenience stores in the arrivals area on the first floor, and they sell T-money cards and top-ups. Grab some won at an airport bank or ATM first, buy the card, and you can tap straight through the gates of the AREX airport railroad to Seoul."
+  },
+  {
+   "t": "p",
+   "text": "If you land late, check that the last train still runs before you count on it. Our guide to <a href=\"/hotels-near-incheon-airport/\">hotels near Incheon Airport</a> covers places with free shuttles if you'd rather sleep near the terminal and head into Seoul in the morning."
+  },
+  {
+   "t": "img",
+   "query": "Incheon International Airport|인천국제공항",
+   "alt": "Planes at the gates of Incheon International Airport"
+  },
+  {
+   "t": "h2",
+   "text": "How to top up your T-money card"
+  },
+  {
+   "t": "p",
+   "text": "Topping up (Koreans say \"charging\") a plastic T-money card is a cash job. You have two easy options, and both take less than a minute."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>At a convenience store:</strong> hand the card and the cash to the cashier and say the amount, for example \"twenty thousand won.\" They place the card on a reader and hand it back loaded.",
+    "<strong>At a subway ticket machine:</strong> choose English on the screen, pick the transit card top-up option, place the card in the tray, then feed in won banknotes.",
+    "<strong>Check your balance:</strong> the balance appears on the gate screen every time you tap, and the ticket machines show it too.",
+    "<strong>How much to add:</strong> start with ₩20,000 to ₩30,000. It's easier to top up again than to get a big balance refunded at the end."
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "New in 2026: foreign cards at subway machines",
+   "text": "Since March 17, 2026, 440 new ticket machines at 273 stations on Seoul subway Lines 1 to 8 accept overseas Visa and Mastercard cards, according to the Seoul Metropolitan Government. They cover single-journey tickets and the short-term Climate Card passes, with an average fee of 3.7%. For topping up a plastic T-money card, still carry cash."
+  },
+  {
+   "t": "img",
+   "query": "Myeongdong Cathedral|명동성당",
+   "alt": "Myeongdong Cathedral, a short walk from Myeongdong Station"
+  },
+  {
+   "t": "h2",
+   "text": "T-money card on Apple Wallet and Android phones"
+  },
+  {
+   "t": "p",
+   "text": "T-money arrived in Apple Wallet in July 2025, but at first only Korean bank cards could load it. That changed in 2026. In March, SBS Biz reported that the MobileTmoney iPhone app started accepting overseas <strong>Mastercard, American Express and UnionPay</strong> cards for top-ups. Visa was not included, and T-money said Visa support was still being discussed."
+  },
+  {
+   "t": "p",
+   "text": "In April 2026, Mastercard announced that visitors can download the MobileTmoney app, register, and top up their T-money balance in Apple Wallet with a Mastercard debit or credit card. After that, you hold your iPhone or Apple Watch to subway gates, bus readers and taxi terminals like a plastic card."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Step 1:</strong> download the MobileTmoney app from the App Store and sign up.",
+    "<strong>Step 2:</strong> add a T-money card to Apple Wallet through the app (or in Wallet with + and Transit Card).",
+    "<strong>Step 3:</strong> top up with a Mastercard, Amex or UnionPay card. Visa cards won't work here yet.",
+    "<strong>Step 4:</strong> set T-money as your Express Mode transit card so you can tap without unlocking your phone. Apple says Express Mode can keep working for a while after the battery runs low.",
+    "<strong>Android:</strong> Mastercard points Android users to the KOREA TOUR CARD app on Google Play, which also takes Mastercard top-ups."
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "warn",
+   "title": "Keep a plastic card as a backup",
+   "text": "Apple's support page still says a South Korea-issued card is needed to buy or top up T-money from Apple Wallet itself, while Mastercard and T-money describe the app route for foreign cards. If one way fails, try topping up inside the MobileTmoney app. A cheap plastic card in your wallet means a dead phone or a declined top-up never leaves you stuck at the gate."
+  },
+  {
+   "t": "img",
+   "query": "Gangnam Station|강남역",
+   "alt": "The busy street above Gangnam Station in Seoul"
+  },
+  {
+   "t": "h2",
+   "text": "How to use T-money on the subway, buses and taxis"
+  },
+  {
+   "t": "p",
+   "text": "Using the card is simple, but one habit matters: tap when you get off, too. Korea charges by distance, and the system works out transfers from your tap-off time."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Subway:</strong> touch the card to the reader on the gate when you enter and again when you exit. The screen shows the fare and your balance.",
+    "<strong>Buses:</strong> board at the front door and tap the reader next to the driver. Tap again on the reader by the back door when you get off, or you lose the free transfer, says the Seoul Metropolitan Government.",
+    "<strong>Transfers:</strong> tap onto the next bus or subway within 30 minutes of tapping off (60 minutes between 9 p.m. and 7 a.m.) and the ride counts as one trip.",
+    "<strong>Taxis:</strong> tell the driver you'll pay with T-money and touch the card to the reader when the meter stops.",
+    "<strong>Groups:</strong> one card pays for one person on the subway, so get a card for each traveler."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "A typical day in Seoul, like Gyeongbokgung Palace in the morning, Myeongdong in the afternoon and Hongdae at night, needs only a few taps. Our list of <a href=\"/things-to-do-in-seoul/\">things to do in Seoul</a> shows how the main sights connect by subway."
+  },
+  {
+   "t": "img",
+   "query": "Deoksugung Palace|덕수궁",
+   "alt": "The autumn path along the stone wall of Deoksugung Palace, near City Hall Station",
+   "sources": [
+    "kto-gallery",
+    "commons"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Using T-money outside Seoul"
+  },
+  {
+   "t": "p",
+   "text": "T-money is not just a Seoul card. The same card works on the subway and buses in other big cities, including Busan, and on many intercity bus routes. If you go on to the coast after Seoul, keep your card and top it up there."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Busan:</strong> the subway and city buses take T-money. Our guide to <a href=\"/where-to-stay-in-busan/\">where to stay in Busan</a> picks areas close to the subway.",
+    "<strong>Gyeongju:</strong> city buses to the main sights accept transit cards. See <a href=\"/where-to-stay-in-gyeongju/\">where to stay in Gyeongju</a>.",
+    "<strong>KTX trains:</strong> long-distance trains are booked separately on Korail; T-money is for local transport.",
+    "<strong>Fares differ by city:</strong> each city sets its own fares, so the amounts above are for Seoul only."
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Haeundae Beach|해운대해수욕장",
+   "alt": "Haeundae Beach and its high-rise skyline in Busan"
+  },
+  {
+   "t": "h2",
+   "text": "How to get a T-money refund before you leave"
+  },
+  {
+   "t": "p",
+   "text": "You can get most of your leftover balance back in cash. The Seoul Metropolitan Government says cards in use can be refunded at convenience stores, subway stations and some bank ATMs, with a <strong>₩500 refund fee</strong>. The refund covers the stored balance, not the price you paid for the card itself."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Small balances:</strong> ask the cashier at a convenience store for a T-money refund (\"hwanbul\"). They pay out the balance minus the fee in cash.",
+    "<strong>Larger balances:</strong> convenience stores cap how much they refund, so spend the card down in the last days instead of leaving a big balance.",
+    "<strong>Spend it instead:</strong> pay for snacks or drinks at a convenience store with the card on your last day, or keep it for your next trip. The balance doesn't disappear when you leave Korea.",
+    "<strong>Mobile T-money:</strong> refunds go through the app and have their own fees, so load only what you expect to use."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "T-money vs. Climate Card passes"
+  },
+  {
+   "t": "p",
+   "text": "Seoul also sells short-term Climate Card passes (1, 2, 3, 5 and 7 days) for unlimited rides on Seoul's subway and buses within the area they cover. The Seoul Metropolitan Government says these short-term passes for tourists keep running after the city's 30-day pass moved to a new residents-only Climate Pass in September 2026."
+  },
+  {
+   "t": "p",
+   "text": "I'd pick a pass only if you plan to ride a lot every day and stay inside Seoul. The pass is not valid on every line that leaves the city (the airport railroad to Incheon is one example to check), so many visitors find a plain T-money card simpler. Check the current pass prices and coverage on the Seoul Metropolitan Government's transport site before you buy."
+  },
+  {
+   "t": "img",
+   "query": "Hongdae Street|홍대거리",
+   "alt": "The streets of Hongdae near Hongik University Station in Seoul"
+  },
+  {
+   "t": "h2",
+   "text": "Common mistakes"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Forgetting to tap off the bus:</strong> you lose the free transfer and pay a full fare on the next ride.",
+    "<strong>Holding two cards together:</strong> keep only one transit card (or phone) near the reader. Two cards in one wallet can make the gate charge the wrong one or reject both.",
+    "<strong>Showing up with only a Visa card:</strong> plastic T-money top-ups need cash, and the MobileTmoney app doesn't take Visa yet. Keep ₩10,000 notes on you.",
+    "<strong>Loading too much at once:</strong> refunds have a fee and convenience stores refund only small amounts, so top up a little at a time.",
+    "<strong>Sharing one card on the subway:</strong> each passenger needs their own card at the gates.",
+    "<strong>Buying single tickets every ride:</strong> they cost more and take more time than one T-money card."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Where to stay for easy subway rides"
+  },
+  {
+   "t": "p",
+   "text": "A T-money card works best when your hotel is a short walk from a subway station on a useful line. For a first trip, these areas keep most rides short and cheap. Our guides to <a href=\"/hotels-in-myeongdong/\">hotels in Myeongdong</a>, <a href=\"/hotels-in-gangnam/\">hotels in Gangnam</a> and <a href=\"/cheap-hotels-in-seoul/\">cheap hotels in Seoul</a> go deeper."
+  },
+  {
+   "t": "compare",
+   "title": "Subway-friendly areas for a first trip to Seoul",
+   "items": [
+    {
+     "name": "Myeongdong",
+     "label": "Best for first-timers",
+     "best": true,
+     "search": "Myeongdong, Seoul",
+     "specs": {
+      "Subway": "Line 4 (Myeongdong), Line 2 (Euljiro 1-ga)",
+      "Good for": "Short trips, shopping, street food"
+     },
+     "pros": [
+      "Central, many sights within a few stops",
+      "Airport buses stop nearby"
+     ],
+     "cons": [
+      "Crowded in the evening",
+      "Busy streets"
+     ],
+     "button": "See Myeongdong hotels"
+    },
+    {
+     "name": "Seoul Station",
+     "label": "Best for trains and the airport",
+     "search": "Seoul Station, Seoul",
+     "specs": {
+      "Subway": "Lines 1 and 4, AREX, KTX",
+      "Good for": "Early flights, day trips by train"
+     },
+     "pros": [
+      "Direct AREX trains to Incheon Airport",
+      "KTX trains to Busan"
+     ],
+     "cons": [
+      "Less to do at night",
+      "Big station to navigate"
+     ],
+     "button": "See hotels near Seoul Station"
+    },
+    {
+     "name": "Hongdae",
+     "label": "Best for nightlife and budget",
+     "search": "Hongdae, Seoul",
+     "specs": {
+      "Subway": "Line 2, Gyeongui-Jungang Line, AREX",
+      "Good for": "Young travelers, cafes, nightlife"
+     },
+     "pros": [
+      "AREX stop for the airport",
+      "Good value hotels"
+     ],
+     "cons": [
+      "Noisy at night",
+      "Farther from the palaces"
+     ],
+     "button": "See Hongdae hotels"
+    },
+    {
+     "name": "Gangnam",
+     "label": "Best for business and K-culture",
+     "search": "Gangnam, Seoul",
+     "specs": {
+      "Subway": "Line 2, Sinbundang Line",
+      "Good for": "Business trips, shopping"
+     },
+     "pros": [
+      "Modern hotels",
+      "Easy Line 2 loop"
+     ],
+     "cons": [
+      "Longer rides to old Seoul",
+      "Busy traffic"
+     ],
+     "button": "See Gangnam hotels"
+    }
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Bukchon Hanok Village|북촌한옥마을",
+   "alt": "Hanok houses in Bukchon Hanok Village, near Anguk Station on Line 3"
+  },
+  {
+   "t": "p",
+   "text": "Want to go farther? Our <a href=\"/dmz-tour-from-seoul/\">DMZ tour from Seoul guide</a> explains which day trips you can do by public transport and which need a tour. And pack a <a href=\"/korea-power-adapter/\">Korea power adapter</a> so your phone, maps and mobile T-money stay charged."
+  },
+  {
+   "t": "faq",
+   "title": "T-money card FAQ",
+   "items": [
+    {
+     "q": "Where can I buy a T-money card in Korea?",
+     "a": "At convenience stores such as CU, GS25, 7-Eleven and emart24, including the ones in the arrivals area at Incheon Airport. Bring cash in won; you pay for the card and then add money to it at the counter."
+    },
+    {
+     "q": "Can I add T-money to Apple Wallet as a tourist?",
+     "a": "Yes, on an iPhone. Download the MobileTmoney app, register, and top up with a Mastercard, American Express or UnionPay card. Visa isn't supported yet. Set it as your Express Mode transit card so you can tap without unlocking the phone."
+    },
+    {
+     "q": "Can I top up a T-money card with a credit card?",
+     "a": "Plastic cards are topped up with cash at convenience stores and subway machines. The MobileTmoney app on iPhone accepts overseas Mastercard, Amex and UnionPay cards. New machines at many Seoul subway stations accept foreign cards for single tickets and Climate Card passes."
+    },
+    {
+     "q": "How much money should I put on my T-money card?",
+     "a": "Start with ₩20,000 to ₩30,000. A Seoul subway ride costs ₩1,550 and a city bus ₩1,500 with the card, so that covers a few days for most visitors. Top up again when the gate screen shows a low balance."
+    },
+    {
+     "q": "Does T-money work in Busan and other cities?",
+     "a": "Yes. T-money works on the subway and buses in Busan and many other Korean cities, and in most taxis. Fares differ by city."
+    },
+    {
+     "q": "Can I get my T-money balance back?",
+     "a": "Yes. Convenience stores and subway stations refund the balance in cash minus a ₩500 fee, according to the Seoul Metropolitan Government. The price of the card itself is not refunded, and stores only refund small balances."
+    },
+    {
+     "q": "Is T-money cheaper than a single subway ticket?",
+     "a": "Yes. Seoul Metro charges ₩1,550 with a transit card and ₩1,650 with a single-journey ticket for rides up to 10 km, and only card users get free subway-bus transfers."
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

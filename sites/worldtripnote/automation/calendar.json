@@ -303,7 +303,13 @@
    "volume": 2770,
    "kd": "20",
    "cpc": "3.41",
-   "status": "queued"
+   "status": "published",
+   "post_ids": [
+    944,
+    945,
+    946
+   ],
+   "date": "2026-12-21"
   },
   {
    "keyword": "things to do in busan",

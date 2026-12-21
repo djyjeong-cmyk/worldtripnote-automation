@@ -10,7 +10,11 @@
    "destination": "hakone",
    "angle": "Classic Hakone loop over 2 days (Tozan train, cable car, Owakudani, Lake Ashi, Open-Air Museum); where to stay = Gora/Yumoto compare cards; link /ryokan-with-private-onsen-hakone/ and the Freepass",
    "tier": "support",
-   "status": "queued"
+   "status": "published",
+   "post_ids": [
+    137
+   ],
+   "date": "2026-12-21"
   },
   {
    "keyword": "tokyo to hakone",

@@ -1,0 +1,789 @@
+{
+ "site": "japanstaypicks",
+ "slug": "hakone-itinerary-2-days",
+ "title": "Hakone Itinerary 2 Days: The Classic Loop with a Ryokan Night",
+ "type": "itinerary",
+ "category": "itineraries",
+ "destination": "hakone",
+ "keyword": "hakone itinerary 2 days",
+ "checked": "2026-12-21",
+ "agoda_city": "hakone-jp",
+ "excerpt": "A 2-day Hakone itinerary: Tozan Railway, Open-Air Museum, a Gora ryokan night, Owakudani and Lake Ashi, with Freepass tips and winter ropeway closures.",
+ "summary": [
+  "Day 1: Tozan Railway to the Open-Air Museum and Gora Park, then a ryokan night in Gora.",
+  "Day 2: cable car and ropeway over Owakudani, boat across Lake Ashi, Hakone Shrine, bus back.",
+  "The 2-day Hakone Freepass covers every leg; part of the ropeway is closed in winter 2026–27, with free buses."
+ ],
+ "cta": {
+  "label": "Compare ryokan in Gora, Hakone",
+  "search": "Gora, Hakone",
+  "button": "See ryokan in Gora",
+  "note": "Ryokan with private baths sell out first on weekends; check your dates early."
+ },
+ "featured": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/A_view_of_Lake_Ashi_with_Peace_Torii_gate%2C_Hakone%2C_Japan1.jpg/1920px-A_view_of_Lake_Ashi_with_Peace_Torii_gate%2C_Hakone%2C_Japan1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Photo: Joli Rumi / CC BY-SA 4.0 via Wikimedia Commons",
+  "alt": "Lake Ashi in autumn, with the red Peace Torii of Hakone Shrine on the shore"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>The best Hakone itinerary for 2 days is the classic loop with one night in Gora:</strong> on day 1, ride the Hakone Tozan Railway up from Hakone-Yumoto, spend the afternoon at the Hakone Open-Air Museum and Gora Park, then check in to a ryokan with a hot spring bath. On day 2, take the cable car and ropeway over the steaming valley of Owakudani, cross Lake Ashi by sightseeing boat, walk to Hakone Shrine and ride the bus back down to Hakone-Yumoto for your train to Tokyo."
+  },
+  {
+   "t": "p",
+   "text": "This order works because Gora sits right in the middle of the loop. You do the museums on the first afternoon, when the ropeway would already be closing, and you reach Owakudani early on the second morning, before the day-trippers from Tokyo arrive. One Hakone Freepass covers almost every ride on this route, so you can hop on and off without buying a single ticket."
+  },
+  {
+   "t": "p",
+   "text": "Below you will find the route hour by hour, how to get there from Tokyo, the transport between each stop, the winter 2026–27 ropeway closures you need to know about, and where to stay, with Gora and Hakone-Yumoto compared side by side."
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "Before you go",
+   "text": "Buy the 2-day Hakone Freepass (from Shinjuku or Odawara) and reserve a Romancecar seat if you take it. Check the Hakone Navi transport status page on the morning of each day, since the ropeway and boats stop in strong wind or fog. Send big suitcases ahead or leave them at Hakone-Yumoto: the mountain trains are steep, narrow and crowded."
+  },
+  {
+   "t": "h2",
+   "text": "Hakone itinerary 2 days at a glance"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Day 1 morning:</strong> Tokyo to Hakone-Yumoto by Romancecar or Shinkansen, drop your bags, lunch by the station.",
+    "<strong>Day 1 afternoon:</strong> Hakone Tozan Railway up the switchbacks to Chokoku-no-Mori for the Hakone Open-Air Museum, then Gora Park.",
+    "<strong>Day 1 evening:</strong> check in to a ryokan in Gora, kaiseki dinner and a hot spring bath.",
+    "<strong>Day 2 morning:</strong> cable car to Sounzan, ropeway to Owakudani (black eggs and volcanic views), ropeway down to Togendai on Lake Ashi.",
+    "<strong>Day 2 midday:</strong> sightseeing boat across Lake Ashi to Moto-Hakone or Hakone-machi.",
+    "<strong>Day 2 afternoon:</strong> Hakone Shrine and its lakeside torii, the Old Tokaido Road cedar avenue, then the bus down to Hakone-Yumoto and back to Tokyo."
+   ]
+  },
+  {
+   "t": "img",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Ashinoko_Lake_-_Hakone%2C_Japan_-_DSC06204.jpg/1920px-Ashinoko_Lake_-_Hakone%2C_Japan_-_DSC06204.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Daderot / CC0 via Wikimedia Commons",
+   "alt": "Lake Ashi in Hakone, with forested mountains rising around the lake",
+   "query": "Ashinoko Lake - Hakone, Japan - DSC06204.jpg"
+  },
+  {
+   "t": "h2",
+   "text": "Getting to Hakone from Tokyo"
+  },
+  {
+   "t": "p",
+   "text": "<strong>Odakyu Romancecar (easiest):</strong> the Romancecar limited express runs from Shinjuku straight to Hakone-Yumoto in about 80 minutes, according to Odakyu. All seats are reserved, so on top of your fare (or the Hakone Freepass) you need a Limited Express ticket, which Odakyu lists at ¥1,200 for adults and ¥600 for children one way to Hakone-Yumoto (checked Dec 2026). Tickets go on sale at 10am Japan time one month before the travel date, online through EMot Online Tickets, at ticket machines or at station windows."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Shinkansen via Odawara:</strong> if you are staying near Tokyo Station or carry a Japan Rail Pass, take the Tokaido Shinkansen to Odawara, then change to the Hakone Tozan line for Hakone-Yumoto. In that case buy the Hakone Freepass from Odawara, which does not include the Odakyu train from Shinjuku."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Weekend tip:</strong> Romancecar seats on Saturday mornings and on the last trains back to Shinjuku on Sundays sell out first. Book both directions as soon as your dates are fixed; you can still use the slower regular Odakyu trains on the Freepass if you miss out."
+  },
+  {
+   "t": "h2",
+   "text": "Hakone Freepass: the one ticket for this route"
+  },
+  {
+   "t": "p",
+   "text": "The Hakone Freepass is a 2- or 3-day pass from Odakyu that covers eight kinds of transport: the Odakyu Line (round trip, if you buy it in Shinjuku), the Hakone Tozan Train, the Hakone Tozan Cable Car, the Hakone Ropeway, the Hakone Sightseeing Cruise on Lake Ashi, and Hakone Tozan, Odakyu Highway and Tokai buses in set areas. That is every leg of this 2-day loop."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>2-day pass from Shinjuku:</strong> ¥7,100 adults, ¥1,600 children (Odakyu, checked Dec 2026).",
+    "<strong>2-day pass from Odawara:</strong> ¥6,000 adults, ¥1,500 children.",
+    "<strong>3-day pass:</strong> ¥7,500 from Shinjuku, ¥6,400 from Odawara (adults).",
+    "<strong>Not included:</strong> the Romancecar Limited Express ticket (buy it separately) and the special cabin on the boats.",
+    "<strong>Validity:</strong> until the last service on the final day, not 48 hours from first use.",
+    "<strong>Extras:</strong> free entry to Gora Park and discounts or perks at more than 70 places, from museums to hot spring baths, according to Odakyu.",
+    "<strong>How to buy:</strong> as a digital ticket on EMot Online Tickets (scan the QR code at the gates; screenshots are not accepted) or as a paper pass at Odakyu stations and ticket machines."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "For a two-day loop with one night in Hakone, the pass is the obvious choice: the train, cable car, ropeway and boat each cost a fare of their own, and on this route you ride all of them plus a bus. Without it you would queue for tickets at almost every stop. If you prefer to book it in English in advance, the pass is also sold on GetYourGuide (see the tours section below)."
+  },
+  {
+   "t": "h2",
+   "text": "Day 1: Hakone-Yumoto, the Tozan Railway and Gora"
+  },
+  {
+   "t": "img",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Hakone-Yumoto_Station_square_20110831.jpg/1920px-Hakone-Yumoto_Station_square_20110831.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Rsa / CC BY-SA 3.0 via Wikimedia Commons",
+   "alt": "The road outside Hakone-Yumoto Station, with Hakone Tozan buses waiting",
+   "query": "Hakone-Yumoto Station square 20110831.jpg"
+  },
+  {
+   "t": "h3",
+   "text": "Morning: arrive in Hakone-Yumoto"
+  },
+  {
+   "t": "p",
+   "text": "Aim to arrive in Hakone-Yumoto by late morning. This is the gateway to Hakone and the end of the Romancecar line, with a shopping street of snack stalls, souvenir shops and noodle restaurants right outside the station. It is the easiest place in Hakone for lunch, so eat here before you head up the mountain."
+  },
+  {
+   "t": "p",
+   "text": "Deal with your luggage first. Odakyu runs a luggage delivery service from Hakone-Yumoto to many hotels and ryokan in Hakone, booked in advance on its website, and there are coin lockers at the station. Your ryokan in Gora will usually hold bags before check-in, but carrying a big suitcase up the Tozan Railway at a busy time is hard work."
+  },
+  {
+   "t": "h3",
+   "text": "Midday: ride the Hakone Tozan Railway"
+  },
+  {
+   "t": "p",
+   "text": "The Hakone Tozan Railway climbs from Hakone-Yumoto to Gora, one of the steepest railways in Japan. To get up the slopes, the train stops at switchbacks, where the driver and conductor swap ends and the train reverses up the next section. The ride takes roughly 40 minutes, through forest, over a high bridge and past small stations."
+  },
+  {
+   "t": "p",
+   "text": "Sit on either side and watch out for Miyanoshita, a small hot spring town halfway up with the historic Fujiya Hotel. If you have time on the way back on day 2, it is a good stop for coffee. Get off at Chokoku-no-Mori, one stop before Gora."
+  },
+  {
+   "t": "img",
+   "query": "Hakone Tozan Railway",
+   "alt": "A red Hakone Tozan Railway train at a snowy station on the line to Gora",
+   "sources": [
+    "commons"
+   ]
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Hakone-Yumoto to Chokoku-no-Mori:</strong> Hakone Tozan Train toward Gora, roughly 40 minutes (Freepass).",
+    "<strong>Trains:</strong> they run through the day, but carriages are small, so expect to stand at busy times.",
+    "<strong>Tip:</strong> the Odakyu trains from Odawara often continue to Hakone-Yumoto; change there for the mountain train."
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "Afternoon: Hakone Open-Air Museum"
+  },
+  {
+   "t": "p",
+   "text": "The Hakone Open-Air Museum is a 2-minute walk from Chokoku-no-Mori Station, according to the museum. It is a huge sculpture park on a hillside, with large works set on lawns against the mountains and a Picasso Pavilion with a permanent Picasso exhibition. Do not miss the Symphonic Sculpture, a tower covered in stained glass by the French artist Gabriel Loire that you can climb inside."
+  },
+  {
+   "t": "p",
+   "text": "There is also a forest footbath filled with hot spring water, which is the perfect break after walking the grounds, and the Woods of Net play structure for kids. Allow two to three hours. The museum lists opening hours of 9:00 to 17:00 every day of the year, with last entry at 16:30, and adult admission of ¥2,000 at the gate or ¥1,800 online (checked Dec 2026)."
+  },
+  {
+   "t": "img",
+   "query": "Hakone Open-Air Museum",
+   "alt": "A large wooden sculpture on the lawn at the Hakone Open-Air Museum",
+   "sources": [
+    "commons"
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "Late afternoon: Gora Park"
+  },
+  {
+   "t": "p",
+   "text": "From the museum, walk up to Gora, or take the train one stop. Gora Park is a formal garden laid out on a slope, with a fountain, flower beds, a rose garden and greenhouses, between the Koen-shimo and Koen-kami stops of the cable car. It is a calm place for an hour before check-in, and the view down the valley is lovely at sunset."
+  },
+  {
+   "t": "p",
+   "text": "Hakone Navi lists Gora Park as open 9:00 to 17:00 (last entry 16:30), with adult admission of ¥650 and <strong>free entry with the Hakone Freepass</strong>. In winter the West Gate near Koen-kami can be closed after snow, so use the Main Gate near Koen-shimo."
+  },
+  {
+   "t": "img",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Gora_Park_-_Hakone%2C_Kanagawa%2C_Japan_-_DSC08382.jpg/1920px-Gora_Park_-_Hakone%2C_Kanagawa%2C_Japan_-_DSC08382.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Daderot / CC0 via Wikimedia Commons",
+   "alt": "Flowering shrubs along a garden path at Gora Park in Hakone",
+   "query": "Gora Park - Hakone, Kanagawa, Japan - DSC08382.jpg"
+  },
+  {
+   "t": "h3",
+   "text": "Evening: your ryokan in Gora"
+  },
+  {
+   "t": "p",
+   "text": "Most ryokan want you to check in by around 4pm to 5pm, since dinner is served at a set time. This is the part of the trip many people remember most: a multi-course kaiseki dinner, a yukata, and a soak in a hot spring bath. Book a room with its own open-air bath and you can bathe whenever you like, including on a cold winter night."
+  },
+  {
+   "t": "p",
+   "text": "Gora is small and quiet after dark, with only a few restaurants open, which is one more reason to book a ryokan with dinner included. If you want a room with its own bath, our guide to the <a href=\"/ryokan-with-private-onsen-hakone/\">best ryokan with private onsen in Hakone</a> lists 16 options, grouped by area."
+  },
+  {
+   "t": "h2",
+   "text": "Day 2: Owakudani, Lake Ashi and Hakone Shrine"
+  },
+  {
+   "t": "h3",
+   "text": "Early morning: cable car and ropeway"
+  },
+  {
+   "t": "p",
+   "text": "After breakfast, walk to Gora Station and take the Hakone Tozan Cable Car up the slope to Sounzan, about 10 minutes. At Sounzan you switch to the Hakone Ropeway, a gondola that carries you over a ridge and then straight across the volcanic valley of Owakudani. On a clear morning you see Mount Fuji ahead of you as you come over the top."
+  },
+  {
+   "t": "p",
+   "text": "Go early. The ropeway gets long lines from late morning, when day tours and day-trippers from Tokyo reach Owakudani, especially on weekends and in autumn. Leaving your ryokan soon after breakfast is the single best tip for this itinerary."
+  },
+  {
+   "t": "img",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Hakone_Tozan_Cable_Line_01.jpg/1920px-Hakone_Tozan_Cable_Line_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Σ64 / CC BY 3.0 via Wikimedia Commons",
+   "alt": "The steep track of the Hakone Tozan Cable Car between Gora and Sounzan",
+   "query": "Hakone Tozan Cable Line 01.jpg"
+  },
+  {
+   "t": "img",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Hakone_Ropeway_-_Hakone%2C_Kanagawa%2C_Japan_-_DSC07952.jpg/1920px-Hakone_Ropeway_-_Hakone%2C_Kanagawa%2C_Japan_-_DSC07952.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Daderot / CC0 via Wikimedia Commons",
+   "alt": "A Hakone Ropeway gondola leaving a station in spring",
+   "query": "Hakone Ropeway - Hakone, Kanagawa, Japan - DSC07952.jpg"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Gora to Sounzan:</strong> Hakone Tozan Cable Car, about 10 minutes (Freepass).",
+    "<strong>Sounzan to Owakudani:</strong> Hakone Ropeway, a short ride over the ridge (Freepass).",
+    "<strong>Owakudani to Togendai:</strong> Hakone Ropeway via Ubako, down to the shore of Lake Ashi (Freepass).",
+    "<strong>Hours:</strong> the ropeway stops earlier in winter and in bad weather; check Hakone Navi the night before."
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "warn",
+   "title": "Winter 2026–27 ropeway closures",
+   "text": "Odakyu closes one section of the Hakone Ropeway each winter for inspection. Owakudani–Sounzan is closed from December 7 to 24, 2026, and Togendai–Ubako–Owakudani from January 12 to February 26, 2027. Replacement buses run about every 15 minutes during ropeway hours (about 10 minutes Owakudani–Sounzan and 15 minutes Togendai–Owakudani), and the Hakone Freepass covers them at no extra charge. The loop still works; you just ride a bus for one leg."
+  },
+  {
+   "t": "h3",
+   "text": "Morning: Owakudani"
+  },
+  {
+   "t": "p",
+   "text": "Owakudani is the crater area of Hakone's volcano, a valley of yellow rock, steam vents and a strong smell of sulfur. Around the ropeway station there are observation decks, the Valley Marche shop and the OWAKUDANI KITCHEN restaurant, which is known for its curry and, on clear days, its view of Mount Fuji."
+  },
+  {
+   "t": "p",
+   "text": "The famous snack here is the black egg, an egg boiled in the hot spring water until its shell turns black. They are sold at the souvenir shops by the station. Spend 45 minutes to an hour here, then ride on to Togendai."
+  },
+  {
+   "t": "p",
+   "text": "Owakudani is an active volcanic area. Access can be limited when volcanic activity rises, and the gas is strong in places, so take care if you have asthma or a heart or lung condition, and follow the signs. The status of the ropeway and the area is posted on Hakone Navi."
+  },
+  {
+   "t": "img",
+   "query": "Owakudani",
+   "alt": "Visitors at the Owakudani viewing area, with volcanic steam rising behind",
+   "sources": [
+    "commons"
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "Late morning: cross Lake Ashi by boat"
+  },
+  {
+   "t": "p",
+   "text": "The ropeway ends at Togendai, on the north shore of Lake Ashi, right next to the pier of the Hakone Sightseeing Cruise. The ships look like old sailing warships, and the crossing to Hakone-machi or Moto-Hakone takes about 25 to 40 minutes, according to Hakone Navi. The winter timetable (December 1 to March 19) adds time on some cruises."
+  },
+  {
+   "t": "p",
+   "text": "Stand on the open deck at the back for the best views: forested hills on every side and, on clear days, Mount Fuji rising above the south end of the lake. The Freepass covers the normal cabin; the special cabin costs extra. Boats can be cancelled in heavy fog or strong wind, in which case Hakone Tozan buses link Togendai and the south shore."
+  },
+  {
+   "t": "img",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Boat_on_Lake_Ashinoko_%40_Trail_from_Yamabushi_Pass_to_Mount_Mikuni_%40_Hakone_%2813776651193%29.jpg/1920px-Boat_on_Lake_Ashinoko_%40_Trail_from_Yamabushi_Pass_to_Mount_Mikuni_%40_Hakone_%2813776651193%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Guilhem Vellut from Annecy, France / CC BY 2.0 via Wikimedia Commons",
+   "alt": "A Hakone Sightseeing Cruise ship crossing Lake Ashi, seen from the hills above",
+   "query": "Boat on Lake Ashinoko @ Trail from Yamabushi Pass to Mount Mikuni @ Hakone (13776651193).jpg"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Togendai to Moto-Hakone:</strong> Hakone Sightseeing Cruise, about 25 to 40 minutes (Freepass).",
+    "<strong>Boarding:</strong> opens about 5 to 10 minutes before departure, according to Hakone Navi.",
+    "<strong>Which port:</strong> get off at Moto-Hakone for Hakone Shrine; Hakone-machi is closer to the Hakone Checkpoint."
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "Afternoon: Hakone Shrine and the Old Tokaido Road"
+  },
+  {
+   "t": "p",
+   "text": "From Moto-Hakone port, it is a short walk along the lake to Hakone Shrine, which Odakyu dates to the year 757. The shrine buildings sit in tall cedar forest above the water, and stone steps lead down to the red Torii of Peace standing in Lake Ashi. It is one of the most photographed spots in Hakone, and the line to take a picture under the torii can be long at midday."
+  },
+  {
+   "t": "p",
+   "text": "Next, walk the Old Tokaido Road cedar avenue, about 500 meters of path lined with roughly 400 old cedar trees, according to Odakyu. This was part of the old road between Edo (Tokyo) and Kyoto. Lunch options cluster around Moto-Hakone and Hakone-machi, near the ports."
+  },
+  {
+   "t": "img",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/A_view_of_Lake_Ashi_with_Peace_Torii_gate%2C_Hakone%2C_Japan2.jpg/1920px-A_view_of_Lake_Ashi_with_Peace_Torii_gate%2C_Hakone%2C_Japan2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Joli Rumi / CC BY-SA 4.0 via Wikimedia Commons",
+   "alt": "The red Torii of Peace of Hakone Shrine on the shore of Lake Ashi, seen from across the lake",
+   "query": "A view of Lake Ashi with Peace Torii gate, Hakone, Japan2.jpg"
+  },
+  {
+   "t": "p",
+   "text": "If you have spare time, the Hakone Checkpoint (Hakone Sekisho) near Hakone-machi port is a rebuilt Edo-period checkpoint where travelers on the Tokaido Road were once inspected. It is an easy add-on before you catch the bus."
+  },
+  {
+   "t": "img",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/260504_Moto-Hakone_Hakone_Japan01s3.jpg/1920px-260504_Moto-Hakone_Hakone_Japan01s3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: 663highland / CC BY-SA 4.0 via Wikimedia Commons",
+   "alt": "Moto-Hakone and the south end of Lake Ashi seen from the hills",
+   "query": "260504 Moto-Hakone Hakone Japan01s3.jpg"
+  },
+  {
+   "t": "h3",
+   "text": "Late afternoon: back to Hakone-Yumoto and Tokyo"
+  },
+  {
+   "t": "p",
+   "text": "From Moto-Hakone or Hakone-machi, take the Hakone Tozan Bus (H Line) back down to Hakone-Yumoto; the Freepass covers it. Allow at least 40 minutes, more on weekend afternoons, when the mountain road gets busy. Pick up your luggage, have dinner near the station, and catch your Romancecar back to Shinjuku."
+  },
+  {
+   "t": "p",
+   "text": "Got an extra hour? Instead of the direct bus, you can ride the bus to Odawara or stop at Miyanoshita on the Tozan Railway. Odakyu suggests the small cafes by Miyanoshita Station and the shrine next to Tonosawa Station as easy stops on the way down."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Moto-Hakone to Hakone-Yumoto:</strong> Hakone Tozan Bus H Line (Freepass), allow 40 minutes or more.",
+    "<strong>Hakone-Yumoto to Shinjuku:</strong> Romancecar, about 80 minutes (Limited Express ticket needed).",
+    "<strong>To Tokyo Station:</strong> Hakone Tozan line to Odawara, then the Tokaido Shinkansen."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Staying in Hakone-Yumoto instead? Do the loop in reverse"
+  },
+  {
+   "t": "p",
+   "text": "If your ryokan is in Hakone-Yumoto, flip the order. On day 1, take the bus from Hakone-Yumoto to Moto-Hakone first, see Hakone Shrine, cross Lake Ashi by boat to Togendai, ride the ropeway over Owakudani to Sounzan and the cable car down to Gora, then the Tozan Railway back to your ryokan. On day 2, ride up to Chokoku-no-Mori for the Open-Air Museum and Gora Park before heading home."
+  },
+  {
+   "t": "p",
+   "text": "The reverse loop puts you on the ropeway in the afternoon, so check the last ropeway time for the day before you set off. It is the better plan if you arrive in Hakone early in the morning."
+  },
+  {
+   "t": "h2",
+   "text": "Where to stay on this 2-day Hakone route"
+  },
+  {
+   "t": "p",
+   "text": "For this itinerary, Gora is the best base: you finish day 1 there and start day 2 on the cable car right outside the station. Hakone-Yumoto is best if you arrive late or leave early, and Lake Ashi suits travelers who care most about lake and Mount Fuji views."
+  },
+  {
+   "t": "compare",
+   "title": "Gora, Hakone-Yumoto or Lake Ashi?",
+   "items": [
+    {
+     "name": "Gora",
+     "label": "Best for this itinerary",
+     "best": true,
+     "search": "Gora, Hakone",
+     "specs": {
+      "On the loop": "Middle: cable car and Tozan Railway both stop here",
+      "Ryokan": "Most rooms with private open-air baths",
+      "From Tokyo": "Romancecar to Hakone-Yumoto, then about 40 minutes up"
+     },
+     "pros": [
+      "Open-Air Museum and Gora Park on day 1, ropeway first thing on day 2",
+      "Big choice of ryokan with in-room baths",
+      "Quiet, mountain air"
+     ],
+     "cons": [
+      "Few restaurants open in the evening",
+      "Steep streets with luggage"
+     ],
+     "button": "See ryokan in Gora"
+    },
+    {
+     "name": "Hakone-Yumoto",
+     "label": "Best for late arrivals",
+     "search": "Hakone-Yumoto, Hakone",
+     "specs": {
+      "On the loop": "Start and end point",
+      "Ryokan": "Many riverside ryokan, some with private baths",
+      "From Tokyo": "Direct Romancecar from Shinjuku, about 80 minutes"
+     },
+     "pros": [
+      "No transfers on arrival day",
+      "Shops and restaurants by the station",
+      "Easy to leave early on day 2"
+     ],
+     "cons": [
+      "Furthest from Owakudani and Lake Ashi",
+      "Busy with day-trippers"
+     ],
+     "button": "See ryokan in Hakone-Yumoto"
+    },
+    {
+     "name": "Lake Ashi",
+     "label": "Best for views",
+     "search": "Lake Ashi, Hakone",
+     "specs": {
+      "On the loop": "End of the ropeway and the boat route",
+      "Ryokan": "Lakeside hotels at Togendai and Moto-Hakone",
+      "From Tokyo": "Bus from Hakone-Yumoto"
+     },
+     "pros": [
+      "Lake and, on clear days, Mount Fuji views",
+      "Quiet in the evening"
+     ],
+     "cons": [
+      "Slower to reach by public transport",
+      "Fewer places to eat"
+     ],
+     "button": "See hotels at Lake Ashi"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Want a room with its own bath? See our full list of the <a href=\"/ryokan-with-private-onsen-hakone/\">best ryokan with private onsen in Hakone</a>; the picks below are the ones that fit this route best."
+  },
+  {
+   "t": "h3",
+   "text": "Ryokan to check in Gora"
+  },
+  {
+   "t": "hotel",
+   "badge": "Top pick",
+   "booking": "qiang-luo-wen-quan-xue-yue-hua-bie-di-cui-yun",
+   "price": "$$$$",
+   "rating": "9.5",
+   "highlight": "Highest rated, open-air bath in every room",
+   "area": "Gora, near Gora Station",
+   "reasons": [
+    "Rated 9.5 across 870+ reviews",
+    "Every room has a tatami area and its own open-air bath",
+    "Free lounge bar with drinks and snacks; sauna"
+   ],
+   "name": "Gora Onsen Setsugetsuka Bettei Suiun",
+   "hcid": 3920493,
+   "lat": 35.249242,
+   "lng": 139.046018,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/164871694.jpg?k=7ebdee904043ab0f25fb53c60fe285e51f40332dc5bb72a8c6a15e3cbb1f8369",
+   "photo_alt": "A guest room with a private open-air bath at Suiun in Gora, Hakone",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/164878200.jpg?k=c9b85973b923f069b8420cdb5332e47ddac05764942ce958b5046a5563b5d6c0",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/460291714.jpg?k=df61bae64169ba1935df1d9aa114365471e22eccde348257ef929d754f328262",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/460290326.jpg?k=32396c37aa718b980b9043da6db4184deb879656223b847961d30ca53b6b88fc"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Gora Onsen Setsugetsuka Bettei Suiun is our top pick for this route: an adults-only ryokan near Gora Station where every room has a tatami area and its own open-air bath. It is the highest-rated ryokan in our Hakone guide, and guests often mention the kaiseki dinner and the free lounge bar."
+  },
+  {
+   "t": "hotel",
+   "badge": "Easiest location",
+   "booking": "tensui-saryo",
+   "price": "$$$",
+   "rating": "8.8",
+   "highlight": "Next to Gora Station, foot-bath bar",
+   "area": "Gora, next to Gora Station",
+   "reasons": [
+    "Rated 8.8 across 850+ reviews",
+    "Rooms with a private open-air bath (book that room type)",
+    "Free foot-bath bar and free reservable private baths"
+   ],
+   "name": "Tensui Saryo",
+   "hcid": 1945655,
+   "lat": 35.252,
+   "lng": 139.04786,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/168485012.jpg?k=18eee18fd02a7a45884c7530a46254444f2e993c1b353adf414656a953f67f2a",
+   "photo_alt": "A room with an open-air bath at Tensui Saryo next to Gora Station",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/110011042.jpg?k=ff18ab821976ef08dd79593f5ff39dd11a82c73f848d93fcea429ed647b13bcd",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/168489426.jpg?k=6a3f5b61e9c1b1904600ce6449aa4816d34a424d3a0bec5a80217c999047af6d",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/168485360.jpg?k=694829824c5923611005ada7a452c066a1fcb70b5a7d8b717c4fd1d87e20dbf5"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Tensui Saryo is right next to Gora Station, so you can walk off the Tozan Railway with your bags and walk back for the cable car in the morning. Book a room listed with an open-air bath to get your own outdoor tub; all guests can also use a foot-bath bar and reservable private baths."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best on a budget",
+   "booking": "hakone-setsugetsuka",
+   "price": "$$",
+   "rating": "8.6",
+   "highlight": "Lowest price for an open-air bath",
+   "area": "Gora, 1 min walk to Gora Station",
+   "reasons": [
+    "Rated 8.6 across 1,100+ reviews",
+    "Compact doubles with a private open-air bath",
+    "Two restaurants and a sauna"
+   ],
+   "name": "Hakone Setsugetsuka",
+   "hcid": 1688365,
+   "lat": 35.24954,
+   "lng": 139.04758,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/570644444.jpg?k=51f2ae39984b9ca49f31b00f2f4fa6e975105fdf9eaa294545459a32f3f71075",
+   "photo_alt": "A double room with a private open-air bath at Hakone Setsugetsuka",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/823993271.jpg?k=ab2239da5794dce373f29eab9df30b4ea98f4a871f1e6c652f70ca69d2b5ea50",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/947838100.jpg?k=77b5e7c5eced72dd9f5ebb6fc6f7a424464c638d7f852edeb066013792bb00b3",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/939358231.jpg?k=8383a65d8387478e2c4b72493d45ab539d63eb6e8d8d5e643b09ac5ae2c2c6f0"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Hakone Setsugetsuka is a modern ryokan a minute from Gora Station and the most affordable way to get a private open-air bath in Gora. Rooms are compact, but there are two restaurants and a sauna, and the location is perfect for an early start on day 2."
+  },
+  {
+   "t": "h3",
+   "text": "Ryokan to check in Hakone-Yumoto and Tonosawa"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best near Hakone-Yumoto",
+   "booking": "kinnotake-tonosawa",
+   "price": "$$$$",
+   "rating": "9.3",
+   "highlight": "Adults only, open-air bath in every room",
+   "area": "Tonosawa, about 10 min from Hakone-Yumoto",
+   "reasons": [
+    "Rated 9.3 across 250+ reviews; location 9.4",
+    "Every room has a private open-air hot spring bath",
+    "Reservable indoor pool, sauna and gym"
+   ],
+   "name": "Kinnotake Tonosawa",
+   "hcid": 1048093,
+   "lat": 35.23384,
+   "lng": 139.08892,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/72490402.jpg?k=04fca4a34f385622f675e35ec149fa0e677857cc553e90eb77605bd2a30445dc",
+   "photo_alt": "A private open-air hot spring bath at Kinnotake Tonosawa",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/48168892.jpg?k=82fde9d92825efc8bc522aba49e45e75499581aafb56c1651bd1a42356fe20d9",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/494220364.jpg?k=78f095e32e88710958bc848b1950854259c4227cd3528b28a77a2b33ad81121a",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/494220343.jpg?k=e9bac893c7fd8a5f870bbfc1b8ef3844264d94c5913ccd458f532aeb50569da5"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Kinnotake Tonosawa is an adults-only ryokan one stop up the line from Hakone-Yumoto, where every room has a private open-air hot spring bath. It is the pick if you do the loop in reverse and want a special night."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best garden",
+   "booking": "yoshiike-ryokan",
+   "price": "$$$",
+   "rating": "8.9",
+   "highlight": "Huge Japanese garden, 7 min to the station",
+   "area": "Yumoto, 7 min walk from Hakone-Yumoto Station",
+   "reasons": [
+    "Rated 8.9 across 1,900+ reviews; location 9.5",
+    "Selected rooms with a private hot spring bath",
+    "Large garden with a pond; summer outdoor pool"
+   ],
+   "name": "Yoshiike Ryokan",
+   "hcid": 1469664,
+   "lat": 35.23065,
+   "lng": 139.0999,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/727889494.jpg?k=4fc0e8aa20eee35f6798e0764317f1d452081567e8e212a363babc76d0c04c63",
+   "photo_alt": "The Japanese garden at Yoshiike Ryokan in Hakone-Yumoto",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/52191803.jpg?k=5e079aaea74bf152725d7b59f17740c0571531c618cb10fb717a91877557616b",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/552680287.jpg?k=d7b38afbfc842db9a1c3d4554ffc5a98da4b61750572f1ddc8f1f105d4e7a4b2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/704556064.jpg?k=fd3572ebdd1c5a4512487b585649422b1c6bafe40783916f1d3543876b438c76"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Yoshiike Ryokan is a 7-minute walk from Hakone-Yumoto Station and known for its large Japanese garden with a pond. Only some rooms have a private hot spring bath, so check the room name when you book. It suits late arrivals who want to walk from the train."
+  },
+  {
+   "t": "hotel",
+   "badge": "Good value in Yumoto",
+   "booking": "aura-tachibana",
+   "price": "$$$",
+   "rating": "8.9",
+   "highlight": "Adults-only Luxury Tower with open-air baths",
+   "area": "Yumoto, by the Hayakawa River",
+   "reasons": [
+    "Rated 8.9 across 1,000+ reviews; staff 9.6",
+    "Luxury Tower rooms have an open-air bath",
+    "Two Japanese restaurants, sauna and shuttle"
+   ],
+   "name": "Aura Tachibana",
+   "hcid": 396445,
+   "lat": 35.22874,
+   "lng": 139.10098,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/168958824.jpg?k=8361c7aaf74763128b6d56b6bfb02bd77b9c5cc746680c06c1113d76f20d836f",
+   "photo_alt": "Aura Tachibana ryokan by the river in Hakone-Yumoto",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/481462223.jpg?k=20ba027b4a0bd831b1b16518fecbd9d2d3df799bcdace76c9b170b8123afb464",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/60615357.jpg?k=bd8faebdb00ae92542199052bd0f4d934b54d6c933b3c417d9ef0a8c9390222c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/60615517.jpg?k=2c5e057ffbec3a6f465efaf2c3dc796c482673902f7569b139f9e6c6e326738c"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Aura Tachibana sits by the Hayakawa River in Hakone-Yumoto. Rooms in its adults-only Luxury Tower have an open-air bath; the Standard Tower rooms do not, so pick carefully."
+  },
+  {
+   "t": "h3",
+   "text": "On the shore of Lake Ashi"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best on Lake Ashi",
+   "booking": "hakone-ashinoko-hanaori",
+   "price": "$$$",
+   "rating": "9.1",
+   "highlight": "Lakefront, 2 min to the ropeway",
+   "area": "Togendai, 2 min walk to the ropeway and pirate ship",
+   "reasons": [
+    "Rated 9.1 across 3,300+ reviews",
+    "Rooms with an open-air bath (book that room type)",
+    "Lake-view terrace, buffet dinner and sauna"
+   ],
+   "name": "Hakone Ashinoko Hanaori",
+   "hcid": 2208426,
+   "lat": 35.23776,
+   "lng": 138.99751,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/137124613.jpg?k=9d84a31cdede5ba041d6790e4660a676a8dbe9f36b5aac8a307b4561da72e84c",
+   "photo_alt": "Hakone Ashinoko Hanaori on the shore of Lake Ashi at Togendai",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/111921968.jpg?k=99eab3d63079e901592c53b62c67155042f2097ff4bc6e14ab433f42d860efc4",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/111923771.jpg?k=31e9c5701124a721fdf499f1afb277be6c6e474409eff463a06e3c9773773c4c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/211153479.jpg?k=c8de3fe5290069b1d2146a5ce8c3cc843d2731ebcc43d902a1fff2d186b122c6"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Hakone Ashinoko Hanaori stands on the lake at Togendai, two minutes on foot from the ropeway and the boat pier. It is a good alternative base if you want to wake up by Lake Ashi; several room types come with an open-air bath."
+  },
+  {
+   "t": "map",
+   "name": "Hakone",
+   "lat": 35.235,
+   "lng": 139.04,
+   "zoom": 12
+  },
+  {
+   "t": "h2",
+   "text": "Hakone tours and passes for a 2-day trip"
+  },
+  {
+   "t": "p",
+   "text": "Doing the loop on your own is easy with the Freepass. If you would rather book in English before you fly, or only have one day, these are the options worth a look."
+  },
+  {
+   "t": "tour",
+   "badge": "Best pass",
+   "name": "Hakone: Train Pass with Unlimited Rides and Activity Discounts",
+   "duration": "2 days",
+   "rating": "200+ reviews on GetYourGuide",
+   "url": "https://www.getyourguide.com/hakone-l1875/hakone-train-pass-with-unlimited-rides-activity-discounts-t406510/",
+   "reasons": [
+    "Unlimited rides on Hakone trains, cable car, ropeway, boats and buses",
+    "Discounts at many sights",
+    "The easiest way to do the Hakone loop on your own"
+   ]
+  },
+  {
+   "t": "tour",
+   "badge": "Most popular day tour",
+   "name": "Tokyo: Mt Fuji Tour, Hakone Ropeway, Owakudani and Lake Ashi",
+   "duration": "10 hours",
+   "rating": "8,800+ reviews on GetYourGuide",
+   "url": "https://www.getyourguide.com/tokyo-l193/tokyo-mt-fuji-tour-hakone-ropeway-owakudani-lake-ashi-t1035544/",
+   "reasons": [
+    "Mount Fuji and Hakone highlights in one day from Tokyo",
+    "The most-reviewed Hakone tour on GetYourGuide",
+    "Good if you only have one free day"
+   ]
+  },
+  {
+   "t": "tour",
+   "badge": "Top rated",
+   "name": "Tokyo: Mt Fuji and Hakone Ropeway, Lake Ashi Cruise and Owakudani",
+   "duration": "1 day",
+   "rating": "4.8 from 1,300+ reviews on GetYourGuide",
+   "url": "https://www.getyourguide.com/fujinomiya-l156426/hakonexfujiowakudani-lake-ashi-free-pirate-shipcable-car-t1038287/",
+   "reasons": [
+    "Includes the Lake Ashi pirate ship and cable car",
+    "Rated 4.8 by guests",
+    "Combine with a ryokan night by staying on in Hakone"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "When to go and what to expect"
+  },
+  {
+   "t": "p",
+   "text": "Hakone is a year-round trip. Autumn leaves peak around November and bring the clearest views of Mount Fuji, but also the biggest crowds. Winter is cold and often clear, the best season for a hot spring bath, though the ropeway runs shorter hours and closes one section at a time for inspection. Spring brings cherry blossoms, and summer is green and cooler than Tokyo, with rain in June and July."
+  },
+  {
+   "t": "p",
+   "text": "Weekends and Japanese holidays, especially Golden Week (late April to early May), mid-August and New Year, mean long lines for the ropeway and boats and full ryokan. If you can, plan your two days for midweek. Weekday nights also cost noticeably less at most ryokan."
+  },
+  {
+   "t": "img",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Hakone_Ropeway_trestles_20061230.jpg/1920px-Hakone_Ropeway_trestles_20061230.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Ka23 13 / CC BY-SA 4.0 via Wikimedia Commons",
+   "alt": "Mount Fuji seen from the Hakone Ropeway area on a clear winter day",
+   "query": "Hakone Ropeway trestles 20061230.jpg"
+  },
+  {
+   "t": "h2",
+   "text": "Tips for your 2 days in Hakone"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Start early on day 2.</strong> Ropeway lines build from late morning.",
+    "<strong>Check the weather.</strong> Mount Fuji hides in cloud on many days, more often in summer; the ropeway and boats stop in strong wind or fog. Hakone Navi posts the status of every line.",
+    "<strong>Travel light.</strong> Use luggage delivery or lockers at Hakone-Yumoto, and pack a small overnight bag.",
+    "<strong>Book the ryokan with dinner.</strong> Gora has few restaurants at night, and dinner is part of the experience.",
+    "<strong>Carry some cash.</strong> Small shops, stalls and some lockers may not take cards, and coins are handy for lockers.",
+    "<strong>Museum days:</strong> the Hakone Museum of Art in Gora is closed on Thursdays; the Open-Air Museum is open every day.",
+    "<strong>Tattoos:</strong> a ryokan room with its own bath avoids the rules some public baths still have."
+   ]
+  },
+  {
+   "t": "faq",
+   "title": "Hakone 2-day itinerary: FAQ",
+   "items": [
+    {
+     "q": "Is 2 days enough for Hakone?",
+     "a": "Yes. Two days with one night is the ideal length for a first visit: enough for the full loop (Tozan Railway, cable car, ropeway, Owakudani and Lake Ashi), the Open-Air Museum and a ryokan dinner with a hot spring bath, at a relaxed pace."
+    },
+    {
+     "q": "Is the Hakone Freepass worth it for 2 days?",
+     "a": "For this route, yes. It covers the train, cable car, ropeway, boat and buses on the loop, plus free entry to Gora Park and discounts at more than 70 places. The 2-day pass costs ¥7,100 from Shinjuku or ¥6,000 from Odawara for adults (Odakyu, Dec 2026). The Romancecar seat is extra."
+    },
+    {
+     "q": "Should I stay in Gora or Hakone-Yumoto?",
+     "a": "Gora is better for this 2-day loop, because you end day 1 and start day 2 there. Hakone-Yumoto is easier if you arrive late or leave early, since the Romancecar from Shinjuku stops there."
+    },
+    {
+     "q": "Which direction should I do the Hakone loop?",
+     "a": "If you stay in Gora, go Hakone-Yumoto, Gora, ropeway, Lake Ashi, then bus back. If you stay in Hakone-Yumoto, the reverse order (bus to Lake Ashi first) also works; just check the last ropeway time."
+    },
+    {
+     "q": "Is the Hakone Ropeway open in winter?",
+     "a": "Yes, but one section closes at a time for inspection. In winter 2026–27, Owakudani–Sounzan is closed December 7–24, 2026 and Togendai–Owakudani January 12–February 26, 2027, with free replacement buses for Freepass holders, according to Odakyu."
+    },
+    {
+     "q": "Can I see Mount Fuji from Hakone?",
+     "a": "On clear days, yes: from the ropeway near Owakudani, from Lake Ashi and from Moto-Hakone. Winter mornings give the best chance; in summer Mount Fuji is often hidden by cloud."
+    },
+    {
+     "q": "How do I get from Tokyo to Hakone?",
+     "a": "The easiest way is the Odakyu Romancecar from Shinjuku to Hakone-Yumoto, about 80 minutes, with a reserved seat. Alternatively, take the Tokaido Shinkansen to Odawara and change to the Hakone Tozan line."
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

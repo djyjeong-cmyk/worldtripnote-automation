@@ -1,0 +1,541 @@
+{
+ "hotel-konanso": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-konanso.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/770591999.jpg?k=b44c7e3fffc965818ef6f610b2daa1b6688d3a97619be294fb3f0d675937efbb",
+  "alt": "A private open-air bath on a balcony above Lake Kawaguchi at Konanso",
+  "credit": "Photo: Fujikawaguchiko Onsen Konanso",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-konanso-g1": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-konanso-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/20681952.jpg?k=2b8dbc74f4f3b5f55bd1e7d596582a25d72684314cb64691ffa868d8e2e13dce",
+  "alt": "Fujikawaguchiko Onsen Konanso (1)",
+  "credit": "Photo: Fujikawaguchiko Onsen Konanso",
+  "hotel": true
+ },
+ "hotel-konanso-g2": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-konanso-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/42756238.jpg?k=383df6fd2ae81eb398dca214584d5ac8775def17a1dcac8f9936c3e05043f6c3",
+  "alt": "Fujikawaguchiko Onsen Konanso (2)",
+  "credit": "Photo: Fujikawaguchiko Onsen Konanso",
+  "hotel": true
+ },
+ "hotel-konanso-g3": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-konanso-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/152024196.jpg?k=eba2799d38b805bc8bd5a6d32473f0353af7d776823e1ddd44bb1eeb1ed33e67",
+  "alt": "Fujikawaguchiko Onsen Konanso (3)",
+  "credit": "Photo: Fujikawaguchiko Onsen Konanso",
+  "hotel": true
+ },
+ "hotel-yumedono": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-yumedono.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/437981614.jpg?k=69b2110451fa0d5fa42981d6e84dc5bdbd1996c63cf08d4cac477940fce4c43d",
+  "alt": "A private open-air hot spring bath at Fuji Onsenji Yumedono",
+  "credit": "Photo: Fuji Onsenji Yumedono",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-yumedono-g1": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-yumedono-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/39412047.jpg?k=8f7447ba055c9d3c45fcbc704287e59b1c2922f77c5a08c5b471d72bcd302fd9",
+  "alt": "Fuji Onsenji Yumedono (1)",
+  "credit": "Photo: Fuji Onsenji Yumedono",
+  "hotel": true
+ },
+ "hotel-yumedono-g2": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-yumedono-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/437981615.jpg?k=51fe2ad77e9ac17b92cdf258727fc61edc35ecf0f92d61438026d0940f60ec07",
+  "alt": "Fuji Onsenji Yumedono (2)",
+  "credit": "Photo: Fuji Onsenji Yumedono",
+  "hotel": true
+ },
+ "hotel-yumedono-g3": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-yumedono-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/437981566.jpg?k=f369a38b938bec93dd31d1eb87f8b35a44c98a01fc64aa7a9fdbfdb8f9f85822",
+  "alt": "Fuji Onsenji Yumedono (3)",
+  "credit": "Photo: Fuji Onsenji Yumedono",
+  "hotel": true
+ },
+ "hotel-rakuyu": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-rakuyu.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/552282591.jpg?k=524ed154073d5ce5fe5779c74280c40acd33dd399fa44a473f1d656223a642f1",
+  "alt": "A lake-view lounge at Rakuyu above Lake Kawaguchi",
+  "credit": "Photo: Rakuyu",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-rakuyu-g1": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-rakuyu-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/552287060.jpg?k=83de238371801cf867cae7f1b00e0e37f1b0e64eb957e0fd7cefc371fa5d4769",
+  "alt": "Rakuyu (1)",
+  "credit": "Photo: Rakuyu",
+  "hotel": true
+ },
+ "hotel-rakuyu-g2": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-rakuyu-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/552285429.jpg?k=ab933d0beac71b0d82e010336924f1a63d298a47f53e3c44ace09a48cbebec5a",
+  "alt": "Rakuyu (2)",
+  "credit": "Photo: Rakuyu",
+  "hotel": true
+ },
+ "hotel-rakuyu-g3": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-rakuyu-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/570028311.jpg?k=b098eae40a12363daff1177921577f574290ccca5fd758d0745197cdc3ce3dc9",
+  "alt": "Rakuyu (3)",
+  "credit": "Photo: Rakuyu",
+  "hotel": true
+ },
+ "hotel-kasuitei-ooya": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-kasuitei-ooya.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/93381935.jpg?k=23cf540f10e6e15919bc9dfaeb4d92773432d4c390f0b1b8d6f2c4d6af3ff06d",
+  "alt": "A tatami room with a lake view at Kasuitei Ooya",
+  "credit": "Photo: Kasuitei Ooya",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-kasuitei-ooya-g1": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-kasuitei-ooya-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/477007066.jpg?k=58aa6c5f698e8b33b758d8df9d328fd86b981bc361c01cea03a4318ef56f2f28",
+  "alt": "Kasuitei Ooya (1)",
+  "credit": "Photo: Kasuitei Ooya",
+  "hotel": true
+ },
+ "hotel-kasuitei-ooya-g2": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-kasuitei-ooya-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/127933596.jpg?k=afb5a8f07dbb786019919add80a01d289051630f77eedfb5a5e5b0c9f6e62eb0",
+  "alt": "Kasuitei Ooya (2)",
+  "credit": "Photo: Kasuitei Ooya",
+  "hotel": true
+ },
+ "hotel-kasuitei-ooya-g3": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-kasuitei-ooya-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/174790995.jpg?k=67c10d3d253b08c5671fca055ea43ded9d466391b045ba2f7031a1a28e7935a5",
+  "alt": "Kasuitei Ooya (3)",
+  "credit": "Photo: Kasuitei Ooya",
+  "hotel": true
+ },
+ "hotel-fuji-lake": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-fuji-lake.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/655259572.jpg?k=63f70cdc4821c0e8f8960a17d90af500c34f356d8da014bce319122837ee8098",
+  "alt": "Mt. Fuji above Lake Kawaguchi seen from the Fuji Lake Hotel side",
+  "credit": "Photo: Fuji Lake Hotel",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-fuji-lake-g1": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-fuji-lake-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/719252969.jpg?k=b8e85dd455326d79d284385b757ed0a894b8f3245f24db190d36dbb72d3f296a",
+  "alt": "Fuji Lake Hotel (1)",
+  "credit": "Photo: Fuji Lake Hotel",
+  "hotel": true
+ },
+ "hotel-fuji-lake-g2": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-fuji-lake-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/640191169.jpg?k=7cad641561b39e16cee400a643383844845599378c6a0f22cf4d26a4b2a579c4",
+  "alt": "Fuji Lake Hotel (2)",
+  "credit": "Photo: Fuji Lake Hotel",
+  "hotel": true
+ },
+ "hotel-fuji-lake-g3": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-fuji-lake-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/10035361.jpg?k=9ff6627582c00326507cc61795292f0175d709cff0ab0187710484b4c1f78168",
+  "alt": "Fuji Lake Hotel (3)",
+  "credit": "Photo: Fuji Lake Hotel",
+  "hotel": true
+ },
+ "hotel-villa-resort-yumefuji": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-villa-resort-yumefuji.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/941052556.jpg?k=bc73b475b15ff0e9494767b7f6e657976668fcb911161ed3d7b8e2f13270a461",
+  "alt": "A garden room with a terrace at Hananoyado Yumefuji",
+  "credit": "Photo: Hananoyado Yumefuji",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-villa-resort-yumefuji-g1": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-villa-resort-yumefuji-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/946249343.jpg?k=2a82bd86e97e36979c1296033aa3b67890bc660279bb2dc50bff56fd2b103f63",
+  "alt": "Hananoyado Yumefuji (1)",
+  "credit": "Photo: Hananoyado Yumefuji",
+  "hotel": true
+ },
+ "hotel-villa-resort-yumefuji-g2": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-villa-resort-yumefuji-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/874523354.jpg?k=bc81bdbc01afd1f37ed93ccb8b48e744c465c0b680286b2942b0c167928dfd9f",
+  "alt": "Hananoyado Yumefuji (2)",
+  "credit": "Photo: Hananoyado Yumefuji",
+  "hotel": true
+ },
+ "hotel-villa-resort-yumefuji-g3": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-villa-resort-yumefuji-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/941053879.jpg?k=f149801a12c43102049e09e599811bf34f144ff2929b02d7c8ad552fb80e3f44",
+  "alt": "Hananoyado Yumefuji (3)",
+  "credit": "Photo: Hananoyado Yumefuji",
+  "hotel": true
+ },
+ "hotel-la-vista-fujikawaguchiko": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-la-vista-fujikawaguchiko.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/108168963.jpg?k=0c2fe1dfeac6b0548448683205db5bae9c2c0ddb658b3e5125ef901b1b46b515",
+  "alt": "A Mt. Fuji view room at La Vista Fujikawaguchiko",
+  "credit": "Photo: La Vista Fujikawaguchiko",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-la-vista-fujikawaguchiko-g1": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-la-vista-fujikawaguchiko-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/897235212.jpg?k=afa981364900b20f7ad0ff76d91de5f0a141bd3b5ae72f7fab04d1b821f2ea21",
+  "alt": "La Vista Fujikawaguchiko (1)",
+  "credit": "Photo: La Vista Fujikawaguchiko",
+  "hotel": true
+ },
+ "hotel-la-vista-fujikawaguchiko-g2": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-la-vista-fujikawaguchiko-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/80288575.jpg?k=c51e01767e66088423d6962e17ab4b8369d359a24acd2a92c8e021744d14c191",
+  "alt": "La Vista Fujikawaguchiko (2)",
+  "credit": "Photo: La Vista Fujikawaguchiko",
+  "hotel": true
+ },
+ "hotel-la-vista-fujikawaguchiko-g3": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-la-vista-fujikawaguchiko-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/566278018.jpg?k=474e0f0d8aa58c21be597d12894cb9559511602ba7228ee37eda3ae7b6c99c0a",
+  "alt": "La Vista Fujikawaguchiko (3)",
+  "credit": "Photo: La Vista Fujikawaguchiko",
+  "hotel": true
+ },
+ "hotel-mizuno": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-mizuno.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/259706365.jpg?k=f90d0da56c8badb73c0ae1f291302893b4125766c5c307278091e31680f55c21",
+  "alt": "A room at Mizno Hotel looking out to Mt. Fuji across Lake Kawaguchi",
+  "credit": "Photo: Mizno Hotel",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-mizuno-g1": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-mizuno-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/426473551.jpg?k=b0f60c6e76773a5fd375cdf5d0b73bb3ad33b7181d451686cfc6d82d7dfdbf69",
+  "alt": "Mizno Hotel (1)",
+  "credit": "Photo: Mizno Hotel",
+  "hotel": true
+ },
+ "hotel-mizuno-g2": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-mizuno-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/122919184.jpg?k=7180e0dde11362d9c59e2248b636388e8d628d71775dd62613ab6257c99d19cf",
+  "alt": "Mizno Hotel (2)",
+  "credit": "Photo: Mizno Hotel",
+  "hotel": true
+ },
+ "hotel-mizuno-g3": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-mizuno-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/134990460.jpg?k=38607fb7cbc40a235346823dde7790116ab3be456cabc2e1866dd50e5da62a7a",
+  "alt": "Mizno Hotel (3)",
+  "credit": "Photo: Mizno Hotel",
+  "hotel": true
+ },
+ "hotel-maruei": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-maruei.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/749613979.jpg?k=d178b4d4224104115849f99edb86b705af9be6cd34dfa10dc84e2343a2b5414c",
+  "alt": "An open-air bath with a lake view in a room at Maruei",
+  "credit": "Photo: Maruei",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-maruei-g1": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-maruei-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/544670772.jpg?k=4677d18ae2fd82c3ffb6dd5669ba75e5e039417aeb94418ad4da2d5b29053fba",
+  "alt": "Maruei (1)",
+  "credit": "Photo: Maruei",
+  "hotel": true
+ },
+ "hotel-maruei-g2": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-maruei-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/749612030.jpg?k=f2360eff1d689b7e6c5187994621933b2997420ec5de24a5c0d912c94f58d869",
+  "alt": "Maruei (2)",
+  "credit": "Photo: Maruei",
+  "hotel": true
+ },
+ "hotel-maruei-g3": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-maruei-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/913761885.jpg?k=b61325e75410c96143c5c96ecd48aa44c831ccfbecbade09ae890a8a4e709f81",
+  "alt": "Maruei (3)",
+  "credit": "Photo: Maruei",
+  "hotel": true
+ },
+ "hotel-kawaguchiko-lakeside": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-kawaguchiko-lakeside.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/89519176.jpg?k=612731105e79fb64cbf97b630385abaa563261f5c50826a479f8c105f807d1ca",
+  "alt": "Snow-capped Mt. Fuji from a room at Kawaguchiko Lakeside Hotel",
+  "credit": "Photo: Kawaguchiko Lakeside Hotel",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-kawaguchiko-lakeside-g1": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-kawaguchiko-lakeside-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/66968149.jpg?k=b93d5732045b1ab6cd68f0b29727507d1ea7298c9bb20d7cb043e4707e4c4691",
+  "alt": "Kawaguchiko Lakeside Hotel (1)",
+  "credit": "Photo: Kawaguchiko Lakeside Hotel",
+  "hotel": true
+ },
+ "hotel-kawaguchiko-lakeside-g2": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-kawaguchiko-lakeside-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/92265806.jpg?k=b4efa9136a400d347c25f7ee5fcb7c56cab2204bd3391ff305831c3e434f173c",
+  "alt": "Kawaguchiko Lakeside Hotel (2)",
+  "credit": "Photo: Kawaguchiko Lakeside Hotel",
+  "hotel": true
+ },
+ "hotel-kawaguchiko-lakeside-g3": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-kawaguchiko-lakeside-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/92270455.jpg?k=338aaa5ea0ea1735008622dfd45fd68af0f3ee3c68b703407cb38bcb334f001c",
+  "alt": "Kawaguchiko Lakeside Hotel (3)",
+  "credit": "Photo: Kawaguchiko Lakeside Hotel",
+  "hotel": true
+ },
+ "hotel-lakeland-mizunosato": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-lakeland-mizunosato.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/23884193.jpg?k=e4f9b1ec2d0ebe4681fb8c5ab985e1a20a4930415a537b11118933069be96df6",
+  "alt": "Lakeland Hotel Mizunosato on the shore of Lake Kawaguchi with Mt. Fuji behind",
+  "credit": "Photo: Lakeland Hotel Mizunosato",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-lakeland-mizunosato-g1": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-lakeland-mizunosato-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/606564961.jpg?k=a593541e3f90db46fade39c97d18e8697c1e188af45d4b8a9848954f5f0ad5b9",
+  "alt": "Lakeland Hotel Mizunosato (1)",
+  "credit": "Photo: Lakeland Hotel Mizunosato",
+  "hotel": true
+ },
+ "hotel-lakeland-mizunosato-g2": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-lakeland-mizunosato-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/76552609.jpg?k=488ad8a034d6d629658b1e6643592c1971ac7fca2b2cbd402ac6c417c7e00c41",
+  "alt": "Lakeland Hotel Mizunosato (2)",
+  "credit": "Photo: Lakeland Hotel Mizunosato",
+  "hotel": true
+ },
+ "hotel-lakeland-mizunosato-g3": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-lakeland-mizunosato-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/64596748.jpg?k=7c3bdc3f7d1430fb4bd135284fd8f2334d0a67994b4fc0ba50911328567fd3d6",
+  "alt": "Lakeland Hotel Mizunosato (3)",
+  "credit": "Photo: Lakeland Hotel Mizunosato",
+  "hotel": true
+ },
+ "hotel-kaneyamaen": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-kaneyamaen.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/405466305.jpg?k=38edc63a9f3b243e964d6d8298621a7d7552f511db031eb98c5a55ea2ac9e2b6",
+  "alt": "The hot spring bath at Kaneyamaen facing Mt. Fuji at dawn",
+  "credit": "Photo: Kaneyamaen",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-kaneyamaen-g1": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-kaneyamaen-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/407410153.jpg?k=3778b46947c3d89198d5a6cc72bfccc30c3bd013809cfab77699262071bbb6dd",
+  "alt": "Kaneyamaen (1)",
+  "credit": "Photo: Kaneyamaen",
+  "hotel": true
+ },
+ "hotel-kaneyamaen-g2": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-kaneyamaen-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/834611065.jpg?k=2324bc5f989c6dbe9197426fda17dd54772b614db9fe7adb4baf1971931f98be",
+  "alt": "Kaneyamaen (2)",
+  "credit": "Photo: Kaneyamaen",
+  "hotel": true
+ },
+ "hotel-kaneyamaen-g3": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-kaneyamaen-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/405466327.jpg?k=4996e08b895228266155f4dbc1cd8d4351fcb4268f977399f1c1c34faad426b3",
+  "alt": "Kaneyamaen (3)",
+  "credit": "Photo: Kaneyamaen",
+  "hotel": true
+ },
+ "hotel-fuji-view": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-fuji-view.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/203690755.jpg?k=fe2fda20c89219b24be4d67c25ff60af358849eb70edc6067351fda4e22c00c5",
+  "alt": "Fuji View Hotel in the forest below Mt. Fuji",
+  "credit": "Photo: Fuji View Hotel",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-fuji-view-g1": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-fuji-view-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/105144383.jpg?k=9e6a98b8dd44ce5d992a3f79d839311b952cb209c0c8a1999992060e7e658b8b",
+  "alt": "Fuji View Hotel (1)",
+  "credit": "Photo: Fuji View Hotel",
+  "hotel": true
+ },
+ "hotel-fuji-view-g2": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-fuji-view-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/185739046.jpg?k=1a58a06afb7608673efd0723d5bd1d97ded1a8b7ee7a0a08ae0067e079342026",
+  "alt": "Fuji View Hotel (2)",
+  "credit": "Photo: Fuji View Hotel",
+  "hotel": true
+ },
+ "hotel-fuji-view-g3": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-fuji-view-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/574207635.jpg?k=261eef39d25b2d88b5f6ddf8419bd381b9f2226167c407595d117926bb1da78c",
+  "alt": "Fuji View Hotel (3)",
+  "credit": "Photo: Fuji View Hotel",
+  "hotel": true
+ },
+ "hotel-shoji-lake": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-shoji-lake.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/85131502.jpg?k=ed661e73138430e2445645fb4d26a0adcb3b843c004163c03b9669715aa2312e",
+  "alt": "Mt. Fuji over Lake Shoji from a room at Shoji Lake Hotel",
+  "credit": "Photo: Shoji Lake Hotel",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-shoji-lake-g1": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-shoji-lake-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/551592572.jpg?k=5a950c74adffe0ae054da1b38dd514a5a6df9ba288b3db48387761b0980a60b0",
+  "alt": "Shoji Lake Hotel (1)",
+  "credit": "Photo: Shoji Lake Hotel",
+  "hotel": true
+ },
+ "hotel-shoji-lake-g2": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-shoji-lake-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/497799472.jpg?k=81576c0cc9dfc8f8de1c5b88c610baf2145297081eb601c41ad1a197349b3393",
+  "alt": "Shoji Lake Hotel (2)",
+  "credit": "Photo: Shoji Lake Hotel",
+  "hotel": true
+ },
+ "hotel-shoji-lake-g3": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-hotel-shoji-lake-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/416698718.jpg?k=8e1ca00c9b83d6be2e6effef54c91a0eb0c3fe9d16a60efc6c20d9fd6c2ad844",
+  "alt": "Shoji Lake Hotel (3)",
+  "credit": "Photo: Shoji Lake Hotel",
+  "hotel": true
+ },
+ "featured": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-featured-108168963.webp",
+  "query": "",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/108168963.jpg?k=0c2fe1dfeac6b0548448683205db5bae9c2c0ddb658b3e5125ef901b1b46b515",
+  "alt": "Mt. Fuji and Lake Kawaguchi from a room at La Vista Fujikawaguchiko",
+  "credit": "Photo: La Vista Fujikawaguchiko",
+  "source": "chosen",
+  "title": "Mt. Fuji and Lake Kawaguchi from a room at La Vista Fujikawaguchiko",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-lake-kawaguchi": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-img-lake-kawaguchi.webp",
+  "query": "Lake Kawaguchi",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Lake_Kawaguchi_Panorama.jpg/1920px-Lake_Kawaguchi_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Mt. Fuji rising above Lake Kawaguchi",
+  "credit": "Photo: DXR / CC BY-SA 3.0 via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Lake_Kawaguchi_Panorama.jpg",
+  "license": "CC BY-SA 3.0",
+  "modifiable": true,
+  "source": "commons",
+  "title": "Lake Kawaguchi Panorama.jpg"
+ },
+ "img-oishi-park": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-img-oishi-park.webp",
+  "query": "Oishi Park",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Mount_Fuji_from_Oishi_Park.jpg/1920px-Mount_Fuji_from_Oishi_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Mt. Fuji from Oishi Park on the north shore of Lake Kawaguchi",
+  "credit": "Photo: Alpsdake / CC BY-SA 4.0 via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_from_Oishi_Park.jpg",
+  "license": "CC BY-SA 4.0",
+  "modifiable": true,
+  "source": "commons",
+  "title": "Mount Fuji from Oishi Park.jpg"
+ },
+ "img-chureito-pagoda": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-img-chureito-pagoda.webp",
+  "query": "Chureito Pagoda",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Chureito_Pagoda_and_Mount_Fuji_2023-03-07.jpg/1920px-Chureito_Pagoda_and_Mount_Fuji_2023-03-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Chureito Pagoda and Mt. Fuji in Fujiyoshida",
+  "credit": "Photo: Stjepko Krehula / CC BY 4.0 via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Chureito_Pagoda_and_Mount_Fuji_2023-03-07.jpg",
+  "license": "CC BY 4.0",
+  "modifiable": true,
+  "source": "commons",
+  "title": "Chureito Pagoda and Mount Fuji 2023-03-07.jpg"
+ },
+ "img-kachi-kachi-ropeway": {
+  "file": "kawaguchiko-ryokan-mt-fuji-view-img-kachi-kachi-ropeway.webp",
+  "query": "Kachi Kachi Ropeway",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Kachi_Kachi_Ropeway_%2816217350765%29.jpg/1920px-Kachi_Kachi_Ropeway_%2816217350765%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "The Kachi Kachi Ropeway above Lake Kawaguchi",
+  "credit": "Photo: redlegsfan21 / CC BY-SA 2.0 via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Kachi_Kachi_Ropeway_(16217350765).jpg",
+  "license": "CC BY-SA 2.0",
+  "modifiable": true,
+  "source": "commons",
+  "title": "Kachi Kachi Ropeway (16217350765).jpg"
+ }
+}

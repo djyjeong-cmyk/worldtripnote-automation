@@ -1,0 +1,371 @@
+{
+ "media": {
+  "hotel-konanso": {
+   "id": 150,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-konanso.webp",
+   "w": 2000,
+   "h": 1333
+  },
+  "hotel-konanso-g1": {
+   "id": 151,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-konanso-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-konanso-g2": {
+   "id": 152,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-konanso-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-konanso-g3": {
+   "id": 153,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-konanso-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-yumedono": {
+   "id": 154,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-yumedono.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-yumedono-g1": {
+   "id": 155,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-yumedono-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-yumedono-g2": {
+   "id": 156,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-yumedono-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-yumedono-g3": {
+   "id": 157,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-yumedono-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-rakuyu": {
+   "id": 158,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-rakuyu.webp",
+   "w": 1000,
+   "h": 667
+  },
+  "hotel-rakuyu-g1": {
+   "id": 159,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-rakuyu-g1.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-rakuyu-g2": {
+   "id": 160,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-rakuyu-g2.webp",
+   "w": 900,
+   "h": 602
+  },
+  "hotel-rakuyu-g3": {
+   "id": 161,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-rakuyu-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-kasuitei-ooya": {
+   "id": 162,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-kasuitei-ooya.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-kasuitei-ooya-g1": {
+   "id": 163,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-kasuitei-ooya-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-kasuitei-ooya-g2": {
+   "id": 164,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-kasuitei-ooya-g2.webp",
+   "w": 900,
+   "h": 599
+  },
+  "hotel-kasuitei-ooya-g3": {
+   "id": 165,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-kasuitei-ooya-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-fuji-lake": {
+   "id": 166,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-fuji-lake.webp",
+   "w": 2048,
+   "h": 1430
+  },
+  "hotel-fuji-lake-g1": {
+   "id": 167,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-fuji-lake-g1.webp",
+   "w": 900,
+   "h": 506
+  },
+  "hotel-fuji-lake-g2": {
+   "id": 168,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-fuji-lake-g2.webp",
+   "w": 900,
+   "h": 635
+  },
+  "hotel-fuji-lake-g3": {
+   "id": 169,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-fuji-lake-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-villa-resort-yumefuji": {
+   "id": 170,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-villa-resort-yumefuji.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-villa-resort-yumefuji-g1": {
+   "id": 171,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-villa-resort-yumefuji-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-villa-resort-yumefuji-g2": {
+   "id": 172,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-villa-resort-yumefuji-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-villa-resort-yumefuji-g3": {
+   "id": 173,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-villa-resort-yumefuji-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-la-vista-fujikawaguchiko": {
+   "id": 174,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-la-vista-fujikawaguchiko.webp",
+   "w": 2048,
+   "h": 1367
+  },
+  "hotel-la-vista-fujikawaguchiko-g1": {
+   "id": 175,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-la-vista-fujikawaguchiko-g1.webp",
+   "w": 577,
+   "h": 768
+  },
+  "hotel-la-vista-fujikawaguchiko-g2": {
+   "id": 176,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-la-vista-fujikawaguchiko-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-la-vista-fujikawaguchiko-g3": {
+   "id": 177,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-la-vista-fujikawaguchiko-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-mizuno": {
+   "id": 178,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-mizuno.webp",
+   "w": 2048,
+   "h": 1152
+  },
+  "hotel-mizuno-g1": {
+   "id": 179,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-mizuno-g1.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-mizuno-g2": {
+   "id": 180,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-mizuno-g2.webp",
+   "w": 900,
+   "h": 676
+  },
+  "hotel-mizuno-g3": {
+   "id": 181,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-mizuno-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-maruei": {
+   "id": 182,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-maruei.webp",
+   "w": 2048,
+   "h": 1655
+  },
+  "hotel-maruei-g1": {
+   "id": 183,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-maruei-g1.webp",
+   "w": 621,
+   "h": 768
+  },
+  "hotel-maruei-g2": {
+   "id": 184,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-maruei-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-maruei-g3": {
+   "id": 185,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-maruei-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-kawaguchiko-lakeside": {
+   "id": 186,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-kawaguchiko-lakeside.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-kawaguchiko-lakeside-g1": {
+   "id": 187,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-kawaguchiko-lakeside-g1.webp",
+   "w": 900,
+   "h": 575
+  },
+  "hotel-kawaguchiko-lakeside-g2": {
+   "id": 188,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-kawaguchiko-lakeside-g2.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-kawaguchiko-lakeside-g3": {
+   "id": 189,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-kawaguchiko-lakeside-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-lakeland-mizunosato": {
+   "id": 190,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-lakeland-mizunosato.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-lakeland-mizunosato-g1": {
+   "id": 191,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-lakeland-mizunosato-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-lakeland-mizunosato-g2": {
+   "id": 192,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-lakeland-mizunosato-g2.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-lakeland-mizunosato-g3": {
+   "id": 193,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-lakeland-mizunosato-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-kaneyamaen": {
+   "id": 194,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-kaneyamaen.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-kaneyamaen-g1": {
+   "id": 195,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-kaneyamaen-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-kaneyamaen-g2": {
+   "id": 196,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-kaneyamaen-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-kaneyamaen-g3": {
+   "id": 197,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-kaneyamaen-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-fuji-view": {
+   "id": 198,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-fuji-view.webp",
+   "w": 2000,
+   "h": 1499
+  },
+  "hotel-fuji-view-g1": {
+   "id": 199,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-fuji-view-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-fuji-view-g2": {
+   "id": 200,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-fuji-view-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-fuji-view-g3": {
+   "id": 201,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-fuji-view-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-shoji-lake": {
+   "id": 202,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-shoji-lake.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-shoji-lake-g1": {
+   "id": 203,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-shoji-lake-g1.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-shoji-lake-g2": {
+   "id": 204,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-shoji-lake-g2.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-shoji-lake-g3": {
+   "id": 205,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-hotel-shoji-lake-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "featured": {
+   "id": 206,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-featured-108168963.webp",
+   "w": 2400,
+   "h": 1602
+  },
+  "img-lake-kawaguchi": {
+   "id": 207,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-img-lake-kawaguchi.webp",
+   "w": 1600,
+   "h": 518
+  },
+  "img-oishi-park": {
+   "id": 208,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-img-oishi-park.webp",
+   "w": 1600,
+   "h": 1067
+  },
+  "img-chureito-pagoda": {
+   "id": 209,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-img-chureito-pagoda.webp",
+   "w": 1600,
+   "h": 901
+  },
+  "img-kachi-kachi-ropeway": {
+   "id": 210,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/kawaguchiko-ryokan-mt-fuji-view-img-kachi-kachi-ropeway.webp",
+   "w": 1600,
+   "h": 1200
+  }
+ },
+ "post_id": 211
+}

@@ -38,8 +38,12 @@
    "destination": "kawaguchiko",
    "angle": "Ryokan/hotels with Fuji-view rooms and private onsen around Lake Kawaguchi; which room faces Fuji",
    "tier": "money",
-   "status": "queued",
-   "needs": "chrome (Booking facts)"
+   "status": "published",
+   "needs": "chrome (Booking facts)",
+   "date": "2026-12-21",
+   "post_ids": [
+    211
+   ]
   },
   {
    "keyword": "hakone freepass",

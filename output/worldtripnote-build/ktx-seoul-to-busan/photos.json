@@ -1,0 +1,128 @@
+{
+ "img-seoul-station": {
+  "file": "ktx-seoul-to-busan-img-seoul-station.webp",
+  "query": "Seoul Station|서울역",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/00/3344100.jpg",
+  "alt": "The wide road and bus stops in front of Seoul Station",
+  "credit": "Photo: Korea Tourism Organization / 안영관",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "서울역"
+ },
+ "img-donggung-palace-and-wolji-pond": {
+  "file": "ktx-seoul-to-busan-img-donggung-palace-and-wolji-pond.webp",
+  "query": "Donggung Palace and Wolji Pond|동궁과 월지",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/79/4153579.jpg",
+  "alt": "A pavilion at Donggung Palace and Wolji Pond in Gyeongju",
+  "credit": "Photo: Korea Tourism Organization / 신민정",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "경주 동궁과 월지"
+ },
+ "img-busan-station": {
+  "file": "ktx-seoul-to-busan-img-busan-station.webp",
+  "query": "Busan Station|부산역",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/08/2928308.jpg",
+  "alt": "Busan Station, the last stop for KTX trains from Seoul",
+  "credit": "Photo: Korea Tourism Organization / 부산관광공사",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "부산역"
+ },
+ "img-haeundae-beach": {
+  "file": "ktx-seoul-to-busan-img-haeundae-beach.webp",
+  "query": "Haeundae Beach|해운대해수욕장",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/74/4141574.jpg",
+  "alt": "Haeundae Beach and its high-rise skyline in Busan",
+  "credit": "Photo: Korea Tourism Organization / 송현우",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "해운대해수욕장"
+ },
+ "img-gwangalli-beach": {
+  "file": "ktx-seoul-to-busan-img-gwangalli-beach.webp",
+  "query": "Gwangalli Beach|광안리해수욕장",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/21/4140021.JPG",
+  "alt": "Gwangalli Beach in Busan, with hotels along the sand",
+  "credit": "Photo: Korea Tourism Organization / 박장용",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "광안리해수욕장"
+ },
+ "img-jagalchi-market": {
+  "file": "ktx-seoul-to-busan-img-jagalchi-market.webp",
+  "query": "Jagalchi Market|자갈치시장",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/47/2927847.jpg",
+  "alt": "Jagalchi Market in Busan, a few subway stops from Busan Station",
+  "credit": "Photo: Korea Tourism Organization / 부산관광공사",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "자갈치시장"
+ },
+ "featured": {
+  "file": "ktx-seoul-to-busan-featured-1920px-ktx-s.webp",
+  "query": "KTX-Sancheon|KTX-산천",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/KTX-Sancheon.jpg/1920px-KTX-Sancheon.jpg",
+  "alt": "A KTX-Sancheon high-speed train on the tracks in South Korea",
+  "credit": "Photo: Minseong Kim (IMKSv) / CC BY-SA 4.0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "A KTX-Sancheon high-speed train on the tracks in South Korea",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-ktx-i-in-busan-station": {
+  "file": "ktx-seoul-to-busan-img-ktx-i-in-busan-station-1920px-ktx-i.webp",
+  "query": "KTX-I in Busan Station|KTX 부산역",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/KTX-I_in_Busan_Station_%2815618537248%29.jpg/1920px-KTX-I_in_Busan_Station_%2815618537248%29.jpg",
+  "alt": "An older KTX train at a platform in Busan Station",
+  "credit": "Photo: Doug Letterman / CC BY 2.0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "An older KTX train at a platform in Busan Station",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-gwangan-bridge": {
+  "file": "ktx-seoul-to-busan-img-gwangan-bridge.webp",
+  "query": "Gwangan Bridge|광안대교",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/43/3042943.jpg",
+  "alt": "Gwangan Bridge in Busan",
+  "credit": "Photo: Korea Tourism Organization / 이수빈",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "부산광안대교와 마천루"
+ },
+ "img-myeongdong": {
+  "file": "ktx-seoul-to-busan-img-myeongdong.webp",
+  "query": "Myeongdong|명동",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/01/2546301.jpg",
+  "alt": "Myeongdong in central Seoul, two subway stops from Seoul Station",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "명동거리"
+ }
+}

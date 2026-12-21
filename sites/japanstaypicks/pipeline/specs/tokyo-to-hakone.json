@@ -1,0 +1,402 @@
+{
+ "site": "japanstaypicks",
+ "slug": "tokyo-to-hakone",
+ "title": "Tokyo to Hakone: Romancecar vs Shinkansen vs Bus (Fares & Times)",
+ "type": "how-to",
+ "category": "transport",
+ "destination": "hakone",
+ "keyword": "tokyo to hakone",
+ "checked": "2026-12-21",
+ "agoda_city": "hakone-jp",
+ "excerpt": "Tokyo to Hakone by Romancecar, Shinkansen or highway bus: official fares, travel times, luggage rules and which route to pick for your ryokan.",
+ "summary": [
+  "Best overall: Odakyu Romancecar, Shinjuku to Hakone-Yumoto in about 80 minutes, ¥2,470 one way (Odakyu).",
+  "With a JR Pass or from Tokyo Station: Shinkansen to Odawara, then the Hakone Tozan line, about 60 minutes.",
+  "Highway bus from Busta Shinjuku (¥2,560) suits Lake Ashi and Sengokuhara stays; it skips Hakone-Yumoto."
+ ],
+ "cta": {
+  "label": "Compare ryokan in Hakone",
+  "search": "Hakone-Yumoto, Hakone",
+  "button": "See ryokan in Hakone",
+  "note": "Weekend ryokan rooms sell out early; check your dates before booking trains."
+ },
+ "featured": {
+  "query": "Odakyu Romancecar",
+  "alt": "Odakyu Romancecar limited express trains, the direct train from Tokyo to Hakone"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>The best way to get from Tokyo to Hakone is the Odakyu Romancecar from Shinjuku:</strong> one direct train, about 80 minutes to Hakone-Yumoto, and a total of ¥2,470 one way for an adult (¥1,270 fare plus a ¥1,200 Limited Express ticket, according to Odakyu). Take the Shinkansen to Odawara instead if you have a Japan Rail Pass or are staying near Tokyo Station, and take the Odakyu highway bus only if you are heading straight to Lake Ashi or Sengokuhara."
+  },
+  {
+   "t": "p",
+   "text": "All three routes are easy, even on your first trip to Japan. The real differences are where you start in Tokyo, where your ryokan is in Hakone, how much luggage you carry, and whether you already hold a rail pass. This guide compares them side by side with official fares and times, then walks you through each option step by step."
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "Quick answer",
+   "text": "Staying near Shinjuku or Shibuya: take the Romancecar (book a seat on EMot from 10am Japan time, one month ahead). Staying near Tokyo Station or holding a JR Pass: Shinkansen to Odawara, then the Hakone Tozan line. Ryokan at Lake Ashi or Sengokuhara on a budget: the Odakyu highway bus from Busta Shinjuku (¥2,560 to Togendai). Big suitcase: send it ahead or use the same-day luggage delivery at Hakone-Yumoto Station."
+  },
+  {
+   "t": "h2",
+   "text": "Tokyo to Hakone: the three options compared"
+  },
+  {
+   "t": "compare",
+   "title": "Romancecar, Shinkansen or highway bus?",
+   "items": [
+    {
+     "name": "Odakyu Romancecar",
+     "label": "Best for most travelers",
+     "best": true,
+     "search": "Hakone-Yumoto, Hakone",
+     "specs": {
+      "From": "Shinjuku (Odakyu)",
+      "To": "Hakone-Yumoto, no change",
+      "Time": "About 80 minutes (Odakyu)",
+      "Fare": "¥2,470 adult one way (Odakyu)",
+      "Seats": "All reserved"
+     },
+     "pros": [
+      "One direct train with big windows",
+      "Works with the Hakone Freepass (seat ticket extra)",
+      "Space for suitcases on newer trains"
+     ],
+     "cons": [
+      "Not covered by the Japan Rail Pass",
+      "Weekend morning trains sell out"
+     ],
+     "button": "See ryokan in Hakone-Yumoto"
+    },
+    {
+     "name": "Shinkansen via Odawara",
+     "label": "Best with a JR Pass",
+     "search": "Hakone-Yumoto, Hakone",
+     "specs": {
+      "From": "Tokyo or Shinagawa (JR)",
+      "To": "Odawara, then Hakone Tozan line",
+      "Time": "About 60 minutes Tokyo to Hakone-Yumoto (Hakone Navi)",
+      "Fare": "Highest of the three; check JR Central",
+      "Seats": "Reserved or non-reserved"
+     },
+     "pros": [
+      "Fastest from Tokyo Station",
+      "Covered by the Japan Rail Pass to Odawara",
+      "Trains run all day"
+     ],
+     "cons": [
+      "One change at Odawara",
+      "Bags over 160 cm need a special seat"
+     ],
+     "button": "See ryokan in Hakone"
+    },
+    {
+     "name": "Odakyu highway bus",
+     "label": "Best for Lake Ashi",
+     "search": "Lake Ashi, Hakone",
+     "specs": {
+      "From": "Busta Shinjuku",
+      "To": "Sengoku, Togendai, Hakone-en",
+      "Time": "About 2 hours 25 minutes to Togendai (Odakyu Highway Bus)",
+      "Fare": "¥2,560 adult to Togendai",
+      "Seats": "Reserve online"
+     },
+     "pros": [
+      "No train changes, bags go under the bus",
+      "Drops you near Lake Ashi and Sengokuhara ryokan",
+      "Cheaper than the Romancecar to the lake"
+     ],
+     "cons": [
+      "Does not stop at Hakone-Yumoto",
+      "Traffic jams on weekends and holidays"
+     ],
+     "button": "See hotels at Lake Ashi"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Fares above are adult one-way fares from the operators' own pages (Odakyu and Odakyu Highway Bus, checked December 2026). Hakone Navi, the official Hakone tourism site, puts the trip from Tokyo Station at about 110 minutes by Romancecar (including the JR ride to Shinjuku), about 60 minutes by Shinkansen and about 180 minutes by highway bus."
+  },
+  {
+   "t": "img",
+   "query": "Odakyu 70000 series GSE",
+   "alt": "A red Odakyu Romancecar GSE train, the direct train from Shinjuku to Hakone-Yumoto",
+   "sources": [
+    "commons"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Option 1: Odakyu Romancecar from Shinjuku"
+  },
+  {
+   "t": "p",
+   "text": "The Romancecar is the limited express of the Odakyu Railway, and it is the only train that runs straight from central Tokyo to Hakone-Yumoto, the gateway to Hakone, with no change. According to Odakyu, the ride takes about 80 minutes. The regular Odakyu express trains are cheaper but take about two hours and need a change at Odawara."
+  },
+  {
+   "t": "p",
+   "text": "Every seat is reserved, so you need two things: a fare ticket (or a Hakone Freepass, or an IC card such as Suica or Pasmo for the gates) and a Limited Express ticket for your seat. Odakyu lists the Limited Express ticket from Shinjuku to Hakone-Yumoto at ¥1,200 for adults and ¥600 for children. With the ¥1,270 regular fare, a one-way adult trip comes to ¥2,470."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Time:</strong> about 80 minutes, Shinjuku to Hakone-Yumoto (Odakyu).",
+    "<strong>Cost:</strong> ¥1,270 fare + ¥1,200 Limited Express ticket = ¥2,470 adult one way (Odakyu, Dec 2026). Odakyu says the e-ticket on EMot saves ¥50.",
+    "<strong>Where:</strong> Odakyu Shinjuku Station, next to the JR station. From Tokyo Station, take the JR Chuo Line to Shinjuku first.",
+    "<strong>How to book:</strong> seats go on sale at 10am Japan time one month before your travel date, online on EMot Online Tickets, at ticket machines, at station windows or at the Odakyu Sightseeing Service Center.",
+    "<strong>Luggage:</strong> the GSE trains have a space for large luggage, and the EXEα has a suitcase area; all models have overhead racks (Odakyu).",
+    "<strong>Japan Rail Pass:</strong> not valid. Odakyu is a private railway, not part of JR."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "I would pick the Romancecar for almost any first trip to Hakone. It drops you right where the Hakone Tozan Railway, the buses and most riverside ryokan begin, and the front cars of the GSE trains have a panoramic view over the driver's cab. Ask for those seats when you book if you want the view."
+  },
+  {
+   "t": "img",
+   "query": "Odakyu Shinjuku Station",
+   "alt": "The west exit of Odakyu Shinjuku Station in Tokyo, where the Romancecar to Hakone departs",
+   "sources": [
+    "commons"
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "Romancecar plus the Hakone Freepass"
+  },
+  {
+   "t": "p",
+   "text": "If you plan to ride around Hakone (the Tozan Railway, cable car, ropeway and Lake Ashi boats), buy the Hakone Freepass from Shinjuku. Odakyu lists the 2-day pass at ¥7,100 for adults, and it includes a round trip on the Odakyu Line from Shinjuku. The Romancecar seat is not included: you add the ¥1,200 Limited Express ticket each way. Odakyu gives the same example: ¥7,100 for the pass plus ¥1,200 for the seat."
+  },
+  {
+   "t": "p",
+   "text": "The pass also works on regular Odakyu trains, so if the Romancecar is full you can still travel on the express via Odawara at no extra cost. See our <a href=\"/hakone-itinerary-2-days/\">2-day Hakone itinerary</a> for the classic loop the pass covers."
+  },
+  {
+   "t": "h2",
+   "text": "Option 2: Shinkansen to Odawara"
+  },
+  {
+   "t": "p",
+   "text": "The Tokaido Shinkansen does not go to Hakone itself, but Hikari and Kodama trains stop at Odawara, at the foot of the Hakone mountains. (Nozomi trains do not stop there.) At Odawara you change to the Hakone Tozan line, run by the Odakyu group, for the short ride up to Hakone-Yumoto. Hakone Navi puts the whole trip from Tokyo Station at about 60 minutes."
+  },
+  {
+   "t": "p",
+   "text": "This is the route to take if you are staying near Tokyo Station, Ginza or Shinagawa, or if you already have a Japan Rail Pass. The pass covers the Shinkansen as far as Odawara; from there you pay the Hakone Tozan fare or use a Hakone Freepass bought at Odawara (Odakyu lists the 2-day pass from Odawara at ¥6,000 for adults)."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Time:</strong> about 60 minutes from Tokyo Station to Hakone-Yumoto including the change (Hakone Navi).",
+    "<strong>Cost:</strong> the most expensive of the three options without a rail pass. JR fares changed in 2026, so check the current fare in JR Central's Smart EX app or at a JR ticket machine.",
+    "<strong>Where:</strong> Tokyo or Shinagawa Station, Tokaido Shinkansen platforms; trains toward Nagoya and Shin-Osaka.",
+    "<strong>How to book:</strong> Smart EX (JR Central's English booking app), JR ticket machines or ticket offices. Non-reserved cars need no booking.",
+    "<strong>Change at Odawara:</strong> follow the signs for the Odakyu / Hakone Tozan line and buy a ticket or Freepass at the Odakyu side of the station."
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Odawara Station Odakyu",
+   "alt": "The Odakyu and Hakone Tozan ticket gates at Odawara Station, where you change from the Shinkansen",
+   "sources": [
+    "commons"
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "Big suitcases on the Shinkansen"
+  },
+  {
+   "t": "p",
+   "text": "JR Central has a firm rule for large bags on the Tokaido Shinkansen. Bags with a total size (length + width + height) of up to 160 cm need nothing special. Bags of 161 to 250 cm need a reserved \"seat with an oversized baggage area\" (the last row of certain cars), which you choose when you buy the ticket at no extra charge. If you board with one without that seat, JR Central charges a ¥1,000 fee. Bags over 250 cm are not allowed."
+  },
+  {
+   "t": "p",
+   "text": "A standard large checked suitcase is often around 160 cm in total, so measure yours before you travel. If you book with Smart EX or at a ticket office, ask for a seat with an oversized baggage area."
+  },
+  {
+   "t": "h2",
+   "text": "Option 3: Odakyu highway bus from Busta Shinjuku"
+  },
+  {
+   "t": "p",
+   "text": "The Odakyu highway bus runs from Busta Shinjuku, the big bus terminal above the south side of Shinjuku Station, straight to the west side of Hakone. According to Odakyu Highway Bus, it stops at the Hakone Sengoku information office, Hakone Togendai on Lake Ashi, Hakone-en and the Hakone Odakyu Yama no Hotel. The timetable lists about 2 hours 25 minutes from Busta Shinjuku to Togendai."
+  },
+  {
+   "t": "p",
+   "text": "The bus makes the most sense if your ryokan or hotel is in Sengokuhara or on the north shore of Lake Ashi. By train you would need the Romancecar plus a bus or the full Tozan Railway, cable car and ropeway climb to get there. It does not stop at Hakone-Yumoto, so skip it if you are staying by the station or in Gora."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Time:</strong> about 2 hours 25 minutes to Togendai, 2 hours 35 minutes back (Odakyu Highway Bus timetable), longer in traffic.",
+    "<strong>Cost:</strong> ¥2,560 adult / ¥1,280 child one way to Togendai; ¥2,490 to Sengoku Kogen (Odakyu Highway Bus, Dec 2026).",
+    "<strong>Where:</strong> Busta Shinjuku, Shinjuku Station New South Exit.",
+    "<strong>How to book:</strong> reservations open at 10am one month before travel on the Hassha Orai Net website or by phone. On the return, the stops inside Hakone are unreserved and you pay on board.",
+    "<strong>Luggage:</strong> suitcases go in the trunk under the bus; keep valuables and anything fragile with you. Skis, bicycles and other long items are not allowed.",
+    "<strong>Freepass:</strong> the Hakone Freepass covers Odakyu highway buses only inside Hakone, not the ride from Shinjuku."
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Shinjuku Expressway Bus Terminal",
+   "alt": "Busta Shinjuku bus terminal in Tokyo, where the Odakyu highway bus to Hakone departs",
+   "sources": [
+    "commons"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "One warning: the road out of Tokyo jams on weekend mornings, holidays and in the autumn leaf season, and a bus can easily run an hour late. If you have a fixed ryokan check-in or a dinner time, the train is the safer bet on those days."
+  },
+  {
+   "t": "img",
+   "query": "Ashinoko Lake - Hakone, Japan - DSC06204.jpg",
+   "alt": "Lake Ashi in Hakone, near the Togendai stop of the highway bus from Shinjuku",
+   "sources": [
+    "commons"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Luggage: how to reach your ryokan without dragging a suitcase"
+  },
+  {
+   "t": "p",
+   "text": "The trains in Hakone are the hard part, not the trip from Tokyo. The Hakone Tozan Railway up to Gora has small carriages that fill up at busy times, and many ryokan sit on steep lanes. If you are staying one or two nights, there are good ways around this."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Hakone Baggage Delivery at Hakone-Yumoto Station:</strong> drop bags at the counter by 12:00 and they are delivered to your hotel the same day. Odakyu lists ¥1,500 per regular bag (up to 140 cm total, 15 kg) and ¥2,500 per large bag (up to 200 cm, 30 kg), one way. It covers only hotels affiliated with the service, so check your ryokan when you book online.",
+    "<strong>Going home:</strong> ask your hotel front desk to send bags back to the station; you pick them up at Hakone-Yumoto between 1:30 and 6:30pm (Odakyu).",
+    "<strong>Store bags in Tokyo:</strong> the Odakyu Sightseeing Service Centers at Shinjuku, Odawara and Hakone-Yumoto store bags up to 160 cm and 25 kg for up to 3 days (Odakyu).",
+    "<strong>Send big suitcases ahead:</strong> takkyubin services from Tokyo hotels can send your bag to your next hotel, so you travel to Hakone with an overnight bag only."
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Hakone-Yumoto station 2024",
+   "alt": "A train at the platform of Hakone-Yumoto Station, the end of the line from Shinjuku",
+   "sources": [
+    "commons"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Which one should you take?"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>First trip, staying in Shinjuku or Shibuya:</strong> Romancecar. Book your seat a few weeks ahead, especially for Saturday mornings.",
+    "<strong>Japan Rail Pass holders:</strong> Shinkansen to Odawara, then the Hakone Freepass from Odawara if you will ride around Hakone.",
+    "<strong>Staying near Tokyo Station or Ginza:</strong> Shinkansen. Taking the JR to Shinjuku first adds time and a change.",
+    "<strong>Ryokan in Sengokuhara or at Togendai on Lake Ashi:</strong> highway bus on weekdays; Romancecar plus bus on busy weekends.",
+    "<strong>Ryokan in Gora or Miyanoshita:</strong> Romancecar or Shinkansen to Hakone-Yumoto, send bags with the luggage service, then ride the Tozan Railway up.",
+    "<strong>Day trip:</strong> Romancecar with the Hakone Freepass, or a guided tour from Tokyo if you want the ropeway and Lake Ashi without planning."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Hakone is far better with a night in a ryokan than as a day trip: you get a kaiseki dinner, a hot spring bath in the evening, and the ropeway early the next morning before the crowds. Our guide to the <a href=\"/ryokan-with-private-onsen-hakone/\">best ryokan with private onsen in Hakone</a> lists 16 options by area, so you can pick the area first and then the route from Tokyo that fits it."
+  },
+  {
+   "t": "img",
+   "query": "Hakone Tozan Railway",
+   "alt": "A Hakone Tozan Railway train, which climbs from Hakone-Yumoto to Gora",
+   "sources": [
+    "commons"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Common mistakes"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Using the Japan Rail Pass on the Romancecar:</strong> it is not valid on Odakyu trains.",
+    "<strong>Thinking the Freepass includes the Romancecar seat:</strong> it covers the fare only; the ¥1,200 Limited Express ticket is extra (Odakyu).",
+    "<strong>Taking a Nozomi:</strong> Nozomi trains do not stop at Odawara. Take a Hikari or Kodama.",
+    "<strong>Taking the highway bus to a ryokan in Hakone-Yumoto or Gora:</strong> the bus goes to the west side of Hakone and does not stop at Hakone-Yumoto.",
+    "<strong>Leaving the return trip to the last minute:</strong> Sunday afternoon Romancecars back to Shinjuku sell out. Book both ways when you book the outbound seat.",
+    "<strong>Forgetting the weather:</strong> the Hakone Ropeway and Lake Ashi boats stop in strong wind or fog, and sections of the ropeway close for inspection in winter. Check the Hakone Navi transport status page on the day."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Tours from Tokyo that include the transport"
+  },
+  {
+   "t": "p",
+   "text": "If you would rather not plan trains at all, a guided day tour from Tokyo covers the coach ride, the ropeway and the Lake Ashi boat. For your own trip, the Hakone pass below can be booked in English ahead of time."
+  },
+  {
+   "t": "tour",
+   "badge": "Best pass",
+   "name": "Hakone: Train Pass with Unlimited Rides and Activity Discounts",
+   "duration": "2 days",
+   "rating": "200+ reviews on GetYourGuide",
+   "url": "https://www.getyourguide.com/hakone-l1875/hakone-train-pass-with-unlimited-rides-activity-discounts-t406510/",
+   "reasons": [
+    "Unlimited rides on Hakone trains, cable car, ropeway, boats and buses",
+    "Discounts at many sights",
+    "Book in English before you leave home"
+   ]
+  },
+  {
+   "t": "tour",
+   "badge": "Most popular day tour",
+   "name": "Tokyo: Mt Fuji Tour, Hakone Ropeway, Owakudani and Lake Ashi",
+   "duration": "10 hours",
+   "rating": "8,800+ reviews on GetYourGuide",
+   "url": "https://www.getyourguide.com/tokyo-l193/tokyo-mt-fuji-tour-hakone-ropeway-owakudani-lake-ashi-t1035544/",
+   "reasons": [
+    "Round-trip coach from Tokyo, no train changes",
+    "Mount Fuji and Hakone highlights in one day",
+    "Good if you only have one free day"
+   ]
+  },
+  {
+   "t": "faq",
+   "title": "Tokyo to Hakone: FAQ",
+   "items": [
+    {
+     "q": "What is the fastest way from Tokyo to Hakone?",
+     "a": "From Tokyo Station, the Shinkansen to Odawara plus the Hakone Tozan line, about 60 minutes to Hakone-Yumoto according to Hakone Navi. From Shinjuku, the Romancecar is quickest at about 80 minutes with no change."
+    },
+    {
+     "q": "How much is the Romancecar from Shinjuku to Hakone?",
+     "a": "¥2,470 for an adult one way: the ¥1,270 fare plus a ¥1,200 Limited Express ticket, according to Odakyu (Dec 2026). With a Hakone Freepass you pay only the ¥1,200 seat ticket."
+    },
+    {
+     "q": "Can I use the Japan Rail Pass to get to Hakone?",
+     "a": "Yes, as far as Odawara on the Tokaido Shinkansen (Hikari or Kodama) or the JR Tokaido Line. From Odawara you need a Hakone Tozan ticket or a Hakone Freepass. The JR Pass is not valid on the Odakyu Romancecar."
+    },
+    {
+     "q": "Do I need to book the Romancecar in advance?",
+     "a": "All seats are reserved, so you need a seat ticket. Tickets go on sale at 10am Japan time one month ahead. On weekdays you can often buy on the day, but weekend and holiday trains sell out."
+    },
+    {
+     "q": "Is there a direct bus from Tokyo to Hakone?",
+     "a": "Yes. The Odakyu highway bus runs from Busta Shinjuku to Sengoku, Togendai on Lake Ashi and Hakone-en, about 2 hours 25 minutes to Togendai, ¥2,560 for adults (Odakyu Highway Bus). It does not stop at Hakone-Yumoto."
+    },
+    {
+     "q": "Can I take a big suitcase to Hakone?",
+     "a": "Yes, but it is easier to send it. On the Shinkansen, bags over 160 cm in total need a seat with an oversized baggage area. At Hakone-Yumoto Station, the same-day delivery service takes bags dropped off by 12:00 to affiliated hotels."
+    },
+    {
+     "q": "Is Hakone worth a day trip from Tokyo?",
+     "a": "You can see the highlights in a long day, but one night in a ryokan is much better: an onsen bath, dinner, and the ropeway early before the crowds. See our 2-day Hakone itinerary for the classic route."
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

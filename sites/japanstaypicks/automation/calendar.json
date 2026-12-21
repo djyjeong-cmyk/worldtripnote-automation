@@ -24,7 +24,11 @@
    "destination": "hakone",
    "angle": "Romancecar vs Shinkansen via Odawara vs highway bus: time, fare (official Odakyu/JR sources), luggage, which to pick; link ryokan guide",
    "tier": "support",
-   "status": "queued"
+   "status": "published",
+   "post_ids": [
+    147
+   ],
+   "date": "2026-12-21"
   },
   {
    "keyword": "kawaguchiko ryokan with mt fuji view",

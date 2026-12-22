@@ -126,7 +126,8 @@
    "category": "stay",
    "angle": "5-7 ryokan; in-room vs reservable private bath; is it real hot spring water; tattoo rule per ryokan",
    "tier": "money",
-   "status": "queued",
+   "status": "published",
+   "published": "2026-12-23",
    "needs": "chrome (Booking facts)",
    "priority": "longtail-2026-12-22",
    "evidence": {

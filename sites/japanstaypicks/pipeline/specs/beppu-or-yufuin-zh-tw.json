@@ -1,0 +1,552 @@
+{
+ "site": "japanstaypicks",
+ "slug": "beppu-or-yufuin-zh-tw",
+ "title": "別府、由布院住哪裡好？溫泉旅館怎麼選，6間推薦與兩人房價比較【2027】",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "beppu",
+ "keyword": "別府 由布院 住哪裡",
+ "checked": "2026-12-23",
+ "agoda_city": "yufu-jp",
+ "excerpt": "別府還是由布院？比較兩地溫泉旅館的實際房價、私人溫泉和交通方式，各推薦3間，並附兩天一夜和三天兩夜行程。",
+ "summary": [
+  "想好好享受一晚溫泉旅館，選由布院。別莊今昔庵（Bessou Konjakuan）（評分9.4）附私人溫泉的房間，兩人含晚餐和早餐US$339。",
+  "想逛景點、帶小孩或控制預算，選別府。Nagomitsuki含兩餐US$309，海乃飯店Hajime不含餐US$96起。",
+  "兩地搭巴士約50分鐘。有兩晚的話，先住別府，再住由布院。"
+ ],
+ "cta": {
+  "label": "比較由布院的溫泉旅館",
+  "search": "Yufuin Onsen, Yufu",
+  "button": "查看由布院的旅館",
+  "note": "小旅館附私人溫泉的房間不多，最先客滿。"
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/339927198.jpg?k=b57c8ef5d55b2c9cfe073db0877fd3903aa6db71b2c29f65f8630bf3709f191b",
+  "alt": "由布院別邸 樹私人露台上的圓形露天浴池",
+  "credit": "Photo: Yufuin Bettei Itsuki"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>旅行的重點是溫泉旅館，就住由布院；想逛景點、找餐廳、省一點，就住別府。</strong>情侶第一次住溫泉旅館，我們會選由布院的別莊今昔庵（Bessou Konjakuan）：附私人溫泉的房間，含晚餐和早餐，我們查的3月平日兩人US$339。在別府，Beppu Nagomitsuki（和み月）同樣有私人溫泉和兩餐，兩人US$309；海乃飯店 Hajime（Umino Hotel Hajime）不含餐約US$96起。"
+  },
+  {
+   "t": "p",
+   "text": "兩地搭巴士只要50分鐘左右，所以怎麼選都不會太離譜，不過晚上的感覺很不一樣。由布院是山腳下的小鎮，一日遊的旅客離開後就安靜下來。別府是靠海的城市，走在路上就看得到溫泉蒸氣。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "我們怎麼選",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "沒時間看完？依旅行方式推薦",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "由布院：多數情侶首選",
+     "hotel": "別莊今昔庵（Bessou Konjakuan）"
+    },
+    {
+     "icon": "💑",
+     "label": "由布院：想住好一點",
+     "hotel": "由布院別邸 樹（Yufuin Bettei Itsuki）"
+    },
+    {
+     "icon": "💰",
+     "label": "由布院：CP值最高",
+     "hotel": "由布院旅館 山浪（Yufuin Ryokan Yamanami）"
+    },
+    {
+     "icon": "♨️",
+     "label": "別府：情侶首選",
+     "hotel": "Beppu Nagomitsuki（和み月）"
+    },
+    {
+     "icon": "🏡",
+     "label": "別府：親子首選",
+     "hotel": "別府昭和園（Beppu Showaen）"
+    },
+    {
+     "icon": "🚉",
+     "label": "別府：預算有限首選",
+     "hotel": "海乃飯店 Hajime（Umino Hotel Hajime）"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "還是不知道怎麼選？",
+   "text": "只有一晚：住由布院，途中順路逛別府。有兩晚：各住一晚，先別府，後由布院。"
+  },
+  {
+   "t": "h2",
+   "text": "別府和由布院，溫泉旅館選哪裡比較好？"
+  },
+  {
+   "t": "p",
+   "text": "想體驗傳統溫泉旅館的一晚，由布院比較好；旅館以外的部分，別府比較強。重點整理如下："
+  },
+  {
+   "t": "compare",
+   "title": "別府、由布院比一比",
+   "items": [
+    {
+     "name": "由布院",
+     "label": "享受旅館首選",
+     "specs": {
+      "氣氛": "由布岳山腳下的小鎮",
+      "兩餐＋私人溫泉": "兩人US$339起",
+      "適合": "情侶、想安靜、第一次住溫泉旅館"
+     },
+     "pros": [
+      "一日遊旅客離開後很安靜",
+      "車站、商店街和湖都能步行前往"
+     ],
+     "cons": [
+      "白天主街人很多",
+      "晚上沒什麼地方可去"
+     ],
+     "button": "查看由布院的旅館",
+     "search": "Yufuin Onsen, Yufu",
+     "best": true
+    },
+    {
+     "name": "別府",
+     "label": "景點和CP值首選",
+     "specs": {
+      "氣氛": "靠海的溫泉城市",
+      "兩餐＋私人溫泉": "兩人US$309起",
+      "適合": "親子、預算有限、住兩晚以上"
+     },
+     "pros": [
+      "有地獄巡禮、水族館和纜車",
+      "餐廳多，房價較低"
+     ],
+     "cons": [
+      "景點分散，需要搭巴士",
+      "街景沒有由布院漂亮"
+     ],
+     "button": "查看別府的旅館",
+     "search": "Beppu, Oita"
+    }
+   ]
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>第一次住溫泉旅館，只有一晚：</strong>由布院。",
+    "<strong>情侶想要房內有溫泉：</strong>兩地都可以。我們查的平日，別府便宜US$30；由布院則是散步的風景更美。",
+    "<strong>帶小孩：</strong>別府。隔天可以去水族館或搭纜車，昭和園還能住一整棟小屋。",
+    "<strong>預算有限：</strong>別府。可以不訂旅館晚餐，在市區吃。",
+    "<strong>不開車：</strong>兩地都可以，選離車站近，或會幫你付計程車費的旅館。",
+    "<strong>有刺青：</strong>只要訂私人溫泉，兩地都沒問題。可以參考<a href=\"https://japanstaypicks.com/zh-tw/beppu-ryokan-with-private-onsen/\">別府7間旅館的刺青規定</a>。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "由布院的溫泉旅館比別府貴嗎？"
+  },
+  {
+   "t": "p",
+   "text": "會，但差距可能比你想的小。含晚餐、早餐和房內私人溫泉，3月的週二由布院最低US$339，別府最低US$309。差比較多的是低價位，因為別府還有簡單的溫泉飯店。下表是2026年12月23日在Booking.com查到的兩位成人最低價，都是兩個人的總價："
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>旅館</th><th>2月2日（二）</th><th>3月9日（二）</th><th>3月13日（六）</th></tr></thead><tbody><tr><td><strong>由布院：</strong>山浪</td><td>US$174含早餐；US$283含兩餐</td><td>US$138含早餐；US$247含兩餐</td><td>US$174含早餐；US$283含兩餐</td></tr><tr><td><strong>由布院：</strong>今昔庵</td><td>US$418含兩餐</td><td>US$290含兩餐</td><td>US$304含兩餐</td></tr><tr><td><strong>由布院：</strong>今昔庵，附私人溫泉</td><td>US$559含兩餐</td><td>US$339含兩餐</td><td>US$354含兩餐</td></tr><tr><td><strong>由布院：</strong>別邸 樹</td><td>US$355不含餐；US$544含兩餐</td><td>US$383含早餐；US$544含兩餐</td><td>US$426不含餐；US$590含兩餐</td></tr><tr><td><strong>別府：</strong>海乃飯店Hajime</td><td>US$96不含餐</td><td>US$111不含餐；US$145含早餐</td><td>US$128不含餐；US$284含兩餐</td></tr><tr><td><strong>別府：</strong>Nagomitsuki</td><td>US$208不含餐；US$332含兩餐</td><td>US$309含兩餐</td><td>US$384含兩餐</td></tr><tr><td><strong>別府：</strong>昭和園</td><td>US$245不含餐；US$449含兩餐</td><td>US$245不含餐；US$449含兩餐</td><td>US$286不含餐；US$490含兩餐</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "有兩點要注意。今昔庵在我們查的2月那天比3月貴很多，而且當晚只剩兩種房型，所以建議早點訂，或多比較幾個日期。另外，Booking.com會把一人入住的價格列在兩人價格下面，比較時請先看清楚入住人數。"
+  },
+  {
+   "t": "h2",
+   "text": "6間溫泉旅館一覽"
+  },
+  {
+   "t": "p",
+   "text": "點旅館名稱，就能查看你日期的即時價格。"
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "別府和由布院",
+   "hotels": "all",
+   "lat": 33.292,
+   "lng": 131.43,
+   "zoom": "12",
+   "height": "480",
+   "lead": "6間都在這張地圖上。左邊山谷是由布院，右邊海灣是別府："
+  },
+  {
+   "t": "h2",
+   "text": "由布院溫泉旅館推薦"
+  },
+  {
+   "t": "hotel",
+   "badge": "多數情侶首選",
+   "booking": "bie-zhuang-jin-xi-an",
+   "price": "$$$",
+   "rating": "9.4",
+   "highlight": "461則評論；免費包場浴池",
+   "area": "靠近金鱗湖，走路5分鐘到主街",
+   "reasons": [
+    "兩人含晚餐和早餐US$290起",
+    "3個包場浴池，免費、24小時開放",
+    "附私人溫泉的房間US$339起"
+   ],
+   "name": "別莊今昔庵（Bessou Konjakuan）",
+   "hcid": 12607819,
+   "lat": 33.27059,
+   "lng": 131.36717,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/589934797.jpg?k=00c791be444e519b46f0892fe26c2c1fa6a79f2d80d3270caa0ed008f8bc827b",
+   "photo_alt": "由布院別莊今昔庵的私人岩石溫泉浴池",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/589934802.jpg?k=828ea5eedafafdc5066e4138fea1a06fef29f98eb37d0352de2b346516050a2b",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/589934772.jpg?k=5d11ed4e22af1a60bd3a10865bc644184488af181d48442f999e833fcaf712d7",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/589963256.jpg?k=66d391dac8ad05ba5cb039ea0207c40f1c879fe7e5a0be74bf19d1d214d91c77"
+   ],
+   "name_en": "Bessou Konjakuan"
+  },
+  {
+   "t": "p",
+   "text": "由布院這3間裡，今昔庵的價格、餐點和溫泉最均衡。旅館在商店街上方的綠意裡，走路就能到金鱗湖，可以趁一日遊旅客還沒來先去散步。就算訂最便宜的房間，也能隨時免費使用3個包場浴池。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客一再稱讚餐點和親切的工作人員，好幾位說這是整趟旅行住得最滿意的一晚。房間不算大，附溫泉的雙床房只有15平方公尺。最便宜的房型房內沒有浴室。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>附私人溫泉的雙床房，含兩餐US$339，睡的是真正的床。想要大一點，可以選26平方公尺、有兩張床加地鋪的房間，US$431。入住時間是16:00～18:00。"
+  },
+  {
+   "t": "take",
+   "text": "第一次住溫泉旅館，想要什麼都包含在內，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "想住好一點首選",
+   "booking": "yufuin-bettei-itsuki",
+   "price": "$$$$",
+   "rating": "9.1",
+   "highlight": "744則評論；每間房都有溫泉",
+   "area": "走路25～30分鐘到由布院站，計程車免費",
+   "reasons": [
+    "每間房都有私人溫泉",
+    "車站來回計程車免費",
+    "可事先要求全素或過敏餐"
+   ],
+   "name": "由布院別邸 樹（Yufuin Bettei Itsuki）",
+   "hcid": 842561,
+   "lat": 33.26459,
+   "lng": 131.36565,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/339927198.jpg?k=b57c8ef5d55b2c9cfe073db0877fd3903aa6db71b2c29f65f8630bf3709f191b",
+   "photo_alt": "由布院別邸 樹私人露台上的圓形露天浴池",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/262982540.jpg?k=94fa2f60407c37d70eca8d3bdf95713459ee71af71e3b562326b4b3a115dd61b",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/339927169.jpg?k=b5ca869a509b820c4e2eb11671cd18397fede898dd0a0584338df62ba83b072b",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/339927281.jpg?k=8b7dfc501ce69be1159fc873d0b56f4a8fe6004b089e95fc63b75572229ece6a"
+   ],
+   "name_en": "Yufuin Bettei Itsuki"
+  },
+  {
+   "t": "p",
+   "text": "別邸 樹是有沙發、木地板和陽台的現代旅館。館內沒有公共大浴場，因為每間房都有自己的溫泉，通常是一個室內浴池，加上一個半露天浴池，不用和別人共用，也不用預約。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客喜歡寬敞的房間，也說晚餐是一大亮點，連挑食的12歲孩子都喜歡。有些人覺得早餐不如晚餐。旅館離車站很遠，不過抵達和離開時的計程車都由旅館付費。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>兩個人住Superior房型就夠了，我們查的平日含早餐US$383，含兩餐US$544。US$383的優惠要先付款，而且只能退一部分。要吃晚餐，請在19:00前入住。"
+  },
+  {
+   "t": "take",
+   "text": "慶祝紀念日，或是不吃肉和魚，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "CP值最高",
+   "booking": "ryokan-yamanami",
+   "price": "$$",
+   "rating": "9.1",
+   "highlight": "704則評論；看得到由布岳",
+   "area": "走路12～15分鐘到由布院站",
+   "reasons": [
+    "兩人含早餐US$138起",
+    "榻榻米房間就看得到山景",
+    "從車站搭計程車，可退費一次"
+   ],
+   "name": "由布院旅館 山浪（Yufuin Ryokan Yamanami）",
+   "hcid": 1900713,
+   "lat": 33.26744,
+   "lng": 131.35244,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/934980608.jpg?k=6b058dac09bc03e5cc9618ba7049f00dc1badc776f7e962d9b2f72dd74586719",
+   "photo_alt": "從由布院旅館山浪的房間看到的由布岳",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/934980606.jpg?k=92fd89384d7438e471f5f88e8efa8033225a970e0378d0312a42ed79a2be7583",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/935015012.jpg?k=546eb6640788f56cc56367e926243c8b289b236face2acfd5281370a69d82655",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/934985354.jpg?k=05d2327bcafb5ebac298c32b4a4dc16e4c8cb331f13b415449064aad5a66757d"
+   ],
+   "name_en": "Yufuin Ryokan Yamanami"
+  },
+  {
+   "t": "p",
+   "text": "住由布院不一定要花US$300，山浪就是例子。房間很簡單，榻榻米加地鋪，窗外就是大大的山景。館內有男女分開的大浴場，有刺青也可以使用。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客稱讚早餐，還會直接寫出工作人員的名字道謝。本館的廁所和浴室是共用的。晚上回旅館的路比較暗，也有一位想吃素食晚餐的住客沒辦法訂到。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>不介意共用廁所，就選本館房間，US$138。想要自己的露天溫泉，要選別館（Annex），只有3間，其中2間看得到由布岳，2月含早餐US$282。搭計程車記得拿收據，晚餐至少要在3天前預約。"
+  },
+  {
+   "t": "take",
+   "text": "想用不到US$200住由布院的傳統旅館，就訂這間。"
+  },
+  {
+   "t": "h2",
+   "text": "別府溫泉旅館推薦"
+  },
+  {
+   "t": "hotel",
+   "badge": "情侶首選",
+   "booking": "ryokan-nagomitsuki",
+   "price": "$$$",
+   "rating": "8.8",
+   "highlight": "1,037則評論；僅限成人",
+   "area": "走路12～15分鐘到別府大學站",
+   "reasons": [
+    "每間房都有半露天溫泉",
+    "兩人含晚餐和早餐US$309起",
+    "別府站免費接駁車"
+   ],
+   "name": "Beppu Nagomitsuki（和み月）",
+   "hcid": 1246023,
+   "lat": 33.31676,
+   "lng": 131.49668,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/361020029.jpg?k=6af6c0be5a4c53e40cd01d0078cbfe12f5c508bbe8e82259f6a3fbc5ee1836e4",
+   "photo_alt": "Beppu Nagomitsuki半露天浴室裡的溫泉浴缸",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/350404652.jpg?k=377ace130d39e1e1df3e97bb7f77459175555852a8fd8ea4cd1a75a23fa9311d",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/351725858.jpg?k=add975ff21b58e74d2c77d1d4ab354bc659c7fdc271ae2aa2f40707141ac882b",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/351725870.jpg?k=8d46de7f0ee6dc6be19716389c79d29b84339b3eec78736f4bc23861305c1ea0"
+   ],
+   "name_en": "Beppu Nagomitsuki"
+  },
+  {
+   "t": "p",
+   "text": "想在別府找到像由布院那樣的旅館，就是Nagomitsuki：小巧、安靜、只接待成人。每間房都有半露天的溫泉浴缸，也可以在館內吃日式晚餐和早餐。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客最常稱讚餐點和工作人員。周圍就是普通的住宅區，來這裡就是待在旅館放鬆。床是放在地板上的低床鋪。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>雙人房，含兩餐US$309。訂了晚餐請在17:30前入住，接駁車要在至少3天前預約。"
+  },
+  {
+   "t": "take",
+   "text": "想在別府過浪漫的一晚，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "親子首選",
+   "booking": "beppu-showaen",
+   "price": "$$$",
+   "rating": "8.8",
+   "highlight": "563則評論；庭園裡的獨棟小屋",
+   "area": "山坡上，別府站有接駁車",
+   "reasons": [
+    "獨棟小屋，附私人溫泉",
+    "家庭浴池預約後免費使用",
+    "14:00～17:00免費接駁"
+   ],
+   "name": "別府昭和園（Beppu Showaen）",
+   "hcid": 571867,
+   "lat": 33.27309,
+   "lng": 131.48592,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/316470609.jpg?k=eb82901bb6acee951faa9e2dc0fb8b3690977731172209669b385d5e1d3a338f",
+   "photo_alt": "別府昭和園庭園裡的露天溫泉",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/316470673.jpg?k=b1baee7de887c9ed04e31f7bb6f40a3456710e0207a0cda540e3f8a53a6811a7",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/316470547.jpg?k=61e56b9e96df5397076eb938a8e506af1f9a5db527bee66b306cf782039b7b5b",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/644438125.jpg?k=e5a64cda267f32698ac09169398511a98adc2de124968ffe527e9608e1ec6ce6"
+   ],
+   "name_en": "Beppu Showaen"
+  },
+  {
+   "t": "p",
+   "text": "住昭和園，睡的是綠色山谷裡的一棟木造小屋。最小的也有48平方公尺，小孩有空間活動，也不用擔心吵到隔壁的住客。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客對庭園和晚餐評價非常高。搭大眾運輸不方便，需要搭接駁車，而且一定要預約。大多數小屋睡的是地鋪，不是床。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Triple」小屋不含餐US$245，附室內溫泉。想要露天溫泉，就選US$326的「Quad」。訂了晚餐請在18:00前入住。"
+  },
+  {
+   "t": "take",
+   "text": "帶小孩，或是想完全不受打擾，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "預算有限首選",
+   "booking": "new-matsumi",
+   "price": "$",
+   "rating": "8.8",
+   "highlight": "1,327則評論；就在別府灣旁",
+   "area": "北濱，走路10分鐘到別府站",
+   "reasons": [
+    "房內浴室就是溫泉",
+    "可以看海的露天浴池",
+    "附近有餐廳和機場巴士站"
+   ],
+   "name": "海乃飯店 Hajime（Umino Hotel Hajime）",
+   "hcid": 284839,
+   "lat": 33.28152,
+   "lng": 131.50732,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/333868662.jpg?k=61eedf07d095b8f26f5626e040fa9a2e5be84cb147d40ea328a4f764c920e0c3",
+   "photo_alt": "別府海乃飯店Hajime看得到海的浴池",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/333869079.jpg?k=c6547220ea1727457192c2bce5a656982be048ec8797b9d5289dfdaf782ec04e",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/333868793.jpg?k=82f7ee1abb2a8d3c2c35a5d1ae0f9ed208d3d1bbf6d0d0a25c971ab7b7d0503e",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/501260241.jpg?k=c02737c7c9f569b584c2dad3b6aafd623490475b116df544d47e9c6eb34fec24"
+   ],
+   "name_en": "Umino Hotel Hajime"
+  },
+  {
+   "t": "p",
+   "text": "海乃飯店Hajime是海邊的簡單飯店，不是有庭園的旅館。不過房內浴室用的是溫泉水，很多房間有榻榻米，走路就能去吃晚餐、到車站，或去老牌公共浴場竹瓦溫泉。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>很多住客沒想到房間這麼大、景色這麼好。建築看得出年紀，也有人遇到淋浴的熱水很小。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>建議選海景房，我們查的平日是US$124～173。想在飯店用餐，訂房時就要選含餐方案，之後不能加訂。"
+  },
+  {
+   "t": "take",
+   "text": "想把錢花在景點和美食上，就訂這間。"
+  },
+  {
+   "t": "p",
+   "text": "想看更多選擇，可以參考<a href=\"https://japanstaypicks.com/zh-tw/beppu-ryokan-with-private-onsen/\">別府7間附私人溫泉的旅館</a>，其中一間歡迎刺青。"
+  },
+  {
+   "t": "h2",
+   "text": "別府和由布院有什麼好玩的？"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>別府：地獄巡禮。</strong>7個藍色、紅色、白色的溫泉池，只能看，不能泡。多數在鐵輪，從別府站搭巴士前往，開放時間8:00～17:00，建議安排兩到三小時。",
+    "<strong>別府：帶小孩或下雨天。</strong>海邊有「海之卵」水族館（Umitamago），也可以搭纜車上鶴見岳。",
+    "<strong>由布院：散步到金鱗湖。</strong>從車站到湖邊的主街約1.5公里，不停下來走20～30分鐘；邊吃邊逛，可以逛上半天。",
+    "<strong>由布院：清晨。</strong>這才是住一晚的真正理由。早餐前走到湖邊，街上還沒什麼人。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "怎麼去別府和由布院？"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>路線</th><th>別府</th><th>由布院</th></tr></thead><tbody><tr><td>從福岡搭火車</td><td>JR「Sonic」，約2小時，自由席6,380日圓</td><td>「由布院之森」，約2小時15分，約6,130日圓，全車指定席</td></tr><tr><td>從福岡搭巴士</td><td>也有高速巴士</td><td>從天神約2小時25分，3,250日圓，需訂位</td></tr><tr><td>從大分機場搭巴士</td><td>到北濱50分鐘，1,600日圓</td><td>直達55分鐘，2,000日圓</td></tr><tr><td>兩地之間</td><td>巴士約50分鐘，約1,100日圓，每小時1～2班</td><td>從由布院站搭同一路線</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "「由布院之森」是綠色的觀光列車，搭車本身就很有趣，但很容易賣完。車票在一個月前開賣。買不到的話就搭巴士，價格大約只要一半。從福岡出發的話，前一晚可以參考<a href=\"https://japanstaypicks.com/zh-tw/where-to-stay-in-fukuoka/\">福岡住博多還是天神</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "別府和由布院可以一起玩嗎？"
+  },
+  {
+   "t": "p",
+   "text": "可以，有兩晚的話我們就會這樣排。先去別府，最後住由布院，把安靜的一晚留到最後："
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>第一天：</strong>早上從博多搭車到別府，先寄放行李，搭巴士去地獄巡禮，再回旅館入住，晚餐前先泡湯。",
+    "<strong>第二天：</strong>接近中午搭巴士去由布院，約50分鐘。行李先放旅館，散步到金鱗湖，17:00前回旅館。",
+    "<strong>第三天：</strong>早餐前去看金鱗湖，再搭火車或巴士回福岡，或搭直達巴士去大分機場。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "只有一晚的話，一早搭車到別府，逛完地獄巡禮，15:00左右前往由布院。別太晚到：今昔庵的入住時間只到18:00，別邸 樹要在19:00前入住才有晚餐。"
+  },
+  {
+   "t": "p",
+   "text": "也可以從別府去由布院一日遊，不過那是人最多的時段，看不到它安靜的一面。行程只有半天的話，建議一早從別府出發，先走到金鱗湖，再沿著主街慢慢逛回車站，這樣可以避開中午前後人最多的時段，回程也不用提著伴手禮走回頭路。"
+  },
+  {
+   "t": "faq",
+   "title": "別府、由布院住宿：常見問題",
+   "items": [
+    {
+     "q": "住別府好，還是住由布院好？",
+     "a": "想安靜地住一晚旅館、吃旅館晚餐，選由布院。想要景點、餐廳、較低的房價，或要住兩晚以上，選別府。"
+    },
+    {
+     "q": "別府到由布院多遠？",
+     "a": "兩個車站之間搭直達巴士約50分鐘，票價約1,100日圓。搭火車要在大分站轉車，約80分鐘。"
+    },
+    {
+     "q": "由布院住一晚夠嗎？",
+     "a": "夠。一晚就能散步到金鱗湖、吃旅館晚餐，再享受安靜的早晨。想多休息，再加一晚。"
+    },
+    {
+     "q": "由布院值得住一晚嗎？",
+     "a": "值得。多數人只來一日遊，所以傍晚和清晨最舒服。如果沒辦法過夜，把別府當據點比較方便。"
+    },
+    {
+     "q": "別府和由布院，哪裡比較便宜？",
+     "a": "別府。我們查到最便宜的是海乃飯店Hajime，兩人不含餐US$96。由布院最便宜的是山浪，含早餐US$138，但廁所和浴室是共用的。"
+    },
+    {
+     "q": "不開車可以住由布院嗎？",
+     "a": "可以。別邸 樹來回計程車都免費，山浪可以退一次從車站出發的計程車費。今昔庵靠近金鱗湖，行李大的話建議搭計程車。"
+    },
+    {
+     "q": "兩個人的價格，和日本訂房網站上的價格一樣嗎？",
+     "a": "看法不同。這篇文章的價格都是兩個人的總價。日本的訂房網站常以每人計價，比較時要先乘以二。也要確認有沒有包含晚餐，因為含兩餐和不含餐的價格差很多。"
+    },
+    {
+     "q": "由布院哪間旅館每間房都有私人溫泉？",
+     "a": "這3間裡是別邸 樹，每間房都有，所以館內沒有大浴場。今昔庵只有部分房型附私人溫泉，訂房時要選名稱裡有「Private Hot Spring」的房型；不過訂其他房型，也能免費使用3個包場浴池。山浪則只有別館的3間房附露天溫泉。"
+    },
+    {
+     "q": "由布院的旅館多久前可以免費取消？",
+     "a": "每間差很多。以我們查的3月日期來說，可以免費取消的方案，別邸 樹是入住3天前，今昔庵是7天前，山浪是兩週前。比較便宜的優惠方案有時要先付款，而且只能退一部分，訂房前請看清楚取消期限。"
+    },
+    {
+     "q": "要付入湯稅嗎？",
+     "a": "要，很多旅館是現場付現金。兩地多數情況都是每位成人每晚250日圓。2027年6月1日起，大分縣還會加收住宿稅，依房價每人每晚100～2,000日圓。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "zh-tw",
+ "translation_of": "beppu-or-yufuin",
+ "year": 2026
+}

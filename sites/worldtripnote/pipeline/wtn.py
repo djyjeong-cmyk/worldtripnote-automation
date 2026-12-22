@@ -349,7 +349,8 @@ def hotel_booking_url(b):
     """Booking.com page of the exact hotel when the spec gives its slug; name search otherwise.
     (A name search often lists other hotels first, so stay posts must give the slug.)"""
     if b.get('booking'):
-        return f"https://www.booking.com/hotel/kr/{b['booking']}{'.' + L10N[LANG]['booking'] if LANG != 'en' else ''}.html"
+        cc = 'kr' if SITE_NAME == 'worldtripnote' else 'jp'  # the wrong country gives a 404
+        return f"https://www.booking.com/hotel/{cc}/{b['booking']}{'.' + L10N[LANG]['booking'] if LANG != 'en' else ''}.html"
     return booking_url(b.get('search') or b['name'])
 
 
@@ -941,6 +942,9 @@ def cmd_qa(spec, body=None):
     def need(ok, msg):
         if not ok:
             problems.append(msg)
+    cc = 'kr' if SITE_NAME == 'worldtripnote' else 'jp'
+    wrong = [c for c in re.findall(r'booking\.com/hotel/([a-z]{2})/', body) if c != cc]
+    need(not wrong, f'{len(wrong)} Booking links to the wrong country {sorted(set(wrong))} (should be /hotel/{cc}/): they give a 404')
     need(words >= r['words'], f'words {words} < {r["words"]}')
     need(n_img >= r['images'], f'images {n_img} < {r["images"]}')
     need(aff >= r['aff'], f'affiliate links ~{aff} < {r["aff"]}')

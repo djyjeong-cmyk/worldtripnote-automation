@@ -1,0 +1,156 @@
+{
+ "media": {
+  "hotel-bie-zhuang-jin-xi-an": {
+   "id": 463,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/beppu-or-yufuin-hotel-bie-zhuang-jin-xi-an.webp",
+   "w": 2000,
+   "h": 1333
+  },
+  "hotel-bie-zhuang-jin-xi-an-g1": {
+   "id": 464,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/beppu-or-yufuin-hotel-bie-zhuang-jin-xi-an-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-bie-zhuang-jin-xi-an-g2": {
+   "id": 465,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/beppu-or-yufuin-hotel-bie-zhuang-jin-xi-an-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-bie-zhuang-jin-xi-an-g3": {
+   "id": 466,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/beppu-or-yufuin-hotel-bie-zhuang-jin-xi-an-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-yufuin-bettei-itsuki": {
+   "id": 467,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/beppu-or-yufuin-hotel-yufuin-bettei-itsuki.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-yufuin-bettei-itsuki-g1": {
+   "id": 468,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/beppu-or-yufuin-hotel-yufuin-bettei-itsuki-g1.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-yufuin-bettei-itsuki-g2": {
+   "id": 469,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/beppu-or-yufuin-hotel-yufuin-bettei-itsuki-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-yufuin-bettei-itsuki-g3": {
+   "id": 470,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/beppu-or-yufuin-hotel-yufuin-bettei-itsuki-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-ryokan-yamanami": {
+   "id": 471,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/beppu-or-yufuin-hotel-ryokan-yamanami.webp",
+   "w": 2000,
+   "h": 1333
+  },
+  "hotel-ryokan-yamanami-g1": {
+   "id": 472,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/beppu-or-yufuin-hotel-ryokan-yamanami-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-ryokan-yamanami-g2": {
+   "id": 473,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/beppu-or-yufuin-hotel-ryokan-yamanami-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-ryokan-yamanami-g3": {
+   "id": 474,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/beppu-or-yufuin-hotel-ryokan-yamanami-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-ryokan-nagomitsuki": {
+   "id": 475,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/beppu-or-yufuin-hotel-ryokan-nagomitsuki.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-ryokan-nagomitsuki-g1": {
+   "id": 476,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/beppu-or-yufuin-hotel-ryokan-nagomitsuki-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-ryokan-nagomitsuki-g2": {
+   "id": 477,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/beppu-or-yufuin-hotel-ryokan-nagomitsuki-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-ryokan-nagomitsuki-g3": {
+   "id": 478,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/beppu-or-yufuin-hotel-ryokan-nagomitsuki-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-beppu-showaen": {
+   "id": 479,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/beppu-or-yufuin-hotel-beppu-showaen.webp",
+   "w": 1999,
+   "h": 1334
+  },
+  "hotel-beppu-showaen-g1": {
+   "id": 480,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/beppu-or-yufuin-hotel-beppu-showaen-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-beppu-showaen-g2": {
+   "id": 481,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/beppu-or-yufuin-hotel-beppu-showaen-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-beppu-showaen-g3": {
+   "id": 482,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/beppu-or-yufuin-hotel-beppu-showaen-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-new-matsumi": {
+   "id": 483,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/beppu-or-yufuin-hotel-new-matsumi.webp",
+   "w": 2000,
+   "h": 1335
+  },
+  "hotel-new-matsumi-g1": {
+   "id": 486,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/beppu-or-yufuin-hotel-new-matsumi-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-new-matsumi-g2": {
+   "id": 487,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/beppu-or-yufuin-hotel-new-matsumi-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-new-matsumi-g3": {
+   "id": 489,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/beppu-or-yufuin-hotel-new-matsumi-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "featured": {
+   "id": 491,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/beppu-or-yufuin-featured-339927198.webp",
+   "w": 2400,
+   "h": 1600
+  }
+ },
+ "translation_of_id": 495,
+ "post_id": 502
+}

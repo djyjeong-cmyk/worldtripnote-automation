@@ -1,0 +1,535 @@
+{
+ "site": "japanstaypicks",
+ "slug": "beppu-or-yufuin",
+ "title": "Beppu or Yufuin? Which Is Better for a Ryokan, with 6 Picks (2027)",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "beppu",
+ "keyword": "beppu or yufuin",
+ "checked": "2026-12-23",
+ "agoda_city": "yufu-jp",
+ "excerpt": "Beppu or Yufuin for your ryokan night? Real prices for two, private baths, how to get there, and three ryokan to book in each town.",
+ "summary": [
+  "Yufuin is best for one quiet ryokan night. Bessou Konjakuan (9.4) has a room with a private bath and two meals for $339 for two.",
+  "Beppu is best for sights, families and value. Nagomitsuki is $309 with two meals, Umino Hotel Hajime from $96 without.",
+  "They are about 50 minutes apart by bus. With two nights, sleep in Beppu first and Yufuin second."
+ ],
+ "cta": {
+  "label": "Compare ryokan in Yufuin",
+  "search": "Yufuin Onsen, Yufu",
+  "button": "See ryokan in Yufuin",
+  "note": "Small ryokan have few rooms with a private bath, and they go first."
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/339927198.jpg?k=b57c8ef5d55b2c9cfe073db0877fd3903aa6db71b2c29f65f8630bf3709f191b",
+  "alt": "A round open-air bath on a private terrace at Yufuin Bettei Itsuki",
+  "credit": "Photo: Yufuin Bettei Itsuki"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>Choose Yufuin if the ryokan is the reason for your trip, and Beppu if you want sights, restaurants and lower prices.</strong> For a first ryokan night as a couple, we would book Bessou Konjakuan in Yufuin: a room with its own hot spring bath, dinner and breakfast was $339 for two in our March check. In Beppu, Nagomitsuki gives you the same three things for $309, and Umino Hotel Hajime starts at about $96 without meals."
+  },
+  {
+   "t": "p",
+   "text": "The two towns are only about 50 minutes apart by bus, so this is not a choice you can get badly wrong. But the nights feel very different. Yufuin is a small mountain town that empties when the day visitors leave. Beppu is a real city by the sea, with steam coming out of the streets."
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "How we chose",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "Short on time? Our pick for each kind of trip",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "Best in Yufuin for most couples",
+     "hotel": "Bessou Konjakuan"
+    },
+    {
+     "icon": "💑",
+     "label": "Best splurge in Yufuin",
+     "hotel": "Yufuin Bettei Itsuki"
+    },
+    {
+     "icon": "💰",
+     "label": "Best value in Yufuin",
+     "hotel": "Yufuin Ryokan Yamanami"
+    },
+    {
+     "icon": "♨️",
+     "label": "Best in Beppu for couples",
+     "hotel": "Beppu Nagomitsuki"
+    },
+    {
+     "icon": "🏡",
+     "label": "Best in Beppu for families",
+     "hotel": "Beppu Showaen"
+    },
+    {
+     "icon": "🚉",
+     "label": "Best on a budget in Beppu",
+     "hotel": "Umino Hotel Hajime"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "Still not sure? Do this",
+   "text": "One night: sleep in Yufuin and see Beppu on the way. Two nights: one in each, Beppu first."
+  },
+  {
+   "t": "h2",
+   "text": "Beppu or Yufuin: which is better for a ryokan?"
+  },
+  {
+   "t": "p",
+   "text": "Yufuin is better for the classic ryokan night, and Beppu is better for everything around it. Here is the short version:"
+  },
+  {
+   "t": "compare",
+   "title": "Beppu or Yufuin at a glance",
+   "items": [
+    {
+     "name": "Yufuin",
+     "label": "Best for a ryokan night",
+     "search": "Yufuin Onsen, Yufu",
+     "best": true,
+     "specs": {
+      "Feels like": "A small town under Mount Yufu",
+      "Two meals, private bath": "From $339 for two",
+      "Best for": "Couples, quiet, first ryokan"
+     },
+     "pros": [
+      "Calm once day visitors leave",
+      "Walk between the station, shops and the lake"
+     ],
+     "cons": [
+      "The main street is crowded by day",
+      "Little to do at night"
+     ],
+     "button": "See ryokan in Yufuin"
+    },
+    {
+     "name": "Beppu",
+     "label": "Best for sights and value",
+     "search": "Beppu, Oita",
+     "specs": {
+      "Feels like": "A hot spring city by the sea",
+      "Two meals, private bath": "From $309 for two",
+      "Best for": "Families, budget, longer stays"
+     },
+     "pros": [
+      "The Hells, aquarium and ropeway",
+      "More restaurants and cheaper rooms"
+     ],
+     "cons": [
+      "Sights are spread out, so you need buses",
+      "Less pretty than Yufuin"
+     ],
+     "button": "See ryokan in Beppu"
+    }
+   ]
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Your first ryokan, one night:</strong> Yufuin.",
+    "<strong>Couples who want a bath in the room:</strong> either. Beppu was $30 cheaper on our weekday, and Yufuin has the prettier walk outside.",
+    "<strong>Children:</strong> Beppu. There is an aquarium and a ropeway for the next day, and Showaen gives you a whole house.",
+    "<strong>A tight budget:</strong> Beppu. You can skip the ryokan dinner and eat in town.",
+    "<strong>No car:</strong> both work. Pick a ryokan near the station or one that pays for your taxi.",
+    "<strong>Tattoos:</strong> both, if you book a private bath. See the <a href=\"https://japanstaypicks.com/beppu-ryokan-with-private-onsen/\">tattoo rules at seven Beppu ryokan</a>."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Is a ryokan in Yufuin more expensive than in Beppu?"
+  },
+  {
+   "t": "p",
+   "text": "Yes, but less than you may expect. With dinner, breakfast and a private bath in the room, the cheapest of our Yufuin rooms cost $339 on a Tuesday in March, and the cheapest in Beppu cost $309. The larger gap is at the bottom, because Beppu also has simple onsen hotels. These are the lowest Booking.com prices for two adults, checked on December 23, 2026:"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Place</th><th>Tue, Feb 2</th><th>Tue, Mar 9</th><th>Sat, Mar 13</th></tr></thead><tbody><tr><td><strong>Yufuin:</strong> Yamanami</td><td>$174 with breakfast; $283 with two meals</td><td>$138 with breakfast; $247 with two meals</td><td>$174 with breakfast; $283 with two meals</td></tr><tr><td><strong>Yufuin:</strong> Konjakuan</td><td>$418 with two meals</td><td>$290 with two meals</td><td>$304 with two meals</td></tr><tr><td><strong>Yufuin:</strong> Konjakuan, private bath</td><td>$559 with two meals</td><td>$339 with two meals</td><td>$354 with two meals</td></tr><tr><td><strong>Yufuin:</strong> Bettei Itsuki</td><td>$355 no meals; $544 with two meals</td><td>$383 with breakfast; $544 with two meals</td><td>$426 no meals; $590 with two meals</td></tr><tr><td><strong>Beppu:</strong> Hajime</td><td>$96 no meals</td><td>$111 no meals; $145 with breakfast</td><td>$128 no meals; $284 with two meals</td></tr><tr><td><strong>Beppu:</strong> Nagomitsuki</td><td>$208 no meals; $332 with two meals</td><td>$309 with two meals</td><td>$384 with two meals</td></tr><tr><td><strong>Beppu:</strong> Showaen</td><td>$245 no meals; $449 with two meals</td><td>$245 no meals; $449 with two meals</td><td>$286 no meals; $490 with two meals</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "Two things to notice. Konjakuan cost much more on our February date than in March, and only two room types were left that night, so book early or try other dates. And read the guest line before you compare: Booking.com lists prices for one guest right under the prices for two."
+  },
+  {
+   "t": "h2",
+   "text": "All six ryokan at a glance"
+  },
+  {
+   "t": "p",
+   "text": "Tap a name to check the live price for your dates."
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "Beppu and Yufuin",
+   "hotels": "all",
+   "lat": 33.292,
+   "lng": 131.43,
+   "zoom": "12",
+   "height": "480",
+   "lead": "All six on one map. Yufuin is in the valley on the left, Beppu is on the bay on the right:"
+  },
+  {
+   "t": "h2",
+   "text": "Best ryokan in Yufuin"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best for most couples",
+   "booking": "bie-zhuang-jin-xi-an",
+   "price": "$$$",
+   "rating": "9.4",
+   "highlight": "461 reviews; free private baths",
+   "area": "Near Lake Kinrin, 5 min walk to the main street",
+   "reasons": [
+    "Dinner and breakfast from $290 for two",
+    "Three private baths, free, open 24 hours",
+    "Rooms with their own hot spring from $339"
+   ],
+   "name": "Bessou Konjakuan",
+   "hcid": 12607819,
+   "lat": 33.27059,
+   "lng": 131.36717,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/589934797.jpg?k=00c791be444e519b46f0892fe26c2c1fa6a79f2d80d3270caa0ed008f8bc827b",
+   "photo_alt": "A private rock and wood hot spring bath at Bessou Konjakuan in Yufuin",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/589934802.jpg?k=828ea5eedafafdc5066e4138fea1a06fef29f98eb37d0352de2b346516050a2b",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/589934772.jpg?k=5d11ed4e22af1a60bd3a10865bc644184488af181d48442f999e833fcaf712d7",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/589963256.jpg?k=66d391dac8ad05ba5cb039ea0207c40f1c879fe7e5a0be74bf19d1d214d91c77"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Konjakuan has the best mix of price, food and baths of the three. It stands in a green corner above the shops, close enough to walk to Lake Kinrin before the day visitors arrive. Even if you book the cheapest room, you can use three private baths at any hour for free."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests write about the food and the kind staff again and again, and several say it was the best stay of their trip. The rooms are not large: the twin with a bath is only 15 square meters. The cheapest room has no bath of its own."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the twin with a private hot spring, $339 with two meals, has real beds. If you want more space, the 26 square meter room with two beds and futons was $431. Check in between 16:00 and 18:00."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for a first ryokan night with everything included."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best splurge",
+   "booking": "yufuin-bettei-itsuki",
+   "price": "$$$$",
+   "rating": "9.1",
+   "highlight": "744 reviews; a bath in every room",
+   "area": "25 to 30 min walk to Yufuin Station, free taxi",
+   "reasons": [
+    "Private hot spring bath in every room",
+    "Free taxi to and from the station",
+    "Dinner for vegans and allergies on request"
+   ],
+   "name": "Yufuin Bettei Itsuki",
+   "hcid": 842561,
+   "lat": 33.26459,
+   "lng": 131.36565,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/339927198.jpg?k=b57c8ef5d55b2c9cfe073db0877fd3903aa6db71b2c29f65f8630bf3709f191b",
+   "photo_alt": "A round open-air bath on a private terrace at Yufuin Bettei Itsuki",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/262982540.jpg?k=94fa2f60407c37d70eca8d3bdf95713459ee71af71e3b562326b4b3a115dd61b",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/339927169.jpg?k=b5ca869a509b820c4e2eb11671cd18397fede898dd0a0584338df62ba83b072b",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/339927281.jpg?k=8b7dfc501ce69be1159fc873d0b56f4a8fe6004b089e95fc63b75572229ece6a"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Itsuki is a modern ryokan with sofas, wooden floors and balconies. There is no public bath at all, because each room has its own hot spring water, usually one bath inside and one half open to the air. You never have to share or reserve."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests love the size of the rooms and say the dinner is a highlight, even for a picky 12-year-old. A few found breakfast weaker than dinner. It is a long walk from the station, but the ryokan pays the taxi when you arrive and when you leave."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> a superior room is enough for two: $383 with breakfast or $544 with both meals on our weekday. The cheaper $383 offer is paid in advance and only partly refundable. For dinner you must check in by 19:00."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for an anniversary, or if you do not eat meat or fish."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best value",
+   "booking": "ryokan-yamanami",
+   "price": "$$",
+   "rating": "9.1",
+   "highlight": "704 reviews; view of Mount Yufu",
+   "area": "12 to 15 min walk to Yufuin Station",
+   "reasons": [
+    "Breakfast included, from $138 for two",
+    "Mountain view from the tatami rooms",
+    "Taxi from the station paid back once"
+   ],
+   "name": "Yufuin Ryokan Yamanami",
+   "hcid": 1900713,
+   "lat": 33.26744,
+   "lng": 131.35244,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/934980608.jpg?k=6b058dac09bc03e5cc9618ba7049f00dc1badc776f7e962d9b2f72dd74586719",
+   "photo_alt": "The view of Mount Yufu from a room at Yufuin Ryokan Yamanami",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/934980606.jpg?k=92fd89384d7438e471f5f88e8efa8033225a970e0378d0312a42ed79a2be7583",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/935015012.jpg?k=546eb6640788f56cc56367e926243c8b289b236face2acfd5281370a69d82655",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/934985354.jpg?k=05d2327bcafb5ebac298c32b4a4dc16e4c8cb331f13b415449064aad5a66757d"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Yamanami shows that Yufuin does not have to cost $300. The rooms are simple, with tatami floors, futons and a big view of the mountain. There are public baths for men and women, and guests with tattoos are welcome to use them."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests praise the breakfast and the friendly team by name. In the main building, the toilet and bath are shared. The path is dark at night, and one guest who wanted a vegetarian dinner could not get one."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the main building room at $138, if you do not mind a shared toilet. For your own open-air bath, look for the annex: it has only three rooms, two of them with a view of Mount Yufu, and was $282 with breakfast in February. Ask for a receipt from your taxi, and reserve dinner at least three days ahead."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for a real ryokan night in Yufuin for well under $200."
+  },
+  {
+   "t": "h2",
+   "text": "Best ryokan in Beppu"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best for couples",
+   "booking": "ryokan-nagomitsuki",
+   "price": "$$$",
+   "rating": "8.8",
+   "highlight": "1,037 reviews; adults only",
+   "area": "12 to 15 min walk to Beppu Daigaku Station",
+   "reasons": [
+    "Semi-open onsen bath in every room",
+    "Dinner and breakfast from $309 for two",
+    "Free shuttle from Beppu Station"
+   ],
+   "name": "Beppu Nagomitsuki",
+   "hcid": 1246023,
+   "lat": 33.31676,
+   "lng": 131.49668,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/361020029.jpg?k=6af6c0be5a4c53e40cd01d0078cbfe12f5c508bbe8e82259f6a3fbc5ee1836e4",
+   "photo_alt": "A hot spring tub in a semi-open bathroom at Beppu Nagomitsuki",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/350404652.jpg?k=377ace130d39e1e1df3e97bb7f77459175555852a8fd8ea4cd1a75a23fa9311d",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/351725858.jpg?k=add975ff21b58e74d2c77d1d4ab354bc659c7fdc271ae2aa2f40707141ac882b",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/351725870.jpg?k=8d46de7f0ee6dc6be19716389c79d29b84339b3eec78736f4bc23861305c1ea0"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Nagomitsuki is the Beppu answer to a Yufuin ryokan: small, quiet and only for adults. Every room has its own tub in a half-open bathroom, and you can have a Japanese dinner and breakfast there."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests praise the food and the staff most. The area around it is ordinary, so you come here to stay in. The beds are futons set low on the floor."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the double room, $309 with two meals. Check in by 17:30 if you booked dinner, and reserve the shuttle at least three days ahead."
+  },
+  {
+   "t": "take",
+   "text": "the one to book in Beppu for a romantic night."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best for families",
+   "booking": "beppu-showaen",
+   "price": "$$$",
+   "rating": "8.8",
+   "highlight": "563 reviews; separate houses in a garden",
+   "area": "Hillside, shuttle from Beppu Station",
+   "reasons": [
+    "A small house with its own hot spring bath",
+    "Extra family bath, free with a reservation",
+    "Free shuttle from 14:00 to 17:00"
+   ],
+   "name": "Beppu Showaen",
+   "hcid": 571867,
+   "lat": 33.27309,
+   "lng": 131.48592,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/316470609.jpg?k=eb82901bb6acee951faa9e2dc0fb8b3690977731172209669b385d5e1d3a338f",
+   "photo_alt": "An open-air hot spring bath in the garden at Beppu Showaen",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/316470673.jpg?k=b1baee7de887c9ed04e31f7bb6f40a3456710e0207a0cda540e3f8a53a6811a7",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/316470547.jpg?k=61e56b9e96df5397076eb938a8e506af1f9a5db527bee66b306cf782039b7b5b",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/644438125.jpg?k=e5a64cda267f32698ac09169398511a98adc2de124968ffe527e9608e1ec6ce6"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "At Showaen you sleep in a small wooden house in a green valley. The smallest has 48 square meters, so there is room for children to move, and nobody is on the other side of a thin wall."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests call the garden and the dinner exceptional. It is hard to reach by public transport, so you need the shuttle, which you must reserve. Most houses have futons, not beds."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Triple\" house, $245 without meals, has an indoor hot spring bath. For an open-air bath choose the \"Quad\" at $326. Check in by 18:00 for dinner."
+  },
+  {
+   "t": "take",
+   "text": "the one to book with children, or if you want total privacy."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best on a budget",
+   "booking": "new-matsumi",
+   "price": "$",
+   "rating": "8.8",
+   "highlight": "1,327 reviews; on the bay",
+   "area": "Kitahama, 10 min walk to Beppu Station",
+   "reasons": [
+    "Hot spring water in the room baths",
+    "Open-air bath over the sea",
+    "Restaurants and airport bus nearby"
+   ],
+   "name": "Umino Hotel Hajime",
+   "hcid": 284839,
+   "lat": 33.28152,
+   "lng": 131.50732,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/333868662.jpg?k=61eedf07d095b8f26f5626e040fa9a2e5be84cb147d40ea328a4f764c920e0c3",
+   "photo_alt": "A bath with a sea view at Umino Hotel Hajime in Beppu",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/333869079.jpg?k=c6547220ea1727457192c2bce5a656982be048ec8797b9d5289dfdaf782ec04e",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/333868793.jpg?k=82f7ee1abb2a8d3c2c35a5d1ae0f9ed208d3d1bbf6d0d0a25c971ab7b7d0503e",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/501260241.jpg?k=c02737c7c9f569b584c2dad3b6aafd623490475b116df544d47e9c6eb34fec24"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Umino Hotel Hajime is a simple hotel by the sea, not a ryokan with a garden. But the water in the room bath comes from a hot spring, many rooms have tatami floors, and you can walk to dinner, the station and the old Takegawara bathhouse."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests are surprised by the size of the rooms and the view. The building shows its age, and one guest had very weak hot water in the shower."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> a sea-view room, $124 to $173 on our weekday. If you want meals, choose them when you book, because you cannot add them later."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you would rather spend your money on sights and food."
+  },
+  {
+   "t": "p",
+   "text": "Want more choice here? We compare <a href=\"https://japanstaypicks.com/beppu-ryokan-with-private-onsen/\">seven Beppu ryokan with a private onsen</a>, including one that welcomes tattoos."
+  },
+  {
+   "t": "h2",
+   "text": "What is there to do in Beppu and Yufuin?"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Beppu: the Hells.</strong> Seven hot spring ponds in blue, red and white. They are for looking, not for bathing. Most are in Kannawa, a bus ride from Beppu Station, and they are open from 8:00 to 17:00. Plan two to three hours.",
+    "<strong>Beppu: with children or bad weather.</strong> The Umitamago aquarium is on the coast, and a ropeway goes up Mount Tsurumi.",
+    "<strong>Yufuin: the walk to Lake Kinrin.</strong> The main street runs about 1.5 kilometers from the station to the lake. Without stops it takes 20 to 30 minutes, and with snacks and shops easily half a day.",
+    "<strong>Yufuin: early morning.</strong> This is the real reason to sleep here. Walk to the lake before breakfast, when the street is still empty."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "How to get to Beppu and Yufuin"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Route</th><th>Beppu</th><th>Yufuin</th></tr></thead><tbody><tr><td>From Fukuoka by train</td><td>JR Sonic, about 2 hours, 6,380 yen without a seat reservation</td><td>Yufuin no Mori, about 2 h 15 min, about 6,130 yen; every seat must be reserved</td></tr><tr><td>From Fukuoka by bus</td><td>Highway bus also runs</td><td>About 2 h 25 min from Tenjin, 3,250 yen; seats must be reserved</td></tr><tr><td>From Oita Airport by bus</td><td>50 minutes to Kitahama, 1,600 yen</td><td>55 minutes, nonstop, 2,000 yen</td></tr><tr><td>Between the two</td><td>Bus, about 50 minutes, about 1,100 yen, one or two an hour</td><td>Same bus from Yufuin Station</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "Yufuin no Mori is a green sightseeing train and part of the fun, but it sells out. Tickets go on sale one month before. If it is full, take the bus, which costs about half. Starting in Fukuoka? Here is <a href=\"https://japanstaypicks.com/where-to-stay-in-fukuoka/\">where to stay in Fukuoka</a> the night before."
+  },
+  {
+   "t": "h2",
+   "text": "Can you do both Beppu and Yufuin in one trip?"
+  },
+  {
+   "t": "p",
+   "text": "Yes, and with two nights we would. Go to Beppu first and finish in Yufuin, so the quieter night comes last:"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Day 1:</strong> morning train from Hakata to Beppu. Leave your bags, take the bus to the Hells, then check in and have a bath before dinner.",
+    "<strong>Day 2:</strong> late morning bus to Yufuin, about 50 minutes. Leave your bags at the ryokan, walk to the lake, and be back by 17:00.",
+    "<strong>Day 3:</strong> Lake Kinrin before breakfast, then the train or bus back to Fukuoka, or the direct bus to Oita Airport."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "With only one night, take an early train to Beppu, see the Hells, and go on to Yufuin by about 15:00. Do not arrive too late: check-in at Konjakuan ends at 18:00, and Itsuki serves dinner only if you check in by 19:00."
+  },
+  {
+   "t": "p",
+   "text": "Yufuin also works as a day trip from Beppu, but then you see it at its busiest and miss the quiet part."
+  },
+  {
+   "t": "faq",
+   "title": "Beppu or Yufuin: FAQ",
+   "items": [
+    {
+     "q": "Is it better to stay in Beppu or Yufuin?",
+     "a": "Stay in Yufuin for one quiet ryokan night with dinner. Stay in Beppu if you want sights, restaurants, lower prices or more than one night."
+    },
+    {
+     "q": "How far is Yufuin from Beppu?",
+     "a": "About 50 minutes by direct bus between the two stations. The fare is about 1,100 yen. The train takes about 80 minutes, with a change in Oita."
+    },
+    {
+     "q": "Is one night in Yufuin enough?",
+     "a": "Yes. One night gives you a walk to Lake Kinrin, a ryokan dinner and a quiet morning. Add a second night only if you want to rest."
+    },
+    {
+     "q": "Is Yufuin worth staying overnight?",
+     "a": "Yes. Most people come for the day, so the town is at its best in the evening and early morning. If you cannot stay, Beppu is the better base."
+    },
+    {
+     "q": "Which is cheaper, Beppu or Yufuin?",
+     "a": "Beppu. Our cheapest stay there was $96 for two without meals. In Yufuin it was $138 with breakfast, in a room with a shared toilet and bath."
+    },
+    {
+     "q": "Can I stay in Yufuin without a car?",
+     "a": "Yes. Itsuki pays your taxi both ways, and Yamanami pays back one taxi ride from the station. Konjakuan is near Lake Kinrin, so take a taxi if you have large bags."
+    },
+    {
+     "q": "How late can I cancel a ryokan in Yufuin?",
+     "a": "It differs a lot. For our March dates, the flexible rates could be canceled free until three days before at Itsuki, seven days before at Konjakuan and two weeks before at Yamanami. Check the date on your own booking."
+    },
+    {
+     "q": "Do I have to pay an onsen tax?",
+     "a": "Yes, in cash at many ryokan. In both towns it is 250 yen per adult per night for most stays. From June 1, 2027, Oita Prefecture also charges an accommodation tax of 100 to 2,000 yen, depending on the room rate."
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

@@ -194,7 +194,12 @@
    "destination": "hakone",
    "angle": "What the Hakone Freepass covers, 2 vs 3 day, when it pays off (official Odakyu source), how to buy; tour block for the GYG pass",
    "tier": "support",
-   "status": "queued"
+   "status": "published",
+   "post_ids": [
+    391,
+    392
+   ],
+   "date": "2026-12-22"
   },
   {
    "keyword": "hakone vs kawaguchiko",

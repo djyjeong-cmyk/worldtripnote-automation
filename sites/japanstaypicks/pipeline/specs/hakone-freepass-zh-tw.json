@@ -1,0 +1,486 @@
+{
+ "site": "japanstaypicks",
+ "slug": "hakone-freepass-zh-tw",
+ "title": "箱根周遊券划算嗎？2日券、3日券價格比較，怎麼買一次看懂【2027】",
+ "type": "how-to",
+ "category": "transport",
+ "destination": "hakone",
+ "keyword": "箱根周遊券",
+ "checked": "2026-12-22",
+ "agoda_city": "hakone-jp",
+ "excerpt": "箱根周遊券（Hakone Freepass）值得買嗎？整理官方價格、包含的交通工具、2日券和3日券怎麼選，以及哪些行程不用買，還有手機和車站的購買方式。",
+ "summary": [
+  "走完整條環遊路線就值得買：新宿出發7,100日圓，單程票合計8,340日圓，省1,240日圓。",
+  "只去一個地方就不用買：去美術館或搭巴士到蘆之湖，單程票便宜很多。",
+  "住兩晚就買3日券，只多400日圓。浪漫特快的座位一律要另外付錢。"
+ ],
+ "cta": {
+  "label": "比較周遊券路線上的強羅溫泉旅館",
+  "search": "Gora, Hakone",
+  "button": "查看強羅的溫泉旅館",
+  "note": "周遊券不會賣完，好旅館的房間會。先查你的日期。"
+ },
+ "featured": {
+  "query": "Hakone Ropeway",
+  "alt": "正要離站的箱根空中纜車車廂，箱根周遊券包含的交通工具之一",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Hakone_Ropeway_-_Hakone%2C_Kanagawa%2C_Japan_-_DSC07952.jpg/1920px-Hakone_Ropeway_-_Hakone%2C_Kanagawa%2C_Japan_-_DSC07952.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Photo: Daderot / CC0 via Wikimedia Commons"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>打算走完整條箱根環遊路線，箱根周遊券（Hakone Freepass）就值得買：</strong>登山電車、登山纜車、空中纜車、蘆之湖海盜船和巴士全部包含。從新宿出發的2日券，成人7,100日圓（約NT$1,450）；同樣的車票分開買要8,340日圓，省下1,240日圓。如果只去一間美術館，或直接到旅館休息不出門，就不用買，單程付費比較便宜。"
+  },
+  {
+   "t": "p",
+   "text": "這篇的票價都來自發行周遊券的小田急電鐵，以及箱根交通官方網站「箱根導航」（Hakone Navi）。下面整理周遊券包含什麼、不同玩法各花多少錢、2日券和3日券怎麼選，還有手機和車站的購買方式。台幣金額以2026年12月22日的匯率（1日圓約NT$0.204）換算，僅供參考。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "快速解答",
+   "text": "從新宿出發、要走環遊路線：買新宿出發的版本。搭新幹線或用JR Pass：買小田原出發的版本（6,000日圓，約NT$1,225）。住一晚買2日券，住兩晚買3日券。想搭直達的浪漫特快，座位要另外加價，單程1,200日圓。"
+  },
+  {
+   "t": "h2",
+   "text": "箱根周遊券包含哪些交通工具？"
+  },
+  {
+   "t": "p",
+   "text": "在2天或3天內，箱根地區的8種交通工具可以無限搭乘。出示票券或掃QR碼就能上車，不用每次轉乘都排隊買票。走一趟經典環遊路線，大約要換4到5次車。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>箱根登山電車：</strong>小田原到箱根湯本，再上山到強羅。",
+    "<strong>箱根登山纜車：</strong>強羅到早雲山。",
+    "<strong>箱根空中纜車：</strong>早雲山到大涌谷，再下到蘆之湖畔的桃源台。",
+    "<strong>箱根海盜船：</strong>往返桃源台、箱根町和元箱根。",
+    "<strong>指定區間的巴士：</strong>箱根登山巴士、觀光設施周遊巴士、小田急高速巴士和東海巴士。",
+    "<strong>小田急線：</strong>新宿和小田原之間來回一次，只有新宿出發的版本才有。"
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Hakone Tozan Railway",
+   "alt": "積雪車站裡的紅色箱根登山電車，開往強羅的路線",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Hakone_tozan_Railway_EMU_type_2000.JPG/1920px-Hakone_tozan_Railway_EMU_type_2000.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: toshinori baba / CC0 via Wikimedia Commons"
+  },
+  {
+   "t": "h3",
+   "text": "周遊券不包含什麼？"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>浪漫特快的座位。</strong>周遊券只包含基本車資。新宿到箱根湯本的特急券要另外買，單程成人1,200日圓、兒童600日圓（小田急）。",
+    "<strong>新幹線和所有JR列車。</strong>小田急和JR是不同的公司。",
+    "<strong>伊豆箱根巴士。</strong>它和箱根登山巴士有些路段重疊，上車前先看清楚車身上的公司名稱。",
+    "<strong>海盜船的特別船艙。</strong>桃源台到湖南岸，成人單程要加800日圓，持周遊券折100日圓。",
+    "<strong>駒之岳空中纜車。</strong>這是箱根園旁邊的另一條纜車，來回票打9折，不是免費。"
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Odakyu 70000 series GSE",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Odakyu_70000_series_GSE_Haruhino_Station_20180208.jpg/1920px-Odakyu_70000_series_GSE_Haruhino_Station_20180208.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Cfktj1596 / CC BY-SA 4.0 via Wikimedia Commons",
+   "alt": "紅色的小田急浪漫特快GSE列車，座位票不包含在箱根周遊券裡"
+  },
+  {
+   "t": "h2",
+   "text": "箱根周遊券價格：2日券和3日券"
+  },
+  {
+   "t": "p",
+   "text": "價格依出發站而定。以下是2025年10月1日起的官方票價，我們在2026年12月到小田急網站確認過："
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>票種</th><th>成人</th><th>兒童（6～11歲）</th></tr></thead><tbody><tr><td>新宿出發2日券</td><td>7,100日圓（約NT$1,450）</td><td>1,600日圓（約NT$325）</td></tr><tr><td>新宿出發3日券</td><td>7,500日圓（約NT$1,530）</td><td>1,850日圓（約NT$380）</td></tr><tr><td>小田原出發2日券</td><td>6,000日圓（約NT$1,225）</td><td>1,500日圓（約NT$305）</td></tr><tr><td>小田原出發3日券</td><td>6,400日圓（約NT$1,305）</td><td>1,750日圓（約NT$360）</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "小田急說明未滿6歲的小孩不需要買票。網路上很多舊文章還寫新宿出發6,100日圓、小田原出發5,000日圓，那是2025年9月30日以前的價格。"
+  },
+  {
+   "t": "p",
+   "text": "兒童票最划算：1,600日圓就包含新宿來回，加上箱根所有交通工具。帶小孩出門的話，住宿可以參考我們的<a href=\"https://japanstaypicks.com/hakone-ryokan-for-families/\">箱根親子溫泉旅館</a>（英文）。"
+  },
+  {
+   "t": "h3",
+   "text": "新宿出發還是小田原出發，該買哪一種？"
+  },
+  {
+   "t": "p",
+   "text": "來回都搭小田急線，就買新宿出發的版本。兩種的差別只有新宿到小田原的來回車票，周遊券只多收1,100日圓；分開買單程910日圓，來回要1,820日圓。"
+  },
+  {
+   "t": "p",
+   "text": "搭新幹線、有JR Pass，或玩完箱根要接著去京都、大阪，就買小田原出發的版本，不用多付一趟用不到的回程。各種路線的比較，請看我們的<a href=\"https://japanstaypicks.com/tokyo-to-hakone/\">東京到箱根交通指南</a>（英文）。"
+  },
+  {
+   "t": "img",
+   "query": "Odawara Station",
+   "alt": "小田原站的小田急線和箱根登山電車閘門，搭新幹線的旅客在這裡轉車",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Odawara_Station_Odakyu_Line%E3%83%BBHakone-Tozan_Railway_Gates.jpg/1920px-Odawara_Station_Odakyu_Line%E3%83%BBHakone-Tozan_Railway_Gates.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Mister0124 / CC BY-SA 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "h2",
+   "text": "箱根周遊券划算嗎？實際算給你看"
+  },
+  {
+   "t": "p",
+   "text": "以下是環遊路線各段的成人單程票價，來自箱根導航的票價頁，以及巴士公司2025年10月的票價公告："
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>路段</th><th>成人單程</th></tr></thead><tbody><tr><td>新宿到箱根湯本（小田急線，不含浪漫特快座位）</td><td>1,270日圓</td></tr><tr><td>小田原到箱根湯本（電車）</td><td>360日圓</td></tr><tr><td>箱根湯本到強羅（登山電車）</td><td>460日圓</td></tr><tr><td>強羅到早雲山（登山纜車）</td><td>430日圓</td></tr><tr><td>早雲山到桃源台（空中纜車，均一價）</td><td>2,000日圓</td></tr><tr><td>桃源台到元箱根（海盜船）</td><td>1,700日圓</td></tr><tr><td>元箱根到箱根湯本（巴士）</td><td>1,210日圓</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "最貴的就是空中纜車和海盜船，所以判斷方法很簡單：<strong>從新宿或小田原出發，而且兩種都會搭，買周遊券就划算。</strong>只搭其中一種的話，先算一下再決定。"
+  },
+  {
+   "t": "img",
+   "query": "Lake Ashi sightseeing ship",
+   "alt": "從山上看航行在蘆之湖上的箱根海盜船",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Boat_on_Lake_Ashinoko_%40_Trail_from_Yamabushi_Pass_to_Mount_Mikuni_%40_Hakone_%2813776651193%29.jpg/1920px-Boat_on_Lake_Ashinoko_%40_Trail_from_Yamabushi_Pass_to_Mount_Mikuni_%40_Hakone_%2813776651193%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Guilhem Vellut from Annecy, France / CC BY 2.0 via Wikimedia Commons"
+  },
+  {
+   "t": "p",
+   "text": "我們算了5種常見的玩法："
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>你的行程</th><th>單程票合計</th><th>2日券</th><th>建議</th></tr></thead><tbody><tr><td>新宿來回，走完整條環遊路線</td><td>8,340日圓</td><td>7,100日圓</td><td>買，省1,240日圓</td></tr><tr><td>小田原來回，走完整條環遊路線</td><td>6,470日圓</td><td>6,000日圓</td><td>買，省470日圓</td></tr><tr><td>小田原到大涌谷，原路來回</td><td>5,400日圓</td><td>6,000日圓</td><td>不用買</td></tr><tr><td>小田原到元箱根，搭電車和巴士來回</td><td>3,140日圓</td><td>6,000日圓</td><td>不用買</td></tr><tr><td>小田原到雕刻之森美術館來回</td><td>1,420日圓</td><td>6,000日圓</td><td>不用買</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "小田急的日文官網也以新宿出發的經典路線為例，同樣是省1,240日圓。上面只算繞一圈，實際玩兩天通常會搭更多：回強羅吃晚餐、搭巴士去美術館、再坐一趟船。每多搭一次，就省得更多。"
+  },
+  {
+   "t": "p",
+   "text": "到了箱根湯本才買呢？從那裡繞一圈的單程票是5,800日圓，6,000日圓的周遊券反而貴200日圓，要再多搭一趟才回本。在新宿或小田原出發前就先買好，便沒有這個問題。"
+  },
+  {
+   "t": "h3",
+   "text": "免費入園和門票優惠"
+  },
+  {
+   "t": "p",
+   "text": "持周遊券在約70個地方有小折扣。光靠折扣不值得買票，但逛美術館的那天可以省一點。以下來自小田急2026年11月20日版的優惠清單："
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>箱根強羅公園：</strong>免費入園。",
+    "<strong>雕刻之森美術館：</strong>折100日圓。",
+    "<strong>POLA美術館、岡田美術館、箱根美術館：</strong>成人門票各折200日圓。",
+    "<strong>箱根湯寮：</strong>大眾浴池成人折200日圓，包廂浴池120分鐘折600日圓。",
+    "<strong>天山湯治鄉：</strong>成人折100日圓。",
+    "<strong>小涌園Yunessun泳裝溫泉區：</strong>成人折500日圓。"
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Hakone Gora Park",
+   "alt": "強羅公園步道旁盛開的花叢，持箱根周遊券免費入園",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Gora_Park_-_Hakone%2C_Kanagawa%2C_Japan_-_DSC08382.jpg/1920px-Gora_Park_-_Hakone%2C_Kanagawa%2C_Japan_-_DSC08382.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Daderot / CC0 via Wikimedia Commons"
+  },
+  {
+   "t": "p",
+   "text": "身上有刺青的話，用優惠前先確認各溫泉設施的規定。最簡單的方法是泡私人溫泉，可以參考我們的<a href=\"https://japanstaypicks.com/tattoo-friendly-ryokan-hakone/\">箱根刺青友善溫泉旅館</a>（英文）。"
+  },
+  {
+   "t": "h2",
+   "text": "2日券還是3日券？"
+  },
+  {
+   "t": "p",
+   "text": "周遊券算的是日曆天，不是小時。小田急寫得很清楚，2天不等於48小時：不管第一天幾點開始用，2日券都在第二天末班車後失效。所以最好早上就開始用，別等到傍晚6點。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>當天來回：</strong>沒有1日券。但從新宿出發走完整條環遊路線，買2日券還是比單程票便宜。",
+    "<strong>住一晚：</strong>買2日券，第一天去程、第二天回程都包含。",
+    "<strong>住兩晚：</strong>買3日券，只多400日圓（約NT$80）。回新宿的電車也要在有效期內搭，用2日券的話，第三天要自己付1,270日圓的回程車資。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "住在東京的人要注意：新宿出發的版本只包含來回一次。一回到出發站，整張票就失效，就算還剩一天也不能用，所以不能拿來玩兩次當天來回。"
+  },
+  {
+   "t": "p",
+   "text": "第一次去箱根，我會建議住一晚、買2日券。我們的<a href=\"https://japanstaypicks.com/hakone-itinerary-2-days/\">箱根兩天一夜行程</a>（英文）把搭車順序都排好了，中間住一晚溫泉旅館。"
+  },
+  {
+   "t": "h2",
+   "text": "箱根周遊券怎麼買？"
+  },
+  {
+   "t": "h3",
+   "text": "方法1：用手機買"
+  },
+  {
+   "t": "p",
+   "text": "小田急的EMot Online Tickets網站有賣電子版周遊券，有繁體中文介面，價格和紙本一樣。我最推薦這種，在台灣就能先買好，到日本也不用換票。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>步驟1：</strong>打開EMot Online Tickets，選2天或3天，再選含小田急線（新宿出發）或只含箱根地區（小田原出發）。",
+    "<strong>步驟2：</strong>看清楚再選開始使用的日期。買了就不能改，只能退票重買，每張手續費220日圓。",
+    "<strong>步驟3：</strong>想搭浪漫特快，就一起加購座位。線上買便宜50日圓。",
+    "<strong>步驟4：</strong>當天用購票時的同一種方式登入，在閘門掃QR碼；沒有掃碼機的地方，出示票券畫面給工作人員看。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "手機要能上網、要有電，截圖不能用，所以記得先準備好日本的eSIM或漫遊。同行的人沒有智慧型手機的話，請選「For Group」（團體用）票種，把所有人的QR碼放在同一支手機，但全程都要一起行動。"
+  },
+  {
+   "t": "h3",
+   "text": "方法2：到車站買紙本票"
+  },
+  {
+   "t": "p",
+   "text": "想拿實體票的話，可以到小田急旅遊服務中心，或小田急線車站的售票機購買。售票機收現金、Suica、PASMO和主要的信用卡，但只賣當天開始使用的票。小田急線車站最早可以提前一個月買。"
+  },
+  {
+   "t": "p",
+   "text": "人已經在箱根的話，箱根湯本站、強羅站和箱根登山巴士的主要服務處都買得到，日本7-Eleven的機器也有賣。紙本票要留到最後，工作人員會在你的最後一站回收。"
+  },
+  {
+   "t": "img",
+   "query": "Hakone-Yumoto Station",
+   "alt": "箱根湯本站月台上的電車，這一站也買得到紙本周遊券",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Hakone-Yumoto_station_2024.jpg/1920px-Hakone-Yumoto_station_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Smiley.toerist / CC BY-SA 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "h3",
+   "text": "方法3：透過訂票網站"
+  },
+  {
+   "t": "p",
+   "text": "GetYourGuide也有箱根的交通周遊券，其他行程也在那裡訂的話，管理起來比較方便。付款前先確認三件事：出發站、天數，以及到日本後要不要換票。然後和上面的官方價格比一比。"
+  },
+  {
+   "t": "tour",
+   "badge": "箱根周遊券",
+   "name": "箱根：無限搭乘交通加景點優惠的周遊券",
+   "duration": "天數和出發站請看商品頁",
+   "url": "https://www.getyourguide.com/hakone-l1875/hakone-train-pass-with-unlimited-rides-activity-discounts-t406510/",
+   "reasons": [
+    "無限搭乘箱根的交通工具",
+    "箱根各景點有優惠",
+    "和其他行程一起訂"
+   ],
+   "name_en": "Hakone: Train Pass with Unlimited Rides and Activity Discounts"
+  },
+  {
+   "t": "h2",
+   "text": "怎麼用？5段車程走完環遊路線"
+  },
+  {
+   "t": "p",
+   "text": "從箱根湯本出發的經典順序如下，車程時間來自箱根導航："
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>1. 登山電車到強羅：</strong>約40分鐘。去雕刻之森美術館在雕刻之森站下車。",
+    "<strong>2. 登山纜車到早雲山：</strong>約11分鐘。",
+    "<strong>3. 空中纜車到桃源台：</strong>約30分鐘，中途在冒著白煙的大涌谷下車。",
+    "<strong>4. 海盜船到元箱根：</strong>約25～40分鐘，依航線而定。下船走路約10分鐘到箱根神社。",
+    "<strong>5. 巴士回箱根湯本：</strong>約45分鐘，週末塞車時會更久。"
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Owakudani",
+   "alt": "大涌谷觀景區的遊客，後方冒著火山白煙",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Mount_Myojingatake_and_Owakudani_Station_from_Owakudani_Valley.JPG/1920px-Mount_Myojingatake_and_Owakudani_Station_from_Owakudani_Valley.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: そらみみ / CC BY-SA 3.0 via Wikimedia Commons"
+  },
+  {
+   "t": "p",
+   "text": "安排行程要先看空中纜車的時間。一般是9:00～17:00，12月和1月只到16:15（箱根導航）。冬天去的話，最好在下午早一點就搭上空中纜車。"
+  },
+  {
+   "t": "tip",
+   "type": "warn",
+   "title": "2026～27年冬天空中纜車停駛",
+   "text": "有兩段會因為定期檢修停駛：大涌谷到早雲山是2026年12月7日～24日，桃源台到大涌谷是2027年1月12日～2月26日。2027年農曆春節連假（2月4日～10日）去的話，會遇到第二段停駛。停駛期間每15分鐘有一班替代巴士，持箱根周遊券可以搭；沒有含空中纜車的票券，就要改搭伊豆箱根巴士的一般班次（小田急2026年10月29日公告）。"
+  },
+  {
+   "t": "p",
+   "text": "強風或暴風雨時，空中纜車和海盜船也會停駛。如果因為天氣停駛、而你還沒搭過那種交通工具，可以申請退還那一段的費用：紙本票在最後一站辦理，電子票找EMot客服。出門前先看箱根導航的運行狀況頁面。"
+  },
+  {
+   "t": "h2",
+   "text": "住哪裡最能善用周遊券？"
+  },
+  {
+   "t": "p",
+   "text": "旅館就在環遊路線上，周遊券最好用。你可以先回旅館泡湯、吃晚餐，隔天再從同一個地方繼續玩。"
+  },
+  {
+   "t": "compare",
+   "title": "最適合周遊券的住宿區域",
+   "items": [
+    {
+     "name": "強羅",
+     "label": "最適合環遊路線",
+     "best": true,
+     "search": "Gora, Hakone",
+     "specs": {
+      "在路線上的位置": "登山電車轉登山纜車",
+      "適合": "逛美術館、一早搭空中纜車",
+      "從箱根湯本": "搭登山電車約40分鐘"
+     },
+     "pros": [
+      "環遊路線剛好分成兩天玩",
+      "溫泉旅館選擇多"
+     ],
+     "cons": [
+      "坡道很陡",
+      "晚上餐廳少"
+     ],
+     "button": "查看強羅的旅館"
+    },
+    {
+     "name": "箱根湯本",
+     "label": "最適合晚到的人",
+     "search": "Hakone-Yumoto, Hakone",
+     "specs": {
+      "在路線上的位置": "起點和終點",
+      "適合": "只住一晚、比較晚到",
+      "從新宿": "搭浪漫特快約80分鐘"
+     },
+     "pros": [
+      "不用拖行李搭登山電車",
+      "車站旁就有商店和餐廳"
+     ],
+     "cons": [
+      "離空中纜車和蘆之湖遠"
+     ],
+     "button": "查看箱根湯本的旅館"
+    },
+    {
+     "name": "蘆之湖",
+     "label": "景色最美",
+     "search": "Lake Ashi, Hakone",
+     "specs": {
+      "在路線上的位置": "海盜船和巴士之間",
+      "適合": "湖邊散步、箱根神社",
+      "從箱根湯本": "搭箱根登山巴士"
+     },
+     "pros": [
+      "看得到湖景，天氣好時還有富士山",
+      "一日遊的人離開後很安靜"
+     ],
+     "cons": [
+      "從東京過來比較久"
+     ],
+     "button": "查看蘆之湖的飯店"
+    }
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Hakone Shrine torii Lake Ashi",
+   "alt": "隔著湖面看蘆之湖畔的箱根神社紅色鳥居",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/A_view_of_Lake_Ashi_with_Peace_Torii_gate%2C_Hakone%2C_Japan2.jpg/1920px-A_view_of_Lake_Ashi_with_Peace_Torii_gate%2C_Hakone%2C_Japan2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Joli Rumi / CC BY-SA 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "p",
+   "text": "想住房間裡就有溫泉的旅館，先看我們的<a href=\"https://japanstaypicks.com/zh-tw/ryokan-with-private-onsen-hakone/\">箱根附私人露天溫泉旅館推薦</a>。要慶祝特別的日子，就看<a href=\"https://japanstaypicks.com/zh-tw/luxury-ryokan-hakone/\">箱根奢華溫泉旅館推薦</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "什麼時候買別的票更划算？"
+  },
+  {
+   "t": "p",
+   "text": "箱根導航還有賣幾種範圍較小的票，很多人不知道。行程簡單的話，可能比周遊券便宜："
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>大涌谷票（Owakudani 2-Day Pass）：</strong>小田原出發成人5,000日圓。包含登山電車、登山纜車和整段空中纜車，不含海盜船和巴士。",
+    "<strong>箱根登山電車1日券：</strong>成人1,580日圓。包含小田原到強羅，去雕刻之森美術館和強羅公園就夠用，不含登山纜車。",
+    "<strong>Suica或PASMO：</strong>直接刷卡就好。只搭車往返旅館的話，這樣最簡單。"
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Hakone Open-Air Museum",
+   "alt": "雕刻之森美術館草地上的大型木製雕塑",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Hakone_Open-air_Museum_20211202-5.jpg/1920px-Hakone_Open-air_Museum_20211202-5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Suicasmo / CC BY-SA 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "h2",
+   "text": "常見的錯誤"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>以為浪漫特快也免費。</strong>沒有買1,200日圓的特急券，就搭小田急的一般列車。",
+    "<strong>搭新幹線卻買了新宿出發的版本。</strong>買小田原出發的版本，可以省1,100日圓。",
+    "<strong>傍晚才開始用。</strong>晚上才啟用也算一整天。",
+    "<strong>住兩晚卻買2日券。</strong>第三天的回程就要自己付錢。",
+    "<strong>搭到伊豆箱根巴士。</strong>周遊券不能用。",
+    "<strong>手機沒電。</strong>電子票出示不了就不算數，記得帶行動電源。"
+   ]
+  },
+  {
+   "t": "faq",
+   "title": "箱根周遊券常見問題",
+   "items": [
+    {
+     "q": "箱根周遊券划算嗎？",
+     "a": "走完整條環遊路線就划算。新宿出發7,100日圓，單程票合計8,340日圓；小田原出發6,000日圓，單程票合計6,470日圓。只去一間美術館，或只往返旅館，買單程票更便宜。"
+    },
+    {
+     "q": "箱根一日遊需要買周遊券嗎？",
+     "a": "從新宿出發、一天走完整條環遊路線就值得買。雖然沒有1日券，2日券還是省1,240日圓。但一回到新宿，票就失效。"
+    },
+    {
+     "q": "箱根周遊券可以搭浪漫特快嗎？",
+     "a": "可以，但座位要另外付錢。新宿出發的周遊券只包含基本車資，特急券單程成人1,200日圓，線上買便宜50日圓。"
+    },
+    {
+     "q": "有JR Pass還需要買箱根周遊券嗎？",
+     "a": "兩種可以搭配使用。用JR Pass搭新幹線到小田原，再買小田原出發的箱根周遊券，6,000日圓（約NT$1,225）。"
+    },
+    {
+     "q": "箱根周遊券在哪裡買？",
+     "a": "線上可以在EMot Online Tickets買。到日本後，小田急線車站、小田急旅遊服務中心、箱根湯本站、強羅站、箱根登山巴士服務處和日本7-Eleven的機器都有賣。"
+    },
+    {
+     "q": "箱根周遊券2日券是48小時嗎？",
+     "a": "不是。它算兩個日曆天，第二天末班車後就失效。"
+    },
+    {
+     "q": "箱根空中纜車停駛時，周遊券還能用嗎？",
+     "a": "可以。2026～27年冬天的定期檢修期間，持周遊券可以搭替代巴士。如果是天氣造成停駛，而你還沒搭過空中纜車，可以申請退還那一段的費用。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "zh-tw",
+ "translation_of": "hakone-freepass"
+}

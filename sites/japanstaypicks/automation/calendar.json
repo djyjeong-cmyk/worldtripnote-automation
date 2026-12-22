@@ -108,8 +108,9 @@
    "category": "stay",
    "angle": "Answer Hakata or Tenjin (or Nakasu) first, by traveler; then 5-7 hotels",
    "tier": "money",
-   "status": "queued",
+   "status": "published",
    "needs": "chrome (Booking facts)",
+   "published": "2026-12-22",
    "priority": "longtail-2026-12-22",
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown",

@@ -1,0 +1,580 @@
+{
+ "site": "japanstaypicks",
+ "slug": "where-to-stay-in-fukuoka",
+ "title": "Where to Stay in Fukuoka: Hakata or Tenjin? 7 Best Hotels (2027)",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "fukuoka",
+ "keyword": "where to stay in fukuoka hakata or tenjin",
+ "checked": "2026-12-22",
+ "agoda_city": "fukuoka-jp",
+ "excerpt": "Hakata or Tenjin? Who each area suits, 7 hotels picked by type of trip, and what they cost on a weekday and a Saturday.",
+ "summary": [
+  "Stay in Tenjin for two nights or more (food, shopping). Stay in Hakata for one night, early flights or train trips.",
+  "Top picks: Solaria Nishitetsu in Tenjin (8.9) and JR Kyushu Hotel Blossom Hakata Central (8.8) by the station.",
+  "Saturday costs 26% to 79% more than Tuesday, in both areas. The best weekday value is in Tenjin, from $88."
+ ],
+ "cta": {
+  "label": "Compare hotels in Fukuoka",
+  "search": "Fukuoka",
+  "button": "See hotels in Fukuoka",
+  "note": "Saturday nights sell out first and cost the most."
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/475780888.jpg?k=d941b7afd2548162260781e7f1bfe93ff6366dff6e19b7bf28bbbdc2abdeeae1",
+  "alt": "Nishitetsu Hotel Croom Hakata Gion Kushida Shrine in Fukuoka at night",
+  "credit": "Photo: Nishitetsu Hotel Croom Hakata Gion Kushida Shrine"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>Stay in Hakata if you have one night or plan to take trains; stay in Tenjin if you have two nights or more and want food and shopping outside your door.</strong> The two areas are one short subway ride apart (about 5 minutes, 210 yen), so neither is a mistake. Our top hotel in Tenjin is Solaria Nishitetsu Hotel (8.9), and in Hakata it is JR Kyushu Hotel Blossom Hakata Central (8.8), about three minutes on foot from the station."
+  },
+  {
+   "t": "p",
+   "text": "What matters more than the area is the day. On the same week in March, the rooms we checked cost between 26% and 79% more on Saturday than on Tuesday. Below you will find who each area suits, seven hotels picked for seven kinds of trip, and what each one costs on both days."
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "How we chose",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "Short on time? Best hotels in Hakata and Tenjin",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "Best in Tenjin",
+     "hotel": "Solaria Nishitetsu Hotel Fukuoka"
+    },
+    {
+     "icon": "🚄",
+     "label": "Best in Hakata, for trains",
+     "hotel": "JR Kyushu Hotel Blossom Hakata Central"
+    },
+    {
+     "icon": "💰",
+     "label": "Best value in Tenjin",
+     "hotel": "Nishitetsu Grand Hotel"
+    },
+    {
+     "icon": "♨️",
+     "label": "Best with a real hot spring",
+     "hotel": "Dormy Inn Premium Hakata Canal City Mae"
+    },
+    {
+     "icon": "👨‍👩‍👧",
+     "label": "Best for three or more nights",
+     "hotel": "Tokyu Stay Fukuoka Tenjin"
+    },
+    {
+     "icon": "👑",
+     "label": "Best upscale stay",
+     "hotel": "The Gate Hotel Fukuoka by Hulic"
+    },
+    {
+     "icon": "⛩️",
+     "label": "Best between the two",
+     "hotel": "Nishitetsu Hotel Croom Hakata Gion Kushida Shrine"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "Not sure? Book this",
+   "text": "Two nights or more: Solaria Nishitetsu Hotel in Tenjin. One night, or an early train: JR Kyushu Hotel Blossom Hakata Central."
+  },
+  {
+   "t": "h2",
+   "text": "Hakata or Tenjin: which area is better for you?"
+  },
+  {
+   "t": "p",
+   "text": "Hakata is the transport side of Fukuoka: the Shinkansen, the JR trains and a bus terminal are all in one place. Tenjin is the downtown side, with department stores, an underground shopping street and plenty of small restaurants. Nakasu and Canal City sit between them."
+  },
+  {
+   "t": "compare",
+   "title": "Hakata, Tenjin or Nakasu?",
+   "items": [
+    {
+     "name": "Tenjin",
+     "label": "Best for two nights or more",
+     "search": "Tenjin, Fukuoka",
+     "best": true,
+     "specs": {
+      "Good for": "Food, shopping and evenings out",
+      "From the airport": "About 11 min by subway, 260 yen",
+      "Hotels here": "Solaria, Grand, The Gate"
+     },
+     "pros": [
+      "Trains to Dazaifu start here",
+      "Shops and restaurants at the door"
+     ],
+     "cons": [
+      "A subway ride from the Shinkansen"
+     ],
+     "button": "See hotels in Tenjin"
+    },
+    {
+     "name": "Hakata Station",
+     "label": "Best for one night and train trips",
+     "search": "Hakata Station, Fukuoka",
+     "specs": {
+      "Good for": "Shinkansen, JR trains and early flights",
+      "From the airport": "About 5 min by subway, 260 yen",
+      "Hotels here": "Blossom Hakata Central"
+     },
+     "pros": [
+      "Trains to Yufuin, Nagasaki and Kumamoto",
+      "Five minutes from the airport"
+     ],
+     "cons": [
+      "More offices, fewer small bars"
+     ],
+     "button": "See hotels near Hakata Station"
+    },
+    {
+     "name": "Nakasu and Canal City",
+     "label": "Best for nightlife and food stalls",
+     "search": "Nakasu, Fukuoka",
+     "specs": {
+      "Good for": "Riverside yatai stalls, late dinners",
+      "From the airport": "By subway to Nakasu-Kawabata or via Hakata",
+      "Hotels here": "Tokyu Stay, Croom Gion, Dormy Inn"
+     },
+     "pros": [
+      "Walk to both Hakata and Tenjin",
+      "Food stalls close by"
+     ],
+     "cons": [
+      "Bars and noise late at night"
+     ],
+     "button": "See hotels in Nakasu"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Quick answers by type of trip"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Your trip</th><th>Stay in</th><th>Why</th></tr></thead><tbody><tr><td>First time, two or three nights</td><td>Tenjin</td><td>You can walk to dinner and shops every evening</td></tr><tr><td>One night before a flight or train</td><td>Hakata</td><td>The airport is 5 minutes away and the Shinkansen leaves from here</td></tr><tr><td>Day trip to Yufuin or Nagasaki</td><td>Hakata</td><td>The JR trains leave from Hakata Station</td></tr><tr><td>Day trip to Dazaifu</td><td>Tenjin</td><td>The Nishitetsu train starts in Tenjin: 25 to 40 minutes, 480 yen</td></tr><tr><td>Food stalls (yatai) at night</td><td>Tenjin or Nakasu</td><td>Most of the roughly 100 stalls are in these two areas</td></tr><tr><td>With children and laundry</td><td>Tenjin side</td><td>Tokyu Stay has a washing machine in the room</td></tr><tr><td>A hot spring without leaving the city</td><td>Canal City</td><td>Dormy Inn has natural hot spring baths</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "One thing many guides skip: Hakata Station and Hakata's old town are not the same place. The shrines and Canal City are about 10 minutes on foot from the station, toward Nakasu. If you want old Fukuoka rather than office blocks, choose the Gion side."
+  },
+  {
+   "t": "h2",
+   "text": "The 7 hotels at a glance"
+  },
+  {
+   "t": "p",
+   "text": "All seven in one table. Tap a name to check the live price for your dates."
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "Fukuoka",
+   "hotels": "all",
+   "lat": 33.5905,
+   "lng": 130.4075,
+   "zoom": "15",
+   "height": "480",
+   "lead": "All seven hotels on one map. Tenjin is on the left, Nakasu and Canal City are in the middle, and Hakata Station is on the right:"
+  },
+  {
+   "t": "h2",
+   "text": "How much do hotels in Hakata and Tenjin cost?"
+  },
+  {
+   "t": "p",
+   "text": "On a weekday, expect about $90 to $165 for two in a good mid-range hotel, in either area. These are the lowest prices Booking.com showed for two adults without breakfast, checked on December 22, 2026:"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Hotel</th><th>Tue, Feb 2</th><th>Tue, Mar 9</th><th>Sat, Mar 13</th></tr></thead><tbody><tr><td>Nishitetsu Grand (Tenjin)</td><td>$96</td><td>$88</td><td>No rooms shown</td></tr><tr><td>Tokyu Stay (Tenjin side)</td><td>$142</td><td>$132</td><td>$236</td></tr><tr><td>Blossom Hakata Central (Hakata)</td><td>$132</td><td>$132</td><td>$231</td></tr><tr><td>Dormy Inn Premium (Canal City)</td><td>$139</td><td>$139</td><td>$241</td></tr><tr><td>Solaria Nishitetsu (Tenjin)</td><td>$185</td><td>$149</td><td>$234</td></tr><tr><td>Croom Gion (Hakata)</td><td>$149</td><td>$162</td><td>$228</td></tr><tr><td>The Gate Hotel (Tenjin)</td><td>$390</td><td>$283</td><td>$356</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "Two things stand out. First, neither area is clearly cheaper. The lowest weekday price on our list is in the middle of Tenjin, and in a wider search for a weekday, simple hotels with a score above 8 started at $73 in Tenjin and $86 near Hakata Station. Second, Saturday is the expensive night in both areas. If you are touring Kyushu, spend your Saturday somewhere else and come to Fukuoka from Sunday to Thursday."
+  },
+  {
+   "t": "h2",
+   "text": "Best hotels in Tenjin"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best in Tenjin",
+   "booking": "solaria-nishitetsu",
+   "price": "$$$",
+   "rating": "8.9",
+   "highlight": "2,065 reviews; breakfast on the 17th floor",
+   "area": "Tenjin, 3 min walk to the subway",
+   "reasons": [
+    "Direct access to Tenjin Subway Station",
+    "In the Solaria Plaza mall, beside the bus terminal",
+    "Breakfast with a view on the 17th floor"
+   ],
+   "name": "Solaria Nishitetsu Hotel Fukuoka",
+   "hcid": 431507,
+   "lat": 33.58901,
+   "lng": 130.39855,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/160847735.jpg?k=670c8461476ec0e6bb62c2924dac6ccf89c6fd390b91862304ce80568f57ac53",
+   "photo_alt": "A double room with evening city views at Solaria Nishitetsu Hotel Fukuoka",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/737995226.jpg?k=a94a7be2bc54c441c5792cee7974ac03fb3180df7c6230bc9f91b5d2cfd22d47",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/148958774.jpg?k=9f8656e0e8082f18b55ad1137d5cebf7193ebcd980d32d123818432917887c72",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/598276798.jpg?k=766e6a1922db258fb676a472392776b363a905802d01a4d8a07d1a4ba9ea222f"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Solaria Nishitetsu Hotel is the easiest place to stay in Tenjin. It is inside the Solaria Plaza mall, you reach the subway without going far outside, and the highway bus terminal is next door. Double rooms are 22 square meters, a decent size for the middle of a Japanese city."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests talk about the location first, then the breakfast view. Some find the beds a little firm and the air conditioning hard to adjust. The cheapest rate on our March date was $149, but most other plans for the same room were over $200, so compare before you click."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Superior Double Room\". Three or four people can share a \"Hollywood Triple Room\" or a \"Luxury Quadruple Room\". The hotel only charges adult prices from age 18, which is unusual here and helps families with teenagers."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for a first trip of two nights or more."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best value",
+   "booking": "nishitetsu-grand",
+   "price": "$$",
+   "rating": "8.5",
+   "highlight": "2,862 reviews; 1 min from Tenjin Station",
+   "area": "Tenjin, west side",
+   "reasons": [
+    "1 min walk from Tenjin Station",
+    "From $88 for two on a weekday",
+    "Breakfast praised again and again"
+   ],
+   "name": "Nishitetsu Grand Hotel",
+   "hcid": 431503,
+   "lat": 33.58958,
+   "lng": 130.39591,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/270184920.jpg?k=9ae9764d0641312f274edd82cec254ac35d07aba31b19042a67c90079f3519f1",
+   "photo_alt": "The classic white building of the Nishitetsu Grand Hotel in Tenjin",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/917195883.jpg?k=1be5a8f17eb524b4a4f798269671d5b8cf2daaf97c462a3034ef4afd0db8b13c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/917176565.jpg?k=b8140ed4f972b56f2b3ac7ba26af759d76899c1324bd39b89b62d959f740aaec",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/922670979.jpg?k=9cf4cb613d8dda0dcaeac8b0ca1379ec746a7cdc879dccbb62fcb1ddf14c985a"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "The Nishitetsu Grand Hotel dates back to the 1960s and still feels like a proper old city hotel, with a bakery, several restaurants and staff who take their time. You get a central Tenjin address for less than many business hotels at Hakata Station."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> One guest worried it would be dated and was happy to be wrong. It is an older building, though: people mention noise from the elevator and the street, and a small step up into the bathroom."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Standard Twin Room\" ($125) if two of you want space. The $88 \"Economy Double Room\" is 17 square meters and fine for a night or two. Ask for a room away from the elevator, and check that the room name says \"Non-Smoking\"."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for central Tenjin on a budget."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best upscale",
+   "booking": "the-gate-fu-gang-by-hulic",
+   "price": "$$$$",
+   "rating": "9.1",
+   "highlight": "913 reviews; above Tenjin Station",
+   "area": "Tenjin, 100 m from the station",
+   "reasons": [
+    "The highest score on this list",
+    "Subway and underground shops right below",
+    "Terrace, bar and big windows"
+   ],
+   "name": "The Gate Hotel Fukuoka by Hulic",
+   "hcid": 12910184,
+   "lat": 33.59089,
+   "lng": 130.39754,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/762941860.jpg?k=1460420e9ecb8ac9b5260a1341914ab89a31b76e8166fb6c95066462f676ab84",
+   "photo_alt": "The high-ceilinged lounge with city views at The Gate Hotel Fukuoka by Hulic",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/674984081.jpg?k=0f328ef829e00d0d01fda9ce1effcddcc2214e930db446b4162c358f399dfc19",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/674984133.jpg?k=d53ed3cb510ced260789313c52569a95450df187ceabb0fc1cec23af2c1044eb",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/674984193.jpg?k=804148c92402cad01cba4d4d8c7c9104e467e6959e7cf2340c8060f53e083aff"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "The Gate Hotel Fukuoka feels new and polished. The lounge has windows several meters high, guests call the beds and pillows very comfortable, and the subway and the underground shopping street are right below."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests praise the staff, the clean rooms and the location. There is no coin laundry, no extra bed and no hotel parking. Children from age 3 are charged as adults, so it suits couples more than families."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Standard Double Room\" ($283) is enough. If the view matters, the \"Corner Double Room\" was $80 more on our weekday, but $142 more on Saturday."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for a special trip or your last night in Japan."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best for longer stays",
+   "booking": "tokyu-stay-fukuoka-tenjin",
+   "price": "$$$",
+   "rating": "8.8",
+   "highlight": "2,695 reviews; washing machine in the room",
+   "area": "Between Tenjin and Nakasu, 7 min walk to Tenjin Station",
+   "reasons": [
+    "Washing machine in the room",
+    "Microwave and small kitchen in some rooms",
+    "Walk to Tenjin, Nakasu and Canal City"
+   ],
+   "name": "Tokyu Stay Fukuoka Tenjin",
+   "hcid": 4139641,
+   "lat": 33.58943,
+   "lng": 130.40495,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/178635542.jpg?k=bbc8b7cdd02d1f4f590c1c613cb064ca0e4701c25ed8021948fae3fe255de0e3",
+   "photo_alt": "A bright double room at Tokyu Stay Fukuoka Tenjin",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/463285640.jpg?k=548d9f6eb152c9aaa029e5859c6b27597f078611ad323bd7c8dd78e0e4f05ff0",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/178635533.jpg?k=d6ffa43f52604459aeb488a5ad53b44783d33bb65b2ff3e400497536dc12e162",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/178635545.jpg?k=5bb3f47214330b94c8484898b870cb81626f18fcce46dc9c96a91ea0ac17fe29"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Tokyu Stay is made for people who stay several nights. You can wash clothes in your room, heat up food, and sit in a lobby with free coffee. It is on the Nakasu side of Tenjin, so the riverside food stalls are close."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests like the space and the location near everything. Rooms are not cleaned every day: you get fresh towels and the trash is taken out, and you can ask for a simple clean. The hotel does not take cash."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Residential Twin Room\", which was also the cheapest at $132 on our weekday. If you book it for three adults, the hotel says it sets up three beds. It has no baby cots."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for three nights or more, or with children."
+  },
+  {
+   "t": "h2",
+   "text": "Best hotels in Hakata"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best for trains",
+   "booking": "jr-kyushu-blossom-hakata-central",
+   "price": "$$$",
+   "rating": "8.8",
+   "highlight": "3,370 reviews; by Hakata Station",
+   "area": "Hakata Station, 3 min walk",
+   "reasons": [
+    "3 min walk from Hakata Station",
+    "Airport about 5 min away by subway",
+    "Triple rooms with three beds"
+   ],
+   "name": "JR Kyushu Hotel Blossom Hakata Central",
+   "hcid": 472459,
+   "lat": 33.58983,
+   "lng": 130.41792,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/918512679.jpg?k=2fc3aab54ea037b9188e5b6b4c931666ded40df61a920c632dcc91d40fc2cc2f",
+   "photo_alt": "A superior double room at JR Kyushu Hotel Blossom Hakata Central",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/918513863.jpg?k=e1267c40d6a400e250283cd41aac1f2881bafb59d762ed0085a831c979d3ddb9",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/203001272.jpg?k=d4558d9aef6b8387c303151f185bf4c718f61b2c124e6c4cf1ec72065b8dd1dc",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/918513431.jpg?k=47088eef14cba3c16fa957c790171b1482f14a7d84aafc0eb5e7436f72af4c31"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "JR Kyushu Hotel Blossom Hakata Central is run by the railway, and it is where you want to wake up if your train leaves at 8:00. Cross the street and you are at the station. Guests find the rooms spacious for such a central spot, and there is a coin laundry and a microwave for guests."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests agree on the location, the comfortable beds and the helpful staff. The breakfast buffet gets mixed reviews: people who stayed five days found it the same every morning. Eat at the station instead."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Double Room\" for one night, or the \"Superior Twin Room\" for $24 more. Children aged 7 and over pay as adults. If you go to Yufuin or Nagasaki for a night, the hotel keeps your luggage as long as you have a booking."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for one night, a rail pass or an early departure."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best between the two",
+   "booking": "xi-tie-hoteru-kurumu-bo-duo-zhi-yuan-jie-tian-shen-she-qian",
+   "price": "$$$",
+   "rating": "8.9",
+   "highlight": "2,556 reviews; near Kushida Shrine",
+   "area": "Gion, 0.8 km from Hakata Station",
+   "reasons": [
+    "By Kushida Shrine and Canal City",
+    "Rooms with a tatami corner",
+    "A public bath to relax in"
+   ],
+   "name": "Nishitetsu Hotel Croom Hakata Gion Kushida Shrine",
+   "hcid": 9273522,
+   "lat": 33.59109,
+   "lng": 130.41231,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/475780888.jpg?k=d941b7afd2548162260781e7f1bfe93ff6366dff6e19b7bf28bbbdc2abdeeae1",
+   "photo_alt": "Nishitetsu Hotel Croom Hakata Gion Kushida Shrine lit up at night",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/408707981.jpg?k=2490041c3a7ade706c674a59c59ed45e904f0689b8d3df2dae8d20fc0c5e310e",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/588887707.jpg?k=a0d541bebe3cb0b303c10c71dc761c541d08757872643d1e353c74db37cfa49b",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/408707985.jpg?k=91e37401f8948212b1e04b6f9c92ab932c08fb9a2f1dd655759d0a87a018dce7"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Nishitetsu Hotel Croom Hakata Gion stands in the older part of Hakata, near Kushida Shrine. You can walk to Hakata Station in about 10 minutes and to Canal City in less, so it works well if you cannot decide between the two areas."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests like the calm design, the breakfast with local dishes and the friendly staff. Do not book it for the hot spring: the hotel says its public bath is heated tap water. Guests with tattoos are asked to cover them there."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> on our March weekday three rooms cost the same $162: a normal double, a double with a tatami area, and an apartment-style double with a washing machine. Take the last one if you have laundry. Children from age 6 pay as adults."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for old Hakata, with an easy walk to the station."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best hot spring",
+   "booking": "dormy-inn-premium-hakata-canal-city-mae",
+   "price": "$$$",
+   "rating": "8.5",
+   "highlight": "761 reviews; natural hot spring baths",
+   "area": "Opposite Canal City, 10 min walk to Hakata Station",
+   "reasons": [
+    "Natural hot spring baths and a sauna",
+    "Free late-night ramen",
+    "Right in front of Canal City"
+   ],
+   "name": "Dormy Inn Premium Hakata Canal City Mae",
+   "hcid": 431496,
+   "lat": 33.59063,
+   "lng": 130.41239,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/935816476.jpg?k=aa6c88280f0449a57bd5b4a0781f216c8dde028de704b600660698a06e0eda94",
+   "photo_alt": "The hot spring bath at Dormy Inn Premium Hakata Canal City Mae",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/617935806.jpg?k=cfa9cba033e28691b61919d5cb68db18194000952d243c6ea4b27264b2ecdfb1",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/650984977.jpg?k=1a29b75676520b5ca621d7706a9fa83b16cb8235a26441bedd24525a5faf8ab9",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/727127029.jpg?k=b415a66a2e3aafd454f37c62e494f611766787c4052c822d9d4519d1127b1ec3"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Dormy Inn Premium is the answer to \"I want an onsen but I only have the city\". The baths, separate for men and women, use natural hot spring water, with an indoor and a rock bath, and they are open from 15:00 to 10:00 the next morning. From 21:30 to 23:00 the hotel serves small bowls of ramen for free."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> People come back to this chain for the baths, the breakfast and the ramen. Rooms are on the small side. There is no private bath to rent, and guests with tattoos may be refused in the baths."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Double Room\" ($152). The cheapest type ($139) has a shared bathroom. There is a second Dormy Inn a few streets away, and one guest booked the wrong one, so check for \"Premium\" and \"Canal City Mae\" in the name."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you want to end each day in a hot spring."
+  },
+  {
+   "t": "h2",
+   "text": "How to get to Hakata and Tenjin from the airport"
+  },
+  {
+   "t": "p",
+   "text": "Fukuoka Airport is one of the closest big airports to a city center in Japan. The subway station is under the domestic terminal."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>To Hakata:</strong> about 5 minutes by subway, 260 yen.",
+    "<strong>To Tenjin:</strong> about 11 minutes on the same line without a change, 260 yen.",
+    "<strong>From the international terminal:</strong> first take the shuttle bus to the domestic terminal, about 10 minutes, then the subway.",
+    "<strong>Between Hakata and Tenjin:</strong> about 5 minutes, 210 yen. You can also walk it through Canal City and Nakasu in about 30 minutes."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Day trips: does it matter where you stay?"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Day trip</th><th>Leaves from</th><th>Time and price</th></tr></thead><tbody><tr><td>Dazaifu by train</td><td>Nishitetsu Fukuoka (Tenjin) Station</td><td>25 to 40 min, 480 yen</td></tr><tr><td>Dazaifu by direct bus</td><td>Hakata Bus Terminal</td><td>About 40 min, 800 yen</td></tr><tr><td>Yufuin by the Yufuin no Mori train</td><td>Hakata Station</td><td>About 2 h 15 min; reserve early</td></tr><tr><td>Yufuin by highway bus</td><td>Tenjin, then Hakata Bus Terminal</td><td>About 2 hours</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "The Yufuin bus is the reason not to worry too much: it stops in Tenjin and in Hakata. If you want a night in a hot spring town after Fukuoka, travel on a weekday and leave the big bag at your hotel. For a ryokan closer to Tokyo, see our <a href=\"https://japanstaypicks.com/ryokan-with-private-onsen-hakone/\">Hakone ryokan with a private onsen</a>."
+  },
+  {
+   "t": "h2",
+   "text": "Tips for booking a hotel in Fukuoka"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Avoid Saturday night if you can.</strong> At Tokyu Stay, the cheapest room for two went from $132 on Tuesday to $236 on Saturday.",
+    "<strong>Check the child age.</strong> Adult prices start at age 3 at The Gate, 6 at Croom and the Grand, 7 at Blossom and 18 at Solaria.",
+    "<strong>Keep some cash for the tax.</strong> Fukuoka City charges 200 yen per person per night, or 500 yen when the room costs 20,000 yen or more per person. It is usually paid at the hotel.",
+    "<strong>Go to the food stalls early.</strong> Many open around 18:00 and close in bad weather. They are small, so go in twos and threes.",
+    "<strong>Read \"onsen\" carefully.</strong> A public bath is not always a hot spring. Of our seven hotels, only Dormy Inn has natural hot spring water."
+   ]
+  },
+  {
+   "t": "faq",
+   "title": "Hakata or Tenjin: FAQ",
+   "items": [
+    {
+     "q": "Is it better to stay in Hakata or Tenjin?",
+     "a": "Tenjin is better for two nights or more, because restaurants, shops and food stalls are close. Hakata is better for one night, early flights and train trips. They are about 5 minutes apart by subway."
+    },
+    {
+     "q": "Can you walk from Hakata to Tenjin?",
+     "a": "Yes, in about 30 minutes, passing Canal City and Nakasu. The subway takes about 5 minutes and costs 210 yen."
+    },
+    {
+     "q": "Is Hakata cheaper than Tenjin?",
+     "a": "Not clearly. On a March weekday, the cheapest of our seven hotels was the Nishitetsu Grand in Tenjin at $88, while Blossom Hakata Central was $132. Simple hotels under $90 exist in both areas."
+    },
+    {
+     "q": "How many nights do you need in Fukuoka?",
+     "a": "Two nights are enough for the city and Dazaifu. Add a third for a day trip to Yufuin or Nagasaki."
+    },
+    {
+     "q": "Where should families stay in Fukuoka?",
+     "a": "Tokyu Stay Fukuoka Tenjin has a washing machine in the room. Solaria Nishitetsu has rooms for three and four, and charges adult prices only from age 18."
+    },
+    {
+     "q": "Is there a hotel with an onsen in central Fukuoka?",
+     "a": "Yes. Dormy Inn Premium Hakata Canal City Mae has natural hot spring baths. They are shared, separate for men and women, and guests with tattoos may be refused."
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

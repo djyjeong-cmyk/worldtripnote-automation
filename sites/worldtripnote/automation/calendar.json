@@ -64,130 +64,6 @@
    }
   },
   {
-   "keyword": "insadong hotels seoul",
-   "slug": "hotels-in-insadong",
-   "type": "hotel-list",
-   "category": "stay",
-   "angle": "Insadong/Jongno hotels + hanok stays near palaces",
-   "volume": 2160,
-   "kd": "0",
-   "status": "queued",
-   "needs": "chrome (Booking/GYG/Klook facts)",
-   "tier": "money",
-   "priority": "serp-2026-12-20"
-  },
-  {
-   "keyword": "seoul layover tour",
-   "slug": "seoul-layover-tour",
-   "type": "tour-compare",
-   "category": "tour",
-   "angle": "Incheon layover: free transit tour vs paid private tours, by layover length; SERP = tour listings + 2 blogs",
-   "volume": 310,
-   "kd": "0",
-   "status": "queued",
-   "needs": "chrome (Booking/GYG/Klook facts)",
-   "tier": "money",
-   "priority": "serp-2026-12-20"
-  },
-  {
-   "keyword": "boutique hotels in seoul",
-   "slug": "boutique-hotels-in-seoul",
-   "type": "hotel-list",
-   "category": "stay",
-   "angle": "Design/boutique hotels across Seoul",
-   "volume": 880,
-   "kd": "0",
-   "status": "queued",
-   "needs": "chrome (Booking/GYG/Klook facts)",
-   "tier": "money",
-   "priority": "serp-2026-12-20"
-  },
-  {
-   "keyword": "food tour in seoul",
-   "slug": "seoul-food-tours",
-   "type": "tour-compare",
-   "category": "tour",
-   "angle": "Gwangjang, night market and pub-crawl food tours on GYG/Klook",
-   "volume": 2300,
-   "kd": "0",
-   "status": "queued",
-   "needs": "chrome (Booking/GYG/Klook facts)",
-   "tier": "money",
-   "priority": "serp-2026-12-20"
-  },
-  {
-   "keyword": "where to stay in seoul",
-   "slug": "where-to-stay-in-seoul",
-   "type": "where-to-stay",
-   "category": "stay",
-   "angle": "Hub: areas compared (Myeongdong, Hongdae, Gangnam, Insadong, Dongdaemun, Seoul Station) linking every area post; hotels at seoul 21k",
-   "volume": 21300,
-   "kd": "13",
-   "status": "queued",
-   "needs": "chrome (Booking/GYG/Klook facts)",
-   "tier": "money"
-  },
-  {
-   "keyword": "day tour from seoul",
-   "slug": "day-trips-from-seoul",
-   "type": "tour-compare",
-   "category": "tour",
-   "angle": "Best day tours: Nami Island, DMZ, Seoraksan, Suwon, Jeonju, Busan; GYG/Klook",
-   "volume": 2270,
-   "kd": "0",
-   "status": "queued",
-   "needs": "chrome (Booking/GYG/Klook facts)",
-   "tier": "money"
-  },
-  {
-   "keyword": "hotels near gimpo airport",
-   "slug": "hotels-near-gimpo-airport",
-   "type": "hotel-list",
-   "category": "stay",
-   "angle": "GSC demand with no page; Japan/Taiwan flights land at Gimpo; ja-first",
-   "volume": 0,
-   "kd": "0",
-   "status": "queued",
-   "needs": "chrome (Booking/GYG/Klook facts)",
-   "tier": "money"
-  },
-  {
-   "keyword": "south korea tour package",
-   "slug": "korea-tour-packages",
-   "type": "tour-compare",
-   "category": "tour",
-   "angle": "Multi-day Korea packages and private tours",
-   "volume": 2660,
-   "kd": "0",
-   "status": "queued",
-   "needs": "chrome (Booking/GYG/Klook facts)",
-   "tier": "money"
-  },
-  {
-   "keyword": "korea esim",
-   "slug": "korea-esim",
-   "type": "comparison",
-   "category": "essentials",
-   "angle": "eSIM vs SIM vs pocket wifi; Roam (Stay22) + Klook eSIM; volume unverified (DataForSEO paused)",
-   "volume": 0,
-   "kd": "0",
-   "status": "queued",
-   "needs": "chrome (Booking/GYG/Klook facts)",
-   "tier": "money"
-  },
-  {
-   "keyword": "incheon airport transit hotel",
-   "slug": "incheon-airport-transit-hotels",
-   "type": "hotel-list",
-   "category": "stay",
-   "angle": "Airside/transit hotels + capsule; Japanese queries already rank ~10",
-   "volume": 0,
-   "kd": "0",
-   "status": "queued",
-   "needs": "chrome (Booking/GYG/Klook facts)",
-   "tier": "money"
-  },
-  {
    "keyword": "dmz tour from seoul",
    "slug": "dmz-tour-from-seoul",
    "type": "tour-compare",
@@ -329,6 +205,152 @@
    "date": "2026-12-21"
   },
   {
+   "keyword": "where to stay in busan haeundae or gwangalli",
+   "slug": "haeundae-or-gwangalli",
+   "type": "comparison",
+   "category": "stay",
+   "angle": "Which beach to sleep at, by traveler; 3 hotels each; link where-to-stay-in-busan",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-22",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown",
+    "serp": "blogs + reddit/facebook; no OTA list",
+    "checked": "2026-12-22"
+   }
+  },
+  {
+   "keyword": "myeongdong or hongdae to stay",
+   "slug": "myeongdong-or-hongdae",
+   "type": "comparison",
+   "category": "stay",
+   "angle": "Which area by traveler, airport access, noise, price; 3 hotels each; link the area posts",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-22",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown",
+    "serp": "reddit/facebook + small blogs; Trip.com 1 article",
+    "checked": "2026-12-22"
+   }
+  },
+  {
+   "keyword": "where to stay in jeju without car",
+   "slug": "where-to-stay-in-jeju-without-a-car",
+   "type": "where-to-stay",
+   "category": "stay",
+   "angle": "Bus-friendly bases (Jeju City, Seogwipo, Seongsan) with bus times; 5-6 hotels near stops",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-22",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown",
+    "serp": "forums + small blogs; no OTA list",
+    "checked": "2026-12-22"
+   }
+  },
+  {
+   "keyword": "where to stay in sokcho for hiking",
+   "slug": "where-to-stay-in-sokcho-seoraksan",
+   "type": "where-to-stay",
+   "category": "stay",
+   "angle": "Seorak-dong vs Sokcho Beach vs bus terminal for Seoraksan; 5-6 hotels",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-22",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown",
+    "serp": "small blogs + reddit; Agoda and Tripadvisor hold 2 spots",
+    "checked": "2026-12-22"
+   }
+  },
+  {
+   "keyword": "wowpass vs tmoney",
+   "slug": "wowpass-vs-t-money",
+   "type": "comparison",
+   "category": "transport",
+   "angle": "WOWPASS vs T-money vs Climate Card: which card for which trip; covers 'climate card vs t-money', 'wowpass card'",
+   "volume": 150,
+   "kd": "0",
+   "cpc": "",
+   "status": "queued"
+  },
+  {
+   "keyword": "ktx economy vs first class",
+   "slug": "ktx-economy-vs-first-class",
+   "type": "comparison",
+   "category": "transport",
+   "destination": "korea",
+   "angle": "KTX standard vs first class: seats, price difference (Korail official), when first class is worth it",
+   "volume": 170,
+   "kd": "0",
+   "status": "queued"
+  },
+  {
+   "keyword": "seoul gimpo airport to incheon airport",
+   "slug": "gimpo-to-incheon-airport",
+   "type": "how-to",
+   "category": "transport",
+   "angle": "Transfer between Gimpo and Incheon: AREX, bus, taxi, timing",
+   "volume": 140,
+   "kd": "0",
+   "cpc": "0.28",
+   "status": "queued"
+  },
+  {
+   "keyword": "incheon airport to seoul station",
+   "slug": "incheon-airport-to-seoul",
+   "type": "how-to",
+   "category": "transport",
+   "angle": "Every way from Incheon Airport into Seoul: AREX express/all-stop, limousine buses, taxi; covers 'incheon airport transfer to seoul'",
+   "volume": 430,
+   "kd": "7",
+   "cpc": "2.25",
+   "status": "queued"
+  },
+  {
+   "keyword": "seoul layover tour",
+   "slug": "seoul-layover-tour",
+   "type": "tour-compare",
+   "category": "tour",
+   "angle": "Incheon layover: free transit tour vs paid private tours, by layover length; SERP = tour listings + 2 blogs",
+   "volume": 310,
+   "kd": "0",
+   "status": "queued",
+   "needs": "chrome (Booking/GYG/Klook facts)",
+   "tier": "money",
+   "priority": "serp-2026-12-20"
+  },
+  {
+   "keyword": "food tour in seoul",
+   "slug": "seoul-food-tours",
+   "type": "tour-compare",
+   "category": "tour",
+   "angle": "Gwangjang, night market and pub-crawl food tours on GYG/Klook",
+   "volume": 2300,
+   "kd": "0",
+   "status": "queued",
+   "needs": "chrome (Booking/GYG/Klook facts)",
+   "tier": "money",
+   "priority": "serp-2026-12-20"
+  },
+  {
+   "keyword": "day tour from seoul",
+   "slug": "day-trips-from-seoul",
+   "type": "tour-compare",
+   "category": "tour",
+   "angle": "Best day tours: Nami Island, DMZ, Seoraksan, Suwon, Jeonju, Busan; GYG/Klook",
+   "volume": 2270,
+   "kd": "0",
+   "status": "queued",
+   "needs": "chrome (Booking/GYG/Klook facts)",
+   "tier": "money"
+  },
+  {
    "keyword": "ktx from seoul to busan",
    "slug": "ktx-seoul-to-busan",
    "type": "how-to",
@@ -344,50 +366,6 @@
     992
    ],
    "date": "2026-12-21"
-  },
-  {
-   "keyword": "seoul weather",
-   "slug": "seoul-weather-by-month",
-   "type": "how-to",
-   "category": "essentials",
-   "destination": "seoul",
-   "angle": "Seoul weather month by month (KMA climate normals), what to pack, best time to visit, festivals by season",
-   "volume": 40500,
-   "kd": "9",
-   "status": "queued"
-  },
-  {
-   "keyword": "things to do in south korea",
-   "slug": "things-to-do-in-korea",
-   "type": "list",
-   "category": "things-to-do",
-   "destination": "korea",
-   "angle": "Best things to do across Korea by region (Seoul, Busan, Jeju, Gyeongju, DMZ); how to fit them into a trip",
-   "volume": 6600,
-   "kd": "0",
-   "status": "queued"
-  },
-  {
-   "keyword": "itinerary for south korea",
-   "slug": "south-korea-itinerary-7-days",
-   "type": "itinerary",
-   "category": "itineraries",
-   "angle": "7-day first-trip itinerary (Seoul + Busan); covers '7 day itinerary south korea'",
-   "volume": 890,
-   "kd": "0",
-   "cpc": "4.17",
-   "status": "queued"
-  },
-  {
-   "keyword": "things to do in jeju island korea",
-   "slug": "things-to-do-in-jeju",
-   "type": "list",
-   "category": "things-to-do",
-   "angle": "Top things to do on Jeju by area",
-   "volume": 1900,
-   "kd": "0",
-   "cpc": "1",
-   "status": "queued"
   },
   {
    "keyword": "seoul at night",
@@ -434,17 +412,6 @@
    "status": "queued"
   },
   {
-   "keyword": "incheon airport to seoul station",
-   "slug": "incheon-airport-to-seoul",
-   "type": "how-to",
-   "category": "transport",
-   "angle": "Every way from Incheon Airport into Seoul: AREX express/all-stop, limousine buses, taxi; covers 'incheon airport transfer to seoul'",
-   "volume": 430,
-   "kd": "7",
-   "cpc": "2.25",
-   "status": "queued"
-  },
-  {
    "keyword": "10 day itinerary south korea",
    "slug": "south-korea-itinerary-10-days",
    "type": "itinerary",
@@ -467,17 +434,6 @@
    "status": "queued"
   },
   {
-   "keyword": "ktx economy vs first class",
-   "slug": "ktx-economy-vs-first-class",
-   "type": "comparison",
-   "category": "transport",
-   "destination": "korea",
-   "angle": "KTX standard vs first class: seats, price difference (Korail official), when first class is worth it",
-   "volume": 170,
-   "kd": "0",
-   "status": "queued"
-  },
-  {
    "keyword": "jeju itinerary",
    "slug": "jeju-itinerary-3-days",
    "type": "itinerary",
@@ -486,28 +442,6 @@
    "angle": "3-day Jeju itinerary (east/west/south), car vs bus, where to stay",
    "volume": 170,
    "kd": "0",
-   "status": "queued"
-  },
-  {
-   "keyword": "wowpass vs tmoney",
-   "slug": "wowpass-vs-t-money",
-   "type": "comparison",
-   "category": "transport",
-   "angle": "WOWPASS vs T-money vs Climate Card: which card for which trip; covers 'climate card vs t-money', 'wowpass card'",
-   "volume": 150,
-   "kd": "0",
-   "cpc": "",
-   "status": "queued"
-  },
-  {
-   "keyword": "seoul gimpo airport to incheon airport",
-   "slug": "gimpo-to-incheon-airport",
-   "type": "how-to",
-   "category": "transport",
-   "angle": "Transfer between Gimpo and Incheon: AREX, bus, taxi, timing",
-   "volume": 140,
-   "kd": "0",
-   "cpc": "0.28",
    "status": "queued"
   },
   {
@@ -531,8 +465,139 @@
    "kd": "0",
    "cpc": "0.66",
    "status": "queued"
+  },
+  {
+   "keyword": "insadong hotels seoul",
+   "slug": "hotels-in-insadong",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "Insadong/Jongno hotels + hanok stays near palaces",
+   "volume": 2160,
+   "kd": "0",
+   "status": "queued",
+   "needs": "chrome (Booking/GYG/Klook facts)",
+   "tier": "money",
+   "priority": "serp-2026-12-20"
+  },
+  {
+   "keyword": "boutique hotels in seoul",
+   "slug": "boutique-hotels-in-seoul",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "Design/boutique hotels across Seoul",
+   "volume": 880,
+   "kd": "0",
+   "status": "queued",
+   "needs": "chrome (Booking/GYG/Klook facts)",
+   "tier": "money",
+   "priority": "serp-2026-12-20"
+  },
+  {
+   "keyword": "where to stay in seoul",
+   "slug": "where-to-stay-in-seoul",
+   "type": "where-to-stay",
+   "category": "stay",
+   "angle": "Hub: areas compared (Myeongdong, Hongdae, Gangnam, Insadong, Dongdaemun, Seoul Station) linking every area post; hotels at seoul 21k",
+   "volume": 21300,
+   "kd": "13",
+   "status": "queued",
+   "needs": "chrome (Booking/GYG/Klook facts)",
+   "tier": "money"
+  },
+  {
+   "keyword": "hotels near gimpo airport",
+   "slug": "hotels-near-gimpo-airport",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "GSC demand with no page; Japan/Taiwan flights land at Gimpo; ja-first",
+   "volume": 0,
+   "kd": "0",
+   "status": "queued",
+   "needs": "chrome (Booking/GYG/Klook facts)",
+   "tier": "money"
+  },
+  {
+   "keyword": "south korea tour package",
+   "slug": "korea-tour-packages",
+   "type": "tour-compare",
+   "category": "tour",
+   "angle": "Multi-day Korea packages and private tours",
+   "volume": 2660,
+   "kd": "0",
+   "status": "queued",
+   "needs": "chrome (Booking/GYG/Klook facts)",
+   "tier": "money"
+  },
+  {
+   "keyword": "korea esim",
+   "slug": "korea-esim",
+   "type": "comparison",
+   "category": "essentials",
+   "angle": "eSIM vs SIM vs pocket wifi; Roam (Stay22) + Klook eSIM; volume unverified (DataForSEO paused)",
+   "volume": 0,
+   "kd": "0",
+   "status": "queued",
+   "needs": "chrome (Booking/GYG/Klook facts)",
+   "tier": "money"
+  },
+  {
+   "keyword": "incheon airport transit hotel",
+   "slug": "incheon-airport-transit-hotels",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "Airside/transit hotels + capsule; Japanese queries already rank ~10",
+   "volume": 0,
+   "kd": "0",
+   "status": "queued",
+   "needs": "chrome (Booking/GYG/Klook facts)",
+   "tier": "money"
+  },
+  {
+   "keyword": "seoul weather",
+   "slug": "seoul-weather-by-month",
+   "type": "how-to",
+   "category": "essentials",
+   "destination": "seoul",
+   "angle": "Seoul weather month by month (KMA climate normals), what to pack, best time to visit, festivals by season",
+   "volume": 40500,
+   "kd": "9",
+   "status": "queued"
+  },
+  {
+   "keyword": "things to do in south korea",
+   "slug": "things-to-do-in-korea",
+   "type": "list",
+   "category": "things-to-do",
+   "destination": "korea",
+   "angle": "Best things to do across Korea by region (Seoul, Busan, Jeju, Gyeongju, DMZ); how to fit them into a trip",
+   "volume": 6600,
+   "kd": "0",
+   "status": "queued"
+  },
+  {
+   "keyword": "itinerary for south korea",
+   "slug": "south-korea-itinerary-7-days",
+   "type": "itinerary",
+   "category": "itineraries",
+   "angle": "7-day first-trip itinerary (Seoul + Busan); covers '7 day itinerary south korea'",
+   "volume": 890,
+   "kd": "0",
+   "cpc": "4.17",
+   "status": "queued"
+  },
+  {
+   "keyword": "things to do in jeju island korea",
+   "slug": "things-to-do-in-jeju",
+   "type": "list",
+   "category": "things-to-do",
+   "angle": "Top things to do on Jeju by area",
+   "volume": 1900,
+   "kd": "0",
+   "cpc": "1",
+   "status": "queued"
   }
  ],
  "_strategy": "2026-12-19 money-first: hotel-area, luxury/budget, and tour (GYG/Klook) posts before essentials/itineraries; each ships en+ja+zh-tw. Long-tail hotel+place queries rank top 15 within a week (GSC). Refresh old posts after ~30 posts.",
- "_strategy_conversion": "2026-12-19: hotel posts now use photo strips + photo picks (theme 2.6.0). New posts: high-intent long-tail first (luxury hotels Seoul, hotels near COEX, hotels with pool, hotel A vs B), reuse collected Booking data."
+ "_strategy_conversion": "2026-12-19: hotel posts now use photo strips + photo picks (theme 2.6.0). New posts: high-intent long-tail first (luxury hotels Seoul, hotels near COEX, hotels with pool, hotel A vs B), reuse collected Booking data.",
+ "_strategy_longtail": "2026-12-22 (user): win long-tail booking queries first. Gate for every money post: (1) demand signal, (2) page 1 has blogs/forums, not only OTAs, (3) leads to a booking; record it in \"evidence\". Winnable: \"A or B to stay\", \"ryokan with private onsen in <smaller town>\", \"without a car\". Skip: \"hotels near X\", \"hotels in terminal 2\", COEX (OTA-only page 1). Tattoo pages for Kusatsu/Beppu are held by specialist sites: cover tattoos inside the lists instead."
 }

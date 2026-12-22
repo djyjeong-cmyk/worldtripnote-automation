@@ -48,16 +48,6 @@
    ]
   },
   {
-   "keyword": "hakone freepass",
-   "slug": "hakone-freepass",
-   "type": "how-to",
-   "category": "transport",
-   "destination": "hakone",
-   "angle": "What the Hakone Freepass covers, 2 vs 3 day, when it pays off (official Odakyu source), how to buy; tour block for the GYG pass",
-   "tier": "support",
-   "status": "queued"
-  },
-  {
    "keyword": "tattoo friendly onsen hakone",
    "slug": "tattoo-friendly-ryokan-hakone",
    "type": "hotel-list",
@@ -71,6 +61,150 @@
     284
    ],
    "published": "2026-12-21"
+  },
+  {
+   "keyword": "best ryokan in hakone for families",
+   "slug": "hakone-ryokan-for-families",
+   "type": "hotel-list",
+   "category": "stay",
+   "destination": "hakone",
+   "angle": "Family rooms, kids meals, buffets, rooms with private baths for families",
+   "tier": "money",
+   "status": "published",
+   "needs": "chrome (Booking facts)",
+   "post_ids": [
+    313
+   ],
+   "published": "2026-12-21"
+  },
+  {
+   "keyword": "luxury ryokan hakone",
+   "slug": "luxury-ryokan-hakone",
+   "type": "hotel-list",
+   "category": "stay",
+   "destination": "hakone",
+   "angle": "5-star ryokan and suites in Hakone with balcony baths and kaiseki",
+   "tier": "money",
+   "status": "published",
+   "needs": "chrome (Booking facts)",
+   "published": "2026-12-22"
+  },
+  {
+   "keyword": "takayama ryokan",
+   "slug": "takayama-ryokan",
+   "type": "hotel-list",
+   "category": "stay",
+   "destination": "takayama",
+   "angle": "Best ryokan in Takayama old town, with private onsen options",
+   "tier": "money",
+   "status": "published",
+   "needs": "chrome (Booking facts)",
+   "published": "2026-12-22"
+  },
+  {
+   "keyword": "where to stay in fukuoka hakata or tenjin",
+   "slug": "where-to-stay-in-fukuoka",
+   "type": "where-to-stay",
+   "category": "stay",
+   "angle": "Answer Hakata or Tenjin (or Nakasu) first, by traveler; then 5-7 hotels",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-22",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown",
+    "serp": "reddit, forums and small blogs (learnersandmakers, yah.homes, monkeytravel); no OTA list",
+    "checked": "2026-12-22"
+   },
+   "destination": "fukuoka"
+  },
+  {
+   "keyword": "beppu ryokan with private onsen",
+   "slug": "beppu-ryokan-with-private-onsen",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "5-7 ryokan; in-room vs reservable private bath; is it real hot spring water; tattoo rule per ryokan",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-22",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown",
+    "serp": "small sites (japanryokanguide, selected-ryokan), reddit, city site; 1 Tripadvisor, 1 Rakuten",
+    "checked": "2026-12-22"
+   },
+   "destination": "beppu"
+  },
+  {
+   "keyword": "beppu or yufuin for ryokan",
+   "slug": "beppu-or-yufuin",
+   "type": "comparison",
+   "category": "stay",
+   "angle": "Which town to sleep in, by traveler; 3 ryokan each; link the Beppu list",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-22",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown",
+    "serp": "all blogs + reddit/facebook, no OTA",
+    "checked": "2026-12-22"
+   },
+   "destination": "beppu"
+  },
+  {
+   "keyword": "kinosaki onsen ryokan with private onsen",
+   "slug": "kinosaki-ryokan-with-private-onsen",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "5-7 ryokan; in-room vs reservable bath; tattoo rule; crab season prices",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-22",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown",
+    "serp": "town site, ryokan sites, small blogs, reddit; no OTA",
+    "checked": "2026-12-22"
+   },
+   "destination": "kinosaki"
+  },
+  {
+   "keyword": "kanazawa ryokan with private onsen",
+   "slug": "kanazawa-ryokan",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "City ryokan vs Yuwaku/Yamashiro onsen: where a private onsen is really possible",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-22",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown",
+    "serp": "small sites + tourism board; Booking and Tripadvisor hold 2 spots",
+    "checked": "2026-12-22"
+   },
+   "destination": "kanazawa"
+  },
+  {
+   "keyword": "hakone freepass",
+   "slug": "hakone-freepass",
+   "type": "how-to",
+   "category": "transport",
+   "destination": "hakone",
+   "angle": "What the Hakone Freepass covers, 2 vs 3 day, when it pays off (official Odakyu source), how to buy; tour block for the GYG pass",
+   "tier": "support",
+   "status": "queued"
+  },
+  {
+   "keyword": "hakone vs kawaguchiko",
+   "slug": "hakone-vs-kawaguchiko",
+   "type": "comparison",
+   "category": "itineraries",
+   "destination": "japan",
+   "angle": "Onsen and museums vs Fuji views: who should pick which, doing both, where to stay in each",
+   "tier": "support",
+   "status": "queued"
   },
   {
    "keyword": "hakone day trip from tokyo",
@@ -101,21 +235,6 @@
    "angle": "How a ryokan stay works: check-in, yukata, dinner times, onsen rules, private baths, tipping; links to ryokan guides",
    "tier": "support",
    "status": "queued"
-  },
-  {
-   "keyword": "best ryokan in hakone for families",
-   "slug": "hakone-ryokan-for-families",
-   "type": "hotel-list",
-   "category": "stay",
-   "destination": "hakone",
-   "angle": "Family rooms, kids meals, buffets, rooms with private baths for families",
-   "tier": "money",
-   "status": "published",
-   "needs": "chrome (Booking facts)",
-   "post_ids": [
-    313
-   ],
-   "published": "2026-12-21"
   },
   {
    "keyword": "tokyo to kawaguchiko",
@@ -158,28 +277,6 @@
    "status": "queued"
   },
   {
-   "keyword": "hakone vs kawaguchiko",
-   "slug": "hakone-vs-kawaguchiko",
-   "type": "comparison",
-   "category": "itineraries",
-   "destination": "japan",
-   "angle": "Onsen and museums vs Fuji views: who should pick which, doing both, where to stay in each",
-   "tier": "support",
-   "status": "queued"
-  },
-  {
-   "keyword": "luxury ryokan hakone",
-   "slug": "luxury-ryokan-hakone",
-   "type": "hotel-list",
-   "category": "stay",
-   "destination": "hakone",
-   "angle": "5-star ryokan and suites in Hakone with balcony baths and kaiseki",
-   "tier": "money",
-   "status": "published",
-   "needs": "chrome (Booking facts)",
-   "published": "2026-12-22"
-  },
-  {
    "keyword": "owakudani",
    "slug": "owakudani-guide",
    "type": "attraction",
@@ -190,18 +287,6 @@
    "status": "queued"
   },
   {
-   "keyword": "takayama ryokan",
-   "slug": "takayama-ryokan",
-   "type": "hotel-list",
-   "category": "stay",
-   "destination": "takayama",
-   "angle": "Best ryokan in Takayama old town, with private onsen options",
-   "tier": "money",
-   "status": "published",
-   "needs": "chrome (Booking facts)",
-   "published": "2026-12-22"
-  },
-  {
    "keyword": "takayama itinerary",
    "slug": "takayama-itinerary",
    "type": "itinerary",
@@ -210,28 +295,7 @@
    "angle": "2 days in Takayama + Shirakawa-go day trip; buses (official Nohi bus source); where to stay",
    "tier": "support",
    "status": "queued"
-  },
-  {
-   "keyword": "where to stay in fukuoka",
-   "slug": "where-to-stay-in-fukuoka",
-   "type": "hotel-list",
-   "category": "stay",
-   "destination": "fukuoka",
-   "angle": "Hakata vs Tenjin vs Nakasu; best hotels by budget",
-   "tier": "money",
-   "status": "queued",
-   "needs": "chrome (Booking facts)"
-  },
-  {
-   "keyword": "kanazawa ryokan",
-   "slug": "kanazawa-ryokan",
-   "type": "hotel-list",
-   "category": "stay",
-   "destination": "kanazawa",
-   "angle": "Best ryokan and hotels in Kanazawa near Higashi Chaya and the station",
-   "tier": "money",
-   "status": "queued",
-   "needs": "chrome (Booking facts)"
   }
- ]
+ ],
+ "_strategy_longtail": "2026-12-22 (user): win long-tail booking queries first. Gate for every money post: (1) demand signal, (2) page 1 has blogs/forums, not only OTAs, (3) leads to a booking; record it in \"evidence\". Winnable: \"A or B to stay\", \"ryokan with private onsen in <smaller town>\", \"without a car\". Skip: \"hotels near X\", \"hotels in terminal 2\", COEX (OTA-only page 1). Tattoo pages for Kusatsu/Beppu are held by specialist sites: cover tattoos inside the lists instead."
 }

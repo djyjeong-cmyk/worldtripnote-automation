@@ -1,0 +1,514 @@
+{
+ "slug": "wowpass-vs-t-money",
+ "title": "WOWPASS vs Tmoney vs Climate Card: Which Korea Card to Get?",
+ "type": "comparison",
+ "category": "transport",
+ "destination": "korea",
+ "keyword": "wowpass vs tmoney",
+ "checked": "2026-12-22",
+ "excerpt": "WOWPASS vs Tmoney vs Climate Card: fees, refunds, airport rules and break-even rides compared, so you buy the right Korea travel card the first time.",
+ "summary": [
+  "Most first-timers need only a T-money card: it costs ₩3,000 to ₩5,000, needs no ID and works on transit across Korea.",
+  "Get WOWPASS if you carry foreign cash or want a local payment card. Its T-money balance is separate and needs its own top-up.",
+  "Buy a Climate Card pass only for busy days inside Seoul. A 3-day pass plus the card pays off from your 9th ride."
+ ],
+ "cta": {
+  "label": "Stay near a subway station in Seoul",
+  "search": "Seoul, South Korea",
+  "button": "See Seoul hotels",
+  "note": "Prices change daily; check your dates."
+ },
+ "featured": {
+  "query": "Hapjeong Station Line 2|합정역",
+  "alt": "A Line 2 platform at Hapjeong Station on the Seoul subway",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Seoul-metro-238-Hapjeong-station-platform-20181121-084030.jpg/1920px-Seoul-metro-238-Hapjeong-station-platform-20181121-084030.jpg",
+  "credit": "Photo: LERK / CC BY-SA 4.0 via Wikimedia Commons"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>WOWPASS vs Tmoney comes down to one question: do you need a payment card, or just a way to ride the subway?</strong> If you only need transit, buy a T-money card. If you also want to turn foreign cash into a card that Korean shops accept, get WOWPASS, which has T-money built in. The third option, Seoul's Climate Card, is an unlimited-ride pass that makes sense for busy days inside the city."
+  },
+  {
+   "t": "p",
+   "text": "The three get mixed up because all of them open a subway gate. They solve different problems, though, and the fees and refund rules are not the same. This guide compares them with prices from WOWPASS, Tmoney, the Korea Tourism Organization (VisitKorea) and the Seoul Metropolitan Government, all checked on December 22, 2026."
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "Quick answer",
+   "text": "One trip, a foreign credit card that works, a few rides a day: <strong>T-money</strong>. Lots of cash to exchange, or a home card you don't trust abroad: <strong>WOWPASS</strong>. Three or more rides every day without leaving Seoul: <strong>Climate Card</strong>, plus a little T-money for the ride in from the airport."
+  },
+  {
+   "t": "picks",
+   "title": "Which card for which trip?",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "Best for most first trips",
+     "name": "T-money card",
+     "url": "https://worldtripnote.com/t-money-card-guide/",
+     "partner": "Our guide"
+    },
+    {
+     "icon": "💳",
+     "label": "Best for paying and exchanging cash",
+     "name": "WOWPASS",
+     "url": "https://www.wowpass.io/",
+     "partner": "Official site"
+    },
+    {
+     "icon": "🚇",
+     "label": "Best for packed days in Seoul",
+     "name": "Climate Card short-term pass",
+     "url": "https://english.seoul.go.kr/policy/transportation/climate-card/",
+     "partner": "Official site"
+    },
+    {
+     "icon": "🏨",
+     "label": "Best base for short subway rides",
+     "name": "Hotels in Myeongdong",
+     "search": "Myeongdong, Seoul"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "WOWPASS vs Tmoney vs Climate Card at a glance"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th></th><th>T-money</th><th>WOWPASS</th><th>Climate Card pass</th></tr></thead><tbody><tr><td><strong>What it is</strong></td><td>Prepaid transit card</td><td>Prepaid payment card with T-money inside</td><td>Unlimited rides for 1 to 7 days</td></tr><tr><td><strong>Card price</strong></td><td>₩3,000 to ₩5,000</td><td>₩6,000, or ₩5,500 booked ahead</td><td>₩3,000, plus the pass</td></tr><tr><td><strong>Where it works</strong></td><td>Transit across Korea</td><td>Shops and transit across Korea</td><td>Seoul only</td></tr><tr><td><strong>Ride from Incheon Airport</strong></td><td>Yes</td><td>Yes, with T-money balance</td><td>No</td></tr><tr><td><strong>Ride to Incheon Airport</strong></td><td>Yes</td><td>Yes, with T-money balance</td><td>Yes, on the Airport Railroad</td></tr><tr><td><strong>Passport needed</strong></td><td>No</td><td>Yes</td><td>Not listed as a requirement</td></tr><tr><td><strong>Money back</strong></td><td>₩500 fee</td><td>₩1,000 per cash withdrawal; ₩500 for the T-money part</td><td>Possible, but awkward for visitors</td></tr></tbody></table><figcaption class=\"wp-element-caption\">Sources: Tmoney, VisitKorea, WOWPASS and the Seoul Metropolitan Government, checked December 22, 2026.</figcaption></figure>"
+  },
+  {
+   "t": "compare",
+   "title": "The three cards side by side",
+   "items": [
+    {
+     "name": "T-money",
+     "label": "Best for most trips",
+     "best": true,
+     "url": "https://worldtripnote.com/t-money-card-guide/",
+     "partner": "Our guide",
+     "specs": {
+      "Card price": "₩3,000 to ₩5,000",
+      "Works in": "All of Korea",
+      "Buy at": "Convenience stores"
+     },
+     "pros": [
+      "No ID, app or sign-up",
+      "Easy to buy and refund"
+     ],
+     "cons": [
+      "Bring won in cash for top-ups",
+      "Not a card for restaurants and most shops"
+     ],
+     "button": "Read the T-money guide"
+    },
+    {
+     "name": "WOWPASS",
+     "label": "Best for spending",
+     "url": "https://www.wowpass.io/",
+     "partner": "Official site",
+     "specs": {
+      "Card price": "₩6,000 (₩5,500 pre-booked)",
+      "Works in": "All of Korea",
+      "Buy at": "WOWPASS machines, app"
+     },
+     "pros": [
+      "Takes 16 currencies in cash",
+      "Pays where foreign cards fail"
+     ],
+     "cons": [
+      "Two balances to manage",
+      "Fee for each cash withdrawal"
+     ],
+     "button": "See WOWPASS"
+    },
+    {
+     "name": "Climate Card",
+     "label": "Best for heavy Seoul days",
+     "url": "https://english.seoul.go.kr/policy/transportation/climate-card/",
+     "partner": "Official site",
+     "specs": {
+      "Card price": "₩3,000 plus pass",
+      "Works in": "Seoul only",
+      "Buy at": "Subway Lines 1 to 8 machines"
+     },
+     "pros": [
+      "Unlimited subway and city bus",
+      "Low daily cost if you ride a lot"
+     ],
+     "cons": [
+      "Can't board at Incheon Airport",
+      "Starts the day you load it"
+     ],
+     "button": "See coverage"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "T-money: the simple choice"
+  },
+  {
+   "t": "p",
+   "text": "T-money is a stored-value card. You add won, tap in, tap out, and the fare comes off. Tmoney's own visitor guide calls it the safest choice for a first trip or any trip that leaves Seoul, and I agree: it is the option with the fewest rules to remember."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Price:</strong> ₩3,000 to ₩5,000 for a general card, according to VisitKorea. The balance is separate.",
+    "<strong>Where to buy:</strong> GS25, CU, 7-Eleven and emart24 stores nationwide. No ID or sign-up is needed, says Tmoney.",
+    "<strong>What a ride costs:</strong> Tmoney lists about ₩1,550 for a basic Seoul subway ride and ₩1,500 for a city bus.",
+    "<strong>Where it works:</strong> subways and buses across Korea, taxis with a card reader, and convenience stores.",
+    "<strong>How much to load:</strong> Tmoney suggests ₩30,000 to ₩40,000 for four days. You can start lower and add more."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "The weak point is top-ups. Some station machines take only cash, so keep a few ₩10,000 notes. Our <a href=\"/t-money-card-guide/\">T-money card guide</a> covers airport purchase, Apple Wallet and refunds step by step."
+  },
+  {
+   "t": "img",
+   "query": "Incheon International Airport|인천국제공항",
+   "alt": "Planes parked at a terminal of Incheon International Airport",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/2023-01-27_Incheon_International_Airport.jpg/1920px-2023-01-27_Incheon_International_Airport.jpg",
+   "credit": "Photo: Maksym Kozlenko / CC BY-SA 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "h2",
+   "text": "WOWPASS card: a payment card with T-money inside"
+  },
+  {
+   "t": "p",
+   "text": "The WOWPASS card is a prepaid card for foreign visitors. You load it with foreign cash, won or a credit card, then insert it to pay in shops. WOWPASS says it works at any physical store that takes Korean credit or debit cards, including places that refuse international ones."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Price:</strong> WOWPASS lists the card at ₩6,000, or ₩5,500 when you book ahead for pickup. VisitKorea's page still shows ₩5,000, so trust the price on the screen.",
+    "<strong>Where to get it:</strong> about 489 self-service machines at subway stations, hotels, convenience stores and tourist spots, plus airport pickup if you reserve. Bring your passport.",
+    "<strong>Loading it:</strong> machines accept cash in 16 currencies, including US dollars ($10, $20, $50 and $100 bills), euros, pounds, and Canadian and Australian dollars.",
+    "<strong>By phone:</strong> the app can add money from overseas cards and mobile wallets.",
+    "<strong>Lost card:</strong> freeze it in the app and move the WOWPASS balance to a new card."
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "warn",
+   "title": "WOWPASS has two separate balances",
+   "text": "Money you load on WOWPASS does not open subway gates. The T-money part starts empty and needs its own top-up. You can move money across in the app by holding the card to your phone (it uses NFC), or add won in cash at a station or convenience store. Do this before you reach the gate."
+  },
+  {
+   "t": "p",
+   "text": "Two more rules are easy to miss. If you lose the card, WOWPASS says the T-money balance can't be recovered, even after a reissue, so keep that side small. And cash comes out in won only, up to ₩100,000 at a time, with a ₩1,000 fee for each withdrawal."
+  },
+  {
+   "t": "p",
+   "text": "Is the exchange rate good? It moves all the time and includes the company's margin, so I won't promise it beats your bank. Compare the live rate on the WOWPASS site with what your own card charges. If your card has no foreign transaction fee and works in Korea, WOWPASS is a useful backup rather than a must."
+  },
+  {
+   "t": "img",
+   "query": "Myeongdong|명동",
+   "alt": "A shopping street in Myeongdong, central Seoul",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/01/2546301.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이범수"
+  },
+  {
+   "t": "h2",
+   "text": "Climate Card vs T-money: when unlimited rides pay off"
+  },
+  {
+   "t": "p",
+   "text": "The Climate Card is the City of Seoul's transit pass. The 30-day version for prepaid users ended in 2026, but the short-term passes that suit visitors are still on sale. You buy a ₩3,000 card once, then load a pass on it."
+  },
+  {
+   "t": "p",
+   "text": "Is it worth it? Here is the math against T-money at ₩1,550 per basic subway ride, counting the ₩3,000 card. Remember that a subway-to-bus transfer on T-money counts as one trip, so don't count those twice."
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Pass</th><th>Pass price</th><th>With the card</th><th>Pays off from</th><th>Rides per day</th></tr></thead><tbody><tr><td>1 day</td><td>₩5,000</td><td>₩8,000</td><td>6 rides</td><td>6</td></tr><tr><td>2 days</td><td>₩8,000</td><td>₩11,000</td><td>8 rides</td><td>4</td></tr><tr><td>3 days</td><td>₩10,000</td><td>₩13,000</td><td>9 rides</td><td>3</td></tr><tr><td>5 days</td><td>₩15,000</td><td>₩18,000</td><td>12 rides</td><td>2 to 3</td></tr><tr><td>7 days</td><td>₩20,000</td><td>₩23,000</td><td>15 rides</td><td>2 to 3</td></tr></tbody></table><figcaption class=\"wp-element-caption\">Pass prices from the Seoul Metropolitan Government, December 2026. Break-even is our own calculation with ₩1,550 rides.</figcaption></figure>"
+  },
+  {
+   "t": "p",
+   "text": "So the 1-day pass is hard to justify, while the 3-, 5- and 7-day passes make sense if you ride about three times a day. The rules matter as much as the price:"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Covered:</strong> subways within Seoul and Seoul-licensed city, town and night buses.",
+    "<strong>Not covered:</strong> the Sinbundang Line, GTX trains, express buses, airport buses and subway stations outside Seoul. The rules got tighter on October 1, 2026.",
+    "<strong>Leaving the zone:</strong> if you board in Seoul and get off outside it, station staff charge you the full fare for the trip.",
+    "<strong>Calendar days, not 24 hours:</strong> a 1-day pass ends with the last train that day, even if you load it in the evening.",
+    "<strong>No loading ahead:</strong> the pass starts on the day you load it, so wait until your first full day.",
+    "<strong>Paying:</strong> since March 17, 2026, new machines on Lines 1 to 8 accept overseas cards, says Visit Seoul. Tmoney puts the fee at about 3.7%."
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "Can you use the Climate Card at Incheon Airport?"
+  },
+  {
+   "t": "p",
+   "text": "Only in one direction. The Seoul Metropolitan Government says you may board inside the coverage area and get off at Incheon Airport Terminal 1 or Terminal 2. You can't board at either airport station. Gimpo Airport is inside Seoul, and you can ride both ways there."
+  },
+  {
+   "t": "p",
+   "text": "In practice, you need T-money or a single ticket for the trip into the city, then you can use the pass on the way out if your last day is covered. Some guides, including Tmoney's own blog, still say airport trips are excluded. The city's coverage table is the one to follow."
+  },
+  {
+   "t": "img",
+   "query": "Seoul Station|서울역",
+   "alt": "The wide road and bus stops in front of Seoul Station",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/00/3344100.jpg",
+   "credit": "Photo: Korea Tourism Organization / 안영관"
+  },
+  {
+   "t": "h2",
+   "text": "Getting your money back: refund rules compared"
+  },
+  {
+   "t": "p",
+   "text": "Leftover balance is where these cards differ most. T-money is the easiest to cash out, and the Climate Card is the hardest for a visitor without a Korean bank account."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>T-money:</strong> convenience stores refund the balance in cash for a ₩500 fee. GS25 and 7-Eleven handle up to about ₩20,000; CU and emart24 go up to ₩30,000. Above that, go to a service center in a Seoul subway station or to Tmoney Town near Seoul Station. You don't get the card price back.",
+    "<strong>WOWPASS:</strong> withdraw won at a WOWPASS machine for ₩1,000 each time. Amounts under ₩1,000 stay on the card. The balance lasts six years from your last top-up, which helps if you plan to return.",
+    "<strong>T-money on WOWPASS:</strong> this part follows the T-money rules, so you may need two stops to empty one card.",
+    "<strong>Climate Card:</strong> Seoul deducts the rides you took plus ₩500, and asks you to register the card and apply before the pass ends. Visitors without a Korean bank account go to Tmoney's head office for cash. I'd treat the pass as non-refundable."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Which one should you get?"
+  },
+  {
+   "t": "p",
+   "text": "Match the card to your route, not to the longest feature list. These are my picks by type of trip."
+  },
+  {
+   "t": "h3",
+   "text": "First trip, Seoul plus another city"
+  },
+  {
+   "t": "p",
+   "text": "<strong>Get T-money.</strong> The same card works on local transit in Seoul, Busan and Jeju. Long-distance trains need their own ticket; our <a href=\"/ktx-seoul-to-busan/\">KTX from Seoul to Busan guide</a> explains how to book, and <a href=\"/things-to-do-in-busan/\">things to do in Busan</a> shows which sights are on the subway."
+  },
+  {
+   "t": "img",
+   "query": "Haeundae Beach|해운대해수욕장",
+   "alt": "Haeundae Beach and its high-rise skyline in Busan",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/74/4141574.jpg",
+   "credit": "Photo: Korea Tourism Organization / 송현우"
+  },
+  {
+   "t": "h3",
+   "text": "Three to seven days, Seoul only"
+  },
+  {
+   "t": "p",
+   "text": "<strong>Get a Climate Card pass if you ride three times a day or more.</strong> A day with Gyeongbokgung Palace, a market lunch, Seongsu cafes and an evening in Hongdae easily gets there. Load the pass on the morning of your first full day. Our list of <a href=\"/things-to-do-in-seoul/\">things to do in Seoul</a> groups sights by area, which also helps you see if you'd ride that much."
+  },
+  {
+   "t": "img",
+   "query": "Gwanghwamun Gate|광화문",
+   "alt": "Gwanghwamun Square and the boulevard leading to Gyeongbokgung Palace",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/78/4120478.JPG",
+   "credit": "Photo: Korea Tourism Organization / 임귀빈"
+  },
+  {
+   "t": "h3",
+   "text": "Bringing cash, or worried about your bank card"
+  },
+  {
+   "t": "p",
+   "text": "<strong>Get WOWPASS.</strong> You can feed in foreign bills at a machine and pay by card from then on. It also suits travelers whose home card adds a foreign fee on every purchase. Move a small amount to the T-money side for the subway and you don't need a second card."
+  },
+  {
+   "t": "h3",
+   "text": "Short layover or one or two days"
+  },
+  {
+   "t": "p",
+   "text": "<strong>Get T-money and load a small amount.</strong> A 1-day Climate Card needs six rides to pay off, and WOWPASS takes longer to set up. If you land late, our guide to <a href=\"/hotels-near-incheon-airport/\">hotels near Incheon Airport</a> has options with free shuttles."
+  },
+  {
+   "t": "h3",
+   "text": "Can you combine them?"
+  },
+  {
+   "t": "p",
+   "text": "Yes, and two pairs work well. WOWPASS for shopping plus a Climate Card for transit covers a busy week in Seoul. T-money for the airport and day trips plus a Climate Card for city days costs one extra ₩3,000 card. Buying both WOWPASS and a plain T-money card adds little, since WOWPASS already includes T-money."
+  },
+  {
+   "t": "img",
+   "query": "Hongdae Street|홍대거리",
+   "alt": "A busy shopping street in Hongdae, Seoul",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/52/2553352.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이범수"
+  },
+  {
+   "t": "h2",
+   "text": "Common mistakes with Korea travel cards"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Loading WOWPASS and walking to the subway.</strong> Without a T-money top-up, the gate won't open.",
+    "<strong>Loading a Climate Card at night.</strong> You use up a full day for one or two rides.",
+    "<strong>Taking the Sinbundang Line with a Climate Card.</strong> It serves Gangnam Station but isn't covered. Use Line 2 there.",
+    "<strong>Sharing one card.</strong> Each rider needs their own card at the subway gate.",
+    "<strong>Forgetting to tap off the bus.</strong> With T-money you lose the transfer discount.",
+    "<strong>Leaving a big balance for the last day.</strong> Refund limits are lower at convenience stores, so spend it down first."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Where to stay so any card goes further"
+  },
+  {
+   "t": "p",
+   "text": "A hotel close to a station on a useful line saves more than any pass. All five areas below are inside the Climate Card zone. For full hotel reviews, see our guides to <a href=\"/hotels-in-myeongdong/\">hotels in Myeongdong</a>, <a href=\"/hotels-in-gangnam/\">hotels in Gangnam</a> and <a href=\"/cheap-hotels-in-seoul/\">cheap hotels in Seoul</a>."
+  },
+  {
+   "t": "compare",
+   "title": "Seoul areas that keep subway rides short",
+   "items": [
+    {
+     "name": "Myeongdong",
+     "label": "Best for first-timers",
+     "best": true,
+     "search": "Myeongdong, Seoul",
+     "specs": {
+      "Subway": "Line 4 and Line 2",
+      "Good for": "Shopping, street food, short trips"
+     },
+     "pros": [
+      "Central for most sights",
+      "Line 2 and Line 4 within walking distance"
+     ],
+     "cons": [
+      "Crowded in the evening"
+     ],
+     "button": "See Myeongdong hotels"
+    },
+    {
+     "name": "Seoul Station",
+     "label": "Best for trains",
+     "search": "Seoul Station, Seoul",
+     "specs": {
+      "Subway": "Lines 1 and 4, AREX",
+      "Good for": "Early flights, KTX trips"
+     },
+     "pros": [
+      "Direct airport trains",
+      "KTX to Busan"
+     ],
+     "cons": [
+      "Quiet at night"
+     ],
+     "button": "See hotels near Seoul Station"
+    },
+    {
+     "name": "Hongdae",
+     "label": "Best for nightlife",
+     "search": "Hongdae, Seoul",
+     "specs": {
+      "Subway": "Line 2, AREX",
+      "Good for": "Cafes, music, late nights"
+     },
+     "pros": [
+      "Airport train stops here",
+      "Good value rooms"
+     ],
+     "cons": [
+      "Noisy on weekends"
+     ],
+     "button": "See Hongdae hotels"
+    },
+    {
+     "name": "Jongno and Insadong",
+     "label": "Best for palaces",
+     "search": "Insadong, Seoul",
+     "specs": {
+      "Subway": "Lines 1, 3 and 5",
+      "Good for": "Palaces, hanok streets, markets"
+     },
+     "pros": [
+      "Walk to several palaces",
+      "Three subway lines"
+     ],
+     "cons": [
+      "Less nightlife"
+     ],
+     "button": "See Insadong hotels"
+    },
+    {
+     "name": "Gangnam",
+     "label": "Best for south Seoul",
+     "search": "Gangnam, Seoul",
+     "specs": {
+      "Subway": "Line 2 (Sinbundang not covered)",
+      "Good for": "Business, shopping"
+     },
+     "pros": [
+      "Modern hotels",
+      "Direct Line 2 rides"
+     ],
+     "cons": [
+      "Longer trips to the palaces"
+     ],
+     "button": "See Gangnam hotels"
+    }
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Seoul Plaza|서울광장",
+   "alt": "The lawn of Seoul Plaza near City Hall Station, with The Plaza hotel behind it",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/96/3344096.jpg",
+   "credit": "Photo: Korea Tourism Organization / 안영관"
+  },
+  {
+   "t": "faq",
+   "title": "WOWPASS, T-money and Climate Card FAQ",
+   "items": [
+    {
+     "q": "Is WOWPASS better than T-money?",
+     "a": "Only if you'll use it to pay in shops or exchange cash. For transit alone, T-money is cheaper to buy and simpler. WOWPASS includes a T-money function, but you have to top it up separately."
+    },
+    {
+     "q": "Do I need a T-money card if I have WOWPASS?",
+     "a": "No. The WOWPASS card has T-money built in for subways, buses and taxis. Add money to the T-money balance in the app or with cash at a station or convenience store."
+    },
+    {
+     "q": "Is the Climate Card worth it for tourists?",
+     "a": "It's worth it if you stay inside Seoul and ride often. Counting the ₩3,000 card, a 3-day pass pays off from the 9th basic subway ride and a 7-day pass from the 15th."
+    },
+    {
+     "q": "Can I use the Climate Card from Incheon Airport to Seoul?",
+     "a": "No. You can't board at the Incheon Airport stations with it. You can use it in the other direction and get off at Terminal 1 or Terminal 2, according to the Seoul Metropolitan Government."
+    },
+    {
+     "q": "Can foreigners buy a Climate Card with a credit card?",
+     "a": "Yes. Since March 17, 2026, new machines on Seoul subway Lines 1 to 8 accept cards issued overseas. Tmoney lists a fee of about 3.7%. Carry some won in case a machine or store takes only cash."
+    },
+    {
+     "q": "Can I get my money back from WOWPASS?",
+     "a": "Yes, in Korean won from a WOWPASS machine, up to ₩100,000 per withdrawal with a ₩1,000 fee each time. The T-money balance is refunded separately, for example at a convenience store, for ₩500."
+    },
+    {
+     "q": "Does WOWPASS work outside Seoul?",
+     "a": "Yes. It works at stores across Korea that take local cards, and its T-money balance works on public transportation nationwide. Machines are also found outside Seoul; check the map on the WOWPASS site."
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

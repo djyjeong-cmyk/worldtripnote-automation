@@ -1,0 +1,516 @@
+{
+ "slug": "wowpass-vs-t-money-zh-tw",
+ "title": "WOWPASS、T-money差在哪？加上氣候同行卡，韓國交通卡怎麼選",
+ "type": "comparison",
+ "category": "transport",
+ "destination": "korea",
+ "keyword": "WOWPASS T-money 比較",
+ "checked": "2026-12-22",
+ "excerpt": "WOWPASS、T-money、氣候同行卡完整比較：卡費、退費、機場能不能用、搭幾趟才划算，一次看懂哪張卡最適合你的韓國行程。",
+ "summary": [
+  "第一次去韓國，多數人買T-money就夠：卡費3,000到5,000韓元（約NT$75到125），不用證件，全韓大眾運輸都能用。",
+  "想把台幣現金換成韓元刷卡消費，選WOWPASS；但搭車用的T-money餘額要另外儲值。",
+  "氣候同行卡適合整天在首爾跑景點：3日券加上卡費，搭第9趟起就划算。"
+ ],
+ "cta": {
+  "label": "找首爾地鐵站附近的飯店",
+  "button": "查看首爾飯店",
+  "note": "價格每天變動，請輸入日期查詢。",
+  "search": "Seoul, South Korea"
+ },
+ "featured": {
+  "query": "Hapjeong Station Line 2|합정역",
+  "alt": "首爾地鐵2號線合井站月台",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Seoul-metro-238-Hapjeong-station-platform-20181121-084030.jpg/1920px-Seoul-metro-238-Hapjeong-station-platform-20181121-084030.jpg",
+  "credit": "Photo: LERK / CC BY-SA 4.0 via Wikimedia Commons"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>WOWPASS和T-money怎麼選，關鍵只有一個：你要的是能刷卡付款的卡，還是只要能搭車？</strong>只搭地鐵、公車，買T-money就好。如果還想把台幣現金換成韓元，在店家直接刷卡，就選內建T-money功能的WOWPASS。第三個選擇是首爾市的「氣候同行卡」，屬於無限搭乘票券，適合在首爾市區跑很多景點的日子。"
+  },
+  {
+   "t": "p",
+   "text": "這三張卡都能過地鐵閘門，所以常被搞混，但用途、手續費和退費規則都不一樣。這篇依照WOWPASS、Tmoney、韓國觀光公社（VisitKorea）和首爾市政府的官方資訊比較，全部在2026年12月22日確認。台幣金額以1,000韓元約NT$25估算，僅供參考。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "快速解答",
+   "text": "台灣的信用卡在韓國刷得過、一天只搭幾趟：<strong>T-money</strong>。帶很多現金要換，或擔心卡片刷不過：<strong>WOWPASS</strong>。不離開首爾，每天搭3趟以上：<strong>氣候同行卡</strong>，再準備一點T-money，從仁川機場進市區時用。"
+  },
+  {
+   "t": "picks",
+   "title": "不同行程，該選哪張卡？",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "第一次去韓國最推薦",
+     "name": "T-money卡",
+     "url": "https://worldtripnote.com/zh-tw/t-money-card-guide/",
+     "partner": "本站攻略"
+    },
+    {
+     "icon": "💳",
+     "label": "換匯和消費最方便",
+     "name": "WOWPASS",
+     "url": "https://www.wowpass.io/",
+     "partner": "官方網站"
+    },
+    {
+     "icon": "🚇",
+     "label": "首爾行程滿檔最適合",
+     "name": "氣候同行卡短期券",
+     "url": "https://english.seoul.go.kr/policy/transportation/climate-card/",
+     "partner": "官方網站"
+    },
+    {
+     "icon": "🏨",
+     "label": "搭地鐵最省時間的住宿區",
+     "name": "明洞飯店",
+     "search": "Myeongdong, Seoul"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "WOWPASS、T-money、氣候同行卡比較表"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th></th><th>T-money</th><th>WOWPASS</th><th>氣候同行卡</th></tr></thead><tbody><tr><td><strong>類型</strong></td><td>儲值式交通卡</td><td>內建T-money的預付消費卡</td><td>1到7天無限搭乘</td></tr><tr><td><strong>卡費</strong></td><td>3,000到5,000韓元（約NT$75到125）</td><td>6,000韓元（約NT$150），預約5,500韓元</td><td>3,000韓元（約NT$75），票券另計</td></tr><tr><td><strong>使用範圍</strong></td><td>全韓大眾運輸</td><td>全韓店家與大眾運輸</td><td>只限首爾</td></tr><tr><td><strong>從仁川機場上車</strong></td><td>可以</td><td>T-money有餘額就可以</td><td>不行</td></tr><tr><td><strong>在仁川機場下車</strong></td><td>可以</td><td>T-money有餘額就可以</td><td>可以，搭機場鐵路</td></tr><tr><td><strong>需要護照</strong></td><td>不用</td><td>需要</td><td>官方未列為條件</td></tr><tr><td><strong>退費</strong></td><td>手續費500韓元</td><td>提領現金每次1,000韓元，T-money部分500韓元</td><td>可以，但對旅客較麻煩</td></tr></tbody></table><figcaption class=\"wp-element-caption\">資料來源：Tmoney、VisitKorea、WOWPASS、首爾市政府（2026年12月22日確認）</figcaption></figure>"
+  },
+  {
+   "t": "compare",
+   "title": "三張卡並排比較",
+   "items": [
+    {
+     "name": "T-money",
+     "label": "最適合大多數行程",
+     "best": true,
+     "url": "https://worldtripnote.com/zh-tw/t-money-card-guide/",
+     "partner": "本站攻略",
+     "specs": {
+      "卡費": "3,000到5,000韓元",
+      "使用範圍": "全韓國",
+      "購買地點": "便利商店"
+     },
+     "pros": [
+      "不用證件、App或註冊",
+      "好買也好退"
+     ],
+     "cons": [
+      "儲值要準備韓元現金",
+      "餐廳和多數店家不適用"
+     ],
+     "button": "看T-money攻略"
+    },
+    {
+     "name": "WOWPASS",
+     "label": "最適合消費付款",
+     "url": "https://www.wowpass.io/",
+     "partner": "官方網站",
+     "specs": {
+      "卡費": "6,000韓元（預約5,500韓元）",
+      "使用範圍": "全韓國",
+      "購買地點": "WOWPASS機台、App"
+     },
+     "pros": [
+      "可投入台幣等16種外幣現金",
+      "不收國外卡的店也能付"
+     ],
+     "cons": [
+      "有兩個餘額要管理",
+      "每次提領現金都有手續費"
+     ],
+     "button": "看WOWPASS官網"
+    },
+    {
+     "name": "氣候同行卡",
+     "label": "最適合首爾滿檔行程",
+     "url": "https://english.seoul.go.kr/policy/transportation/climate-card/",
+     "partner": "官方網站",
+     "specs": {
+      "卡費": "3,000韓元，票券另計",
+      "使用範圍": "只限首爾",
+      "購買地點": "地鐵1到8號線售票機"
+     },
+     "pros": [
+      "地鐵和市區公車無限搭",
+      "搭越多，平均越便宜"
+     ],
+     "cons": [
+      "不能從仁川機場上車",
+      "儲值當天就開始算"
+     ],
+     "button": "查看適用範圍"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "T-money：不知道選哪張就選它"
+  },
+  {
+   "t": "p",
+   "text": "T-money就像台灣的悠遊卡、一卡通，先儲值韓元，上下車各嗶一次就扣款。Tmoney官方的旅客指南也說，第一次去韓國，或行程會離開首爾，選這張最保險。我也這麼認為，因為要記的規則最少。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>卡費：</strong>一般款3,000到5,000韓元（約NT$75到125，VisitKorea），儲值金另計。",
+    "<strong>哪裡買：</strong>全韓的GS25、CU、7-Eleven、emart24。Tmoney表示不需要證件或註冊。",
+    "<strong>車資：</strong>首爾地鐵基本車資約1,550韓元（約NT$39），市區公車約1,500韓元（約NT$38），資料來自Tmoney。",
+    "<strong>哪裡能用：</strong>全韓地鐵和公車、有刷卡機的計程車，以及便利商店。",
+    "<strong>儲多少：</strong>Tmoney建議四天三夜先儲3萬到4萬韓元（約NT$750到1,000）。也可以先少儲一點，不夠再加。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "缺點是儲值。有些車站機器只收現金，記得留幾張1萬韓元鈔票。機場購買、加入Apple Wallet和退費的步驟，請看<a href=\"/zh-tw/t-money-card-guide/\">T-money卡完整攻略</a>。"
+  },
+  {
+   "t": "img",
+   "query": "Incheon International Airport|인천국제공항",
+   "alt": "停在仁川國際機場航廈旁的飛機",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/2023-01-27_Incheon_International_Airport.jpg/1920px-2023-01-27_Incheon_International_Airport.jpg",
+   "credit": "Photo: Maksym Kozlenko / CC BY-SA 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "h2",
+   "text": "WOWPASS：內建T-money的消費卡"
+  },
+  {
+   "t": "p",
+   "text": "WOWPASS是專為外國旅客推出的預付卡，可以用外幣現金、韓元或信用卡儲值，在店家插卡付款。官網說明，只要是接受韓國信用卡或簽帳卡的實體店家都能用，連不收國外卡的店也可以。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>卡費：</strong>官網標示6,000韓元（約NT$150），事先預約取卡是5,500韓元（約NT$138）。VisitKorea網頁仍寫5,000韓元，請以購買畫面為準。",
+    "<strong>哪裡拿：</strong>地鐵站、飯店、便利商店和觀光景點共約489台自助機台，預約後也能在機場取卡。記得帶護照。",
+    "<strong>現金儲值：</strong>機台收16種外幣，台幣可用1,000元和500元鈔票，不必另外找換錢所。",
+    "<strong>手機儲值：</strong>也能在App用海外發行的卡片或行動支付加值。",
+    "<strong>卡片遺失：</strong>在App鎖卡，補發新卡後可以轉回WOWPASS餘額。"
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "warn",
+   "title": "WOWPASS有兩個分開的餘額",
+   "text": "存進WOWPASS的錢不能用來過地鐵閘門。T-money餘額是分開的，要另外儲值。打開App，把卡片靠在手機上（NFC感應），就能把WOWPASS餘額轉過去；也可以在車站或便利商店用韓元現金儲值。走到閘門前先弄好，比較不會手忙腳亂。"
+  },
+  {
+   "t": "p",
+   "text": "還有兩個規則很容易漏看。WOWPASS表示，卡片遺失後就算補發，T-money餘額也救不回來，所以交通用的餘額不要放太多。另外，提領現金只能領韓元，每次最多10萬韓元（約NT$2,500），每次手續費1,000韓元（約NT$25）。"
+  },
+  {
+   "t": "p",
+   "text": "匯率划算嗎？匯率隨時在變，也包含業者的利潤，所以我不會說它一定最便宜。出發前比較WOWPASS官網的即時匯率、台灣銀行的韓元匯率，以及你的信用卡海外交易手續費。習慣帶台幣現金的人會覺得很方便；如果你的卡海外回饋高又刷得過，WOWPASS當備用就好。"
+  },
+  {
+   "t": "img",
+   "query": "Myeongdong|명동",
+   "alt": "首爾市中心的明洞購物街",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/01/2546301.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이범수"
+  },
+  {
+   "t": "h2",
+   "text": "氣候同行卡和T-money：搭幾趟才划算？"
+  },
+  {
+   "t": "p",
+   "text": "氣候同行卡（Climate Card）是首爾市政府的交通票券。30日券已在2026年停售，但適合旅客的短期券還在賣。先花3,000韓元買一張實體卡，再把票券儲值進去。"
+  },
+  {
+   "t": "p",
+   "text": "到底划不划算？下面用T-money地鐵基本車資1,550韓元來算，並加上3,000韓元卡費。T-money地鐵轉公車算同一趟，計算時不要重複算。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>票種</th><th>票價</th><th>含卡費</th><th>幾趟起划算</th><th>平均每天</th></tr></thead><tbody><tr><td>1日券</td><td>5,000韓元（約NT$125）</td><td>8,000韓元（約NT$200）</td><td>6趟</td><td>6趟</td></tr><tr><td>2日券</td><td>8,000韓元（約NT$200）</td><td>11,000韓元（約NT$275）</td><td>8趟</td><td>4趟</td></tr><tr><td>3日券</td><td>10,000韓元（約NT$250）</td><td>13,000韓元（約NT$325）</td><td>9趟</td><td>3趟</td></tr><tr><td>5日券</td><td>15,000韓元（約NT$375）</td><td>18,000韓元（約NT$450）</td><td>12趟</td><td>2到3趟</td></tr><tr><td>7日券</td><td>20,000韓元（約NT$500）</td><td>23,000韓元（約NT$575）</td><td>15趟</td><td>2到3趟</td></tr></tbody></table><figcaption class=\"wp-element-caption\">票價來自首爾市政府（2026年12月）；划算趟數由本站以每趟1,550韓元計算</figcaption></figure>"
+  },
+  {
+   "t": "p",
+   "text": "所以1日券很難回本；如果一天大約搭3趟，3日、5日和7日券就值得考慮。除了價格，使用規則也一樣重要："
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>可以搭：</strong>首爾市區內的地鐵，以及首爾市核發執照的市區公車、社區公車和深夜公車。",
+    "<strong>不能搭：</strong>新盆唐線、GTX、廣域公車、機場巴士，以及首爾以外的地鐵站。2026年10月1日起範圍縮小了。",
+    "<strong>搭出範圍：</strong>在首爾上車、在範圍外下車，站務人員會另收從上車站算起的車資。",
+    "<strong>不是24小時制：</strong>1日券就算晚上才儲值，也只能用到當天末班車。",
+    "<strong>不能提前儲值：</strong>儲值當天就是啟用日，等到第一個完整的旅遊日早上再儲。",
+    "<strong>付款：</strong>Visit Seoul表示，2026年3月17日起，1到8號線的新型售票機可以刷海外發行的卡。Tmoney說手續費約3.7%。"
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "氣候同行卡在仁川機場能用嗎？"
+  },
+  {
+   "t": "p",
+   "text": "只有單方向可以。首爾市政府說明，可以在適用範圍內上車，到仁川機場第一或第二航廈站下車，但不能從這兩個機場站上車。金浦機場在首爾市內，上下車都可以，從松山機場直飛金浦的旅客就很方便。"
+  },
+  {
+   "t": "p",
+   "text": "也就是說，抵達仁川機場那天要用T-money或單程票進市區；回程當天如果票券還在效期內，就能用它搭到機場。包括Tmoney官方部落格在內，有些資訊仍寫機場路線不能用，請以首爾市政府的適用範圍表為準。"
+  },
+  {
+   "t": "img",
+   "query": "Seoul Station|서울역",
+   "alt": "首爾站前的寬敞道路和公車站",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/00/3344100.jpg",
+   "credit": "Photo: Korea Tourism Organization / 안영관"
+  },
+  {
+   "t": "h2",
+   "text": "退費規則比較"
+  },
+  {
+   "t": "p",
+   "text": "剩下的錢好不好退，是三張卡差最多的地方。最簡單的是T-money；對沒有韓國銀行帳戶的旅客來說，最麻煩的是氣候同行卡。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>T-money：</strong>便利商店扣500韓元（約NT$13）手續費後退現金。GS25和7-Eleven大約退到2萬韓元，CU和emart24可到3萬韓元。超過的話，要到首爾地鐵站的客服中心，或首爾站附近的Tmoney Town。卡費不退。",
+    "<strong>WOWPASS：</strong>在WOWPASS機台提領韓元，每次1,000韓元，未滿1,000韓元的零頭領不出來。餘額從最後一次儲值起有效6年，會再去韓國的人可以留著。",
+    "<strong>WOWPASS裡的T-money：</strong>這部分照T-money的規則退，所以一張卡可能要跑兩個地方才能清空。",
+    "<strong>氣候同行卡：</strong>會扣掉實際搭乘的車資和500韓元，而且要先登錄卡片，並在票券到期前申請。沒有韓國帳戶的旅客要到Tmoney總公司領現金。我建議買的時候就當作不能退。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "到底該買哪一張？"
+  },
+  {
+   "t": "p",
+   "text": "看行程選卡，不要看哪張功能最多。以下是我依照旅遊方式的建議。"
+  },
+  {
+   "t": "h3",
+   "text": "第一次去韓國，首爾加另一個城市"
+  },
+  {
+   "t": "p",
+   "text": "<strong>選T-money。</strong>首爾、釜山、濟州的市區交通都能用同一張卡。長途火車要另外買票，訂票方式請看<a href=\"/zh-tw/ktx-seoul-to-busan/\">首爾到釜山KTX攻略</a>；<a href=\"/zh-tw/things-to-do-in-busan/\">釜山景點推薦</a>也整理了哪些景點搭地鐵就能到。"
+  },
+  {
+   "t": "img",
+   "query": "Haeundae Beach|해운대해수욕장",
+   "alt": "釜山海雲台海水浴場與高樓天際線",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/74/4141574.jpg",
+   "credit": "Photo: Korea Tourism Organization / 송현우"
+  },
+  {
+   "t": "h3",
+   "text": "只玩首爾3到7天"
+  },
+  {
+   "t": "p",
+   "text": "<strong>一天搭3趟以上，就選氣候同行卡。</strong>早上景福宮、中午逛市場、下午聖水洞咖啡廳、晚上弘大，這樣一天很容易超過3趟。第一個完整旅遊日的早上再儲值。<a href=\"/zh-tw/things-to-do-in-seoul/\">首爾景點攻略</a>依區域整理，可以先數數看你一天會搭幾趟。"
+  },
+  {
+   "t": "img",
+   "query": "Gwanghwamun Gate|광화문",
+   "alt": "通往景福宮的大道和光化門廣場",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/78/4120478.JPG",
+   "credit": "Photo: Korea Tourism Organization / 임귀빈"
+  },
+  {
+   "t": "h3",
+   "text": "帶台幣現金，或擔心信用卡刷不過"
+  },
+  {
+   "t": "p",
+   "text": "<strong>選WOWPASS。</strong>把台幣鈔票放進機台，之後就能刷卡付款。如果你的信用卡每筆海外消費都要收手續費，這張也很適合。轉一點錢到T-money，就不用再買一張交通卡。"
+  },
+  {
+   "t": "h3",
+   "text": "轉機或只待一兩天"
+  },
+  {
+   "t": "p",
+   "text": "<strong>選T-money，儲一點就好。</strong>氣候同行卡1日券要搭6趟才回本，WOWPASS的設定也比較花時間。如果搭晚班機抵達，可以參考<a href=\"/zh-tw/hotels-near-incheon-airport/\">仁川機場附近飯店</a>，裡面有提供免費接駁車的選擇。"
+  },
+  {
+   "t": "h3",
+   "text": "可以兩張一起用嗎？"
+  },
+  {
+   "t": "p",
+   "text": "可以，有兩種組合很實用。購物用WOWPASS、搭車用氣候同行卡，適合在首爾待一週、行程很滿的人。機場和郊區用T-money、市區用氣候同行卡，只要多付一張3,000韓元的卡費和票券錢。至於WOWPASS再加一張普通T-money，意義不大，因為WOWPASS本來就有T-money功能。"
+  },
+  {
+   "t": "img",
+   "query": "Hongdae Street|홍대거리",
+   "alt": "首爾弘大熱鬧的購物街",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/52/2553352.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이범수"
+  },
+  {
+   "t": "h2",
+   "text": "使用韓國交通卡的常見錯誤"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>WOWPASS儲完值就直接去搭地鐵。</strong>T-money沒有餘額，閘門不會開。",
+    "<strong>晚上才儲氣候同行卡。</strong>只搭一兩趟，就用掉一整天。",
+    "<strong>用氣候同行卡搭新盆唐線。</strong>這條線有經過江南站，但不適用，請改搭2號線。",
+    "<strong>兩個人共用一張卡。</strong>過地鐵閘門時，每個人都要有自己的卡。",
+    "<strong>下公車忘記刷卡。</strong>用T-money的話，會失去轉乘優惠。",
+    "<strong>最後一天還剩很多餘額。</strong>便利商店退費有上限，最好先花掉一些。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "住哪裡，搭車最方便"
+  },
+  {
+   "t": "p",
+   "text": "住在好路線的地鐵站旁邊，比買任何票券都省事。下面五個區域都在氣候同行卡的適用範圍內。想看詳細的飯店介紹，請參考<a href=\"/zh-tw/hotels-in-myeongdong/\">明洞飯店推薦</a>、<a href=\"/zh-tw/hotels-in-gangnam/\">江南飯店推薦</a>和<a href=\"/zh-tw/cheap-hotels-in-seoul/\">首爾平價飯店</a>。"
+  },
+  {
+   "t": "compare",
+   "title": "首爾搭地鐵方便的住宿區",
+   "items": [
+    {
+     "name": "明洞",
+     "label": "最適合第一次去",
+     "best": true,
+     "search": "Myeongdong, Seoul",
+     "specs": {
+      "地鐵": "4號線、2號線",
+      "適合": "購物、街頭小吃、短天數"
+     },
+     "pros": [
+      "位置中心，去主要景點方便",
+      "2號線和4號線都走得到"
+     ],
+     "cons": [
+      "晚上人潮多"
+     ],
+     "button": "查看明洞飯店"
+    },
+    {
+     "name": "首爾站",
+     "label": "最適合搭火車",
+     "search": "Seoul Station, Seoul",
+     "specs": {
+      "地鐵": "1、4號線、AREX",
+      "適合": "早班機、KTX行程"
+     },
+     "pros": [
+      "有直達機場的列車",
+      "可搭KTX到釜山"
+     ],
+     "cons": [
+      "晚上比較冷清"
+     ],
+     "button": "查看首爾站周邊飯店"
+    },
+    {
+     "name": "弘大",
+     "label": "最適合夜生活",
+     "search": "Hongdae, Seoul",
+     "specs": {
+      "地鐵": "2號線、AREX",
+      "適合": "咖啡廳、音樂、夜貓子"
+     },
+     "pros": [
+      "機場鐵路有停靠",
+      "平價房型多"
+     ],
+     "cons": [
+      "週末比較吵"
+     ],
+     "button": "查看弘大飯店"
+    },
+    {
+     "name": "鍾路、仁寺洞",
+     "label": "最適合逛古宮",
+     "search": "Insadong, Seoul",
+     "specs": {
+      "地鐵": "1、3、5號線",
+      "適合": "古宮、韓屋街區、市場"
+     },
+     "pros": [
+      "步行可到多座古宮",
+      "有三條地鐵線"
+     ],
+     "cons": [
+      "夜生活較少"
+     ],
+     "button": "查看仁寺洞飯店"
+    },
+    {
+     "name": "江南",
+     "label": "最適合玩首爾南部",
+     "search": "Gangnam, Seoul",
+     "specs": {
+      "地鐵": "2號線（新盆唐線不適用）",
+      "適合": "商務、購物"
+     },
+     "pros": [
+      "新式飯店多",
+      "2號線直達"
+     ],
+     "cons": [
+      "離古宮較遠"
+     ],
+     "button": "查看江南飯店"
+    }
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Seoul Plaza|서울광장",
+   "alt": "市廳站附近的首爾廣場草地，後方是The Plaza飯店",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/96/3344096.jpg",
+   "credit": "Photo: Korea Tourism Organization / 안영관"
+  },
+  {
+   "t": "faq",
+   "title": "WOWPASS、T-money、氣候同行卡常見問題",
+   "items": [
+    {
+     "q": "WOWPASS和T-money哪個好？",
+     "a": "會在店家消費或要換台幣現金，選WOWPASS；只搭車的話，T-money卡費便宜又簡單。WOWPASS雖然內建T-money，但要另外儲值。"
+    },
+    {
+     "q": "有WOWPASS還需要買T-money嗎？",
+     "a": "不用。WOWPASS內建T-money，可以搭地鐵、公車和計程車。在App轉入餘額，或到車站、便利商店用現金儲值就好。"
+    },
+    {
+     "q": "氣候同行卡適合觀光客嗎？",
+     "a": "只在首爾市區玩、而且常搭車就划算。加上3,000韓元卡費，3日券從第9趟、7日券從第15趟地鐵起回本。"
+    },
+    {
+     "q": "可以用氣候同行卡從仁川機場到首爾嗎？",
+     "a": "不行，仁川機場的車站不能用它上車。反方向可以：首爾市政府說明，可以搭到第一或第二航廈站下車。"
+    },
+    {
+     "q": "台灣的信用卡可以買氣候同行卡嗎？",
+     "a": "2026年3月17日起，首爾地鐵1到8號線的新型售票機接受海外發行的卡。Tmoney說手續費約3.7%。建議還是帶一點韓元，以免遇到只收現金的機器或店家。"
+    },
+    {
+     "q": "WOWPASS的餘額可以退嗎？",
+     "a": "可以在WOWPASS機台領出韓元，每次最多10萬韓元，手續費每次1,000韓元。T-money餘額要分開退，例如到便利商店辦理，手續費500韓元。"
+    },
+    {
+     "q": "WOWPASS在首爾以外能用嗎？",
+     "a": "可以。全韓接受當地卡片的店家都能付款，T-money餘額也能搭全國的大眾運輸。機台位置請看WOWPASS官網的地圖。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "zh-tw",
+ "translation_of": "wowpass-vs-t-money"
+}

@@ -1,0 +1,122 @@
+{
+ "featured": {
+  "file": "wowpass-vs-t-money-featured-1920px-seoul.webp",
+  "query": "Hapjeong Station Line 2|합정역",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Seoul-metro-238-Hapjeong-station-platform-20181121-084030.jpg/1920px-Seoul-metro-238-Hapjeong-station-platform-20181121-084030.jpg",
+  "alt": "A Line 2 platform at Hapjeong Station on the Seoul subway",
+  "credit": "Photo: LERK / CC BY-SA 4.0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "A Line 2 platform at Hapjeong Station on the Seoul subway",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-incheon-international-airport": {
+  "file": "wowpass-vs-t-money-img-incheon-international-airport-1920px-2023-.webp",
+  "query": "Incheon International Airport|인천국제공항",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/2023-01-27_Incheon_International_Airport.jpg/1920px-2023-01-27_Incheon_International_Airport.jpg",
+  "alt": "Planes parked at a terminal of Incheon International Airport",
+  "credit": "Photo: Maksym Kozlenko / CC BY-SA 4.0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "Planes parked at a terminal of Incheon International Airport",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-myeongdong": {
+  "file": "wowpass-vs-t-money-img-myeongdong-2546301.webp",
+  "query": "Myeongdong|명동",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/01/2546301.jpg",
+  "alt": "A shopping street in Myeongdong, central Seoul",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "source": "chosen",
+  "title": "A shopping street in Myeongdong, central Seoul",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-seoul-station": {
+  "file": "wowpass-vs-t-money-img-seoul-station-3344100.webp",
+  "query": "Seoul Station|서울역",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/00/3344100.jpg",
+  "alt": "The wide road and bus stops in front of Seoul Station",
+  "credit": "Photo: Korea Tourism Organization / 안영관",
+  "source": "chosen",
+  "title": "The wide road and bus stops in front of Seoul Station",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-haeundae-beach": {
+  "file": "wowpass-vs-t-money-img-haeundae-beach-4141574.webp",
+  "query": "Haeundae Beach|해운대해수욕장",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/74/4141574.jpg",
+  "alt": "Haeundae Beach and its high-rise skyline in Busan",
+  "credit": "Photo: Korea Tourism Organization / 송현우",
+  "source": "chosen",
+  "title": "Haeundae Beach and its high-rise skyline in Busan",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-hongdae-street": {
+  "file": "wowpass-vs-t-money-img-hongdae-street-2553352.webp",
+  "query": "Hongdae Street|홍대거리",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/52/2553352.jpg",
+  "alt": "A busy shopping street in Hongdae, Seoul",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "source": "chosen",
+  "title": "A busy shopping street in Hongdae, Seoul",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-gwanghwamun-gate": {
+  "file": "wowpass-vs-t-money-img-gwanghwamun-gate-4120478.webp",
+  "query": "Gwanghwamun Gate|광화문",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/78/4120478.JPG",
+  "alt": "Gwanghwamun Square and the boulevard leading to Gyeongbokgung Palace",
+  "credit": "Photo: Korea Tourism Organization / 임귀빈",
+  "source": "chosen",
+  "title": "Gwanghwamun Square and the boulevard leading to Gyeongbokgung Palace",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-seoul-plaza": {
+  "file": "wowpass-vs-t-money-img-seoul-plaza-3344096.webp",
+  "query": "Seoul Plaza|서울광장",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/96/3344096.jpg",
+  "alt": "The lawn of Seoul Plaza near City Hall Station, with The Plaza hotel behind it",
+  "credit": "Photo: Korea Tourism Organization / 안영관",
+  "source": "chosen",
+  "title": "The lawn of Seoul Plaza near City Hall Station, with The Plaza hotel behind it",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

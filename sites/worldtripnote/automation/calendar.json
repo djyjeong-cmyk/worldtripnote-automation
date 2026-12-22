@@ -277,7 +277,13 @@
    "volume": 150,
    "kd": "0",
    "cpc": "",
-   "status": "queued"
+   "status": "published",
+   "post_ids": [
+    1004,
+    1005,
+    1006
+   ],
+   "date": "2026-12-22"
   },
   {
    "keyword": "ktx economy vs first class",

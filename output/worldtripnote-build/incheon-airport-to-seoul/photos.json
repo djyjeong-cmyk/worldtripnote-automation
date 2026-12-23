@@ -1,0 +1,137 @@
+{
+ "featured": {
+  "file": "incheon-airport-to-seoul-featured-1920px-2023-.webp",
+  "query": "Incheon International Airport|인천국제공항",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/2023-01-27_Incheon_International_Airport.jpg/1920px-2023-01-27_Incheon_International_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Planes parked at the terminal of Incheon International Airport",
+  "credit": "Photo: Maksym Kozlenko / CC BY-SA 4.0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "Planes parked at the terminal of Incheon International Airport",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-incheon-international-airport-ra": {
+  "file": "incheon-airport-to-seoul-img-incheon-international-airport-ra-1920px-inche.webp",
+  "query": "Incheon International Airport Railroad|인천공항철도",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Incheon_International_Airport_RailroadStation.jpg/1920px-Incheon_International_Airport_RailroadStation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "A crosswalk to the railroad station building at Incheon International Airport",
+  "credit": "Photo: ja:user:Sonata / CC BY-SA 3.0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "A crosswalk to the railroad station building at Incheon International Airport",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-seoul-station": {
+  "file": "incheon-airport-to-seoul-img-seoul-station-3344100.webp",
+  "query": "Seoul Station|서울역",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/00/3344100.jpg",
+  "alt": "The road and bus stops in front of Seoul Station",
+  "credit": "Photo: Korea Tourism Organization / 안영관",
+  "source": "chosen",
+  "title": "The road and bus stops in front of Seoul Station",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-myeongdong": {
+  "file": "incheon-airport-to-seoul-img-myeongdong-2546301.webp",
+  "query": "Myeongdong|명동",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/01/2546301.jpg",
+  "alt": "A shopping street in Myeongdong, central Seoul",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "source": "chosen",
+  "title": "A shopping street in Myeongdong, central Seoul",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-gwanghwamun": {
+  "file": "incheon-airport-to-seoul-img-gwanghwamun-4120478.webp",
+  "query": "Gwanghwamun|광화문",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/78/4120478.JPG",
+  "alt": "Gwanghwamun Square in central Seoul in the early evening",
+  "credit": "Photo: Korea Tourism Organization / 임귀빈",
+  "source": "chosen",
+  "title": "Gwanghwamun Square in central Seoul in the early evening",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-heunginjimun": {
+  "file": "incheon-airport-to-seoul-img-heunginjimun-3538145.webp",
+  "query": "Heunginjimun|흥인지문",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/45/3538145.jpg",
+  "alt": "Heunginjimun, the old East Gate in Dongdaemun, a stop on night bus N6002",
+  "credit": "Photo: Korea Tourism Organization / 서문교",
+  "source": "chosen",
+  "title": "Heunginjimun, the old East Gate in Dongdaemun, a stop on night bus N6002",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-namdaemun-market": {
+  "file": "incheon-airport-to-seoul-img-namdaemun-market-2569287.webp",
+  "query": "Namdaemun Market|남대문시장",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/87/2569287.jpg",
+  "alt": "Namdaemun Market, between Seoul Station and Myeongdong",
+  "credit": "Photo: Korea Tourism Organization / 라이브스튜디오",
+  "source": "chosen",
+  "title": "Namdaemun Market, between Seoul Station and Myeongdong",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-seoul-station-platform": {
+  "file": "incheon-airport-to-seoul-img-seoul-station-platform-1920px-seoul.webp",
+  "query": "Seoul Station platform|서울역 승강장",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Seoul_Station_20220502_003.jpg/1920px-Seoul_Station_20220502_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "A mainline train platform at Seoul Station",
+  "credit": "Photo: Mobius6 / CC BY-SA 4.0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "A mainline train platform at Seoul Station",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-hongdae-street": {
+  "file": "incheon-airport-to-seoul-img-hongdae-street-2553352.webp",
+  "query": "Hongdae Street|홍대거리",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/52/2553352.jpg",
+  "alt": "A street in Hongdae, near Hongik University Station on the AREX line",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "source": "chosen",
+  "title": "A street in Hongdae, near Hongik University Station on the AREX line",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

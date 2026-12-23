@@ -1,0 +1,467 @@
+{
+ "slug": "incheon-airport-to-seoul-zh-tw",
+ "title": "仁川機場到首爾站怎麼去？機場鐵路、巴士、計程車完整比較",
+ "type": "how-to",
+ "category": "transport",
+ "destination": "seoul",
+ "keyword": "仁川機場到首爾站",
+ "checked": "2026-12-23",
+ "excerpt": "仁川機場到首爾站，搭機場鐵路普通列車約60分鐘、4,750韓元。整理直達列車、明洞機場巴士、定額計程車、末班車和深夜巴士資訊。",
+ "summary": [
+  "大多數人搭機場鐵路（AREX）普通列車就好：第一航廈到首爾站約60分鐘、4,750韓元（約NT$120），平均約8分鐘一班。",
+  "直達列車43分鐘、13,000韓元（約NT$320）。機場巴士6001（17,000韓元）會到首爾站、明洞和東大門。",
+  "往首爾站的末班車是第一航廈23:38。之後可搭深夜巴士N6701，或定額的國際計程車（85,000韓元）。"
+ ],
+ "cta": {
+  "label": "住在機場巴士或列車附近",
+  "search": "Myeongdong, Seoul",
+  "button": "看明洞飯店",
+  "note": "價格每天變動，請輸入日期確認。"
+ },
+ "featured": {
+  "query": "Incheon International Airport|인천국제공항",
+  "alt": "停在仁川國際機場航廈旁的飛機",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/2023-01-27_Incheon_International_Airport.jpg/1920px-2023-01-27_Incheon_International_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Photo: Maksym Kozlenko / CC BY-SA 4.0 via Wikimedia Commons"
+ },
+ "lang": "zh-tw",
+ "translation_of": "incheon-airport-to-seoul",
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>從仁川機場到首爾站，大多數旅客最適合搭機場鐵路（AREX）的普通列車。</strong>從第一航廈出發約1小時，用交通卡只要4,750韓元（約NT$120）；從第二航廈出發是5,350韓元（約NT$130）。白天平均約8分鐘一班。直達列車只要43分鐘，但票價13,000韓元（約NT$320），下一班可能要等30分鐘以上。"
+  },
+  {
+   "t": "p",
+   "text": "不過，不是每個人都該先到首爾站。如果飯店在明洞、東大門或江南，機場巴士可能會停得更近。就算趕不上末班車，也還有深夜巴士和計程車。這篇比較所有交通方式，票價和時間都在2026年12月查自機場鐵路、仁川機場、巴士公司和首爾市政府的官方網站。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "快速解答",
+   "text": "<strong>最便宜、班次最多：</strong>機場鐵路普通列車。<strong>到首爾站最快：</strong>直達列車，前提是馬上有車。<strong>行李多最輕鬆：</strong>機場巴士6001、6002或6015。<strong>半夜12點以後：</strong>深夜巴士N6701或計程車。"
+  },
+  {
+   "t": "h2",
+   "text": "仁川機場到首爾站：交通方式比較"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>交通方式</th><th>到首爾站的時間</th><th>費用（成人單程）</th><th>第一航廈首班–末班</th><th>適合誰</th></tr></thead><tbody><tr><td><strong>機場鐵路普通列車</strong></td><td>T1約60分鐘，T2約66分鐘</td><td>T1：4,750韓元<br>T2：5,350韓元</td><td>05:14 – 23:38</td><td>大多數旅客</td></tr><tr><td><strong>機場鐵路直達列車</strong></td><td>T1 43分鐘，T2 51分鐘</td><td>13,000韓元</td><td>05:24 – 22:48</td><td>想要對號座、縮短車程</td></tr><tr><td><strong>機場巴士6001</strong></td><td>視路況而定</td><td>17,000韓元</td><td>05:29 – 23:09</td><td>行李多、住明洞</td></tr><tr><td><strong>深夜巴士N6701</strong></td><td>T1約60分鐘，T2約80分鐘</td><td>18,000韓元</td><td>23:50 – 04:40（5班）</td><td>深夜抵達</td></tr><tr><td><strong>國際計程車</strong></td><td>視路況而定</td><td>定額85,000韓元，含過路費</td><td>隨時</td><td>多人同行、深夜、直達飯店</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "資料來源：機場鐵路票價表與時刻表、仁川機場的巴士與鐵路頁面、首爾市政府計程車費率頁面，皆為2026年12月資訊。以NT$1約40韓元換算，普通列車約NT$120到130，直達列車約NT$320，巴士約NT$420，定額計程車約NT$2,100。"
+  },
+  {
+   "t": "h2",
+   "text": "搭機場鐵路（AREX）普通列車"
+  },
+  {
+   "t": "img",
+   "query": "Incheon International Airport Railroad|인천공항철도",
+   "alt": "通往仁川國際機場鐵路車站大樓的行人穿越道",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Incheon_International_Airport_RailroadStation.jpg/1920px-Incheon_International_Airport_RailroadStation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: ja:user:Sonata / CC BY-SA 3.0 via Wikimedia Commons"
+  },
+  {
+   "t": "p",
+   "text": "機場鐵路（AREX）的普通列車就像搭捷運：感應進站、有位子就坐、想在哪站下車都可以。終點站就是首爾站，不用擔心坐過頭。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>票價：</strong>依機場鐵路公告，使用交通卡從第一航廈出發4,750韓元，從第二航廈出發5,350韓元。單程票貴100韓元，另收500韓元押金，到站後可在退幣機領回。",
+    "<strong>班次：</strong>早上7點到晚上9點，平均約8分鐘一班。目前時刻表中，間隔最長也只有12分鐘。",
+    "<strong>往首爾站首班車：</strong>第二航廈05:08，第一航廈05:14。",
+    "<strong>往首爾站末班車：</strong>第二航廈23:32，第一航廈23:38。",
+    "<strong>乘車處：</strong>兩座航廈的地下1樓交通中心。",
+    "<strong>付款方式：</strong>T-money或其他韓國交通卡。在機場哪裡買卡，請看<a href=\"/zh-tw/t-money-card-guide/\">T-money卡攻略</a>。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "普通列車也停弘大入口、孔德、數位媒體城和金浦機場。住弘大的人不必先坐到首爾站再折返，從第一航廈搭約52分鐘，在弘大入口站下車就好，票價4,650韓元（約NT$120）。"
+  },
+  {
+   "t": "tip",
+   "type": "warn",
+   "title": "真正的最後一班車不到首爾站",
+   "text": "往首爾站的末班車開走後，還有最後一班列車：第二航廈23:50、第一航廈23:56發車，但只開到首爾西部的數位媒體城站。就算要去弘大，也得再轉計程車或深夜巴士。"
+  },
+  {
+   "t": "h2",
+   "text": "搭機場鐵路（AREX）直達列車"
+  },
+  {
+   "t": "img",
+   "query": "Seoul Station|서울역",
+   "alt": "首爾站前的馬路和公車站",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/00/3344100.jpg",
+   "credit": "Photo: Korea Tourism Organization / 안영관"
+  },
+  {
+   "t": "p",
+   "text": "直達列車往返機場和首爾站，中途不停。全車對號入座，有免費Wi-Fi，4號車廂還有洗手間。如果通關出來剛好有車要開，我會選它；如果下一班還要等40分鐘，搭普通列車通常會更早到。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>票價：</strong>兩座航廈出發都是成人13,000韓元（約NT$320），6到12歲兒童9,500韓元（約NT$240）。官網另外列出18,500到19,100韓元的「正常票價」，但目前實際售價是13,000韓元。",
+    "<strong>時間：</strong>第一航廈出發43分鐘，第二航廈出發51分鐘。",
+    "<strong>首末班車：</strong>第二航廈05:16和22:40，第一航廈05:24和22:48。",
+    "<strong>班次：</strong>每天28班，間隔30到65分鐘。",
+    "<strong>購票：</strong>可在機場鐵路官網預訂，最早提前2個月；也可在地下1樓的售票機或直達列車櫃台購買。接受海外發行的Visa、Mastercard、JCB、美國運通、大來卡和銀聯卡。",
+    "<strong>上車：</strong>在閘門掃描車票上的QR碼。機場鐵路提醒旅客至少在發車前3分鐘到月台。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "直達列車要另外買票，用T-money刷進普通列車的閘門是搭不了的。我也建議拿到行李後再買票。仁川機場提醒旅客，安排後續交通時，要預留1到2小時辦理入境。"
+  },
+  {
+   "t": "h3",
+   "text": "直達列車和普通列車，該選哪一種？"
+  },
+  {
+   "t": "p",
+   "text": "從第一航廈出發，直達列車少坐約17分鐘，但多花8,250韓元（約NT$200）。兩個人就是為了15分鐘左右多付約NT$400。情侶、家庭和想省錢的人，我會推薦普通列車；一個人帶很多行李、想確定有座位，再選直達列車。"
+  },
+  {
+   "t": "h2",
+   "text": "搭機場巴士直達飯店附近"
+  },
+  {
+   "t": "img",
+   "query": "Myeongdong|명동",
+   "alt": "首爾市中心明洞的購物街",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/01/2546301.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이범수"
+  },
+  {
+   "t": "p",
+   "text": "機場巴士（又稱利木津巴士）最省力。行李放車底，一路坐到飯店附近下車，不用再轉地鐵。缺點是會塞車，傍晚尖峰時段搭列車比較保險。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>巴士</th><th>主要停靠站</th><th>票價</th><th>第一航廈（1樓）</th><th>第二航廈（地下1樓）</th></tr></thead><tbody><tr><td><strong>6001</strong></td><td>新龍山、首爾站、會賢、明洞、忠武路、東大門</td><td>17,000韓元</td><td>05:29 – 23:09（5號站牌）</td><td>05:39 – 22:49（29號站牌）</td></tr><tr><td><strong>6015</strong></td><td>麻浦、孔德、南大門市場、乙支路、明洞</td><td>17,000韓元</td><td>05:39 – 23:19（5號站牌）</td><td>05:19 – 22:59（28號站牌）</td></tr><tr><td><strong>6002</strong></td><td>弘大、新村、光化門、鍾路、東大門</td><td>17,000韓元</td><td>05:34 – 23:29（6號站牌）</td><td>05:14 – 23:09（30號站牌）</td></tr><tr><td><strong>6701</strong></td><td>麻浦、光化門、市廳、乙支路1街</td><td>18,000韓元</td><td>05:35 – 22:25（3號站牌）</td><td>05:15 – 22:05（18號站牌）</td></tr><tr><td><strong>6703</strong></td><td>新論峴、COEX、三成、宣陵、驛三</td><td>18,000韓元</td><td>06:15 – 22:55（3號站牌）</td><td>05:55 – 22:35（19號站牌）</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "以上是仁川機場巴士查詢頁面列出的首末班車，平日和週末相同。17,000韓元約NT$420，18,000韓元約NT$450。6001白天大多11到17分鐘一班，在首爾站停靠的是車站對面的首爾廣場大樓（Seoul Square）前。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>在第二航廈，要先買票。</strong>經營6001、6002、6015的機場巴士公司（Airport Limousine）規定，第二航廈所有路線都要有車票。地下1樓的售票機24小時開放。",
+    "<strong>在第一航廈，</strong>這三條路線先到先搭，現金、交通卡或車票都可以。",
+    "<strong>不能訂位。</strong>客滿就等下一班。",
+    "<strong>行李：</strong>每人2件，每件須小於28吋、輕於20公斤。超過的每件加收8,000韓元（約NT$200）。",
+    "<strong>下車：</strong>聽到站名就按下車鈴。司機不一定知道每位乘客要在哪裡下車。"
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "回程注意：有一個站牌已經關閉",
+   "text": "首爾站3號出口的機場巴士站（02665）已在2026年11月23日關閉。機場巴士公司請旅客改到首爾站轉乘中心或韓國銀行前的站牌搭車。舊的部落格文章和地圖可能還會標示3號出口的站牌。"
+  },
+  {
+   "t": "h2",
+   "text": "搭計程車或預約包車接送"
+  },
+  {
+   "t": "img",
+   "query": "Gwanghwamun|광화문",
+   "alt": "傍晚的首爾市中心光化門廣場",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/78/4120478.JPG",
+   "credit": "Photo: Korea Tourism Organization / 임귀빈"
+  },
+  {
+   "t": "p",
+   "text": "三四個人同行、帶著想睡的小孩，或列車已經停駛時，計程車很方便。機場的計程車主要有兩種。"
+  },
+  {
+   "t": "h3",
+   "text": "國際計程車：依地區收定額車資"
+  },
+  {
+   "t": "p",
+   "text": "國際計程車專門服務外國旅客，司機會說外語。機場和首爾之間的車資，由首爾市政府依行政區訂出定額，已含過路費："
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>江西區：</strong>70,000韓元（約NT$1,730）",
+    "<strong>麻浦區（弘大）、西大門區、永登浦區：</strong>75,000韓元（約NT$1,860）",
+    "<strong>中區（明洞）、鍾路區、龍山區：</strong>85,000韓元（約NT$2,100）",
+    "<strong>江南區、瑞草區、城東區、東大門區：</strong>90,000韓元（約NT$2,230）",
+    "<strong>松坡區（蠶室）、江東區、廣津區：</strong>95,000韓元（約NT$2,350）"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "這是中型車的價格。搭大型或模範計程車到首爾站是120,000韓元（約NT$2,970）。乘車處在第一航廈4C、第二航廈3C。上車前先出示飯店地址，確認定額車資。"
+  },
+  {
+   "t": "h3",
+   "text": "一般計程車：跳表計費"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>車資：</strong>白天起跳價4,800韓元（約NT$120），過路費另計。我們沒找到目前到首爾站的官方估價，所以不寫總金額。",
+    "<strong>深夜加成：</strong>22:00到23:00加20%，23:00到02:00加40%，02:00到04:00加20%。",
+    "<strong>沒有跨區加成：</strong>仁川機場表示，從機場到首爾不收跨區加成。",
+    "<strong>乘車處：</strong>首爾計程車在第一航廈5C、6C、6D，第二航廈7C。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "在航廈裡主動拉客的人，一律不要理會。仁川機場提醒，有廂型車假冒計程車並超收車資，請到官方乘車處搭車。"
+  },
+  {
+   "t": "h3",
+   "text": "事先預約包車接送"
+  },
+  {
+   "t": "p",
+   "text": "大家庭或行李很多的團體，事先預約包車最省心，出發前就知道價格。入境可能要排很久，訂之前先在頁面上確認免費等候時間。"
+  },
+  {
+   "t": "tour",
+   "badge": "適合多人同行",
+   "name": "首爾：仁川機場包車接送（1–12人）",
+   "duration": "單程，直達飯店門口",
+   "rating": "",
+   "url": "https://www.getyourguide.com/seoul-l197/seoul-private-transfer-tofrom-incheon-airport-1-12pax-t674334/",
+   "reasons": [
+    "可容納1到12人的團體",
+    "預訂頁面說明，司機會追蹤航班並舉牌接機",
+    "深夜沒有列車時很實用"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "深夜抵達：錯過末班車怎麼去首爾"
+  },
+  {
+   "t": "p",
+   "text": "用降落時間再加至少1小時。如果會超過23:30，就以下面的深夜巴士來規劃。每條路線都從第二航廈出發，約20分鐘後停第一航廈。"
+  },
+  {
+   "t": "img",
+   "query": "Heunginjimun|흥인지문",
+   "alt": "深夜巴士N6002會停靠的東大門興仁之門",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/45/3538145.jpg",
+   "credit": "Photo: Korea Tourism Organization / 서문교"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>深夜巴士</th><th>停靠站</th><th>票價</th><th>第一航廈發車</th><th>第二航廈發車</th></tr></thead><tbody><tr><td><strong>N6701</strong></td><td>麻浦、<strong>首爾站</strong>、乙支路1街、東大門設計廣場</td><td>18,000韓元</td><td>23:50、00:40、01:40、03:45、04:40</td><td>23:30、00:20、01:20、03:25、04:20</td></tr><tr><td><strong>N6002</strong></td><td>弘大、光化門、東大門、清涼里</td><td>17,000韓元</td><td>00:00、00:30、01:00、01:40、04:00、04:40</td><td>23:40、00:10、00:40、01:20、03:40、04:20</td></tr><tr><td><strong>N6000</strong></td><td>松亭、鹽倉、江南高速巴士客運站</td><td>17,000韓元</td><td>00:10、00:50、01:30、02:10、03:40、04:20</td><td>23:50、00:30、01:10、01:50、03:20、04:00</td></tr><tr><td><strong>N6703</strong></td><td>瑞來村、COEX、蠶室、江邊</td><td>18,000韓元</td><td>23:40、00:20、01:05、01:45、03:50、04:50</td><td>23:20、00:00、00:45、01:25、03:30、04:30</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "要到首爾站就搭N6701。上車前先在售票櫃台或售票機買票，售票機24小時都能買深夜巴士票。有些攻略還寫著往首爾站的N6001，但仁川機場目前的深夜時刻表上沒有這條路線。"
+  },
+  {
+   "t": "p",
+   "text": "如果凌晨2點後才降落，或帶著小小孩，我會選擇先住機場附近，隔天早上再搭列車。<a href=\"/zh-tw/hotels-near-incheon-airport/\">仁川機場附近飯店</a>整理了各飯店免費接駁車的首末班時間。"
+  },
+  {
+   "t": "h2",
+   "text": "到了首爾站之後"
+  },
+  {
+   "t": "img",
+   "query": "Namdaemun Market|남대문시장",
+   "alt": "位於首爾站和明洞之間的南大門市場",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/87/2569287.jpg",
+   "credit": "Photo: Korea Tourism Organization / 라이브스튜디오"
+  },
+  {
+   "t": "p",
+   "text": "從這裡搭地鐵，到首爾各區都很快。機場鐵路的月台在很深的地下，記得預留走到地面的時間。依機場鐵路資料，站內有10部電梯和28座手扶梯，不用扛行李箱爬樓梯。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>到明洞：</strong>轉乘地鐵4號線，坐2站。",
+    "<strong>到鍾路或東大門：</strong>轉乘1號線。",
+    "<strong>到釜山、慶州或大田：</strong>KTX也在同一座車站發車，請看<a href=\"/zh-tw/ktx-seoul-to-busan/\">首爾到釜山KTX攻略</a>。",
+    "<strong>搭免費接駁車到飯店：</strong>機場鐵路為直達列車旅客提供首爾站到幾間合作飯店的接駁車，包括首爾明洞萬怡酒店和南大門輝盛坊，只在白天行駛。",
+    "<strong>寄放行李：</strong>首爾交通公社的T-Luggage櫃台在地下1樓，1號和2號出口之間。"
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Seoul Station platform|서울역 승강장",
+   "alt": "首爾站的一般鐵路月台",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Seoul_Station_20220502_003.jpg/1920px-Seoul_Station_20220502_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Mobius6 / CC BY-SA 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "h2",
+   "text": "住哪一區，往返機場最方便"
+  },
+  {
+   "t": "img",
+   "query": "Hongdae Street|홍대거리",
+   "alt": "機場鐵路弘大入口站附近的弘大街景",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/52/2553352.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이범수"
+  },
+  {
+   "t": "p",
+   "text": "飯店位置決定了去程和回程有多輕鬆。還沒訂房的話，以下幾區交通最方便。最熱門的兩區怎麼選，請看<a href=\"/zh-tw/myeongdong-or-hongdae/\">明洞還是弘大</a>。"
+  },
+  {
+   "t": "compare",
+   "title": "往返機場最方便的首爾住宿區域",
+   "items": [
+    {
+     "name": "明洞",
+     "label": "第一次來首爾首選",
+     "best": true,
+     "search": "Myeongdong, Seoul",
+     "specs": {
+      "機場交通": "巴士6001或6015，不用轉車",
+      "適合": "購物、小吃、短天數旅行"
+     },
+     "pros": [
+      "機場巴士停在主要飯店附近",
+      "離首爾站地鐵2站"
+     ],
+     "cons": [
+      "晚上人潮多"
+     ],
+     "button": "看明洞飯店"
+    },
+    {
+     "name": "首爾站",
+     "label": "適合搭KTX",
+     "search": "Seoul Station, Seoul",
+     "specs": {
+      "機場交通": "機場鐵路普通或直達列車",
+      "適合": "早班列車、只住一晚"
+     },
+     "pros": [
+      "機場鐵路的終點站",
+      "有KTX和地鐵1、4號線"
+     ],
+     "cons": [
+      "晚上較冷清"
+     ],
+     "button": "看首爾站飯店"
+    },
+    {
+     "name": "弘大",
+     "label": "適合夜生活",
+     "search": "Hongdae, Seoul",
+     "specs": {
+      "機場交通": "普通列車約52分鐘",
+      "適合": "美食、音樂、咖啡廳"
+     },
+     "pros": [
+      "列車直達，不用轉車",
+      "平價飯店多"
+     ],
+     "cons": [
+      "週末比較吵"
+     ],
+     "button": "看弘大飯店"
+    },
+    {
+     "name": "東大門",
+     "label": "適合深夜購物",
+     "search": "Dongdaemun, Seoul",
+     "specs": {
+      "機場交通": "巴士6001或6002",
+      "適合": "服飾商場、夜貓子"
+     },
+     "pros": [
+      "白天有機場巴士直達",
+      "深夜巴士N6701和N6002會到"
+     ],
+     "cons": [
+      "離古宮較遠"
+     ],
+     "button": "看東大門飯店"
+    },
+    {
+     "name": "江南",
+     "label": "適合出差和COEX",
+     "search": "Gangnam, Seoul",
+     "specs": {
+      "機場交通": "巴士6703或6103",
+      "適合": "商務、購物、K-pop景點"
+     },
+     "pros": [
+      "機場巴士直達",
+      "新飯店多"
+     ],
+     "cons": [
+      "離舊城區景點遠"
+     ],
+     "button": "看江南飯店"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": "想挑飯店，可以參考<a href=\"/zh-tw/hotels-in-myeongdong/\">明洞飯店推薦</a>、<a href=\"/zh-tw/hotels-in-gangnam/\">江南飯店推薦</a>和<a href=\"/zh-tw/cheap-hotels-in-seoul/\">首爾平價飯店</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "常見錯誤"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>還沒降落就買直達列車票。</strong>入境排隊太久，可能會錯過班次。",
+    "<strong>要去弘大卻搭直達列車。</strong>直達列車不停弘大，普通列車才會停。",
+    "<strong>在第二航廈沒買票就排隊等巴士。</strong>先到售票機買票。",
+    "<strong>相信舊票價。</strong>很多網頁還寫直達列車9,500韓元，現在成人票是13,000韓元。",
+    "<strong>跟著入境大廳裡拉客的司機走。</strong>請到外面有編號的計程車乘車處。",
+    "<strong>想用氣候同行卡搭機場巴士。</strong>機場巴士公司不接受這張卡。哪張卡能用在哪裡，請看<a href=\"/zh-tw/wowpass-vs-t-money/\">WOWPASS和T-money比較</a>。"
+   ]
+  },
+  {
+   "t": "faq",
+   "title": "仁川機場到首爾 常見問題",
+   "items": [
+    {
+     "q": "仁川機場怎麼到首爾站？",
+     "a": "到任一航廈的地下1樓搭機場鐵路（AREX）。普通列車從第一航廈出發約60分鐘，4,750韓元（約NT$120）；直達列車43分鐘，13,000韓元（約NT$320）。"
+    },
+    {
+     "q": "仁川機場到首爾計程車多少錢？",
+     "a": "依首爾市政府公告，國際計程車中型車的定額車資是70,000到95,000韓元（約NT$1,730到2,350），含過路費。到明洞和首爾站都是85,000韓元。一般計程車跳表計費，過路費和深夜加成另計。"
+    },
+    {
+     "q": "仁川機場到首爾的末班車是幾點？",
+     "a": "往首爾站的普通列車末班車，第二航廈23:32、第一航廈23:38發車。直達列車末班車是22:40和22:48。以上為機場鐵路2026年12月的時刻。"
+    },
+    {
+     "q": "直達列車值得搭嗎？",
+     "a": "通關後馬上有車才值得。從第一航廈出發可少坐約17分鐘，但班距30到65分鐘，票價也將近3倍。"
+    },
+    {
+     "q": "仁川機場到明洞搭幾號巴士？",
+     "a": "6001和6015都會到，票價17,000韓元（約NT$420）。第一航廈在1樓5號站牌搭車；第二航廈在地下1樓，6001是29號、6015是28號站牌。"
+    },
+    {
+     "q": "仁川機場到首爾可以用T-money嗎？",
+     "a": "可以搭普通列車。在第一航廈，巴士6001、6002、6015也能用。直達列車要另外買票，第二航廈的巴士則要先買車票。"
+    },
+    {
+     "q": "仁川機場到首爾要多久？",
+     "a": "上車後，列車約45到65分鐘，另外要加上入境和領行李的1到2小時。巴士和計程車的時間視路況而定。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

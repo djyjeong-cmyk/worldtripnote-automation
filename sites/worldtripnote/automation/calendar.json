@@ -328,7 +328,13 @@
    "volume": 430,
    "kd": "7",
    "cpc": "2.25",
-   "status": "queued"
+   "status": "published",
+   "post_ids": [
+    1164,
+    1165,
+    1166
+   ],
+   "date": "2026-12-23"
   },
   {
    "keyword": "seoul layover tour",

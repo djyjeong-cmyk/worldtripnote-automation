@@ -1,0 +1,255 @@
+{
+ "hotel-tsuchiya-ryokan": {
+  "file": "kinosaki-ryokan-with-private-onsen-hotel-tsuchiya-ryokan.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/628201592.jpg?k=569c76376d922490f35408cb4f61029432b4bd435fec623862adb7e20d025ac1",
+  "alt": "A private indoor bath beside a small garden at TSUCHIYA Kinosaki onsen",
+  "credit": "Photo: TSUCHIYA Kinosaki onsen",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-tsuchiya-ryokan-g1": {
+  "file": "kinosaki-ryokan-with-private-onsen-hotel-tsuchiya-ryokan-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/198373924.jpg?k=391f475fff94c593e1baf269b1a225e42d2fa367e4e74c8087597124660e8351",
+  "alt": "TSUCHIYA Kinosaki onsen (1)",
+  "credit": "Photo: TSUCHIYA Kinosaki onsen",
+  "hotel": true
+ },
+ "hotel-tsuchiya-ryokan-g2": {
+  "file": "kinosaki-ryokan-with-private-onsen-hotel-tsuchiya-ryokan-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/175098739.jpg?k=9735d1d9506a69d2bb2556e196ca560df17eea4fcd6c83917cd32de794f842d9",
+  "alt": "TSUCHIYA Kinosaki onsen (2)",
+  "credit": "Photo: TSUCHIYA Kinosaki onsen",
+  "hotel": true
+ },
+ "hotel-tsuchiya-ryokan-g3": {
+  "file": "kinosaki-ryokan-with-private-onsen-hotel-tsuchiya-ryokan-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/198380284.jpg?k=b45c59c9d08600cc4eea04bc5ccdb8e29b25c80c926bd0a735f33409b502c859",
+  "alt": "TSUCHIYA Kinosaki onsen (3)",
+  "credit": "Photo: TSUCHIYA Kinosaki onsen",
+  "hotel": true
+ },
+ "hotel-morizuya-toyooka": {
+  "file": "kinosaki-ryokan-with-private-onsen-hotel-morizuya-toyooka.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/48874308.jpg?k=1dbc1df96dae183b5cbd49c4096ee0f334dbad7e46f5271fd447a106d6c63ac9",
+  "alt": "The cave-style hot spring bath at Morizuya in Kinosaki Onsen",
+  "credit": "Photo: Morizuya",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-morizuya-toyooka-g1": {
+  "file": "kinosaki-ryokan-with-private-onsen-hotel-morizuya-toyooka-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/18466768.jpg?k=07c41d85de96bcb532c07f487bf3fa760ef92b4c6eecc41ef8f0b1418db565ae",
+  "alt": "Morizuya (1)",
+  "credit": "Photo: Morizuya",
+  "hotel": true
+ },
+ "hotel-morizuya-toyooka-g2": {
+  "file": "kinosaki-ryokan-with-private-onsen-hotel-morizuya-toyooka-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/19077898.jpg?k=cd64dfb14c6f433485be77b02cad5af4dba77b061eb9f339033528df55cbc9e1",
+  "alt": "Morizuya (2)",
+  "credit": "Photo: Morizuya",
+  "hotel": true
+ },
+ "hotel-morizuya-toyooka-g3": {
+  "file": "kinosaki-ryokan-with-private-onsen-hotel-morizuya-toyooka-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/95252514.jpg?k=c8974375f5dbb2dd697802d864eabf65fae08bd636a6681857b0b0c558f365d8",
+  "alt": "Morizuya (3)",
+  "credit": "Photo: Morizuya",
+  "hotel": true
+ },
+ "hotel-koyado-enn": {
+  "file": "kinosaki-ryokan-with-private-onsen-hotel-koyado-enn.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/790353326.jpg?k=99ab5cc9c161c4871e66ac259c7958aeeb1d698261c3e606e993c045a80f97d8",
+  "alt": "A room with two beds at Koyado Enn in Kinosaki Onsen",
+  "credit": "Photo: Koyado Enn",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-koyado-enn-g1": {
+  "file": "kinosaki-ryokan-with-private-onsen-hotel-koyado-enn-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/210747495.jpg?k=aac5806ef148f5a16642ece715a45648ced372b5cbe16a022195b517522acafd",
+  "alt": "Koyado Enn (1)",
+  "credit": "Photo: Koyado Enn",
+  "hotel": true
+ },
+ "hotel-koyado-enn-g2": {
+  "file": "kinosaki-ryokan-with-private-onsen-hotel-koyado-enn-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/420576354.jpg?k=1e1a1b2ff930ba0b6c5b601fd8b20e4cd9f105a244bbd6b7bda93fbe0e432a36",
+  "alt": "Koyado Enn (2)",
+  "credit": "Photo: Koyado Enn",
+  "hotel": true
+ },
+ "hotel-koyado-enn-g3": {
+  "file": "kinosaki-ryokan-with-private-onsen-hotel-koyado-enn-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/149711526.jpg?k=c7a4986f6d8615e5fc2daa2245799bd00c862a24e2b1db74f6d9a43b09bb51d9",
+  "alt": "Koyado Enn (3)",
+  "credit": "Photo: Koyado Enn",
+  "hotel": true
+ },
+ "hotel-sensui": {
+  "file": "kinosaki-ryokan-with-private-onsen-hotel-sensui.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/408310997.jpg?k=6c80a164765e03bfc707ee851f6303b213f2b84cce2559749075bc4cd09dd485",
+  "alt": "A private wooden hot spring bath at Sensui in Kinosaki Onsen",
+  "credit": "Photo: Sensui",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-sensui-g1": {
+  "file": "kinosaki-ryokan-with-private-onsen-hotel-sensui-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/408310682.jpg?k=8a575fc0d02ac26b8deff06cd32755612155774370a762b14a7959a3c2e4fea1",
+  "alt": "Sensui (1)",
+  "credit": "Photo: Sensui",
+  "hotel": true
+ },
+ "hotel-sensui-g2": {
+  "file": "kinosaki-ryokan-with-private-onsen-hotel-sensui-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/408310283.jpg?k=8f1a82074c24acaad11598e8bf91cebc90f112c65e4ea08dc806eb1ae595851c",
+  "alt": "Sensui (2)",
+  "credit": "Photo: Sensui",
+  "hotel": true
+ },
+ "hotel-sensui-g3": {
+  "file": "kinosaki-ryokan-with-private-onsen-hotel-sensui-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/408312137.jpg?k=78cc2ad6abfa338d67f93ec11af16f27d31af181fd3956210d82669629b3363c",
+  "alt": "Sensui (3)",
+  "credit": "Photo: Sensui",
+  "hotel": true
+ },
+ "hotel-mikuniya": {
+  "file": "kinosaki-ryokan-with-private-onsen-hotel-mikuniya.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/541570981.jpg?k=7998b874251b766c893d3c4fbf53310af27423afeb18b716b1865e5e1c6125c8",
+  "alt": "A private hot spring bath at Mikuniya in Kinosaki Onsen",
+  "credit": "Photo: Mikuniya",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-mikuniya-g1": {
+  "file": "kinosaki-ryokan-with-private-onsen-hotel-mikuniya-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/541593280.jpg?k=8fba389f6706cc701a3a90f9ce498d51e054c623fab3b708d8c274b16de5ec47",
+  "alt": "Mikuniya (1)",
+  "credit": "Photo: Mikuniya",
+  "hotel": true
+ },
+ "hotel-mikuniya-g2": {
+  "file": "kinosaki-ryokan-with-private-onsen-hotel-mikuniya-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/541571087.jpg?k=ee8515d5f8c63159ee0d73daa8a3faee3e6702db42c323d87775a19913396bdd",
+  "alt": "Mikuniya (2)",
+  "credit": "Photo: Mikuniya",
+  "hotel": true
+ },
+ "hotel-mikuniya-g3": {
+  "file": "kinosaki-ryokan-with-private-onsen-hotel-mikuniya-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/568217003.jpg?k=19d8cac98cd16c12b0a3c78d92930be8b7afd94d00d37588684adc9591fabbe8",
+  "alt": "Mikuniya (3)",
+  "credit": "Photo: Mikuniya",
+  "hotel": true
+ },
+ "hotel-kobayashiya": {
+  "file": "kinosaki-ryokan-with-private-onsen-hotel-kobayashiya.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/548667859.jpg?k=68d502533051738297b0c481e45448585d7637b68dba1c50fde8d4b2a74f7973",
+  "alt": "A tatami room above the canal at Kobayashiya in Kinosaki Onsen",
+  "credit": "Photo: Kobayashiya -Kinosaki Onsen-",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-kobayashiya-g1": {
+  "file": "kinosaki-ryokan-with-private-onsen-hotel-kobayashiya-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/548667773.jpg?k=419de9aa37e70b9d81461e87c96a707f9090f3429d0caef6adf8b231ad001047",
+  "alt": "Kobayashiya -Kinosaki Onsen- (1)",
+  "credit": "Photo: Kobayashiya -Kinosaki Onsen-",
+  "hotel": true
+ },
+ "hotel-kobayashiya-g2": {
+  "file": "kinosaki-ryokan-with-private-onsen-hotel-kobayashiya-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/838522351.jpg?k=29cb8fefc9048b78016d99752474b4fc02addb9dd941de378d1673974c4ba914",
+  "alt": "Kobayashiya -Kinosaki Onsen- (2)",
+  "credit": "Photo: Kobayashiya -Kinosaki Onsen-",
+  "hotel": true
+ },
+ "hotel-kobayashiya-g3": {
+  "file": "kinosaki-ryokan-with-private-onsen-hotel-kobayashiya-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/548668081.jpg?k=b33b70c865af8882ed867ff3c965841c32e0ec69c95e010093a0b33f2eea7c59",
+  "alt": "Kobayashiya -Kinosaki Onsen- (3)",
+  "credit": "Photo: Kobayashiya -Kinosaki Onsen-",
+  "hotel": true
+ },
+ "hotel-nishimuraya-shogetsutei": {
+  "file": "kinosaki-ryokan-with-private-onsen-hotel-nishimuraya-shogetsutei.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/26638142.jpg?k=6f82009e389b1c055843d268fd45616fef15c64bf9e7d6de4d8bed535c9f4c92",
+  "alt": "The open-air hot spring bath in the garden at Nishimuraya Hotel Shogetsutei",
+  "credit": "Photo: Kinosaki Onsen Nishimuraya Hotel Shogetsutei",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-nishimuraya-shogetsutei-g1": {
+  "file": "kinosaki-ryokan-with-private-onsen-hotel-nishimuraya-shogetsutei-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/27697301.jpg?k=23c65e90b6c29f82668e56f651b0a9615db4cbcf4f7399456d083f58db730092",
+  "alt": "Kinosaki Onsen Nishimuraya Hotel Shogetsutei (1)",
+  "credit": "Photo: Kinosaki Onsen Nishimuraya Hotel Shogetsutei",
+  "hotel": true
+ },
+ "hotel-nishimuraya-shogetsutei-g2": {
+  "file": "kinosaki-ryokan-with-private-onsen-hotel-nishimuraya-shogetsutei-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/13201832.jpg?k=321eca3c626c9fa67154119a6bb2b59572a7220d240d480a00a59ed0e1dc7db3",
+  "alt": "Kinosaki Onsen Nishimuraya Hotel Shogetsutei (2)",
+  "credit": "Photo: Kinosaki Onsen Nishimuraya Hotel Shogetsutei",
+  "hotel": true
+ },
+ "hotel-nishimuraya-shogetsutei-g3": {
+  "file": "kinosaki-ryokan-with-private-onsen-hotel-nishimuraya-shogetsutei-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/245135159.jpg?k=04093c1d4ff5d884745f8d345412be9aa2cc3dd8f69bb392c576d0469895d306",
+  "alt": "Kinosaki Onsen Nishimuraya Hotel Shogetsutei (3)",
+  "credit": "Photo: Kinosaki Onsen Nishimuraya Hotel Shogetsutei",
+  "hotel": true
+ },
+ "featured": {
+  "file": "kinosaki-ryokan-with-private-onsen-featured-26638142.webp",
+  "query": "",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/26638142.jpg?k=6f82009e389b1c055843d268fd45616fef15c64bf9e7d6de4d8bed535c9f4c92",
+  "alt": "An open-air hot spring bath in the garden at Nishimuraya Hotel Shogetsutei in Kinosaki Onsen",
+  "credit": "Photo: Nishimuraya Hotel Shogetsutei",
+  "source": "chosen",
+  "title": "An open-air hot spring bath in the garden at Nishimuraya Hotel Shogetsutei in Kinosaki Onsen",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

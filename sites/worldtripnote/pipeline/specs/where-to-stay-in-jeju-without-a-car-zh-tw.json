@@ -1,0 +1,659 @@
+{
+ "slug": "where-to-stay-in-jeju-without-a-car-zh-tw",
+ "title": "濟州島不開車住哪裡？6間靠近公車站的飯店推薦【2027】",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "jeju",
+ "keyword": "濟州島 不開車 住宿",
+ "checked": "2026-12-23",
+ "agoda_city": "jeju-island-kr",
+ "excerpt": "濟州島不開車要住哪裡？依天數選住宿區，整理可以放大行李箱的公車，推薦6間靠近公車站的飯店。",
+ "summary": [
+  "3晚以內住濟州市區。濟州機場樂天城市飯店（評分8.6）離機場巴士站和一日遊上車點很近，3月US$99起。",
+  "4晚以上分住城山和西歸浦。城山Woori House民宿（Sungsan Woori House）（評分9.3）走路就到城山日出峰，含早餐US$60。",
+  "市區公車只能帶20吋以下的行李箱。行李較大時，改搭機場巴士600、計程車，或使用行李配送。"
+ ],
+ "cta": {
+  "label": "比較濟州島的飯店",
+  "search": "Yeon-dong, Jeju",
+  "button": "查看濟州市區的飯店",
+  "note": "春天週末和韓國連假最先客滿。"
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/565112386.jpg?k=0f359479eccc23005c74b287fe04f77e396b616db03d17c39be03667fbcebf12",
+  "alt": "Yeon飯店俯瞰西歸浦港的陽台和早餐籃",
+  "credit": "Photo: Hotel Yeon"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>濟州島不開車的話，3晚以內住濟州市區；4晚以上，建議分住東邊的城山和南邊的西歸浦。</strong>濟州市區推薦離機場巴士站很近的濟州機場樂天城市飯店（評分8.6，3月US$99起），城山推薦走路就到日出峰的城山Woori House民宿（Sungsan Woori House）（評分9.3，含早餐US$60）。"
+  },
+  {
+   "t": "p",
+   "text": "比住哪一區更早要決定的，其實是行李箱。濟州道的官員表示，市區公車可以帶20吋以下的行李箱，更大的可能會被司機拒載。所以我們用官方公車路線圖確認每間飯店的位置，查出帶行李時可以搭哪些公車，並比較同樣三天的房價。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "我們怎麼選",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "沒時間看完？不開車也方便的飯店",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "短天數首選",
+     "hotel": "濟州機場樂天城市飯店"
+    },
+    {
+     "icon": "💰",
+     "label": "機場附近CP值首選",
+     "hotel": "Ventimo飯店＆公寓（Ventimo）"
+    },
+    {
+     "icon": "🌅",
+     "label": "去城山日出峰首選",
+     "hotel": "城山Woori House民宿（Sungsan Woori House）"
+    },
+    {
+     "icon": "🚌",
+     "label": "搭公車玩南部首選",
+     "hotel": "西歸浦JS飯店（Seogwipo JS Hotel）"
+    },
+    {
+     "icon": "💑",
+     "label": "情侶首選",
+     "hotel": "Yeon飯店（Hotel Yeon）"
+    },
+    {
+     "icon": "🏊",
+     "label": "泳池首選",
+     "hotel": "西歸浦KAL飯店"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "住4晚的話",
+   "text": "建議城山2晚、西歸浦2晚。行李箱很大的話，先用配送寄過去，或換飯店那天搭計程車。"
+  },
+  {
+   "t": "h2",
+   "text": "濟州島不開車，住哪一區比較好？"
+  },
+  {
+   "t": "p",
+   "text": "先決定想看哪一邊的海岸，再選住宿區。搭公車橫越全島，單程要一個多小時，所以只住一個地方很難玩遍全島。"
+  },
+  {
+   "t": "compare",
+   "title": "濟州市區、西歸浦、城山比較",
+   "items": [
+    {
+     "name": "濟州市區",
+     "label": "3晚以內首選",
+     "specs": {
+      "從機場出發": "計程車10～15分鐘",
+      "公車": "大部分路線從這裡出發",
+      "適合": "短天數、一日遊、晚班機"
+     },
+     "pros": [
+      "多數一日遊在市區上車",
+      "餐廳營業到比較晚",
+      "帶大行李箱也輕鬆"
+     ],
+     "cons": [
+      "到主要景點要一個多小時",
+      "看到的是市景，不是海灘"
+     ],
+     "button": "查看濟州市區的飯店",
+     "search": "Yeon-dong, Jeju",
+     "best": true
+    },
+    {
+     "name": "西歸浦",
+     "label": "玩南海岸首選",
+     "specs": {
+      "從機場出發": "公車70～100分鐘",
+      "公車": "181、182和機場巴士600",
+      "適合": "瀑布、市場小吃、漢拏山"
+     },
+     "pros": [
+      "瀑布離市區很近",
+      "從機場有附行李艙的巴士"
+     ],
+     "cons": [
+      "離東海岸很遠",
+      "港口和市中心之間有坡"
+     ],
+     "button": "查看西歸浦的飯店",
+     "search": "Seogwipo, Jeju"
+    },
+    {
+     "name": "城山",
+     "label": "看日出和去牛島首選",
+     "specs": {
+      "從機場出發": "111公車約85分鐘",
+      "公車": "111、101和201",
+      "適合": "日出峰、牛島、東部海灘"
+     },
+     "pros": [
+      "走路就到日出峰",
+      "往牛島的渡輪也在城山"
+     ],
+     "cons": [
+      "晚餐後很安靜",
+      "到西歸浦的公車很慢"
+     ],
+     "button": "查看城山的飯店",
+     "search": "Seongsan Ilchulbong, Jeju"
+    }
+   ]
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>第一次去、住2～3晚：</strong>濟州市區的濟州機場樂天城市飯店，搭配一天東部和一天南部或西部的一日遊。",
+    "<strong>情侶：</strong>西歸浦的Yeon飯店（Hotel Yeon），有港口景觀，早餐還會送到房間。",
+    "<strong>帶小孩：</strong>有泳池的西歸浦KAL飯店，或有大坪數房型的Ventimo。",
+    "<strong>預算有限：</strong>西歸浦JS飯店或城山Woori House，每晚都在US$50～60左右。",
+    "<strong>想爬漢拏山：</strong>西歸浦JS飯店。從附近的客運站可以搭181和182到城板岳登山口。",
+    "<strong>想住度假村：</strong>中文觀光區。機場巴士600會停大型飯店，度假村推薦請看<a href=\"/zh-tw/where-to-stay-in-jeju/\">濟州島住宿攻略</a>。"
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Seongsan Ilchulbong|성산일출봉",
+   "alt": "濟州島東海岸的城山日出峰"
+  },
+  {
+   "t": "h2",
+   "text": "濟州島的公車可以帶行李箱嗎？"
+  },
+  {
+   "t": "p",
+   "text": "小行李箱可以，大行李箱只有部分車種能放。2026年11月，濟州道的官員向韓國媒體說明，市區公車可以帶20吋以下的登機箱。最近很多公車換成沒有行李艙的低底盤車，車上人多時，司機可能會拒載大行李。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>機場巴士600：</strong>有行李艙，從機場開往中文觀光區和西歸浦。帶大行李箱的話，搭這班最保險。",
+    "<strong>紅色急行公車（101、102、111、181、182）：</strong>韓國的旅遊網站說也有行李艙，但新車不一定有，上車前先問司機。",
+    "<strong>計程車：</strong>濟州市區的飯店離機場很近，搭計程車最簡單。",
+    "<strong>行李配送：</strong>機場有業者可以把行李送到飯店。5號門附近的Zimcarry，55公分以下的行李箱12,000韓元起，15:00前寄件，當天就會送到。",
+    "<strong>換飯店那天：</strong>也可以詢問飯店之間的配送，這樣只要背小包就能搭一般公車。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "從濟州機場搭公車到飯店"
+  },
+  {
+   "t": "p",
+   "text": "這些車都在機場1樓外面上車。濟州島2026年還有調整路線，出發當天請用地圖App確認時間。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>目的地</th><th>公車</th><th>時間</th><th>票價</th><th>重點</th></tr></thead><tbody><tr><td>濟州市區（蓮洞）</td><td>計程車，或6號站牌的325、365</td><td>10～15分鐘</td><td>公車1,150韓元</td><td>公車只適合小行李</td></tr><tr><td>中文觀光區</td><td>600（5號門）</td><td>約52分鐘</td><td>4,500韓元</td><td>有行李艙</td></tr><tr><td>西歸浦港口、KAL飯店</td><td>600（5號門）</td><td>最多98分鐘</td><td>5,500韓元</td><td>有行李艙</td></tr><tr><td>西歸浦客運站</td><td>181（2號站牌）或182（5號站牌）</td><td>約70分鐘</td><td>2,000～3,000韓元</td><td>181會翻越漢拏山</td></tr><tr><td>城山</td><td>111（1號站牌）</td><td>約85分鐘</td><td>2,000～3,000韓元</td><td>大約一小時一班</td></tr><tr><td>咸德和東北部海灘</td><td>101（2號站牌）</td><td>到咸德約50分鐘</td><td>2,000～3,000韓元</td><td>會繼續開到城山</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>600每18～30分鐘一班</strong>，從06:00到21:50。22:20和22:50的深夜班次只到中文觀光區。",
+    "<strong>先在便利商店買T-money卡</strong>，不要指望能付現金。上下車都要刷卡，搭紅色急行公車下車忘了刷，會多扣錢。",
+    "<strong>40分鐘內轉乘免費或有折扣</strong>，最多兩次。",
+    "<strong>用Naver Map或KakaoMap查即時到站時間。</strong>在韓國查公車，Google地圖比較不準。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "6間飯店一次比較"
+  },
+  {
+   "t": "p",
+   "text": "點飯店名稱，就能查看你入住日期的最新房價。"
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "濟州島",
+   "hotels": "all",
+   "zoom": 10,
+   "height": 520,
+   "lead": "6間飯店的位置都在這張地圖上。北邊是濟州市區，南邊是西歸浦，東邊是城山："
+  },
+  {
+   "t": "h2",
+   "text": "這些飯店一晚多少錢？"
+  },
+  {
+   "t": "p",
+   "text": "以下是2026年12月23日在Booking.com查到的兩人一房最低價，都是可以免費取消的方案，含稅，以美元計算。4月3日是春天花季的週六。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>飯店</th><th>3月9日（二）</th><th>3月13日（六）</th><th>4月3日（六）</th></tr></thead><tbody><tr><td>樂天城市飯店</td><td>US$99</td><td>US$126</td><td>US$206</td></tr><tr><td>Ventimo</td><td>US$55</td><td>US$62</td><td>US$81</td></tr><tr><td>城山Woori House</td><td>US$60（含早餐）</td><td>US$60（含早餐）</td><td>US$60（含早餐）</td></tr><tr><td>西歸浦JS飯店</td><td>US$49</td><td>US$39</td><td>US$53</td></tr><tr><td>Yeon飯店</td><td>US$98（含早餐）</td><td>US$112（含早餐）</td><td>US$109（含早餐）</td></tr><tr><td>西歸浦KAL</td><td>US$87</td><td>US$103</td><td>US$124</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "樂天城市飯店的價差最大，4月週六的房價是3月週二的兩倍以上。城山Woori House三天都是同樣價格，週末住最划算。另外，Booking.com上只有樂天城市飯店的10%稅金是另外列出的，這張表已經加進去了。"
+  },
+  {
+   "t": "h2",
+   "text": "濟州市區飯店推薦"
+  },
+  {
+   "t": "hotel",
+   "badge": "短天數首選",
+   "booking": "lotte-city-jeju",
+   "price": "$$",
+   "rating": "8.6",
+   "highlight": "送機服務，一日遊上車點",
+   "area": "蓮洞，開車到機場約7分鐘",
+   "reasons": [
+    "走路約5分鐘到機場巴士600的站牌",
+    "飯店提供送機服務",
+    "很多一日遊從這裡出發"
+   ],
+   "name": "濟州機場樂天城市飯店",
+   "hcid": 894485,
+   "lat": 33.49062,
+   "lng": 126.48658,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/235842067.jpg?k=469c9462e039fff032ea8a523700d69a8bab67c79c763d66d10bec1bf11b7d5b",
+   "photo_alt": "濟州機場樂天城市飯店附陽台的客房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/467900645.jpg?k=aec097e39649c4789574ba0dd3f88200b7b12b36c56f7a379be46d973af7d7aa",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/211745533.jpg?k=dd63810fe2a420b02f5636d356d47a3068c325e7cd00373b64c0c2f8473fa7a2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/211745450.jpg?k=4c1d54a8f6713a0e3d780453d93577538f06b8dbec9ed87f2eb7773506e40ea9"
+   ],
+   "agoda": "lotte-city-hotel-jeju",
+   "name_en": "LOTTE CITY HOTEL Jeju Airport"
+  },
+  {
+   "t": "p",
+   "text": "不開車、天數又少的話，住這裡最方便。機場巴士600和往西歸浦的182都停在附近，濟州市的觀光巴士也停在飯店前。住客說很多一日遊從這裡出發。附近餐廳很多，晚餐不用跑遠。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>地點9.2分，舒適度9.1分。客房有30平方公尺，以這個價格來說算大。CP值分數最低，是8.4分，泳池要另外付費。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>標準雙床房或雙人房，含稅US$99。早餐每人約US$22，想省錢可以去附近的咖啡館吃。"
+  },
+  {
+   "t": "take",
+   "text": "想靠一日遊玩濟州島的人，最適合住這裡。"
+  },
+  {
+   "t": "hotel",
+   "badge": "機場附近CP值首選",
+   "booking": "bentimo-aen-rejideonseu-jeju",
+   "price": "$",
+   "rating": "8.9",
+   "highlight": "2,315則評論，CP值9.2",
+   "area": "蓮洞，離機場約2公里",
+   "reasons": [
+    "3月兩人US$55起",
+    "提供接駁服務",
+    "有53平方公尺的套房，適合家庭"
+   ],
+   "name": "Ventimo飯店＆公寓（Ventimo）",
+   "hcid": 7035359,
+   "lat": 33.49346,
+   "lng": 126.4938,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/512530183.jpg?k=320004a09bb694f2b65da094f81ebf9854344f52d8256bfc1f2587d75f2c2c53",
+   "photo_alt": "Ventimo飯店＆公寓的雙床房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/284600543.jpg?k=72ffad00dc26256b579a8ebec83be62946f0556fad89ca451117f665d2e64a70",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/677155924.jpg?k=d840474f840af89e6705adfd620c01387c293c739466a482e7788542a29dbd65",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/677155881.jpg?k=341112efe8f61f80deaa6742d4c2187b1b38542c414e815c035a3ca1c3ee9cc4"
+   ],
+   "name_en": "Ventimo Hotel & Residence Jeju"
+  },
+  {
+   "t": "p",
+   "text": "房價只比樂天城市飯店的一半多一點，評分卻更高。離機場近，計程車費也便宜，很適合抵達當晚，或搭早班機前一晚入住。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>服務、舒適度、清潔和CP值都是9.2分，櫃台24小時有人。走到急行公車站約7分鐘，比樂天城市飯店遠一點。有住客說毛巾偏小，房間有小冰箱但沒有廚房。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>26平方公尺的基本雙人房，US$55。多付US$4，免費取消期限就從入住前一週延到前3天。"
+  },
+  {
+   "t": "take",
+   "text": "想在機場附近住得乾淨又便宜，就選這間。"
+  },
+  {
+   "t": "h2",
+   "text": "城山飯店推薦"
+  },
+  {
+   "t": "hotel",
+   "badge": "去城山日出峰首選",
+   "booking": "sungsan-woori-house-pension",
+   "price": "$",
+   "rating": "9.3",
+   "highlight": "含手作早餐",
+   "area": "城山鎮上，走路約8分鐘到日出峰",
+   "reasons": [
+    "201公車站就在門口，111走路5～7分鐘",
+    "含早餐US$60",
+    "入住前一天前可免費取消"
+   ],
+   "name": "城山Woori House民宿（Sungsan Woori House）",
+   "hcid": 2003713,
+   "lat": 33.466017,
+   "lng": 126.934749,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/724918823.jpg?k=674f897a2dcc12c8f8d23c6e2aaa2542aabe9ab44f0ac2a39ac7363de5b0b41e",
+   "photo_alt": "城山Woori House民宿有大床的客房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/158775474.jpg?k=6e85e18c6bb583287e7166a4cb191639637cee4cc106d36dd09e97ee8d9cfd00",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/333632620.jpg?k=ab3615e0f24feccf660fc1de72d9a3a997cc74f6f5d7b558dc56134d676cb29d",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/674979055.jpg?k=1b7784d2906852c8ed546f4a80ceaf03ccc60609e905069be0f0cccf015beef8"
+   ],
+   "name_en": "Sungsan Woori House Pension"
+  },
+  {
+   "t": "p",
+   "text": "這是一間有獨立客房的韓式小民宿，特別適合不開車的人。走到日出峰售票處約8分鐘，不用等早班公車就能去看日出。早餐是主人親手做的，住客常常稱讚。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>服務9.8分，CP值和地點都是9.7分。房間簡單，33平方公尺，有小廚房和獨立衛浴。這裡沒有夜間櫃台，最晚22:30入住，而且要先告知抵達時間。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>Studio房型，兩人US$60，有一張雙人床和兩組地鋪。我們只看到這一種房型，春天週末要早點訂。"
+  },
+  {
+   "t": "take",
+   "text": "想看日出、去牛島和玩東海岸的人，選這間最好。"
+  },
+  {
+   "t": "img",
+   "query": "Udo Island Jeju|우도",
+   "alt": "從城山搭渡輪很快就到的牛島"
+  },
+  {
+   "t": "h2",
+   "text": "西歸浦飯店推薦"
+  },
+  {
+   "t": "hotel",
+   "badge": "搭公車玩南部首選",
+   "booking": "baelryuhotel-seogwipo-js",
+   "price": "$",
+   "rating": "8.5",
+   "highlight": "西歸浦客運站旁",
+   "area": "新市區，走路5～8分鐘到客運站",
+   "reasons": [
+    "急行公車181、182和機場巴士600都停在附近",
+    "我們查的三天是US$39～53",
+    "入住前3天前可免費取消"
+   ],
+   "name": "西歸浦JS飯店（Seogwipo JS Hotel）",
+   "hcid": 1942130,
+   "lat": 33.251248,
+   "lng": 126.510504,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/711406317.jpg?k=3e6a74cdebf59a38ebe71aeb307e2bb687a25778f1c708d19bd2f5aede2c1a1a",
+   "photo_alt": "西歸浦JS飯店的雙人房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/711408673.jpg?k=ae4f5d269183c6bcc7f841cfd5d92f406648698a7ba749c9708c2fbc1bed9e71",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/711408772.jpg?k=4565b2a5b6892672aa6d686cf261875278a1cbb77b49f698caa08fd2a9eeb38f"
+   ],
+   "agoda": "value-hotel-worldwide-seogwipo-js",
+   "name_en": "Seogwipo JS Hotel"
+  },
+  {
+   "t": "p",
+   "text": "想搭公車玩，這裡是南部最方便的位置。世界盃體育場旁的客運站有車到機場、漢拏山、中文觀光區和東海岸。機場巴士600也停體育場，所以帶著大行李箱也能從機場直達，下車後再走8分鐘就到。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客喜歡床好睡、房間乾淨，樓下還有7-Eleven。這裡是新市區，去港口和瀑布要搭公車。飯店不收現金。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>21平方公尺的雙人房，可免費取消US$49。也有US$38的方案，但取消時只能退部分金額。"
+  },
+  {
+   "t": "take",
+   "text": "每天都想搭公車出去玩的人，選這間最方便。"
+  },
+  {
+   "t": "hotel",
+   "badge": "情侶首選",
+   "booking": "hotelyeon",
+   "price": "$$",
+   "rating": "9.3",
+   "highlight": "評分最高：服務9.7，港口景觀",
+   "area": "西歸浦港上方的山坡",
+   "reasons": [
+    "早餐籃送到房間",
+    "走路約5分鐘到機場巴士600的站牌",
+    "3月加US$7就能住海景房"
+   ],
+   "name": "Yeon飯店（Hotel Yeon）",
+   "hcid": 12033382,
+   "lat": 33.24399,
+   "lng": 126.56215,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/565112386.jpg?k=0f359479eccc23005c74b287fe04f77e396b616db03d17c39be03667fbcebf12",
+   "photo_alt": "Yeon飯店俯瞰西歸浦港的陽台和早餐籃",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/576066728.jpg?k=be743b0dc610ec11d880a3821f413071db495c522e4e402786bf6da83ae02912",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/565112553.jpg?k=30da1fb8660d9c9cef0884158fc6aff24f1a3957a787d3184fd01a4cd884e6a2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/565112414.jpg?k=195259bb4a9e1d91b4954cad285fd06392c89232cbd0c567ed993e8ccfcfdb5c"
+   ],
+   "name_en": "Hotel Yeon"
+  },
+  {
+   "t": "p",
+   "text": "想住得特別一點，又能搭巴士抵達的兩人旅行，很適合這裡。房間有黑膠唱機和點心，海景雙人房還有陽台。走到天地淵瀑布十多分鐘；想吃便宜的晚餐，可以去每日偶來市場，走路約15分鐘。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>服務9.7、舒適度9.5、地點9.5，是這篇裡整體分數最好的一間。沒有泳池和餐廳，從港口走上來的坡很陡。3歲以上的小孩算成人價，最晚22:00入住。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>33平方公尺的海景雙人房。3月是US$105，只比市景房多US$7，而市景房沒有陽台。"
+  },
+  {
+   "t": "take",
+   "text": "比起泳池更在意景色的情侶，選這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "泳池首選",
+   "booking": "seogwipo-kal",
+   "price": "$$",
+   "rating": "8.4",
+   "highlight": "室內和戶外泳池",
+   "area": "港口東邊的海岸，600的終點站",
+   "reasons": [
+    "走路約6分鐘到機場巴士600的終點站",
+    "海景花園、泳池和三溫暖",
+    "3月兩人US$87起"
+   ],
+   "name": "西歸浦KAL飯店",
+   "hcid": 486990,
+   "lat": 33.24612,
+   "lng": 126.58167,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/145255564.jpg?k=81be481131fc161e9b7bc3af1ea4d7d870437fe85ac2351d51e5306515cf1814",
+   "photo_alt": "俯瞰大海的西歸浦KAL飯店和花園",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/110334253.jpg?k=734a9c1661f205e0e71b872a40623fcf66474784a1666ec8ed2fc51c359dc40f",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/110266212.jpg?k=21b46ab129ec50ed0ceb9cb0a53fb1f9ce81f598920b51d1fed01d82a2ec0826",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/171419218.jpg?k=4acb856c988e772f262fdab5f8bce29ba0f27f4e4c724329caacb5bff52f586b"
+   ],
+   "name_en": "Seogwipo KAL Hotel"
+  },
+  {
+   "t": "p",
+   "text": "機場巴士的終點就在這裡，是不開車最容易到的度假飯店。把行李箱放進行李艙，坐大約100分鐘，在終點站下車就好。花園一路延伸到海邊，走到正房瀑布約20分鐘。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客稱讚服務（9.2分）、花園和景色。建築比較舊，設施只有7.8分。飯店外面能吃飯的地方不多，選含早餐的方案，兩人要多US$40。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>山景雙人房，US$87。海景雙床房是US$123，如果打算下午待在飯店休息，就值得加價。"
+  },
+  {
+   "t": "take",
+   "text": "想用合理的價格享受泳池和花園，就選這間。"
+  },
+  {
+   "t": "h2",
+   "text": "訂房前要確認的飯店規定"
+  },
+  {
+   "t": "p",
+   "text": "6間都是15:00開始入住，11:00前退房。不同的地方如下："
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>飯店</th><th>最晚入住時間</th><th>幾歲開始算成人價</th><th>免費取消（3月9日）</th></tr></thead><tbody><tr><td>樂天城市飯店</td><td>24小時櫃台</td><td>未註明</td><td>入住前3天</td></tr><tr><td>Ventimo</td><td>24:00</td><td>未註明</td><td>入住前一週</td></tr><tr><td>城山Woori House</td><td>22:30</td><td>18歲</td><td>入住前一天</td></tr><tr><td>西歸浦JS飯店</td><td>24:00</td><td>未註明</td><td>入住前3天</td></tr><tr><td>Yeon飯店</td><td>22:00</td><td>3歲</td><td>入住前一週</td></tr><tr><td>西歸浦KAL</td><td>24小時櫃台</td><td>18歲</td><td>入住前3天</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "如果20:00以後才降落，第一晚住濟州市區。搭公車去西歸浦或城山，可能會超過最晚入住時間。"
+  },
+  {
+   "t": "h2",
+   "text": "從各住宿區搭公車可以去哪裡？"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>從濟州市區：</strong>101到咸德海灘；從機場搭102可以到涯月和挾才海灘；市區裡有東門市場。",
+    "<strong>從城山：</strong>走路到日出峰，搭渡輪到牛島，搭101或201到細花、月汀里和金寧的海灘。",
+    "<strong>從西歸浦：</strong>510或600到中文觀光區和柱狀節理帶，181或182到漢拏山的城板岳登山口，每日偶來市場就在市區。",
+    "<strong>從哪裡搭公車都不方便的地方：</strong>內陸的小火山「岳」和森林咖啡館。可以從附近的鎮上搭計程車，或參加一日遊。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "住3晚以內的話，安排一天一日遊最省時間。這兩個行程都有接送，各用一天玩島的不同兩側："
+  },
+  {
+   "t": "tour",
+   "badge": "最熱門一日遊",
+   "name": "濟州島：城山與海女東部UNESCO一日遊",
+   "duration": "10小時",
+   "rating": "GetYourGuide上有2,300多則評論",
+   "url": "https://www.getyourguide.com/jeju-province-l32347/jeju-eastern-jeju-unesco-spots-day-tour-t608456/",
+   "reasons": [
+    "一天玩遍城山日出峰、海女和東海岸",
+    "提供接送，不用開車",
+    "GetYourGuide上評論最多的濟州島行程"
+   ],
+   "name_en": "Jeju: Eastern UNESCO Day Tour with Seongsan and Haenyeo"
+  },
+  {
+   "t": "tour",
+   "badge": "西部與南部首選",
+   "name": "濟州島：西部與南部觀光一日遊",
+   "duration": "10小時",
+   "rating": "GetYourGuide上有1,400多則評論",
+   "url": "https://www.getyourguide.com/jeju-province-l32347/jeju-western-and-southern-sightseeing-day-tour-t517264/",
+   "reasons": [
+    "西海岸和南海岸的海灘、瀑布和懸崖",
+    "提供接送",
+    "搭配東部行程就能環島一圈"
+   ],
+   "name_en": "Jeju: Western and Southern Sightseeing Day Tour"
+  },
+  {
+   "t": "h2",
+   "text": "換一次飯店的話，怎麼排比較順？"
+  },
+  {
+   "t": "p",
+   "text": "照同一個方向繞島：從機場搭111到城山，再搭201沿著海岸到西歸浦，最後搭600回機場。沿海的201停很多站，車程很長，要留半天，中途可以下車吃午餐。有大行李箱的話，這天請用行李配送。"
+  },
+  {
+   "t": "p",
+   "text": "如果搭早上的班機離開，最後一晚不要住城山。111大約一小時才一班，錯過一班就可能趕不上飛機。最後一晚住濟州市區比較安心。"
+  },
+  {
+   "t": "faq",
+   "title": "濟州島不開車：常見問題",
+   "items": [
+    {
+     "q": "濟州島不租車也能玩嗎？",
+     "a": "可以。主要海灘、城山日出峰、漢拏山和西歸浦都有公車。橫越全島單程要一個多小時，所以一天玩一區就好，內陸景點可以參加一日遊。"
+    },
+    {
+     "q": "不開車住濟州市區還是西歸浦比較好？",
+     "a": "3晚以內住濟州市區，因為大部分公車和一日遊都從這裡出發。4晚以上，想慢慢看瀑布、逛市場和玩南海岸，就住西歸浦。"
+    },
+    {
+     "q": "從濟州機場怎麼搭公車到城山？",
+     "a": "在機場1號站牌搭急行公車111，約85分鐘，票價2,000～3,000韓元，大約一小時一班。101也會沿著海岸開到城山，但時間比較久。"
+    },
+    {
+     "q": "哪一班公車可以放大行李箱？",
+     "a": "機場巴士600，有行李艙，開往中文觀光區和西歸浦。市區公車只能帶20吋以下的行李箱，人多時由司機決定能不能上車。"
+    },
+    {
+     "q": "濟州島一日遊值得參加嗎？",
+     "a": "住3晚以內就值得。一日遊一天可以去4～5個地方，自己搭公車大約只能去2～3個。"
+    },
+    {
+     "q": "濟州島的公車開到幾點？",
+     "a": "大部分路線到22:00左右。晚餐在飯店附近吃，或先留好回程的計程車費。"
+    },
+    {
+     "q": "晚上才到濟州機場，要住哪裡？",
+     "a": "住離機場近的濟州市區。樂天城市飯店和Ventimo的櫃台都是24小時，從機場搭計程車10～15分鐘就到。隔天早上再去西歸浦或城山，就不用擔心超過入住時間。"
+    },
+    {
+     "q": "三天兩夜怎麼安排？",
+     "a": "建議兩晚都住濟州市區。第一天先寄放行李，去東門市場和海邊走走。第二天參加東部一日遊，去城山日出峰。第三天搭101到咸德海灘，再回機場。移動時間都不長，也不用換飯店。"
+    },
+    {
+     "q": "四天三夜可以住城山嗎？",
+     "a": "可以。前兩晚住城山，看日出、去牛島，第三晚回濟州市區。如果再加上西歸浦，每次移動都要花掉半天。南部可以用一日遊玩，或留到下次再去。"
+    },
+    {
+     "q": "想看城山日出，一定要住城山嗎？",
+     "a": "不開車的話，住城山最保險，因為從濟州市區搭首班公車，有些季節會趕不上日出。從城山Woori House走到售票處約8分鐘。日出和開放時間會隨季節改變，前一天先問民宿主人。"
+    },
+    {
+     "q": "在濟州島怎麼叫計程車？",
+     "a": "用Kakao T這個App叫車，或請飯店幫忙。機場有排班計程車，但海邊的小鎮不一定馬上叫得到。搭飛機那天要提早安排。"
+    },
+    {
+     "q": "想爬漢拏山，住哪裡方便？",
+     "a": "西歸浦的西歸浦JS飯店或濟州市區的樂天城市飯店。西歸浦JS飯店附近的客運站有181和182，樂天城市飯店附近有181，都會到城板岳登山口。從城板岳登頂的路線要事先預約，請和公車時間一起確認。"
+    },
+    {
+     "q": "下雨或風大怎麼辦？",
+     "a": "天氣不好時，往牛島的渡輪可能停駛。早上先問住宿的人有沒有開船，沒有的話就改去市場或博物館等室內景點。有些公車站沒有遮雨棚，帶一件雨衣比較方便。"
+    },
+    {
+     "q": "濟州島住宿什麼時候最貴？",
+     "a": "春天花季的週末和韓國連假。樂天城市飯店在3月的週二是US$99，4月3日週六要US$206。城山Woori House在我們查的三天都是US$60，西歸浦的西歸浦JS飯店也只差US$14。想在週末去，可以先看這兩間，並選可以免費取消的方案。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "zh-tw",
+ "translation_of": "where-to-stay-in-jeju-without-a-car",
+ "year": 2026
+}

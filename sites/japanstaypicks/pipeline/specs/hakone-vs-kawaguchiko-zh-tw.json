@@ -1,0 +1,572 @@
+{
+ "site": "japanstaypicks",
+ "slug": "hakone-vs-kawaguchiko-zh-tw",
+ "title": "箱根還是河口湖？溫泉旅館、富士山怎麼選，交通、住宿與兩地串遊【2027】",
+ "type": "comparison",
+ "category": "itineraries",
+ "destination": "japan",
+ "keyword": "箱根 河口湖 怎麼選",
+ "checked": "2026-12-23",
+ "excerpt": "箱根和河口湖該選哪個？想住溫泉旅館、逛美術館選箱根，想近看富士山選河口湖。整理交通時間、票價、住宿區域、富士山能見度，以及兩地串遊的三天兩夜行程。",
+ "summary": [
+  "想住溫泉旅館、逛美術館、搭纜車和海盜船，選箱根。",
+  "旅行的重點是近看富士山，選河口湖，最好在11月到2月去。",
+  "兩個都想去，至少排兩晚；在御殿場轉巴士，兩段合計2,890日圓（約NT$590）。"
+ ],
+ "cta": {
+  "label": "比較箱根強羅的溫泉旅館",
+  "search": "Gora, Hakone",
+  "button": "查看強羅的旅館",
+  "note": "附私人溫泉的房間，週末最先客滿。"
+ },
+ "featured": {
+  "query": "Oishi Park",
+  "alt": "從河口湖北岸看湖面上的富士山",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Mount_Fuji_from_Oishi_Park.jpg/1920px-Mount_Fuji_from_Oishi_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Photo: Alpsdake / CC BY-SA 4.0 via Wikimedia Commons"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>箱根和河口湖怎麼選？先問自己一個問題：這趟想要的是溫泉旅館，還是富士山？</strong>想住溫泉旅館、逛美術館，再花一天搭登山電車、空中纜車和海盜船，選箱根。想近距離看富士山，從湖邊、甚至躺在床上就看得到，選河口湖。"
+  },
+  {
+   "t": "p",
+   "text": "第一次去東京近郊、只能排一晚的話，我會選箱根。就算富士山躲在雲裡（這很常見），箱根還是有很多地方可以玩。如果是12月到2月出發，我會更認真考慮河口湖，因為這是富士山最常露臉的季節。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "快速解答",
+   "text": "只有一晚、第一次住溫泉旅館：箱根。只有一晚、冬天想拍富士山：河口湖。有兩晚：各住一晚，先箱根、後河口湖。預報會下雨：箱根。只能從東京當天來回：晴天去河口湖，其他天氣去箱根。"
+  },
+  {
+   "t": "picks",
+   "title": "沒時間看完？我們會訂這幾間",
+   "items": [
+    {
+     "icon": "♨️",
+     "label": "箱根情侶首選：私人溫泉、限成人",
+     "name": "強羅溫泉 雪月花別邸 翠雲",
+     "url": "https://www.booking.com/hotel/jp/qiang-luo-wen-quan-xue-yue-hua-bie-di-cui-yun.html",
+     "name_en": "Gora Onsen Setsugetsuka Bettei Suiun"
+    },
+    {
+     "icon": "💰",
+     "label": "箱根CP值首選：附私人溫泉",
+     "name": "箱根小涌谷溫泉 水之音（Mizunoto）",
+     "url": "https://www.booking.com/hotel/jp/hakone-kowakudani-onsen-mizunoto.html",
+     "name_en": "Hakone Kowakudani Onsen Mizunoto"
+    },
+    {
+     "icon": "👨‍👩‍👧",
+     "label": "箱根親子首選",
+     "name": "箱根小涌園 天悠",
+     "url": "https://www.booking.com/hotel/jp/hakone-kowakien-tenyu.html",
+     "name_en": "Hakone Kowakien Tenyu"
+    },
+    {
+     "icon": "🏆",
+     "label": "河口湖傳統溫泉旅館首選",
+     "name": "富士河口湖溫泉 湖南莊（Konanso）",
+     "url": "https://www.booking.com/hotel/jp/konanso.html",
+     "name_en": "Fujikawaguchiko Onsen Konanso"
+    },
+    {
+     "icon": "🗻",
+     "label": "河口湖：躺著就看得到富士山",
+     "name": "Kawaguchiko Lakeside Hotel",
+     "url": "https://www.booking.com/hotel/jp/kawaguchiko-lakeside.html",
+     "name_en": "Kawaguchiko Lakeside Hotel"
+    },
+    {
+     "icon": "💑",
+     "label": "河口湖：想看美景的情侶",
+     "name": "Mizno Hotel",
+     "url": "https://www.booking.com/hotel/jp/mizuno.html",
+     "name_en": "Mizno Hotel"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "箱根、河口湖比一比"
+  },
+  {
+   "t": "compare",
+   "title": "箱根還是河口湖？",
+   "items": [
+    {
+     "name": "箱根",
+     "label": "住溫泉旅館首選",
+     "best": true,
+     "search": "Hakone",
+     "specs": {
+      "最有名的": "溫泉旅館、美術館、環遊路線",
+      "富士山": "晴天時在遠處看得到",
+      "從新宿出發": "浪漫特快約80分鐘",
+      "天氣不好時": "還能逛美術館、泡湯"
+     },
+     "pros": [
+      "附私人溫泉的旅館選擇多",
+      "看不到富士山也有很多行程",
+      "新宿有直達特急"
+     ],
+     "cons": [
+      "富士山比較遠，也常被雲擋住",
+      "交通工具要換很多次"
+     ],
+     "button": "查看箱根的旅館"
+    },
+    {
+     "name": "河口湖",
+     "label": "看富士山首選",
+     "search": "Fujikawaguchiko",
+     "specs": {
+      "最有名的": "湖面上的富士山",
+      "富士山": "晴天時又近又大",
+      "從新宿出發": "高速巴士約1小時45分",
+      "天氣不好時": "能玩的少很多"
+     },
+     "pros": [
+      "經典的富士山照片都在這裡拍",
+      "有正對富士山的飯店房間",
+      "新宿直達巴士很便宜"
+     ],
+     "cons": [
+      "陰天就看不到主角",
+      "直達列車班次少，巴士可能塞車"
+     ],
+     "button": "查看河口湖的飯店"
+    }
+   ]
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th></th><th>箱根</th><th>河口湖</th></tr></thead><tbody><tr><td><strong>從新宿直達</strong></td><td>浪漫特快約80分鐘，2,470日圓（約NT$505）</td><td>高速巴士約1小時45分，2,200日圓（約NT$450），網路價2,000日圓；或「富士回遊」特急最快1小時53分，4,200日圓（約NT$860）</td></tr><tr><td><strong>當地周遊券</strong></td><td>箱根周遊券2日券：小田原出發6,000日圓，新宿出發7,100日圓</td><td>周遊巴士券：1日1,500日圓，2日2,000日圓</td></tr><tr><td><strong>空中纜車</strong></td><td>飛越大涌谷火山谷地</td><td>富士山全景纜車，來回1,200日圓（約NT$245）</td></tr><tr><td><strong>最佳季節</strong></td><td>全年都適合；看富士山選秋冬</td><td>看富士山選11月到2月</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "以上都是成人票價，火車和巴士為單程，2026年12月查自小田急、富士急巴士、富士急行線和纜車公司的官網。河口湖的纜車從2026年11月1日起，來回票漲到1,200日圓，舊文章寫的價格會比較低。台幣以2026年12月23日的匯率（1日圓約NT$0.205）換算，僅供參考。"
+  },
+  {
+   "t": "h2",
+   "text": "看富士山，哪裡比較好？"
+  },
+  {
+   "t": "p",
+   "text": "河口湖，而且差很多。河口湖就在富士山北麓，天氣好的時候，整座山就佔滿市區後方的天空。箱根離得比較遠，看到的是蘆之湖盡頭、山稜線上方的白色山頂。"
+  },
+  {
+   "t": "img",
+   "query": "Lake Kawaguchi",
+   "alt": "多雲傍晚的河口湖與湖邊小船",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Lake_Kawaguchi_Panorama.jpg/1920px-Lake_Kawaguchi_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: DXR / CC BY-SA 3.0 via Wikimedia Commons"
+  },
+  {
+   "t": "p",
+   "text": "更難的問題是：到底看不看得到？富士山南側的富士市，每天早上8點都會記錄能不能看到山頂。看看2025年的紀錄，心裡會比較有底："
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>2025年</th><th>早上8點看到整座富士山的天數</th><th>比例</th></tr></thead><tbody><tr><td>1月</td><td>31天中有19天</td><td>61%</td></tr><tr><td>2月</td><td>28天中有22天</td><td>79%</td></tr><tr><td>4月</td><td>30天中有9天</td><td>30%</td></tr><tr><td>6月</td><td>30天中有2天</td><td>7%</td></tr><tr><td>8月</td><td>31天中有3天</td><td>10%</td></tr><tr><td>10月</td><td>31天中有10天</td><td>32%</td></tr><tr><td>11月</td><td>30天中有19天</td><td>63%</td></tr><tr><td>12月</td><td>31天中有19天</td><td>61%</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "全年加起來是136天，也就是37%。河口湖和箱根的機率會有些不同，因為富士山四周的雲量並不一樣。不過規律很清楚：冬天機會大，夏天要碰運氣。紀錄也顯示早上8點比中午和下午4點更容易看到，所以要看就趁早。"
+  },
+  {
+   "t": "p",
+   "text": "所以我認為應該由季節來決定。6月到8月，我不會為了富士山專程安排行程，選箱根比較保險。冬天的話，河口湖就很值得跑一趟。農曆春節通常落在1月底到2月，正好是富士山能見度最好的時期，只是飯店也要提早訂。"
+  },
+  {
+   "t": "tip",
+   "type": "warn",
+   "title": "2027年1、2月要去箱根嗎？",
+   "text": "看富士山最美的空中纜車區間「大涌谷到桃源台」，2027年1月12日到2月26日停駛檢修。期間有接駁巴士，但就看不到空中的景色了。早雲山到大涌谷則停駛到2026年12月24日（箱根導航公告）。"
+  },
+  {
+   "t": "h3",
+   "text": "箱根哪裡看得到富士山？"
+  },
+  {
+   "t": "p",
+   "text": "箱根交通官方網站「箱根導航」（Hakone Navi）推薦的富士山觀景點，包括元箱根港、海盜船、恩賜箱根公園、大涌谷和成川美術館。天冷的時候，我最喜歡成川美術館這個選擇：隔著長50公尺的大玻璃窗看富士山，旁邊就是咖啡廳。"
+  },
+  {
+   "t": "img",
+   "query": "Hakone Ropeway Mount Fuji",
+   "alt": "晴朗的冬天，從箱根空中纜車一帶遠望富士山",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Hakone_Ropeway_trestles_20061230.jpg/1920px-Hakone_Ropeway_trestles_20061230.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Ka23 13 / CC BY-SA 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "h2",
+   "text": "泡溫泉、住旅館，哪裡比較好？"
+  },
+  {
+   "t": "p",
+   "text": "箱根。這裡有好幾個不同的溫泉區，從箱根湯本的溪邊旅館、強羅的山坡，到蘆之湖畔都有，很多旅館的房間還附私人露天溫泉。如果你想像中的日本旅行，是穿浴衣、慢慢吃會席料理，再泡進熱騰騰的溫泉，箱根比較容易實現。"
+  },
+  {
+   "t": "img",
+   "query": "Hakone Tozan Cable Car",
+   "alt": "強羅上方的箱根登山纜車軌道，強羅旅館很多，適合當據點",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Hakone_Tozan_Cable_Line_01.jpg/1920px-Hakone_Tozan_Cable_Line_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Σ64 / CC BY 3.0 via Wikimedia Commons"
+  },
+  {
+   "t": "p",
+   "text": "可以先看我們整理的<a href=\"https://japanstaypicks.com/zh-tw/ryokan-with-private-onsen-hakone/\">箱根附私人溫泉的旅館</a>。帶小孩可以參考<a href=\"https://japanstaypicks.com/hakone-ryokan-for-families/\">箱根親子溫泉旅館</a>（英文），身上有刺青請看<a href=\"https://japanstaypicks.com/tattoo-friendly-ryokan-hakone/\">刺青友善旅館</a>（英文）。慶祝紀念日的話，還有<a href=\"https://japanstaypicks.com/zh-tw/luxury-ryokan-hakone/\">箱根頂級溫泉旅館</a>。"
+  },
+  {
+   "t": "p",
+   "text": "河口湖也有不錯的溫泉旅館，只是選擇比較少。另外有一點很多人沒想到：車站附近的溫泉飯店都在湖的南岸，所以「湖景房」看出去是背對富士山的。想從房間窗戶看到富士山，要住北岸或東岸，並選房型名稱有「Mt. Fuji View」（富士山景）的房間。我們的<a href=\"https://japanstaypicks.com/kawaguchiko-ryokan-mt-fuji-view/\">河口湖富士山景旅館</a>（英文）整理了14間該選哪種房型。"
+  },
+  {
+   "t": "h2",
+   "text": "箱根有什麼好玩的？"
+  },
+  {
+   "t": "p",
+   "text": "最經典的是箱根環遊路線：搭登山電車到強羅，換登山纜車，再搭空中纜車飛越冒著蒸氣的大涌谷，坐船橫渡蘆之湖，最後搭巴士回來。搭車本身就是一半的樂趣，每一段都不長，窗外的風景也一直在變。"
+  },
+  {
+   "t": "img",
+   "query": "Owakudani",
+   "alt": "箱根大涌谷的觀景區，後方冒著火山蒸氣",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Mount_Myojingatake_and_Owakudani_Station_from_Owakudani_Valley.JPG/1920px-Mount_Myojingatake_and_Owakudani_Station_from_Owakudani_Valley.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: そらみみ / CC BY-SA 3.0 via Wikimedia Commons"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>雕刻之森美術館：</strong>大草坪上的大型雕塑，還有畢卡索館和溫泉足湯，從雕刻之森站走路2分鐘。",
+    "<strong>大涌谷：</strong>黃色的岩石、蒸氣，還有用溫泉水煮的黑蛋。",
+    "<strong>蘆之湖和箱根神社：</strong>搭船過湖，再走到立在水中的紅色鳥居。",
+    "<strong>更多美術館：</strong>下雨天可以去POLA美術館或岡田美術館。"
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Hakone Open-Air Museum",
+   "alt": "箱根雕刻之森美術館草坪上的大型木造雕塑"
+  },
+  {
+   "t": "p",
+   "text": "環遊路線一天走得完，但會很滿。我們的<a href=\"https://japanstaypicks.com/hakone-itinerary-2-days/\">箱根兩天一夜行程</a>（英文）把它拆成兩天，中間住一晚溫泉旅館。周遊券要走完大部分路線才划算，詳細的計算請看<a href=\"https://japanstaypicks.com/zh-tw/hakone-freepass/\">箱根周遊券划算嗎</a>。"
+  },
+  {
+   "t": "tour",
+   "badge": "箱根周遊券",
+   "name": "箱根：無限搭乘交通加景點優惠的周遊券",
+   "duration": "天數和出發站請看商品頁",
+   "url": "https://www.getyourguide.com/hakone-l1875/hakone-train-pass-with-unlimited-rides-activity-discounts-t406510/",
+   "reasons": [
+    "無限搭乘箱根的交通工具",
+    "箱根各景點有優惠",
+    "付款前先和小田急官網比價"
+   ],
+   "name_en": "Hakone: Train Pass with Unlimited Rides and Activity Discounts"
+  },
+  {
+   "t": "h2",
+   "text": "河口湖有什麼好玩的？"
+  },
+  {
+   "t": "p",
+   "text": "這裡幾乎每個景點，都是換個角度看富士山。晴天非常精彩，陰天就有點單薄。景點分散在湖的四周，從河口湖站可以搭紅線（Red Line）周遊巴士到主要的幾個。"
+  },
+  {
+   "t": "img",
+   "query": "Chureito Pagoda",
+   "alt": "富士吉田的忠靈塔，後方是富士山",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Chureito_Pagoda_and_Mount_Fuji_2023-03-07.jpg/1920px-Chureito_Pagoda_and_Mount_Fuji_2023-03-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Stjepko Krehula / CC BY 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>忠靈塔（新倉山淺間公園）：</strong>紅色五重塔加富士山的經典畫面。它在隔壁的富士吉田市，靠近下吉田站，要爬大約400階樓梯。",
+    "<strong>大石公園：</strong>北岸的免費花園，隔著湖面就是富士山。初夏有薰衣草，秋天有變紅的掃帚草。",
+    "<strong>富士山全景纜車：</strong>從湖邊搭一小段就到觀景台。強風會停駛，下雪後可能延後營業，當天早上先看官網。",
+    "<strong>湖邊：</strong>一早沿著北岸散步或騎腳踏車，湖面平靜時有機會看到倒影。"
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Kachi Kachi Ropeway",
+   "alt": "河口湖上方的富士山全景纜車，又稱咔嚓咔嚓山纜車",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Kachi_Kachi_Ropeway_%2816217350765%29.jpg/1920px-Kachi_Kachi_Ropeway_%2816217350765%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: redlegsfan21 / CC BY-SA 2.0 via Wikimedia Commons"
+  },
+  {
+   "t": "p",
+   "text": "不想自己查巴士，參加東京出發的一日遊也不錯，因為忠靈塔和大石公園用大眾運輸串起來比較麻煩。建議訂可以取消的行程，前一天再看天氣預報。"
+  },
+  {
+   "t": "tour",
+   "badge": "河口湖一日遊",
+   "name": "東京出發：富士山、大石公園、河口湖和忍野八海一日遊",
+   "duration": "東京出發一日遊，停留景點請看商品頁",
+   "url": "https://www.getyourguide.com/tokyo-l193/tokyo-mt-fujichureito-pagodalake-kawaguchioshino-hakkai-t792363/",
+   "reasons": [
+    "不用自己搭巴士就能到河口湖的觀景點",
+    "不用換飯店",
+    "記得先看取消規定和天氣預報"
+   ],
+   "name_en": "Tokyo: Mt Fuji & Oishi Park & Lake Kawaguchi & Oshino Hakkai"
+  },
+  {
+   "t": "h2",
+   "text": "從東京去，哪裡比較方便？"
+  },
+  {
+   "t": "p",
+   "text": "箱根比較快，時間也比較好掌握。河口湖搭巴士比較便宜，但會和所有去富士山的車走同一條路。不管從桃園還是高雄飛東京，抵達羽田或成田的當天，都不建議太晚才趕往這兩個地方；下午以後才到的話，先在東京住一晚比較輕鬆。"
+  },
+  {
+   "t": "h3",
+   "text": "東京到箱根"
+  },
+  {
+   "t": "p",
+   "text": "小田急浪漫特快從新宿直達箱根湯本，約80分鐘，合計2,470日圓：車資1,270日圓，加上特急券1,200日圓。從東京車站出發，或有JR Pass的話，可以搭新幹線到小田原再轉車。所有方式都整理在<a href=\"https://japanstaypicks.com/tokyo-to-hakone/\">東京到箱根交通指南</a>（英文）。"
+  },
+  {
+   "t": "img",
+   "query": "Hakone Tozan Railway",
+   "alt": "積雪車站裡的紅色箱根登山電車，開往強羅的路線",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Hakone_tozan_Railway_EMU_type_2000.JPG/1920px-Hakone_tozan_Railway_EMU_type_2000.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: toshinori baba / CC0 via Wikimedia Commons"
+  },
+  {
+   "t": "h3",
+   "text": "東京到河口湖"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>高速巴士：</strong>從新宿巴士總站出發約1小時45分，每天超過65班。富士急巴士的票價是櫃台2,200日圓、網路2,000日圓。車上不賣票，要先買好。",
+    "<strong>「富士回遊」特急：</strong>最快1小時53分，4,200日圓，不用轉車。平日只有4班來回，部分日期加開1班，全車對號座（富士急行線）。JR Pass只能用在JR路段，也就是到大月站為止。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "我的選擇是：週六或連假搭火車，因為這時候路上最塞；平日就搭巴士。火車沒位子也不用擔心，搭巴士本來就是很普遍的方式，不算退而求其次。"
+  },
+  {
+   "t": "h2",
+   "text": "箱根和河口湖可以一起玩嗎？"
+  },
+  {
+   "t": "p",
+   "text": "可以，至少要排兩晚。兩地在地圖上很近，但中間隔著山，也沒有直達火車。一般是搭兩段巴士，在御殿場站轉車："
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>桃源台（蘆之湖）到御殿場站：</strong>小田急高速巴士，約40分鐘，1,080日圓（約NT$220）。",
+    "<strong>御殿場站到河口湖站：</strong>富士急巴士，多數班次70～100分鐘，1,810日圓（約NT$370）。少數特急巴士只要50分鐘，2,300日圓，先在網路付款是2,200日圓，需要訂位。"
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Gotemba Station",
+   "alt": "御殿場站，箱根和河口湖之間在這裡轉車"
+  },
+  {
+   "t": "p",
+   "text": "搭一般巴士合計2,890日圓（約NT$590），加上在御殿場等車，大約抓3小時。依照2026年12月1日起的時刻表，御殿場每天最後一班開往河口湖的巴士是19:05，20:15抵達。不過建議早上就離開箱根，下午才能好好看湖景，而且多數旅館的晚餐時間都很早。"
+  },
+  {
+   "t": "h3",
+   "text": "三天兩夜這樣排"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>第一天：</strong>浪漫特快到箱根湯本，搭登山電車去雕刻之森美術館，晚上住強羅的溫泉旅館，吃晚餐、泡湯。",
+    "<strong>第二天：</strong>搭登山纜車和空中纜車到桃源台，再轉兩段巴士到河口湖，傍晚在北岸看夕陽。",
+    "<strong>第三天：</strong>起床先看富士山，再去大石公園或忠靈塔，然後搭巴士或火車回新宿。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "為什麼先去箱根？因為富士山通常早上最清楚，這樣排，醒來時人就在富士山旁邊。而且從兩個方向看，等於有兩次機會。如果預報只有第一天放晴，就把順序倒過來。"
+  },
+  {
+   "t": "h3",
+   "text": "富士箱根周遊券划算嗎？"
+  },
+  {
+   "t": "p",
+   "text": "走這條路線，通常不划算。小田急的3日券成人11,100日圓（約NT$2,275），包含箱根的交通、富士山周邊的富士急巴士和電車，以及新宿到小田原的來回車票。但它不包含河口湖回新宿的高速巴士；而且你不走回頭路，小田原回新宿的那一趟就浪費了。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>新宿→箱根→河口湖→新宿</th><th>買富士箱根周遊券</th><th>分開買</th></tr></thead><tbody><tr><td>新宿到小田原（一般電車）</td><td>已包含</td><td>910日圓</td></tr><tr><td>箱根的交通</td><td>已包含</td><td>6,000日圓（小田原出發的2日券）</td></tr><tr><td>桃源台到河口湖（巴士）</td><td>已包含</td><td>2,890日圓</td></tr><tr><td>河口湖到新宿（巴士）</td><td>2,200日圓</td><td>2,200日圓</td></tr><tr><td><strong>合計</strong></td><td><strong>13,300日圓（約NT$2,725）</strong></td><td><strong>12,000日圓（約NT$2,460）</strong></td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "如果在河口湖還會搭很多次當地的巴士和電車，周遊券才會追平。不管買哪一種，浪漫特快的座位都要另外付錢。這張票只能到新宿或小田原的小田急旅遊服務中心現場購買。"
+  },
+  {
+   "t": "h2",
+   "text": "箱根和河口湖住哪裡？"
+  },
+  {
+   "t": "p",
+   "text": "這兩個地方，選對區域比飯店星級更重要。我會先比較這4區："
+  },
+  {
+   "t": "compare",
+   "title": "推薦住宿區域",
+   "items": [
+    {
+     "name": "箱根強羅",
+     "label": "第一次去首選",
+     "best": true,
+     "search": "Gora, Hakone",
+     "specs": {
+      "適合": "逛美術館、走環遊路線",
+      "從箱根湯本": "登山電車約40分鐘"
+     },
+     "pros": [
+      "附私人溫泉的旅館多",
+      "登山纜車的起點"
+     ],
+     "cons": [
+      "坡很陡",
+      "晚上很安靜"
+     ],
+     "button": "查看強羅的旅館"
+    },
+    {
+     "name": "箱根湯本",
+     "label": "晚到首選",
+     "search": "Hakone-Yumoto, Hakone",
+     "specs": {
+      "適合": "只住短短一晚",
+      "從新宿": "直達約80分鐘"
+     },
+     "pros": [
+      "不用拖行李搭登山電車",
+      "車站旁就有商店和餐廳"
+     ],
+     "cons": [
+      "離蘆之湖很遠"
+     ],
+     "button": "查看箱根湯本的旅館"
+    },
+    {
+     "name": "河口湖北岸",
+     "label": "躺著看富士山首選",
+     "search": "Oishi Park, Fujikawaguchiko",
+     "specs": {
+      "適合": "正對富士山的房間",
+      "從車站": "巴士、計程車或飯店接駁車"
+     },
+     "pros": [
+      "隔著湖面就是富士山",
+      "靠近大石公園"
+     ],
+     "cons": [
+      "需要搭巴士、計程車或接駁車"
+     ],
+     "button": "查看北岸的飯店"
+    },
+    {
+     "name": "河口湖站周邊",
+     "label": "不開車首選",
+     "search": "Kawaguchiko Station",
+     "specs": {
+      "適合": "搭早班巴士和火車",
+      "從車站": "走路就到"
+     },
+     "pros": [
+      "帶行李很方便",
+      "湖邊有溫泉飯店"
+     ],
+     "cons": [
+      "湖景房背對富士山"
+     ],
+     "button": "查看車站附近的飯店"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "到底該選哪一個？"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>第一次去日本，只能空出一晚：</strong>箱根。",
+    "<strong>情侶想要房間附私人溫泉：</strong>箱根，住強羅。",
+    "<strong>喜歡攝影，或一直夢想看富士山：</strong>河口湖，11月到2月去，可以的話住兩晚。",
+    "<strong>帶小孩：</strong>箱根有電車、海盜船和戶外美術館。孩子想玩富士急樂園的雲霄飛車，就選河口湖。",
+    "<strong>暑假：</strong>箱根，看到富士山就當作賺到。",
+    "<strong>接著要去京都或大阪：</strong>箱根，因為新幹線停靠小田原。",
+    "<strong>預算有限：</strong>河口湖，直達巴士和當地巴士券都便宜。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "還是決定不了的話，就先訂可以免費取消的箱根旅館，出發前幾天再看天氣預報。訂房前先看清楚取消規定，每間旅館的免費取消期限差很多。"
+  },
+  {
+   "t": "tour",
+   "badge": "沒時間過夜？",
+   "name": "東京出發：富士山、箱根空中纜車、大涌谷和蘆之湖一日遊",
+   "duration": "10小時",
+   "url": "https://www.getyourguide.com/tokyo-l193/tokyo-mt-fuji-tour-hakone-ropeway-owakudani-lake-ashi-t1035544/",
+   "reasons": [
+    "一天從東京玩富士山和箱根",
+    "不用自己安排轉車",
+    "行程很長，晚上別再排活動"
+   ],
+   "name_en": "Tokyo: Mt Fuji Tour, Hakone Ropeway, Owakudani and Lake Ashi"
+  },
+  {
+   "t": "faq",
+   "title": "箱根、河口湖怎麼選：常見問題",
+   "items": [
+    {
+     "q": "看富士山，箱根和河口湖哪裡好？",
+     "a": "河口湖。它就在富士山腳下，看起來大很多。箱根是從遠處看，例如隔著蘆之湖。"
+    },
+    {
+     "q": "住箱根好，還是住河口湖好？",
+     "a": "想住溫泉旅館、吃旅館晚餐，或天氣預報不好，選箱根。想一起床就看到富士山，選河口湖，並訂房型名稱有「Mt. Fuji View」的房間。"
+    },
+    {
+     "q": "箱根怎麼去河口湖？",
+     "a": "從桃源台搭小田急高速巴士到御殿場站（約40分鐘，1,080日圓），再轉富士急巴士到河口湖站（多數70～100分鐘，1,810日圓）。全程大約抓3小時。"
+    },
+    {
+     "q": "箱根和河口湖可以一天玩完嗎？",
+     "a": "只有參加巴士旅行團或自己開車才行，而且會很趕。搭大眾運輸的話，光是兩地移動就要花掉大半個上午，建議各住一晚。"
+    },
+    {
+     "q": "看不到富士山，還值得去河口湖嗎？",
+     "a": "吸引力會少很多，因為那裡的景點大多是觀景點。如果整段行程都是陰天，箱根的室內景點比較多。"
+    },
+    {
+     "q": "幾月最容易看到富士山？",
+     "a": "天冷的11月到2月。富士市2025年的紀錄中，早上8點看到整座富士山的日子，2月有22天，6月只有2天。"
+    },
+    {
+     "q": "河口湖可以從東京當天來回嗎？",
+     "a": "可以。從新宿搭巴士，單程約1小時45分。富士山通常早上最清楚，所以要早點出發，回程的座位也要先訂好。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "zh-tw",
+ "translation_of": "hakone-vs-kawaguchiko"
+}

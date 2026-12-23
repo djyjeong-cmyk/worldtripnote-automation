@@ -1,0 +1,146 @@
+{
+ "img-hakone-open-air-museum": {
+  "file": "hakone-vs-kawaguchiko-img-hakone-open-air-museum.webp",
+  "query": "Hakone Open-Air Museum",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Hakone_Open-air_Museum_20211202-5.jpg/1920px-Hakone_Open-air_Museum_20211202-5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "A large wooden sculpture on the lawn at the Hakone Open-Air Museum",
+  "credit": "Photo: Suicasmo / CC BY-SA 4.0 via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Hakone_Open-air_Museum_20211202-5.jpg",
+  "license": "CC BY-SA 4.0",
+  "modifiable": true,
+  "source": "commons",
+  "title": "Hakone Open-air Museum 20211202-5.jpg"
+ },
+ "img-gotemba-station": {
+  "file": "hakone-vs-kawaguchiko-img-gotemba-station.webp",
+  "query": "Gotemba Station",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Gotemba-Station_2022.jpg/1920px-Gotemba-Station_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Gotemba Station, where you change buses between Hakone and Kawaguchiko",
+  "credit": "Photo: Youcan80pedia / CC BY-SA 4.0 via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Gotemba-Station_2022.jpg",
+  "license": "CC BY-SA 4.0",
+  "modifiable": true,
+  "source": "commons",
+  "title": "Gotemba-Station 2022.jpg"
+ },
+ "featured": {
+  "file": "hakone-vs-kawaguchiko-featured-1920px-mount.webp",
+  "query": "Oishi Park",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Mount_Fuji_from_Oishi_Park.jpg/1920px-Mount_Fuji_from_Oishi_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Mt. Fuji above Lake Kawaguchi, seen from the north shore",
+  "credit": "Photo: Alpsdake / CC BY-SA 4.0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "Mt. Fuji above Lake Kawaguchi, seen from the north shore",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-lake-kawaguchi": {
+  "file": "hakone-vs-kawaguchiko-img-lake-kawaguchi-1920px-lake-.webp",
+  "query": "Lake Kawaguchi",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Lake_Kawaguchi_Panorama.jpg/1920px-Lake_Kawaguchi_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Boats on Lake Kawaguchi on a cloudy evening",
+  "credit": "Photo: DXR / CC BY-SA 3.0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "Boats on Lake Kawaguchi on a cloudy evening",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-hakone-ropeway-mount-fuji": {
+  "file": "hakone-vs-kawaguchiko-img-hakone-ropeway-mount-fuji-1920px-hakon.webp",
+  "query": "Hakone Ropeway Mount Fuji",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Hakone_Ropeway_trestles_20061230.jpg/1920px-Hakone_Ropeway_trestles_20061230.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Mt. Fuji in the distance, seen from the Hakone Ropeway area on a clear winter day",
+  "credit": "Photo: Ka23 13 / CC BY-SA 4.0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "Mt. Fuji in the distance, seen from the Hakone Ropeway area on a clear winter day",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-hakone-tozan-cable-car": {
+  "file": "hakone-vs-kawaguchiko-img-hakone-tozan-cable-car-1920px-hakon.webp",
+  "query": "Hakone Tozan Cable Car",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Hakone_Tozan_Cable_Line_01.jpg/1920px-Hakone_Tozan_Cable_Line_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "The steep track of the Hakone Tozan Cable Car above Gora, a good base with many ryokan",
+  "credit": "Photo: Σ64 / CC BY 3.0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "The steep track of the Hakone Tozan Cable Car above Gora, a good base with many ryokan",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-owakudani": {
+  "file": "hakone-vs-kawaguchiko-img-owakudani-1920px-mount.webp",
+  "query": "Owakudani",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Mount_Myojingatake_and_Owakudani_Station_from_Owakudani_Valley.JPG/1920px-Mount_Myojingatake_and_Owakudani_Station_from_Owakudani_Valley.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Visitors at the Owakudani viewing area in Hakone, with volcanic steam rising behind",
+  "credit": "Photo: そらみみ / CC BY-SA 3.0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "Visitors at the Owakudani viewing area in Hakone, with volcanic steam rising behind",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-chureito-pagoda": {
+  "file": "hakone-vs-kawaguchiko-img-chureito-pagoda-1920px-chure.webp",
+  "query": "Chureito Pagoda",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Chureito_Pagoda_and_Mount_Fuji_2023-03-07.jpg/1920px-Chureito_Pagoda_and_Mount_Fuji_2023-03-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Chureito Pagoda with Mt. Fuji behind it in Fujiyoshida",
+  "credit": "Photo: Stjepko Krehula / CC BY 4.0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "Chureito Pagoda with Mt. Fuji behind it in Fujiyoshida",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-kachi-kachi-ropeway": {
+  "file": "hakone-vs-kawaguchiko-img-kachi-kachi-ropeway-1920px-kachi.webp",
+  "query": "Kachi Kachi Ropeway",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Kachi_Kachi_Ropeway_%2816217350765%29.jpg/1920px-Kachi_Kachi_Ropeway_%2816217350765%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "The Mt. Fuji Panoramic Ropeway, also called the Kachi Kachi Ropeway, above Lake Kawaguchi",
+  "credit": "Photo: redlegsfan21 / CC BY-SA 2.0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "The Mt. Fuji Panoramic Ropeway, also called the Kachi Kachi Ropeway, above Lake Kawaguchi",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-hakone-tozan-railway": {
+  "file": "hakone-vs-kawaguchiko-img-hakone-tozan-railway-1920px-hakon.webp",
+  "query": "Hakone Tozan Railway",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Hakone_tozan_Railway_EMU_type_2000.JPG/1920px-Hakone_tozan_Railway_EMU_type_2000.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "A red Hakone Tozan Railway train at a snowy station on the line to Gora",
+  "credit": "Photo: toshinori baba / CC0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "A red Hakone Tozan Railway train at a snowy station on the line to Gora",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

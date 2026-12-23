@@ -1,0 +1,561 @@
+{
+ "site": "japanstaypicks",
+ "slug": "hakone-vs-kawaguchiko",
+ "title": "Hakone vs Kawaguchiko: Which Should You Pick for Onsen or Mt. Fuji?",
+ "type": "comparison",
+ "category": "itineraries",
+ "destination": "japan",
+ "keyword": "hakone vs kawaguchiko",
+ "checked": "2026-12-23",
+ "excerpt": "Hakone vs Kawaguchiko: pick Hakone for ryokan, onsen and museums, Kawaguchiko for big Mt. Fuji views. Travel times, costs, where to stay and how to do both.",
+ "summary": [
+  "Pick Hakone for a ryokan night with onsen, museums and a scenic loop of trains, ropeway and boat.",
+  "Pick Kawaguchiko if seeing Mt. Fuji up close is the point of the trip, ideally from November to February.",
+  "Doing both takes at least two nights. You change buses in Gotemba, and the two fares add up to ¥2,890."
+ ],
+ "cta": {
+  "label": "Compare ryokan in Gora, Hakone",
+  "search": "Gora, Hakone",
+  "button": "See ryokan in Gora",
+  "note": "Rooms with a private bath go first at weekends."
+ },
+ "featured": {
+  "query": "Oishi Park",
+  "alt": "Mt. Fuji above Lake Kawaguchi, seen from the north shore",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Mount_Fuji_from_Oishi_Park.jpg/1920px-Mount_Fuji_from_Oishi_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Photo: Alpsdake / CC BY-SA 4.0 via Wikimedia Commons"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>Hakone vs Kawaguchiko comes down to one question: do you want the ryokan or the mountain?</strong> Pick Hakone if you want a hot spring ryokan, art museums and a day of small trains, ropeways and boats. Pick Kawaguchiko if you want Mt. Fuji filling the view, close up, from the lakeside and even from your bed."
+  },
+  {
+   "t": "p",
+   "text": "For a first trip to Japan with one free night, I would choose Hakone. It still gives you a good day when Mt. Fuji hides behind clouds, which happens a lot. From December to February I would think harder about Kawaguchiko, because that is when the mountain shows itself most often."
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "Quick answer",
+   "text": "One night, first ryokan: Hakone. One night, Fuji photos, winter: Kawaguchiko. Two nights: one in each, Hakone first. Rain in the forecast: Hakone. Day trip from Tokyo only: Kawaguchiko on a clear day, Hakone on any other."
+  },
+  {
+   "t": "picks",
+   "title": "Short on time? Where we would book",
+   "items": [
+    {
+     "icon": "♨️",
+     "label": "Hakone, couples: private onsen, adults only",
+     "name": "Gora Onsen Setsugetsuka Bettei Suiun",
+     "url": "https://www.booking.com/hotel/jp/qiang-luo-wen-quan-xue-yue-hua-bie-di-cui-yun.html"
+    },
+    {
+     "icon": "💰",
+     "label": "Hakone, good value with a private onsen",
+     "name": "Hakone Kowakudani Onsen Mizunoto",
+     "url": "https://www.booking.com/hotel/jp/hakone-kowakudani-onsen-mizunoto.html"
+    },
+    {
+     "icon": "👨‍👩‍👧",
+     "label": "Hakone, families",
+     "name": "Hakone Kowakien Tenyu",
+     "url": "https://www.booking.com/hotel/jp/hakone-kowakien-tenyu.html"
+    },
+    {
+     "icon": "🏆",
+     "label": "Kawaguchiko, classic onsen ryokan",
+     "name": "Fujikawaguchiko Onsen Konanso",
+     "url": "https://www.booking.com/hotel/jp/konanso.html"
+    },
+    {
+     "icon": "🗻",
+     "label": "Kawaguchiko, Mt. Fuji from your futon",
+     "name": "Kawaguchiko Lakeside Hotel",
+     "url": "https://www.booking.com/hotel/jp/kawaguchiko-lakeside.html"
+    },
+    {
+     "icon": "💑",
+     "label": "Kawaguchiko, couples who want the view",
+     "name": "Mizno Hotel",
+     "url": "https://www.booking.com/hotel/jp/mizuno.html"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Hakone vs Kawaguchiko at a glance"
+  },
+  {
+   "t": "compare",
+   "title": "Hakone or Kawaguchiko?",
+   "items": [
+    {
+     "name": "Hakone",
+     "label": "Best for a ryokan night",
+     "best": true,
+     "search": "Hakone",
+     "specs": {
+      "Known for": "Onsen ryokan, museums, the loop",
+      "Mt. Fuji": "In the distance, on clear days",
+      "From Shinjuku": "About 80 min by Romancecar",
+      "In bad weather": "Museums and baths still work"
+     },
+     "pros": [
+      "Wide choice of ryokan with private baths",
+      "Plenty to do without a view",
+      "Direct train from Shinjuku"
+     ],
+     "cons": [
+      "Mt. Fuji is smaller and often hidden",
+      "Many changes of transport"
+     ],
+     "button": "See ryokan in Hakone"
+    },
+    {
+     "name": "Kawaguchiko",
+     "label": "Best for Mt. Fuji",
+     "search": "Fujikawaguchiko",
+     "specs": {
+      "Known for": "Mt. Fuji over the lake",
+      "Mt. Fuji": "Close and large, on clear days",
+      "From Shinjuku": "About 1 h 45 min by bus",
+      "In bad weather": "Much less to see"
+     },
+     "pros": [
+      "The classic Fuji photos",
+      "Hotel rooms that face the mountain",
+      "Cheap direct bus from Shinjuku"
+     ],
+     "cons": [
+      "A cloudy day hides the main sight",
+      "Few trains, and buses can hit traffic"
+     ],
+     "button": "See hotels in Kawaguchiko"
+    }
+   ]
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th></th><th>Hakone</th><th>Kawaguchiko</th></tr></thead><tbody><tr><td><strong>Direct from Shinjuku</strong></td><td>Romancecar, about 80 min, ¥2,470</td><td>Bus, about 1 h 45 min, ¥2,200 (¥2,000 online); or Fuji Excursion train, from 1 h 53 min, ¥4,200</td></tr><tr><td><strong>Local pass</strong></td><td>2-day Hakone Freepass, ¥6,000 from Odawara or ¥7,100 from Shinjuku</td><td>Sightseeing bus pass, ¥1,500 for 1 day or ¥2,000 for 2 days</td></tr><tr><td><strong>Ropeway</strong></td><td>Over the Owakudani volcanic valley</td><td>Mt. Fuji Panoramic Ropeway, ¥1,200 round trip</td></tr><tr><td><strong>Best months</strong></td><td>All year; autumn and winter for Fuji</td><td>November to February for Fuji</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "These are adult prices, one way for the trains and buses, from Odakyu, Fujikyu Bus, Fujikyu Railway and the ropeway company, checked in December 2026. The Kawaguchiko ropeway raised its round-trip fare to ¥1,200 on November 1, 2026, so older guides show less."
+  },
+  {
+   "t": "h2",
+   "text": "Which is better for seeing Mt. Fuji?"
+  },
+  {
+   "t": "p",
+   "text": "Kawaguchiko, and it is not close. The lake lies at the northern foot of the mountain, so on a clear day Mt. Fuji fills the sky behind the town. In Hakone you see it from farther away, as a white cone above the hills at the end of Lake Ashi."
+  },
+  {
+   "t": "img",
+   "query": "Lake Kawaguchi",
+   "alt": "Boats on Lake Kawaguchi on a cloudy evening",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Lake_Kawaguchi_Panorama.jpg/1920px-Lake_Kawaguchi_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: DXR / CC BY-SA 3.0 via Wikimedia Commons"
+  },
+  {
+   "t": "p",
+   "text": "The harder question is whether you will see it at all. Fuji City, on the south side of the mountain, writes down every morning at 8:00 whether the peak is visible. Its 2025 record is a good reality check:"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Month (2025)</th><th>Days the whole mountain was visible at 8:00</th><th>Share</th></tr></thead><tbody><tr><td>January</td><td>19 of 31</td><td>61%</td></tr><tr><td>February</td><td>22 of 28</td><td>79%</td></tr><tr><td>April</td><td>9 of 30</td><td>30%</td></tr><tr><td>June</td><td>2 of 30</td><td>7%</td></tr><tr><td>August</td><td>3 of 31</td><td>10%</td></tr><tr><td>October</td><td>10 of 31</td><td>32%</td></tr><tr><td>November</td><td>19 of 30</td><td>63%</td></tr><tr><td>December</td><td>19 of 31</td><td>61%</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "Over the whole year it was 136 days, or 37%. Your own odds by the lake or in Hakone will differ, because clouds do not sit evenly around the mountain. But the pattern is clear: winter is good, summer is a gamble. The city also found that 8:00 was better than noon or 16:00, so look early."
+  },
+  {
+   "t": "p",
+   "text": "This is why the season should decide for you. In June, July or August I would not build a trip around Mt. Fuji, and that makes Hakone the safer choice. In winter, Kawaguchiko earns its long bus ride."
+  },
+  {
+   "t": "tip",
+   "type": "warn",
+   "title": "Visiting Hakone in January or February 2027?",
+   "text": "The ropeway section with the best Fuji view, Owakudani to Togendai, is closed for inspection from January 12 to February 26, 2027. Replacement buses run, but you lose the view from the air. The Sounzan to Owakudani section is closed until December 24, 2026 (Hakone Navi)."
+  },
+  {
+   "t": "h3",
+   "text": "Where to see Mt. Fuji in Hakone"
+  },
+  {
+   "t": "p",
+   "text": "Hakone Navi, the official Hakone transport site, names Moto-Hakone port, the sightseeing boat, Onshi-Hakone Park, Owakudani and the Narukawa Art Museum among its best Fuji viewpoints. The museum is my favorite idea for a cold day: you look at the mountain through a window 50 meters long, next to a tea lounge."
+  },
+  {
+   "t": "img",
+   "query": "Hakone Ropeway Mount Fuji",
+   "alt": "Mt. Fuji in the distance, seen from the Hakone Ropeway area on a clear winter day",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Hakone_Ropeway_trestles_20061230.jpg/1920px-Hakone_Ropeway_trestles_20061230.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Ka23 13 / CC BY-SA 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "h2",
+   "text": "Which is better for onsen and ryokan?"
+  },
+  {
+   "t": "p",
+   "text": "Hakone. It has several separate hot spring areas, from the riverside inns of Hakone-Yumoto to the hillside of Gora and the shore of Lake Ashi, and many ryokan have rooms with their own open-air bath. If your picture of Japan is a yukata, a long dinner and a steaming bath, this is the easier place to find it."
+  },
+  {
+   "t": "img",
+   "query": "Hakone Tozan Cable Car",
+   "alt": "The steep track of the Hakone Tozan Cable Car above Gora, a good base with many ryokan",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Hakone_Tozan_Cable_Line_01.jpg/1920px-Hakone_Tozan_Cable_Line_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Σ64 / CC BY 3.0 via Wikimedia Commons"
+  },
+  {
+   "t": "p",
+   "text": "Start with our guide to <a href=\"/ryokan-with-private-onsen-hakone/\">Hakone ryokan with a private onsen</a>. If you have children, see the <a href=\"/hakone-ryokan-for-families/\">family ryokan in Hakone</a>, and if you have tattoos, the <a href=\"/tattoo-friendly-ryokan-hakone/\">tattoo-friendly ones</a>. For an anniversary, there is a <a href=\"/luxury-ryokan-hakone/\">luxury list</a> too."
+  },
+  {
+   "t": "p",
+   "text": "Kawaguchiko has good onsen ryokan as well, just fewer of them. There is also a catch that surprises many people. The hot spring hotels near the station are on the south shore, so their lake-view rooms look away from Mt. Fuji. For the mountain in your window, stay on the north or east shore and book a room with \"Mt. Fuji View\" in its name. Our <a href=\"/kawaguchiko-ryokan-mt-fuji-view/\">Kawaguchiko ryokan guide</a> tells you which room to choose at 14 places."
+  },
+  {
+   "t": "h2",
+   "text": "What is there to do in Hakone?"
+  },
+  {
+   "t": "p",
+   "text": "The classic day is the Hakone loop: a mountain train to Gora, a cable car, a ropeway over the steaming Owakudani valley, a boat across Lake Ashi and a bus back. The rides are half the fun. You are never on one for very long, and the view keeps changing."
+  },
+  {
+   "t": "img",
+   "query": "Owakudani",
+   "alt": "Visitors at the Owakudani viewing area in Hakone, with volcanic steam rising behind",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Mount_Myojingatake_and_Owakudani_Station_from_Owakudani_Valley.JPG/1920px-Mount_Myojingatake_and_Owakudani_Station_from_Owakudani_Valley.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: そらみみ / CC BY-SA 3.0 via Wikimedia Commons"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Hakone Open-Air Museum:</strong> large sculptures on green lawns, a Picasso pavilion and a hot spring foot bath. It is a 2-minute walk from Chokoku-no-Mori Station.",
+    "<strong>Owakudani:</strong> yellow rock, steam and black eggs boiled in the hot spring water.",
+    "<strong>Lake Ashi and Hakone Shrine:</strong> cross by boat, then walk to the red torii gate in the water.",
+    "<strong>More museums:</strong> the Pola Museum of Art and the Okada Museum of Art are the big names for a rainy day."
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Hakone Open-Air Museum",
+   "alt": "A large wooden sculpture on the lawn at the Hakone Open-Air Museum"
+  },
+  {
+   "t": "p",
+   "text": "One day covers the loop, but it is a full one. Our <a href=\"/hakone-itinerary-2-days/\">2-day Hakone itinerary</a> splits it around a ryokan night. The <a href=\"/hakone-freepass/\">Hakone Freepass guide</a> does the sums on the pass, which pays off only if you ride most of the loop."
+  },
+  {
+   "t": "tour",
+   "badge": "Hakone pass",
+   "name": "Hakone: Train Pass with Unlimited Rides and Activity Discounts",
+   "duration": "Check the days and start station on the listing",
+   "url": "https://www.getyourguide.com/hakone-l1875/hakone-train-pass-with-unlimited-rides-activity-discounts-t406510/",
+   "reasons": [
+    "Unlimited rides on Hakone transport",
+    "Discounts at sights around Hakone",
+    "Compare the price with Odakyu's before you pay"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "What is there to do in Kawaguchiko?"
+  },
+  {
+   "t": "p",
+   "text": "Almost everything here is a different place to look at Mt. Fuji from. That is wonderful on a clear day and a bit thin on a gray one. The sights are spread around the lake, and the Red Line sightseeing bus links the main ones from Kawaguchiko Station."
+  },
+  {
+   "t": "img",
+   "query": "Chureito Pagoda",
+   "alt": "Chureito Pagoda with Mt. Fuji behind it in Fujiyoshida",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Chureito_Pagoda_and_Mount_Fuji_2023-03-07.jpg/1920px-Chureito_Pagoda_and_Mount_Fuji_2023-03-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Stjepko Krehula / CC BY 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Chureito Pagoda:</strong> the red pagoda in front of Mt. Fuji. It is in the next town, Fujiyoshida, near Shimoyoshida Station, and you climb about 400 steps.",
+    "<strong>Oishi Park:</strong> a free flower garden on the north shore with the mountain across the water. Lavender blooms in early summer, and the round kochia bushes turn red in autumn.",
+    "<strong>Mt. Fuji Panoramic Ropeway:</strong> a short ride from the lakeside to a viewing deck. It stops in strong wind and may open late after snow, so check its website that morning.",
+    "<strong>The lakeside itself:</strong> walk or cycle the north shore early, when the water can be still enough for a reflection."
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Kachi Kachi Ropeway",
+   "alt": "The Mt. Fuji Panoramic Ropeway, also called the Kachi Kachi Ropeway, above Lake Kawaguchi",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Kachi_Kachi_Ropeway_%2816217350765%29.jpg/1920px-Kachi_Kachi_Ropeway_%2816217350765%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: redlegsfan21 / CC BY-SA 2.0 via Wikimedia Commons"
+  },
+  {
+   "t": "p",
+   "text": "If you want these places without planning buses, a day tour from Tokyo is a fair choice, mainly because Chureito Pagoda and Oishi Park are awkward to join up by public transport. Book one that you can cancel, then look at the forecast the day before."
+  },
+  {
+   "t": "tour",
+   "badge": "Kawaguchiko in a day",
+   "name": "Tokyo: Mt Fuji & Oishi Park & Lake Kawaguchi & Oshino Hakkai",
+   "duration": "Day tour from Tokyo; check the stops on the listing",
+   "url": "https://www.getyourguide.com/tokyo-l193/tokyo-mt-fujichureito-pagodalake-kawaguchioshino-hakkai-t792363/",
+   "reasons": [
+    "Lake Kawaguchi viewpoints without local buses",
+    "No hotel change needed",
+    "Check the cancellation terms and the forecast"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Which is easier to reach from Tokyo?"
+  },
+  {
+   "t": "p",
+   "text": "Hakone is quicker and more reliable. Kawaguchiko is cheaper by bus, but the bus shares the road with everybody else going to Mt. Fuji."
+  },
+  {
+   "t": "h3",
+   "text": "Tokyo to Hakone"
+  },
+  {
+   "t": "p",
+   "text": "The Odakyu Romancecar runs directly from Shinjuku to Hakone-Yumoto in about 80 minutes. It costs ¥2,470: a ¥1,270 fare plus a ¥1,200 seat ticket. From Tokyo Station, or with a Japan Rail Pass, take the Shinkansen to Odawara and change there. All the options are in our <a href=\"/tokyo-to-hakone/\">Tokyo to Hakone guide</a>."
+  },
+  {
+   "t": "img",
+   "query": "Hakone Tozan Railway",
+   "alt": "A red Hakone Tozan Railway train at a snowy station on the line to Gora",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Hakone_tozan_Railway_EMU_type_2000.JPG/1920px-Hakone_tozan_Railway_EMU_type_2000.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: toshinori baba / CC0 via Wikimedia Commons"
+  },
+  {
+   "t": "h3",
+   "text": "Tokyo to Kawaguchiko"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Highway bus:</strong> about 1 hour 45 minutes from the Shinjuku bus terminal, with more than 65 departures a day. Fujikyu Bus charges ¥2,200 at the counter and ¥2,000 online. You cannot buy a ticket on board.",
+    "<strong>Fuji Excursion train:</strong> from 1 hour 53 minutes, ¥4,200, no changes. There are only four round trips on a normal day, plus one extra on some dates, and every seat is reserved (Fujikyu Railway). A Japan Rail Pass covers only the JR part, as far as Otsuki."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "My choice would be the train on a Saturday or a holiday, when the roads are at their worst, and the bus on a weekday. If the train is full, do not worry: the bus is a normal way to go, not a second-best one."
+  },
+  {
+   "t": "h2",
+   "text": "Can you do both Hakone and Kawaguchiko?"
+  },
+  {
+   "t": "p",
+   "text": "Yes, with at least two nights. The two are close on the map, but there is a mountain in the way and no direct train. The usual route is two buses with a change at Gotemba Station:"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Togendai (Lake Ashi) to Gotemba Station:</strong> Odakyu Highway Bus, about 40 minutes, ¥1,080.",
+    "<strong>Gotemba Station to Kawaguchiko Station:</strong> Fujikyu bus, usually 70 to 100 minutes, ¥1,810. A few limited express buses take 50 minutes for ¥2,300, or ¥2,200 if you pay online first, and you must reserve a seat."
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Gotemba Station",
+   "alt": "Gotemba Station, where you change buses between Hakone and Kawaguchiko"
+  },
+  {
+   "t": "p",
+   "text": "That is ¥2,890 by regular bus. Allow about three hours with the wait in Gotemba. In the timetable that started on December 1, 2026, the last daily bus from Gotemba leaves at 19:05 and reaches Kawaguchiko at 20:15, but leave Hakone in the morning. You will want the afternoon light at the lake, and most ryokan serve dinner early."
+  },
+  {
+   "t": "h3",
+   "text": "A simple 3-day plan"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Day 1:</strong> Romancecar to Hakone-Yumoto, train up to the Open-Air Museum, then a ryokan in Gora with dinner and a bath.",
+    "<strong>Day 2:</strong> cable car and ropeway to Togendai, then the two buses to Kawaguchiko. Watch the sunset from the north shore.",
+    "<strong>Day 3:</strong> look for Mt. Fuji as soon as you wake up. See Oishi Park or Chureito Pagoda, then take the bus or train to Shinjuku."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Why Hakone first? Mt. Fuji is usually clearest in the morning, and this way you wake up beside it. You also get two chances at the view, one from each side. If the forecast is clear only on your first day, turn the plan around."
+  },
+  {
+   "t": "h3",
+   "text": "Is the Fuji Hakone Pass worth it?"
+  },
+  {
+   "t": "p",
+   "text": "Often not, for this route. The 3-day pass costs ¥11,100 for adults, according to Odakyu. It covers Hakone, the Fujikyu buses and trains around Mt. Fuji, and a round trip between Shinjuku and Odawara. But it does not cover the highway bus from Kawaguchiko to Shinjuku, and on a one-way trip you never use the train back from Odawara."
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Shinjuku, Hakone, Kawaguchiko, Shinjuku</th><th>With the Fuji Hakone Pass</th><th>Without it</th></tr></thead><tbody><tr><td>Shinjuku to Odawara by regular train</td><td>Included</td><td>¥910</td></tr><tr><td>Getting around Hakone</td><td>Included</td><td>¥6,000 (2-day Freepass from Odawara)</td></tr><tr><td>Togendai to Kawaguchiko by bus</td><td>Included</td><td>¥2,890</td></tr><tr><td>Kawaguchiko to Shinjuku by bus</td><td>¥2,200</td><td>¥2,200</td></tr><tr><td><strong>Total</strong></td><td><strong>¥13,300</strong></td><td><strong>¥12,000</strong></td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "The pass catches up if you also take a lot of local buses and trains around Kawaguchiko. A Romancecar seat is extra either way. You can buy the pass only in person, at the Odakyu Sightseeing Service Center in Shinjuku or Odawara."
+  },
+  {
+   "t": "h2",
+   "text": "Where to stay in Hakone and Kawaguchiko"
+  },
+  {
+   "t": "p",
+   "text": "In both places the area matters more than the hotel's star rating. These four are the ones I would compare first:"
+  },
+  {
+   "t": "compare",
+   "title": "Best areas to stay",
+   "items": [
+    {
+     "name": "Gora, Hakone",
+     "label": "Best for a first visit",
+     "best": true,
+     "search": "Gora, Hakone",
+     "specs": {
+      "Good for": "Museums and the loop",
+      "From Hakone-Yumoto": "About 40 min by mountain train"
+     },
+     "pros": [
+      "Many ryokan with private baths",
+      "Cable car starts here"
+     ],
+     "cons": [
+      "Steep streets",
+      "Quiet at night"
+     ],
+     "button": "See ryokan in Gora"
+    },
+    {
+     "name": "Hakone-Yumoto",
+     "label": "Best for a late arrival",
+     "search": "Hakone-Yumoto, Hakone",
+     "specs": {
+      "Good for": "One short night",
+      "From Shinjuku": "About 80 min, direct"
+     },
+     "pros": [
+      "No mountain train with bags",
+      "Shops and food by the station"
+     ],
+     "cons": [
+      "Far from Lake Ashi"
+     ],
+     "button": "See Hakone-Yumoto"
+    },
+    {
+     "name": "Kawaguchiko north shore",
+     "label": "Best for Fuji from bed",
+     "search": "Oishi Park, Fujikawaguchiko",
+     "specs": {
+      "Good for": "Rooms facing Mt. Fuji",
+      "From the station": "Bus, taxi or hotel shuttle"
+     },
+     "pros": [
+      "The mountain across the water",
+      "Near Oishi Park"
+     ],
+     "cons": [
+      "You need a bus, taxi or shuttle"
+     ],
+     "button": "See north shore hotels"
+    },
+    {
+     "name": "Around Kawaguchiko Station",
+     "label": "Best without a car",
+     "search": "Kawaguchiko Station",
+     "specs": {
+      "Good for": "Early buses and trains",
+      "From the station": "On foot"
+     },
+     "pros": [
+      "Easy with luggage",
+      "Onsen hotels near the lake"
+     ],
+     "cons": [
+      "Lake-view rooms face away from Fuji"
+     ],
+     "button": "See hotels near the station"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Which one should you choose?"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>First time in Japan, one night to spare:</strong> Hakone.",
+    "<strong>Couples who want a private bath:</strong> Hakone, in Gora.",
+    "<strong>Photographers, and anyone who dreams of Mt. Fuji:</strong> Kawaguchiko, two nights if you can, from November to February.",
+    "<strong>Families:</strong> Hakone for the trains, boats and the outdoor museum. Kawaguchiko if the children want the Fuji-Q Highland roller coasters.",
+    "<strong>Summer trips:</strong> Hakone. Treat any sight of Mt. Fuji as a bonus.",
+    "<strong>Going on to Kyoto or Osaka:</strong> Hakone, because the Shinkansen stops at Odawara.",
+    "<strong>A tight budget:</strong> Kawaguchiko. The bus is cheap and so is the local bus pass."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "If you still cannot decide, book Hakone with free cancellation and check the forecast a few days before. Just read the terms first, because the last free day differs a lot from one ryokan to the next."
+  },
+  {
+   "t": "tour",
+   "badge": "No time for a night away?",
+   "name": "Tokyo: Mt Fuji Tour, Hakone Ropeway, Owakudani and Lake Ashi",
+   "duration": "10 hours",
+   "url": "https://www.getyourguide.com/tokyo-l193/tokyo-mt-fuji-tour-hakone-ropeway-owakudani-lake-ashi-t1035544/",
+   "reasons": [
+    "Mt. Fuji and Hakone in one day from Tokyo",
+    "No train or bus changes to plan",
+    "A long day, so keep the evening free"
+   ]
+  },
+  {
+   "t": "faq",
+   "title": "Hakone vs Kawaguchiko: FAQ",
+   "items": [
+    {
+     "q": "Is Hakone or Kawaguchiko better for Mt. Fuji?",
+     "a": "Kawaguchiko. It is at the foot of the mountain, so the view is much larger. In Hakone you see Mt. Fuji from a distance, for example over Lake Ashi."
+    },
+    {
+     "q": "Is it better to stay in Hakone or Kawaguchiko?",
+     "a": "Stay in Hakone for a ryokan night with onsen and dinner, or if the weather looks poor. Stay in Kawaguchiko if you want to wake up to Mt. Fuji, and choose a room with \"Mt. Fuji View\" in its name."
+    },
+    {
+     "q": "How do I get from Hakone to Kawaguchiko?",
+     "a": "Take the Odakyu Highway Bus from Togendai to Gotemba Station (about 40 minutes, ¥1,080), then a Fujikyu bus to Kawaguchiko Station (usually 70 to 100 minutes, ¥1,810). Allow about three hours in all."
+    },
+    {
+     "q": "Can I visit Hakone and Kawaguchiko in one day?",
+     "a": "Only on a bus tour or with a car, and it will feel rushed. By public transport the trip between them takes most of a morning, so plan a night in each."
+    },
+    {
+     "q": "Is Kawaguchiko worth it if Mt. Fuji is not visible?",
+     "a": "Less so. Most sights there are viewpoints. If the forecast is cloudy for your whole stay, Hakone has more to do indoors."
+    },
+    {
+     "q": "What is the best month to see Mt. Fuji?",
+     "a": "The colder months, from November to February. In Fuji City's 2025 record, the whole mountain was visible at 8:00 on 22 days in February but only 2 days in June."
+    },
+    {
+     "q": "Can I do Kawaguchiko as a day trip from Tokyo?",
+     "a": "Yes. The bus from Shinjuku takes about 1 hour 45 minutes each way. Leave early, because the mountain is usually clearest in the morning, and book your return seat too."
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

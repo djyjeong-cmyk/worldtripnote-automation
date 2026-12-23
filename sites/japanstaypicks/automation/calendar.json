@@ -211,7 +211,12 @@
    "destination": "japan",
    "angle": "Onsen and museums vs Fuji views: who should pick which, doing both, where to stay in each",
    "tier": "support",
-   "status": "queued"
+   "status": "published",
+   "post_ids": [
+    514,
+    515
+   ],
+   "date": "2026-12-23"
   },
   {
    "keyword": "hakone day trip from tokyo",

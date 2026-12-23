@@ -1,0 +1,60 @@
+{
+ "media": {
+  "featured": {
+   "id": 1046,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/ktx-economy-vs-first-class-featured-1920px-korai.webp",
+   "w": 1920,
+   "h": 1280
+  },
+  "img-ktx-i-first-class": {
+   "id": 1047,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/ktx-economy-vs-first-class-img-ktx-i-first-class-1920px-ktx-i.webp",
+   "w": 1920,
+   "h": 1838
+  },
+  "img-ktx-sancheon-first-class": {
+   "id": 1048,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/ktx-economy-vs-first-class-img-ktx-sancheon-first-class-1920px-sanch.webp",
+   "w": 1920,
+   "h": 1440
+  },
+  "img-ktx-i-interior": {
+   "id": 1049,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/ktx-economy-vs-first-class-img-ktx-i-interior-1920px-ktx-i.webp",
+   "w": 1920,
+   "h": 1272
+  },
+  "img-ktx-eum-superior-class": {
+   "id": 1050,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/ktx-economy-vs-first-class-img-ktx-eum-superior-class-1920px-ktx-e.webp",
+   "w": 1920,
+   "h": 1440
+  },
+  "img-ktx-cheongryong-superior-class": {
+   "id": 1051,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/ktx-economy-vs-first-class-img-ktx-cheongryong-superior-class-1920px-ktx-c.webp",
+   "w": 1920,
+   "h": 1440
+  },
+  "img-busan-station": {
+   "id": 1052,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/ktx-economy-vs-first-class-img-busan-station-2928308.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "img-seoul-station": {
+   "id": 1053,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/ktx-economy-vs-first-class-img-seoul-station-3344100.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "img-haeundae-beach": {
+   "id": 1054,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/ktx-economy-vs-first-class-img-haeundae-beach-4141574.webp",
+   "w": 1280,
+   "h": 671
+  }
+ },
+ "translation_of_id": 1055,
+ "post_id": 1056
+}

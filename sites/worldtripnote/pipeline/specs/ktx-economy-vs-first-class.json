@@ -1,0 +1,545 @@
+{
+ "slug": "ktx-economy-vs-first-class",
+ "title": "KTX Economy vs First Class: Seats, Prices and When to Upgrade",
+ "type": "comparison",
+ "category": "transport",
+ "destination": "korea",
+ "keyword": "ktx economy vs first class",
+ "checked": "2026-12-22",
+ "excerpt": "KTX economy vs first class compared: official Korail fares, seat layouts, free snacks, the newer superior class, and when paying about 45% more is worth it.",
+ "summary": [
+  "First class costs about 45% more than economy: ₩78,900 instead of ₩54,400 from Seoul to Busan. Both arrive at the same time.",
+  "You pay for space: three seats per row instead of four, single seats for solo travelers, and water and small snacks on request.",
+  "The newest trains have superior class instead, for about 20% more on the Busan and Gangneung lines. For rides under two hours, economy is enough."
+ ],
+ "cta": {
+  "label": "Stay near Seoul Station before your train",
+  "search": "Seoul Station, Seoul",
+  "button": "See Seoul Station hotels",
+  "note": "Prices change daily; check your dates."
+ },
+ "featured": {
+  "query": "KTX-Cheongryong|KTX-청룡",
+  "alt": "A KTX-Cheongryong high-speed train passing Guro in Seoul",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Korail_KTX-Cheongryong%2C_Guro_%2820241103a%29_%2854220770284%29.jpg/1920px-Korail_KTX-Cheongryong%2C_Guro_%2820241103a%29_%2854220770284%29.jpg",
+  "credit": "Photo: Takeshi Aida / CC BY-SA 2.0 via Wikimedia Commons"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>KTX economy vs first class comes down to space: first class costs about 45% more, and you get a wider seat in a quieter car, not a faster train.</strong> From Seoul to Busan that means ₩78,900 instead of ₩54,400, according to Korail's fare table. For most trips I'd book economy, which Korail also calls standard class. I'd pay for first class if you're tall, traveling solo and want a seat with no neighbor, or can't stand riding backward."
+  },
+  {
+   "t": "p",
+   "text": "There's also a third class that many guides skip. The newest trains have no first class at all. They have superior class, which costs only about 20% more on the Busan and Gangneung lines. All fares and seat maps here come from Korail, the national rail operator, and were checked on December 22, 2026."
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "Quick answer",
+   "text": "Under two hours, book economy. Seoul to Busan with long legs, a laptop or a bad back, first class is a fair treat at ₩24,500 extra. Going to Gangneung? There's no first class on that line, so compare economy with superior class instead."
+  },
+  {
+   "t": "picks",
+   "title": "Which KTX seat for which traveler?",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "Best for most travelers",
+     "name": "KTX economy (standard class)",
+     "url": "https://www.korail.com/global/eng/main",
+     "partner": "Official site"
+    },
+    {
+     "icon": "💺",
+     "label": "Best for solo travelers and long legs",
+     "name": "KTX first class, single A seat",
+     "url": "https://www.korail.com/global/eng/main",
+     "partner": "Official site"
+    },
+    {
+     "icon": "🔌",
+     "label": "Best value upgrade",
+     "name": "Superior class on KTX-Eum or KTX-Cheongryong",
+     "url": "https://www.korail.com/global/eng/main",
+     "partner": "Official site"
+    },
+    {
+     "icon": "🏨",
+     "label": "Best base for an early train",
+     "name": "Hotels near Seoul Station",
+     "search": "Seoul Station, Seoul"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "KTX economy vs first class at a glance"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th></th><th>Economy (standard)</th><th>First class</th><th>Superior class</th></tr></thead><tbody><tr><td><strong>Seoul to Busan</strong></td><td>₩54,400</td><td>₩78,900</td><td>₩65,300</td></tr><tr><td><strong>Seats per row</strong></td><td>4 (2+2)</td><td>3 (1+2)</td><td>4 (2+2), rows farther apart</td></tr><tr><td><strong>Found on</strong></td><td>Every KTX</td><td>KTX and KTX-Sancheon</td><td>KTX-Eum and KTX-Cheongryong</td></tr><tr><td><strong>Which car</strong></td><td>All other cars</td><td>Cars 2 to 4 on KTX, car 3 on KTX-Sancheon</td><td>Car 1</td></tr><tr><td><strong>Faces forward</strong></td><td>Not always on the older KTX</td><td>Always</td><td>All seats face the same way on Korail's maps</td></tr><tr><td><strong>Extras</strong></td><td>None</td><td>Water and small snacks on request</td><td>Powered recline and a screen on KTX-Eum</td></tr></tbody></table><figcaption class=\"wp-element-caption\">Source: Korail fare table (from September 1, 2026), seat maps, FAQ and press releases. Checked December 22, 2026.</figcaption></figure>"
+  },
+  {
+   "t": "compare",
+   "title": "The three KTX classes side by side",
+   "items": [
+    {
+     "name": "Economy (standard)",
+     "label": "Best for most trips",
+     "best": true,
+     "url": "https://www.korail.com/global/eng/main",
+     "partner": "Official site",
+     "specs": {
+      "Seoul to Busan": "₩54,400",
+      "Layout": "2+2",
+      "Trains": "All KTX"
+     },
+     "pros": [
+      "Lowest fare",
+      "Most seats to choose from",
+      "Same arrival time"
+     ],
+     "cons": [
+      "Some seats face backward on older trains",
+      "Less legroom"
+     ],
+     "button": "Check trains on Korail"
+    },
+    {
+     "name": "First class",
+     "label": "Best for space",
+     "url": "https://www.korail.com/global/eng/main",
+     "partner": "Official site",
+     "specs": {
+      "Seoul to Busan": "₩78,900",
+      "Layout": "1+2",
+      "Trains": "KTX, KTX-Sancheon"
+     },
+     "pros": [
+      "Single seats for solo travelers",
+      "Every seat faces forward",
+      "Fewer people in the car"
+     ],
+     "cons": [
+      "About 45% more",
+      "Not on Gangneung trains"
+     ],
+     "button": "Check first class on Korail"
+    },
+    {
+     "name": "Superior class",
+     "label": "Best value upgrade",
+     "url": "https://www.korail.com/global/eng/main",
+     "partner": "Official site",
+     "specs": {
+      "Seoul to Busan": "₩65,300",
+      "Layout": "2+2",
+      "Trains": "KTX-Eum, KTX-Cheongryong"
+     },
+     "pros": [
+      "Only about 20% more on most lines",
+      "More space between rows"
+     ],
+     "cons": [
+      "No single seats",
+      "Few departures to Busan"
+     ],
+     "button": "Check superior class on Korail"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "How much more does KTX first class cost?"
+  },
+  {
+   "t": "p",
+   "text": "Korail builds a first class ticket from two parts: the normal fare plus a first class surcharge. The surcharge is about 45% of the fare on nearly every route, so the gap grows with distance. These are the one-way adult prices in Korail's current table."
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Route</th><th>Economy</th><th>First class</th><th>Difference</th></tr></thead><tbody><tr><td><strong>Seoul to Busan</strong></td><td>₩54,400</td><td>₩78,900</td><td>₩24,500</td></tr><tr><td><strong>Seoul to Gyeongju</strong></td><td>₩44,500</td><td>₩64,500</td><td>₩20,000</td></tr><tr><td><strong>Seoul to Dongdaegu (Daegu)</strong></td><td>₩39,000</td><td>₩56,600</td><td>₩17,600</td></tr><tr><td><strong>Seoul to Daejeon</strong></td><td>₩21,600</td><td>₩31,300</td><td>₩9,700</td></tr><tr><td><strong>Seoul to Pohang</strong></td><td>₩48,800</td><td>₩70,800</td><td>₩22,000</td></tr><tr><td><strong>Yongsan to Jeonju</strong></td><td>₩31,600</td><td>₩45,800</td><td>₩14,200</td></tr><tr><td><strong>Yongsan to Yeosu Expo</strong></td><td>₩45,400</td><td>₩65,800</td><td>₩20,400</td></tr><tr><td><strong>Suseo to Busan</strong></td><td>₩52,900</td><td>₩76,700</td><td>₩23,800</td></tr></tbody></table><figcaption class=\"wp-element-caption\">Korail KTX fare table, valid from September 1, 2026. Trains that take a slower route can cost less.</figcaption></figure>"
+  },
+  {
+   "t": "p",
+   "text": "Two things in that table matter for planning. First, KTX fares dropped by about 10% on average on September 1, 2026, when KTX and SRT merged. If a blog still shows ₩59,800 for economy or ₩83,700 for first class to Busan, it's out of date."
+  },
+  {
+   "t": "p",
+   "text": "Second, the route changes the price. Some Seoul to Busan trains run through Suwon on slower track. Korail lists those at ₩48,000 in economy and ₩68,600 in first class. If you want the wide seat and don't mind a longer ride, that's the cheapest way to get it."
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "The surcharge isn't covered if your train is late",
+   "text": "Korail pays back part of your ticket when a KTX runs 20 minutes or more late through its own fault: 12.5% at first, and up to 100% from two hours. That money is worked out on the fare only. Korail says the first class and superior surcharges are not included."
+  },
+  {
+   "t": "h2",
+   "text": "What you get in first class"
+  },
+  {
+   "t": "img",
+   "query": "KTX-I first class|KTX 특실",
+   "alt": "A single first class seat by the window on an older KTX train",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/KTX-I_first_01.jpg/1920px-KTX-I_first_01.jpg",
+   "credit": "Photo: Asacyan / CC BY-SA 4.0 via Wikimedia Commons",
+   "photo_crop": [
+    0,
+    0.3,
+    0,
+    0.06
+   ]
+  },
+  {
+   "t": "p",
+   "text": "The seat is the real reason to upgrade. First class has three seats across instead of four, with one seat on one side of the aisle and two on the other. Rows are farther apart, too. On the older KTX, one first class car holds just 25 to 35 people, while an economy car holds 55 to 60."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>A seat to yourself:</strong> on Korail's seat maps, the A seats are the singles. You get a window and an aisle at once, and no stranger next to you.",
+    "<strong>Always facing forward:</strong> Korail says every first class seat on the older KTX faces the direction of travel, both ways.",
+    "<strong>Water and snacks:</strong> Korail's FAQ lists bottled water, cookies, nuts, wet wipes, a sleep mask, newspapers and books. They're given on request, so ask. On the older KTX, you get the water yourself from machines in cars 3, 4 and 5.",
+    "<strong>A wake-up call:</strong> ask the attendant after you board, and they'll wake you about five minutes before your stop.",
+    "<strong>Power:</strong> on the KTX-Sancheon, Korail says every first class seat has an outlet. Bring a <a href=\"/korea-power-adapter/\">Korea power adapter</a>."
+   ]
+  },
+  {
+   "t": "img",
+   "query": "KTX-Sancheon first class|KTX-산천 특실",
+   "alt": "The first class car of a KTX-Sancheon train, with three seats per row",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Sancheon1st.JPG/1920px-Sancheon1st.JPG",
+   "credit": "Photo: 충북선 무궁화호 / CC BY-SA 3.0 via Wikimedia Commons"
+  },
+  {
+   "t": "p",
+   "text": "Now the honest part. This isn't airline business class. There's no meal, no lie-flat seat and no faster boarding line. You use the same platforms and arrive at the same minute as everyone else. I'd think of it as paying for elbow room and quiet, and nothing more."
+  },
+  {
+   "t": "h3",
+   "text": "Does first class include a lounge?"
+  },
+  {
+   "t": "p",
+   "text": "Don't upgrade for the lounge. Korail's membership lounges are at Yongsan, Dongdaegu and Busan stations. Korail's page says a same-day Korail ticket gets you in and doesn't ask for first class. Water, Wi-Fi and power outlets are free there, while coffee costs extra. Seoul Station isn't on Korail's current lounge list, even though older guides mention one."
+  },
+  {
+   "t": "h2",
+   "text": "What economy is like"
+  },
+  {
+   "t": "img",
+   "query": "KTX-I interior|KTX 일반실",
+   "alt": "The economy (standard class) car of an older KTX train, with two seats on each side",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/KTX-I_Interior%282nd_Class%29.jpg/1920px-KTX-I_Interior%282nd_Class%29.jpg",
+   "credit": "Photo: Minseong Kim (IMKSv) / CC BY-SA 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "p",
+   "text": "KTX economy is a normal, comfortable train seat. It has two seats on each side of the aisle, a fold-down table and a rack overhead for small bags. For a ride of one to three hours, I think it's all most people need."
+  },
+  {
+   "t": "p",
+   "text": "The one real catch is seat direction. On the older 20-car KTX, economy seats are fixed. Half the car faces one way and half the other, meeting at a table in the middle. So close to half of these seats ride backward. If that makes you queasy, you have three easy ways around it:"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Pick car 5 on the older KTX.</strong> Korail's seat map shows it as the one economy car where every seat faces forward, in both directions.",
+    "<strong>Choose a KTX-Sancheon.</strong> Korail says all its seats rotate. It also has 5 cm (2 inches) more economy legroom than the older KTX.",
+    "<strong>Check the seat map before paying.</strong> You choose your own seat on Korail's site, so look for the direction of travel first."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Those middle tables can be a plus. Four people can sit face to face, which works well for families and card games. If you're alone, skip those rows, because you'd share knee space with strangers."
+  },
+  {
+   "t": "h2",
+   "text": "Superior class: the upgrade most guides miss"
+  },
+  {
+   "t": "img",
+   "query": "KTX-Eum superior class|KTX-이음 우등실",
+   "alt": "The superior class car of a KTX-Eum train",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/KTX-EUM_First_Class%282021.01.26%29.jpg/1920px-KTX-EUM_First_Class%282021.01.26%29.jpg",
+   "credit": "Photo: 생각하는 나무 / CC BY-SA 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "p",
+   "text": "Korail's newest trains, the KTX-Eum and KTX-Cheongryong, have no first class. Car 1 is superior class instead, with 46 seats. It keeps the 2+2 layout, so you don't get a single seat, but the rows are clearly farther apart than in economy on Korail's seat maps."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Price:</strong> about 20% more than economy on most lines. Seoul to Busan is ₩65,300, and Seoul to Gangneung is ₩33,100 instead of ₩27,600.",
+    "<strong>On the KTX-Eum:</strong> Korail says superior seats recline electrically and have a touchscreen on the seat in front for browsing or YouTube.",
+    "<strong>But economy is good here, too:</strong> on the KTX-Eum, every seat has a wireless charger, a USB port, a power outlet and its own window.",
+    "<strong>Where it runs:</strong> in Korail's timetable from November 1, 2026, all Gangneung line trains are KTX-Eum."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "On the Busan line, superior class is rare. Korail's November timetable lists the KTX-Cheongryong on only two departures from Seoul Station: 8:30 a.m. every day, and 3:45 p.m. from Friday to Sunday. The afternoon one reaches Busan at 6:03 p.m., in 2 hours 18 minutes. If you're leaving on a weekend, it's my favorite deal on this page: one of the fastest trains and extra space for ₩10,900. Times can change, so check Korail for your date."
+  },
+  {
+   "t": "img",
+   "query": "KTX-Cheongryong superior class|KTX-청룡 우등실",
+   "alt": "Superior class seats on a KTX-Cheongryong train",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/KTX-Cheongnyong_Superior_Class%282024.05.01%29.jpg/1920px-KTX-Cheongnyong_Superior_Class%282024.05.01%29.jpg",
+   "credit": "Photo: 생각하는 나무 / CC BY-SA 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "h2",
+   "text": "Which destinations have first class?"
+  },
+  {
+   "t": "p",
+   "text": "The train type decides which upgrade you can buy, and the train type depends on the line. This is what Korail's November 2026 timetable shows for the cities most visitors go to."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Busan, Gyeongju and Daegu:</strong> first class on nearly every train. Only the few KTX-Cheongryong departures have superior class.",
+    "<strong>Jeonju and Yeosu:</strong> first class on all KTX trains. Yongsan to Jeonju is ₩45,800, or ₩14,200 more than economy.",
+    "<strong>Gwangju and Mokpo:</strong> mostly first class. Superior class on this line costs about 30% more than economy, not 20%, so it's a weaker deal.",
+    "<strong>Pohang:</strong> first class on all KTX trains.",
+    "<strong>Gangneung and Donghae:</strong> superior class only, because every train is a KTX-Eum.",
+    "<strong>Andong:</strong> superior class only. From Seoul it's ₩35,200, compared with ₩29,300 in economy."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "When is KTX first class worth it?"
+  },
+  {
+   "t": "p",
+   "text": "It depends on how long you sit and what bothers you on trains. Here's how I'd decide."
+  },
+  {
+   "t": "h3",
+   "text": "Worth it"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>You're traveling alone to Busan.</strong> A single A seat for two and a half hours costs ₩24,500 more, or roughly ₩10,000 an hour.",
+    "<strong>You're tall or have back or knee pain.</strong> The extra legroom is the biggest difference you'll feel.",
+    "<strong>You need to work or sleep.</strong> Fewer people means less noise and fewer interruptions.",
+    "<strong>Economy is sold out.</strong> On Friday evenings and holidays, a first class seat beats standing or waiting."
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "Not worth it"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Short hops.</strong> Seoul to Daejeon takes about an hour, so you've barely settled in.",
+    "<strong>Families.</strong> For four people to Busan and back, the upgrade adds ₩196,000 at adult prices. I'd put that toward a better hotel.",
+    "<strong>You're on a KTX-Eum or KTX-Cheongryong.</strong> Economy on these trains is already newer and better equipped.",
+    "<strong>You expect airline-style service.</strong> A bottle of water and some cookies won't feel like ₩24,500."
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Busan Station|부산역",
+   "alt": "Busan Station, the last stop for KTX trains from Seoul",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/08/2928308.jpg",
+   "credit": "Photo: Korea Tourism Organization / 부산관광공사"
+  },
+  {
+   "t": "h2",
+   "text": "How to book a first class seat"
+  },
+  {
+   "t": "p",
+   "text": "You choose the class while booking, not after. Korail's English site takes overseas credit cards, and seats go on sale two months ahead at 7:00 a.m. Korea time. Our <a href=\"/ktx-seoul-to-busan/\">KTX from Seoul to Busan guide</a> covers every step, plus refunds and stations."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Step 1:</strong> search your route on Korail and look at the train type. KTX and KTX-Sancheon have first class. KTX-Eum and KTX-Cheongryong have superior class.",
+    "<strong>Step 2:</strong> compare the prices shown for your train. The table above is a guide, but the booking screen is what counts.",
+    "<strong>Step 3:</strong> open the seat map. Solo travelers should look for an A seat in first class.",
+    "<strong>Step 4:</strong> book early for weekends. A KTX-Sancheon has only 30 to 33 first class seats."
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "First class with a Korea Rail Pass"
+  },
+  {
+   "t": "p",
+   "text": "The KORAIL PASS for foreign visitors covers economy seats. Korail says pass holders who book first class pay 50% of the first class seat price for that route. Look at the amount before you confirm. If you mostly want first class, normal tickets may be the simpler choice, so add up both."
+  },
+  {
+   "t": "h2",
+   "text": "Common mistakes when choosing a KTX seat"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Searching for first class to Gangneung.</strong> It doesn't exist on that line. Look for superior class.",
+    "<strong>Paying more to arrive sooner.</strong> Class has no effect on speed. Two trains on the same route can differ by 30 minutes or more, so compare arrival times first.",
+    "<strong>Skipping the seat map.</strong> If you let the system choose, you may get a backward seat on an older KTX.",
+    "<strong>Waiting to be served.</strong> First class water and snacks are for people who ask.",
+    "<strong>Trusting old prices.</strong> Any fare from before September 2026 is too high."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Where to stay for an easy train day"
+  },
+  {
+   "t": "p",
+   "text": "A hotel near the right station does more for your comfort than any seat upgrade. In Seoul, stay close to Seoul Station or on Line 4. In Busan, choose between the station and the beach. Our guides to <a href=\"/hotels-in-myeongdong/\">hotels in Myeongdong</a>, <a href=\"/where-to-stay-in-busan/\">where to stay in Busan</a> and <a href=\"/where-to-stay-in-gyeongju/\">where to stay in Gyeongju</a> have specific picks."
+  },
+  {
+   "t": "img",
+   "query": "Seoul Station|서울역",
+   "alt": "The wide road and bus stops in front of Seoul Station",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/00/3344100.jpg",
+   "credit": "Photo: Korea Tourism Organization / 안영관"
+  },
+  {
+   "t": "compare",
+   "title": "Good hotel areas for KTX travelers",
+   "items": [
+    {
+     "name": "Seoul Station",
+     "label": "Best for early trains",
+     "best": true,
+     "search": "Seoul Station, Seoul",
+     "specs": {
+      "Subway": "Lines 1 and 4, AREX",
+      "Good for": "KTX and airport trains"
+     },
+     "pros": [
+      "Walk to your train",
+      "Direct train to Incheon Airport"
+     ],
+     "cons": [
+      "Quiet in the evening"
+     ],
+     "button": "See Seoul Station hotels"
+    },
+    {
+     "name": "Myeongdong",
+     "label": "Best for first-timers",
+     "search": "Myeongdong, Seoul",
+     "specs": {
+      "Subway": "Line 4",
+      "Good for": "Shopping, street food"
+     },
+     "pros": [
+      "Two stops from Seoul Station",
+      "Central for sightseeing"
+     ],
+     "cons": [
+      "Crowded evenings"
+     ],
+     "button": "See Myeongdong hotels"
+    },
+    {
+     "name": "Busan Station and Nampo",
+     "label": "Best for late arrivals",
+     "search": "Busan Station, Busan",
+     "specs": {
+      "Subway": "Line 1",
+      "Good for": "Markets, early departures"
+     },
+     "pros": [
+      "No rush for your train back",
+      "Close to Jagalchi Market"
+     ],
+     "cons": [
+      "Far from the beaches"
+     ],
+     "button": "See Busan Station hotels"
+    },
+    {
+     "name": "Haeundae",
+     "label": "Best for the beach",
+     "search": "Haeundae Beach, Busan",
+     "specs": {
+      "Subway": "Line 2",
+      "Good for": "Sea views"
+     },
+     "pros": [
+      "Beach on your doorstep",
+      "Hotels in every price range"
+     ],
+     "cons": [
+      "Long subway ride from Busan Station"
+     ],
+     "button": "See Haeundae hotels"
+    },
+    {
+     "name": "Gyeongju",
+     "label": "Best stop on the way",
+     "search": "Gyeongju",
+     "specs": {
+      "Train": "KTX to Gyeongju Station",
+      "Good for": "Temples, royal tombs"
+     },
+     "pros": [
+      "On the Seoul to Busan line",
+      "Calm evenings"
+     ],
+     "cons": [
+      "The KTX station is outside the center"
+     ],
+     "button": "See Gyeongju hotels"
+    }
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Haeundae Beach|해운대해수욕장",
+   "alt": "Haeundae Beach and its high-rise skyline in Busan",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/74/4141574.jpg",
+   "credit": "Photo: Korea Tourism Organization / 송현우"
+  },
+  {
+   "t": "faq",
+   "title": "KTX economy vs first class FAQ",
+   "items": [
+    {
+     "q": "Is KTX first class worth it?",
+     "a": "For most people, no. Economy is comfortable for one to three hours. It's worth the extra money if you want a single seat, need more legroom or plan to work or sleep on the way to Busan."
+    },
+    {
+     "q": "What is the difference between KTX economy and first class?",
+     "a": "First class has three seats per row instead of four, more legroom, fewer people and free water and small snacks on request. The train, the speed and the stations are the same."
+    },
+    {
+     "q": "How much is KTX first class from Seoul to Busan?",
+     "a": "₩78,900 one way on the usual route, compared with ₩54,400 in economy, according to Korail's fare table from September 1, 2026. Trains that go through Suwon cost less but are slower."
+    },
+    {
+     "q": "Is there food in KTX first class?",
+     "a": "There's no meal. Korail's FAQ lists water, cookies and nuts on request. Buy a lunch box or coffee at the station before you board. You can eat at your seat."
+    },
+    {
+     "q": "What is superior class on the KTX?",
+     "a": "It's the upgrade on the newest trains, the KTX-Eum and KTX-Cheongryong, which have no first class. Seats are 2+2 with more space between rows. It costs about 20% more than economy on the Busan and Gangneung lines."
+    },
+    {
+     "q": "Do KTX seats face backward?",
+     "a": "Some economy seats on the older KTX do, because they can't rotate. First class seats and economy car 5 always face forward. On the KTX-Sancheon, all seats rotate."
+    },
+    {
+     "q": "Can I use the Korea Rail Pass in first class?",
+     "a": "Yes, for an extra fee. Korail charges pass holders 50% of the first class seat price for the route. Economy seats are included in the pass."
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

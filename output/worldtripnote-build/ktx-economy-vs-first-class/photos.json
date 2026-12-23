@@ -1,0 +1,137 @@
+{
+ "featured": {
+  "file": "ktx-economy-vs-first-class-featured-1920px-korai.webp",
+  "query": "KTX-Cheongryong|KTX-청룡",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Korail_KTX-Cheongryong%2C_Guro_%2820241103a%29_%2854220770284%29.jpg/1920px-Korail_KTX-Cheongryong%2C_Guro_%2820241103a%29_%2854220770284%29.jpg",
+  "alt": "A KTX-Cheongryong high-speed train passing Guro in Seoul",
+  "credit": "Photo: Takeshi Aida / CC BY-SA 2.0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "A KTX-Cheongryong high-speed train passing Guro in Seoul",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-ktx-i-first-class": {
+  "file": "ktx-economy-vs-first-class-img-ktx-i-first-class-1920px-ktx-i.webp",
+  "query": "KTX-I first class|KTX 특실",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/KTX-I_first_01.jpg/1920px-KTX-I_first_01.jpg",
+  "alt": "A single first class seat by the window on an older KTX train",
+  "credit": "Photo: Asacyan / CC BY-SA 4.0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "A single first class seat by the window on an older KTX train",
+  "crop": [
+   0.0,
+   0.3,
+   0.0,
+   0.06
+  ]
+ },
+ "img-ktx-sancheon-first-class": {
+  "file": "ktx-economy-vs-first-class-img-ktx-sancheon-first-class-1920px-sanch.webp",
+  "query": "KTX-Sancheon first class|KTX-산천 특실",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Sancheon1st.JPG/1920px-Sancheon1st.JPG",
+  "alt": "The first class car of a KTX-Sancheon train, with three seats per row",
+  "credit": "Photo: 충북선 무궁화호 / CC BY-SA 3.0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "The first class car of a KTX-Sancheon train, with three seats per row",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-ktx-i-interior": {
+  "file": "ktx-economy-vs-first-class-img-ktx-i-interior-1920px-ktx-i.webp",
+  "query": "KTX-I interior|KTX 일반실",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/KTX-I_Interior%282nd_Class%29.jpg/1920px-KTX-I_Interior%282nd_Class%29.jpg",
+  "alt": "The economy (standard class) car of an older KTX train, with two seats on each side",
+  "credit": "Photo: Minseong Kim (IMKSv) / CC BY-SA 4.0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "The economy (standard class) car of an older KTX train, with two seats on each side",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-ktx-eum-superior-class": {
+  "file": "ktx-economy-vs-first-class-img-ktx-eum-superior-class-1920px-ktx-e.webp",
+  "query": "KTX-Eum superior class|KTX-이음 우등실",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/KTX-EUM_First_Class%282021.01.26%29.jpg/1920px-KTX-EUM_First_Class%282021.01.26%29.jpg",
+  "alt": "The superior class car of a KTX-Eum train",
+  "credit": "Photo: 생각하는 나무 / CC BY-SA 4.0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "The superior class car of a KTX-Eum train",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-ktx-cheongryong-superior-class": {
+  "file": "ktx-economy-vs-first-class-img-ktx-cheongryong-superior-class-1920px-ktx-c.webp",
+  "query": "KTX-Cheongryong superior class|KTX-청룡 우등실",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/KTX-Cheongnyong_Superior_Class%282024.05.01%29.jpg/1920px-KTX-Cheongnyong_Superior_Class%282024.05.01%29.jpg",
+  "alt": "Superior class seats on a KTX-Cheongryong train",
+  "credit": "Photo: 생각하는 나무 / CC BY-SA 4.0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "Superior class seats on a KTX-Cheongryong train",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-busan-station": {
+  "file": "ktx-economy-vs-first-class-img-busan-station-2928308.webp",
+  "query": "Busan Station|부산역",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/08/2928308.jpg",
+  "alt": "Busan Station, the last stop for KTX trains from Seoul",
+  "credit": "Photo: Korea Tourism Organization / 부산관광공사",
+  "source": "chosen",
+  "title": "Busan Station, the last stop for KTX trains from Seoul",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-seoul-station": {
+  "file": "ktx-economy-vs-first-class-img-seoul-station-3344100.webp",
+  "query": "Seoul Station|서울역",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/00/3344100.jpg",
+  "alt": "The wide road and bus stops in front of Seoul Station",
+  "credit": "Photo: Korea Tourism Organization / 안영관",
+  "source": "chosen",
+  "title": "The wide road and bus stops in front of Seoul Station",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-haeundae-beach": {
+  "file": "ktx-economy-vs-first-class-img-haeundae-beach-4141574.webp",
+  "query": "Haeundae Beach|해운대해수욕장",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/74/4141574.jpg",
+  "alt": "Haeundae Beach and its high-rise skyline in Busan",
+  "credit": "Photo: Korea Tourism Organization / 송현우",
+  "source": "chosen",
+  "title": "Haeundae Beach and its high-rise skyline in Busan",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

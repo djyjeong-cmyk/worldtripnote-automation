@@ -1,0 +1,548 @@
+{
+ "slug": "ktx-economy-vs-first-class-zh-tw",
+ "title": "KTX特室值得嗎？一般室、特室、優等室票價與座位比較",
+ "type": "comparison",
+ "category": "transport",
+ "destination": "korea",
+ "keyword": "KTX 特室 一般室 差別",
+ "checked": "2026-12-22",
+ "excerpt": "KTX一般室和特室差在哪？整理Korail官方最新票價、座位圖、免費水和點心、新車的優等室，以及什麼情況值得多付約45%升等特室。",
+ "summary": [
+  "特室比一般室貴約45%，首爾到釜山₩78,900（約NT$1,810），一般室₩54,400（約NT$1,250），抵達時間一樣。",
+  "多付的錢買的是空間：一排3個座位，有適合獨旅的單人座，也可以免費索取水和小點心。",
+  "最新列車改設優等室，釜山線和江陵線只貴約20%。車程兩小時以內，一般室就夠了。"
+ ],
+ "cta": {
+  "label": "搭車前一晚住首爾站附近",
+  "search": "Seoul Station, Seoul",
+  "button": "看首爾站飯店",
+  "note": "房價每天變動，請輸入日期查看。"
+ },
+ "featured": {
+  "query": "KTX-Cheongryong|KTX-청룡",
+  "alt": "行經首爾九老一帶的KTX-青龍列車",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Korail_KTX-Cheongryong%2C_Guro_%2820241103a%29_%2854220770284%29.jpg/1920px-Korail_KTX-Cheongryong%2C_Guro_%2820241103a%29_%2854220770284%29.jpg",
+  "credit": "Photo: Takeshi Aida / CC BY-SA 2.0 via Wikimedia Commons"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>KTX一般室和特室的差別，說穿了就是「空間」：特室貴約45%，座位更寬、車廂更安靜，但不會比較快到。</strong>依韓國鐵道公社（Korail）的票價表，首爾到釜山一般室₩54,400（約NT$1,250），特室₩78,900（約NT$1,810）。你可以把它想成台灣高鐵的標準車廂和商務車廂。大多數人我會建議買一般室；如果你個子高、一個人旅行想要旁邊沒人，或是不能坐反向座位，才值得加錢坐特室。"
+  },
+  {
+   "t": "p",
+   "text": "另外還有很多攻略沒提到的第三種車廂。最新的列車沒有特室，改成「優等室（우등실）」，釜山線和江陵線只比一般室貴約20%。本文的票價和座位圖都來自Korail官方資料，於2026年12月22日確認。台幣以1,000韓元約NT$23估算，僅供參考。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "快速解答",
+   "text": "車程兩小時以內，買一般室就好。首爾到釜山如果想要腿部空間、想工作或腰不好，多付₩24,500（約NT$560）坐特室很合理。去江陵的路線沒有特室，請比較一般室和優等室。"
+  },
+  {
+   "t": "picks",
+   "title": "KTX座位怎麼選？",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "大多數旅客",
+     "name": "KTX一般室",
+     "url": "https://www.korail.com/global/tw/main",
+     "partner": "官方網站"
+    },
+    {
+     "icon": "💺",
+     "label": "一個人旅行、需要腿部空間",
+     "name": "KTX特室單人座（A座）",
+     "url": "https://www.korail.com/global/tw/main",
+     "partner": "官方網站"
+    },
+    {
+     "icon": "🔌",
+     "label": "最划算的升等",
+     "name": "KTX-Eum或KTX-青龍的優等室",
+     "url": "https://www.korail.com/global/tw/main",
+     "partner": "官方網站"
+    },
+    {
+     "icon": "🏨",
+     "label": "要搭早班車",
+     "name": "首爾站附近的飯店",
+     "search": "Seoul Station, Seoul",
+     "partner": "Booking.com"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "KTX一般室、特室比較表"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th></th><th>一般室</th><th>特室</th><th>優等室</th></tr></thead><tbody><tr><td><strong>首爾到釜山</strong></td><td>₩54,400（約NT$1,250）</td><td>₩78,900（約NT$1,810）</td><td>₩65,300（約NT$1,500）</td></tr><tr><td><strong>座位排列</strong></td><td>一排4座（2+2）</td><td>一排3座（1+2）</td><td>一排4座（2+2），前後較寬</td></tr><tr><td><strong>哪些列車有</strong></td><td>所有KTX</td><td>KTX、KTX-山川</td><td>KTX-Eum、KTX-青龍</td></tr><tr><td><strong>車廂</strong></td><td>其餘車廂</td><td>KTX在2到4號車，KTX-山川在3號車</td><td>1號車</td></tr><tr><td><strong>座位方向</strong></td><td>舊型KTX有反向座位</td><td>全部朝前</td><td>座位圖上全部同向</td></tr><tr><td><strong>服務</strong></td><td>無</td><td>可索取瓶裝水和小點心</td><td>KTX-Eum有電動椅背和螢幕</td></tr></tbody></table><figcaption class=\"wp-element-caption\">資料來源：Korail票價表（2026年9月1日起）、座位圖、常見問題與新聞稿。2026年12月22日確認。</figcaption></figure>"
+  },
+  {
+   "t": "compare",
+   "title": "KTX三種車廂並排比較",
+   "items": [
+    {
+     "name": "一般室",
+     "label": "大多數行程首選",
+     "best": true,
+     "url": "https://www.korail.com/global/tw/main",
+     "partner": "官方網站",
+     "specs": {
+      "首爾到釜山": "₩54,400（約NT$1,250）",
+      "座位排列": "2+2",
+      "列車": "所有KTX"
+     },
+     "pros": [
+      "票價最低",
+      "座位選擇最多",
+      "抵達時間一樣"
+     ],
+     "cons": [
+      "舊型列車有反向座位",
+      "腿部空間較小"
+     ],
+     "button": "到Korail查班次"
+    },
+    {
+     "name": "特室",
+     "label": "最寬敞",
+     "url": "https://www.korail.com/global/tw/main",
+     "partner": "官方網站",
+     "specs": {
+      "首爾到釜山": "₩78,900（約NT$1,810）",
+      "座位排列": "1+2",
+      "列車": "KTX、KTX-山川"
+     },
+     "pros": [
+      "有適合獨旅的單人座",
+      "座位全部朝前",
+      "車廂人數較少"
+     ],
+     "cons": [
+      "貴約45%",
+      "江陵線沒有"
+     ],
+     "button": "到Korail查特室"
+    },
+    {
+     "name": "優等室",
+     "label": "升等最划算",
+     "url": "https://www.korail.com/global/tw/main",
+     "partner": "官方網站",
+     "specs": {
+      "首爾到釜山": "₩65,300（約NT$1,500）",
+      "座位排列": "2+2",
+      "列車": "KTX-Eum、KTX-青龍"
+     },
+     "pros": [
+      "多數路線只貴約20%",
+      "前後排距較寬"
+     ],
+     "cons": [
+      "沒有單人座",
+      "往釜山的班次很少"
+     ],
+     "button": "到Korail查優等室"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "KTX特室票價貴多少？"
+  },
+  {
+   "t": "p",
+   "text": "特室車票由兩部分組成：基本票價，加上特室費用。幾乎每條路線的特室費用都是票價的45%左右，所以距離越遠，價差越大。以下是Korail目前的成人單程票價。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>路線</th><th>一般室</th><th>特室</th><th>價差</th></tr></thead><tbody><tr><td><strong>首爾到釜山</strong></td><td>₩54,400（約NT$1,250）</td><td>₩78,900（約NT$1,810）</td><td>₩24,500（約NT$560）</td></tr><tr><td><strong>首爾到慶州</strong></td><td>₩44,500（約NT$1,020）</td><td>₩64,500（約NT$1,480）</td><td>₩20,000（約NT$460）</td></tr><tr><td><strong>首爾到東大邱（大邱）</strong></td><td>₩39,000（約NT$900）</td><td>₩56,600（約NT$1,300）</td><td>₩17,600（約NT$400）</td></tr><tr><td><strong>首爾到大田</strong></td><td>₩21,600（約NT$500）</td><td>₩31,300（約NT$720）</td><td>₩9,700（約NT$220）</td></tr><tr><td><strong>首爾到浦項</strong></td><td>₩48,800（約NT$1,120）</td><td>₩70,800（約NT$1,630）</td><td>₩22,000（約NT$510）</td></tr><tr><td><strong>龍山到全州</strong></td><td>₩31,600（約NT$730）</td><td>₩45,800（約NT$1,050）</td><td>₩14,200（約NT$330）</td></tr><tr><td><strong>龍山到麗水世博</strong></td><td>₩45,400（約NT$1,040）</td><td>₩65,800（約NT$1,510）</td><td>₩20,400（約NT$470）</td></tr><tr><td><strong>水西到釜山</strong></td><td>₩52,900（約NT$1,220）</td><td>₩76,700（約NT$1,760）</td><td>₩23,800（約NT$550）</td></tr></tbody></table><figcaption class=\"wp-element-caption\">Korail KTX票價表，2026年9月1日起適用。走較慢路線的班次可能更便宜。</figcaption></figure>"
+  },
+  {
+   "t": "p",
+   "text": "看這張表有兩個重點。第一，KTX和SRT在2026年9月1日整合後，票價平均降了約10%。如果文章還寫到釜山一般室₩59,800、特室₩83,700，就是舊資料。"
+  },
+  {
+   "t": "p",
+   "text": "第二，走的路線不同，票價也不同。有些首爾到釜山的班次會走較慢的軌道，經過水原，一般室₩48,000（約NT$1,100）、特室₩68,600（約NT$1,580）。如果想坐寬敞座位又不趕時間，這是最便宜的特室坐法。"
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "列車誤點時，特室費用不會賠",
+   "text": "因為Korail的責任造成KTX誤點20分鐘以上，會依時間退還票價的12.5%起，兩小時以上最高100%。但只用基本票價計算，Korail註明特室和優等室的加價部分不包含在內。"
+  },
+  {
+   "t": "h2",
+   "text": "特室有哪些服務？"
+  },
+  {
+   "t": "img",
+   "query": "KTX-I first class|KTX 특실",
+   "alt": "舊型KTX特室靠窗的單人座",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/KTX-I_first_01.jpg/1920px-KTX-I_first_01.jpg",
+   "credit": "Photo: Asacyan / CC BY-SA 4.0 via Wikimedia Commons",
+   "photo_crop": [
+    0,
+    0.3,
+    0,
+    0.06
+   ]
+  },
+  {
+   "t": "p",
+   "text": "升等最主要的理由就是座位。特室一排只有3個座位，走道一邊是單人座，另一邊是雙人座，前後排距也比較寬。以舊型KTX來說，一節一般室有55到60個座位，一節特室只有25到35個。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>旁邊沒有人：</strong>在Korail的座位圖上，A座就是單人座。靠窗又靠走道，不用跟陌生人比鄰而坐。",
+    "<strong>一定朝前：</strong>Korail標示，舊型KTX的特室不論去程回程，座位全部朝行進方向。",
+    "<strong>水和點心：</strong>Korail常見問題列出瓶裝水、餅乾、堅果、濕紙巾、眼罩、報紙和書籍。這些要主動索取才會提供。舊型KTX的水，要到3、4、5號車的機器自己拿。",
+    "<strong>叫醒服務：</strong>上車後跟服務人員說一聲，到站前約5分鐘會來叫你。",
+    "<strong>插座：</strong>KTX-山川的特室每個座位都有插座。韓國插座是220V圓孔，記得帶<a href=\"/zh-tw/korea-power-adapter/\">韓國轉接頭</a>。"
+   ]
+  },
+  {
+   "t": "img",
+   "query": "KTX-Sancheon first class|KTX-산천 특실",
+   "alt": "KTX-山川的特室車廂，一排3個座位",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Sancheon1st.JPG/1920px-Sancheon1st.JPG",
+   "credit": "Photo: 충북선 무궁화호 / CC BY-SA 3.0 via Wikimedia Commons"
+  },
+  {
+   "t": "p",
+   "text": "老實說，這不是飛機的商務艙。沒有供餐，座椅不能躺平，也沒有優先上車。月台一樣，抵達時間也一樣。我會把它當成花錢買空間和安靜，除此之外不用期待太多。"
+  },
+  {
+   "t": "h3",
+   "text": "坐特室可以用貴賓室嗎？"
+  },
+  {
+   "t": "p",
+   "text": "不需要為了貴賓室升等。Korail的會員貴賓室在龍山、東大邱和釜山三站。官網寫明持當日Korail車票就能進入，沒有要求特室。水、Wi-Fi和插座免費，咖啡要另外付費。首爾站目前不在名單上，舊文章提到的資訊請留意。"
+  },
+  {
+   "t": "h2",
+   "text": "一般室坐起來怎麼樣？"
+  },
+  {
+   "t": "img",
+   "query": "KTX-I interior|KTX 일반실",
+   "alt": "舊型KTX的一般室，走道兩側各有兩個座位",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/KTX-I_Interior%282nd_Class%29.jpg/1920px-KTX-I_Interior%282nd_Class%29.jpg",
+   "credit": "Photo: Minseong Kim (IMKSv) / CC BY-SA 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "p",
+   "text": "一般室就是普通舒適的列車座位：走道兩側各兩個座位，有折疊小桌板，上方可以放小件行李。一到三小時的車程，我覺得大多數人坐這個就夠了。"
+  },
+  {
+   "t": "p",
+   "text": "唯一要注意的是座位方向。和台灣高鐵不同，20節編組的舊型KTX，一般室座椅不能旋轉。車廂一半朝前、一半朝後，在中間的桌子相對。也就是說，將近一半的座位會倒著走。容易暈車的人，可以這樣避開："
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>舊型KTX選5號車。</strong>Korail座位圖顯示，這是唯一去程回程都全部朝前的一般室。",
+    "<strong>選KTX-山川。</strong>Korail說它的座椅全部可以旋轉，一般室的腿部空間也比舊型多5公分。",
+    "<strong>付款前先看座位圖。</strong>在官網可以自己選位，先確認行進方向再決定。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "中間的桌子座位也有好處。四個人可以面對面坐，很適合家庭或朋友同行。如果是一個人，就避開這幾排，不然會跟陌生人膝蓋碰膝蓋。"
+  },
+  {
+   "t": "h2",
+   "text": "很多攻略沒提到的優等室"
+  },
+  {
+   "t": "img",
+   "query": "KTX-Eum superior class|KTX-이음 우등실",
+   "alt": "KTX-Eum的優等室車廂",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/KTX-EUM_First_Class%282021.01.26%29.jpg/1920px-KTX-EUM_First_Class%282021.01.26%29.jpg",
+   "credit": "Photo: 생각하는 나무 / CC BY-SA 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "p",
+   "text": "Korail最新的KTX-Eum和KTX-青龍沒有特室，1號車改為46個座位的優等室。座位一樣是2+2，所以沒有單人座，但從座位圖可以看出，前後排距明顯比一般室寬。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>票價：</strong>多數路線比一般室貴約20%。首爾到釜山₩65,300（約NT$1,500）；首爾到江陵₩33,100（約NT$760），一般室則是₩27,600（約NT$630）。",
+    "<strong>KTX-Eum優等室：</strong>Korail說椅背可以電動調整，前座椅背有觸控螢幕，能上網或看YouTube。",
+    "<strong>一般室也很好坐：</strong>KTX-Eum每個座位都有無線充電、USB孔、插座和自己的窗戶。",
+    "<strong>行駛路線：</strong>依Korail 2026年11月1日起的時刻表，江陵線全部是KTX-Eum。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "釜山線的優等室很少見。依11月起的時刻表，從首爾站出發的KTX-青龍只有兩班：每天08:30，以及週五到週日的15:45。下午這班18:03抵達釜山，只要2小時18分。如果剛好週末移動，這是我在本文最推薦的選擇：速度最快的一級班次，多付₩10,900（約NT$250）就有更寬的座位。時刻可能調整，請到Korail確認你的日期。"
+  },
+  {
+   "t": "img",
+   "query": "KTX-Cheongryong superior class|KTX-청룡 우등실",
+   "alt": "KTX-青龍的優等室座位",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/KTX-Cheongnyong_Superior_Class%282024.05.01%29.jpg/1920px-KTX-Cheongnyong_Superior_Class%282024.05.01%29.jpg",
+   "credit": "Photo: 생각하는 나무 / CC BY-SA 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "h2",
+   "text": "哪些目的地有特室？"
+  },
+  {
+   "t": "p",
+   "text": "能買哪種升等車廂，要看列車種類，而列車種類取決於路線。以下依Korail 2026年11月起的時刻表，整理旅客常去的城市。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>釜山、慶州、大邱：</strong>幾乎每班都有特室，只有少數KTX-青龍是優等室。",
+    "<strong>全州、麗水：</strong>所有KTX都有特室。龍山到全州特室₩45,800（約NT$1,050），比一般室貴₩14,200（約NT$330）。",
+    "<strong>光州、木浦：</strong>大多是特室。這條線的優等室比一般室貴約30%，不是20%，沒那麼划算。",
+    "<strong>浦項：</strong>所有KTX都有特室。",
+    "<strong>江陵、東海：</strong>全部是KTX-Eum，所以只有優等室。",
+    "<strong>安東：</strong>同樣只有優等室。從首爾出發₩35,200（約NT$810），一般室₩29,300（約NT$670）。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "什麼時候值得坐KTX特室？"
+  },
+  {
+   "t": "p",
+   "text": "看你要坐多久，以及搭車時最在意什麼。我會這樣判斷。"
+  },
+  {
+   "t": "h3",
+   "text": "值得升等"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>一個人去釜山。</strong>大約兩個半小時坐單人A座，多付₩24,500（約NT$560），平均一小時不到NT$230。",
+    "<strong>個子高，或腰、膝蓋不舒服。</strong>腿部空間是最有感的差別。",
+    "<strong>想工作或補眠。</strong>人少，聲音和走動也少。",
+    "<strong>一般室賣完了。</strong>週五晚上和連假，坐特室總比站著或等下一班好。"
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "坐一般室就好"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>短程。</strong>首爾到大田大約一小時，剛坐穩就到了。",
+    "<strong>全家出遊。</strong>四個人來回釜山，以成人票計算要多付₩196,000（約NT$4,510）。我會把這筆錢拿去住好一點的飯店。",
+    "<strong>搭KTX-Eum或KTX-青龍。</strong>這兩種車的一般室本來就比較新、設備比較好。",
+    "<strong>期待像飛機一樣的服務。</strong>一瓶水和幾片餅乾，很難讓人覺得值回價差。"
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Busan Station|부산역",
+   "alt": "首爾出發的KTX終點站：釜山站",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/08/2928308.jpg",
+   "credit": "Photo: Korea Tourism Organization / 부산관광공사"
+  },
+  {
+   "t": "h2",
+   "text": "怎麼訂KTX特室？"
+  },
+  {
+   "t": "p",
+   "text": "車廂等級是在訂票時選的。Korail官網有繁體中文，可以刷海外信用卡，搭車日兩個月前的韓國時間早上7:00（台灣時間早上6:00）開賣。完整步驟、退票規定和車站選擇，請看我們的<a href=\"/zh-tw/ktx-seoul-to-busan/\">首爾到釜山KTX攻略</a>。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>步驟1：</strong>在Korail搜尋路線，先看列車種類。KTX和KTX-山川有特室，KTX-Eum和KTX-青龍有優等室。",
+    "<strong>步驟2：</strong>比較該班次顯示的票價。上面的表是參考，實際以訂票畫面為準。",
+    "<strong>步驟3：</strong>打開座位圖。一個人旅行就找特室的A座。",
+    "<strong>步驟4：</strong>週末要早點訂，KTX-山川的特室只有30到33個座位。"
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "用韓國鐵路通行證可以坐特室嗎？"
+  },
+  {
+   "t": "p",
+   "text": "外國旅客專用的KORAIL PASS包含的是一般室。Korail說明，持通行證訂特室，要付該路線特室票價的50%。確認前請先看清楚金額。如果你主要想坐特室，直接買一般車票可能更單純，兩種都算算看再決定。"
+  },
+  {
+   "t": "h2",
+   "text": "選KTX座位常犯的錯"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>去江陵還在找特室。</strong>這條路線沒有特室，請找優等室。",
+    "<strong>以為特室比較快到。</strong>車廂等級和速度無關。同一條路線的不同班次可能差30分鐘以上，先比較抵達時間。",
+    "<strong>不看座位圖就訂。</strong>讓系統自動選位，在舊型KTX上可能會坐到反向座位。",
+    "<strong>等人送點心來。</strong>特室的水和點心要主動索取。",
+    "<strong>相信舊票價。</strong>2026年9月以前的票價都比現在高。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "搭KTX住哪裡最方便？"
+  },
+  {
+   "t": "p",
+   "text": "住在對的車站附近，比升等座位更能讓旅程輕鬆。在首爾，選首爾站周邊或地鐵4號線沿線；在釜山，就看你想靠近車站還是海邊。飯店推薦可以看<a href=\"/zh-tw/hotels-in-myeongdong/\">明洞飯店</a>、<a href=\"/zh-tw/where-to-stay-in-busan/\">釜山住宿區域</a>和<a href=\"/zh-tw/where-to-stay-in-gyeongju/\">慶州住宿區域</a>。"
+  },
+  {
+   "t": "img",
+   "query": "Seoul Station|서울역",
+   "alt": "首爾站前的寬闊馬路和公車站",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/00/3344100.jpg",
+   "credit": "Photo: Korea Tourism Organization / 안영관"
+  },
+  {
+   "t": "compare",
+   "title": "適合搭KTX旅客的住宿區域",
+   "items": [
+    {
+     "name": "首爾站",
+     "label": "搭早班車首選",
+     "best": true,
+     "search": "Seoul Station, Seoul",
+     "specs": {
+      "地鐵": "1號線、4號線、AREX",
+      "適合": "搭KTX和機場鐵路"
+     },
+     "pros": [
+      "走路就能搭車",
+      "有直達仁川機場的列車"
+     ],
+     "cons": [
+      "晚上比較安靜"
+     ],
+     "button": "看首爾站飯店"
+    },
+    {
+     "name": "明洞",
+     "label": "第一次來最推薦",
+     "search": "Myeongdong, Seoul",
+     "specs": {
+      "地鐵": "4號線",
+      "適合": "購物、街頭小吃"
+     },
+     "pros": [
+      "離首爾站兩站",
+      "位在市中心，觀光方便"
+     ],
+     "cons": [
+      "晚上人潮多"
+     ],
+     "button": "看明洞飯店"
+    },
+    {
+     "name": "釜山站、南浦",
+     "label": "晚到釜山首選",
+     "search": "Busan Station, Busan",
+     "specs": {
+      "地鐵": "1號線",
+      "適合": "逛市場、早班車"
+     },
+     "pros": [
+      "回程搭車不用趕",
+      "離札嘎其市場近"
+     ],
+     "cons": [
+      "離海灘較遠"
+     ],
+     "button": "看釜山站飯店"
+    },
+    {
+     "name": "海雲台",
+     "label": "想看海首選",
+     "search": "Haeundae Beach, Busan",
+     "specs": {
+      "地鐵": "2號線",
+      "適合": "海景"
+     },
+     "pros": [
+      "出門就是沙灘",
+      "各種價位都有"
+     ],
+     "cons": [
+      "從釜山站搭地鐵較久"
+     ],
+     "button": "看海雲台飯店"
+    },
+    {
+     "name": "慶州",
+     "label": "中途停留首選",
+     "search": "Gyeongju",
+     "specs": {
+      "列車": "KTX慶州站",
+      "適合": "寺廟、古墳"
+     },
+     "pros": [
+      "就在首爾到釜山的路上",
+      "夜晚悠閒"
+     ],
+     "cons": [
+      "KTX車站不在市中心"
+     ],
+     "button": "看慶州飯店"
+    }
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Haeundae Beach|해운대해수욕장",
+   "alt": "釜山海雲台海水浴場與高樓天際線",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/74/4141574.jpg",
+   "credit": "Photo: Korea Tourism Organization / 송현우"
+  },
+  {
+   "t": "faq",
+   "title": "KTX一般室、特室常見問題",
+   "items": [
+    {
+     "q": "KTX特室值得嗎？",
+     "a": "對多數人來說不需要，一到三小時坐一般室就很舒服。如果想要單人座、需要腿部空間，或打算在去釜山的路上工作、睡覺，就值得加錢。"
+    },
+    {
+     "q": "KTX一般室和特室差在哪？",
+     "a": "特室一排3個座位，一般室是4個；特室腿部空間較大、人比較少，還可以免費索取水和小點心。列車、速度和車站都一樣。"
+    },
+    {
+     "q": "首爾到釜山KTX特室多少錢？",
+     "a": "依Korail 2026年9月1日起的票價表，一般路線單程₩78,900（約NT$1,810），一般室是₩54,400（約NT$1,250）。經過水原的班次比較便宜，但也比較慢。"
+    },
+    {
+     "q": "KTX特室有供餐嗎？",
+     "a": "沒有。Korail常見問題列出的是水、餅乾和堅果，需要主動索取。便當或咖啡請上車前在車站買，可以在座位上吃。"
+    },
+    {
+     "q": "KTX優等室是什麼？",
+     "a": "是KTX-Eum和KTX-青龍這兩種新車的升等車廂，這些車沒有特室。座位2+2、前後較寬，釜山線和江陵線比一般室貴約20%。"
+    },
+    {
+     "q": "KTX有反向座位嗎？",
+     "a": "舊型KTX的一般室有，因為座椅不能旋轉。特室和5號車的座位一定朝前；KTX-山川的座椅全部可以旋轉。"
+    },
+    {
+     "q": "韓國鐵路通行證可以坐特室嗎？",
+     "a": "可以，但要加價，金額是該路線特室票價的50%。一般室則包含在通行證內。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "zh-tw",
+ "translation_of": "ktx-economy-vs-first-class"
+}

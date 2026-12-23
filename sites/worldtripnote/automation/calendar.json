@@ -294,7 +294,13 @@
    "angle": "KTX standard vs first class: seats, price difference (Korail official), when first class is worth it",
    "volume": 170,
    "kd": "0",
-   "status": "queued"
+   "status": "published",
+   "post_ids": [
+    1055,
+    1056,
+    1057
+   ],
+   "date": "2026-12-23"
   },
   {
    "keyword": "seoul gimpo airport to incheon airport",

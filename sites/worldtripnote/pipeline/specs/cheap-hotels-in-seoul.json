@@ -205,7 +205,7 @@
   },
   {
    "t": "p",
-   "text": "Hongdae has more good budget stays than any other area, and the AREX train from Incheon Airport stops at Hongik University Station with no change. The two picks below are side by side near Exit 9 and among the best-rated budget hotels in Seoul."
+   "text": "Hongdae has more good budget stays than any other area, and the AREX train from Incheon Airport stops at Hongik University Station with no change. The two picks below are side by side and among the best-rated budget hotels in Seoul. Despite their names, they are in Sinchon, one stop from Hongdae on Line 2, so you change trains once from the airport."
   },
   {
    "t": "hotel",
@@ -214,11 +214,11 @@
    "price": "$",
    "rating": "9.3",
    "highlight": "Staff 9.9, best value",
-   "area": "Near Hongik Univ. Station",
+   "area": "Sinchon, one subway stop from Hongdae",
    "reasons": [
     "Rated 9.3 across nearly 800 reviews, with staff at 9.9",
     "Private rooms and dorm beds, so it works for solo travelers and couples",
-    "Short walk to Hongik Univ. Station (Line 2, AREX)"
+    "5 minutes from Sinchon Station (Line 2), one stop from Hongdae"
    ],
    "name": "Nesto Hongdae",
    "hcid": 15759210,
@@ -251,11 +251,11 @@
    "price": "$",
    "rating": "9.1",
    "highlight": "Quiet, clean private rooms",
-   "area": "Near Hongik Univ. Station",
+   "area": "Sinchon, one subway stop from Hongdae",
    "reasons": [
     "Rated 9.1 across more than 1,000 reviews; staff 9.8",
     "Private rooms with comfortable beds and wall TVs",
-    "Close to Hongik Univ. Station and the airport train"
+    "Close to Sinchon Station (Line 2), one stop from the airport train"
    ],
    "name": "Hotel Firststay Hongdae",
    "hcid": 12614587,
@@ -636,7 +636,7 @@
     "<strong>Families and groups:</strong> Acube Hotel Dongdaemun or Slow Vibe Myeongdong.",
     "<strong>First trip to Seoul:</strong> ARA125 or Sotetsu Hotels The Splaisir, both walkable to Myeongdong.",
     "<strong>Palaces and traditional Seoul:</strong> Hanok Hotel DAAM or ibis Ambassador Insadong.",
-    "<strong>Arriving at Incheon Airport late:</strong> the Hongdae picks, on the direct AREX train.",
+    "<strong>Arriving at Incheon Airport late:</strong> the two Sinchon picks, one stop on Line 2 from the direct AREX train.",
     "<strong>Modern rooms and shopping:</strong> GOYOO INN or Eliena Hotel in Gangnam."
    ]
   },

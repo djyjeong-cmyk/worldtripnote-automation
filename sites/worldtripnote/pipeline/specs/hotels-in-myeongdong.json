@@ -31,7 +31,7 @@
   },
   {
    "t": "p",
-   "text": "This guide sorts the best hotels in Myeongdong by budget, explains which edge of the neighborhood suits which kind of trip, and shows a live price map so you can compare rates for your own dates. If you're still deciding between neighborhoods, start with our guide to <a href=\"/where-to-stay-in-seoul/\">where to stay in Seoul</a>."
+   "text": "This guide sorts the best hotels in Myeongdong by budget, explains which edge of the neighborhood suits which kind of trip, and shows a live price map so you can compare rates for your own dates. If you're still choosing between the two most popular areas, compare them in <a href=\"/myeongdong-or-hongdae/\">Myeongdong or Hongdae</a>."
   },
   {
    "t": "tip",
@@ -200,6 +200,30 @@
    "t": "img",
    "query": "Myeongdong Cathedral|명동성당",
    "alt": "Myeongdong Cathedral above the streets of central Seoul"
+  },
+  {
+   "t": "h2",
+   "text": "Hotels near Myeongdong shopping street, Nanta Theatre and the station"
+  },
+  {
+   "t": "p",
+   "text": "If one place matters most to you, choose by walking distance. The Nanta Theatre is on the 3rd floor of the UNESCO Building (26 Myeongdong-gil), right on the main shopping street, so the first column works for both:"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Hotel</th><th>To the shopping street and Nanta Theatre</th><th>To the nearest station entrance</th></tr></thead><tbody><tr><td>Hotel28 Myeongdong</td><td>3 min (150 m)</td><td>Euljiro 1-ga (Line 2), 260 m</td></tr><tr><td>Sotetsu Fresa Inn Seoul Myeongdong</td><td>3 min (200 m)</td><td>Myeongdong (Line 4), 320 m</td></tr><tr><td>ARA125</td><td>4 min (220 m)</td><td>Euljiro 1-ga (Line 2), 280 m</td></tr><tr><td>Solaria Nishitetsu Hotel Seoul Myeongdong</td><td>4 min (260 m)</td><td>Myeongdong (Line 4), 200 m</td></tr><tr><td>Moxy Seoul Myeongdong</td><td>5 min (340 m)</td><td>Myeongdong (Line 4), 270 m</td></tr><tr><td>Le Méridien Seoul Myeongdong</td><td>5 min (340 m)</td><td>Myeongdong (Line 4), 260 m</td></tr><tr><td>Nine Tree by Parnas Seoul Myeongdong 1</td><td>6 min (380 m)</td><td>Myeongdong (Line 4), 90 m</td></tr><tr><td>The Westin Josun Seoul</td><td>7 min (480 m)</td><td>Euljiro 1-ga (Line 2), 460 m</td></tr><tr><td>L7 Myeongdong by Lotte</td><td>8 min (540 m)</td><td>Myeongdong (Line 4), 30 m</td></tr><tr><td>ibis Styles Ambassador Seoul Myeongdong</td><td>11 min (710 m)</td><td>Myeongdong (Line 4), 130 m</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>For the shopping street or a Nanta show:</strong> Hotel28 is the closest in this guide, and Sotetsu Fresa Inn is the closest value hotel. Evening shows finish after dark, so a short walk back helps. Check show times on the official Nanta site before you book.",
+    "<strong>For Myeongdong Station:</strong> L7 Myeongdong is beside the entrance, and Nine Tree is under 100 m away. ibis Styles is next, on the east side.",
+    "<strong>For Euljiro 1-ga Station and Line 2:</strong> The Grand Lotte Seoul is about 220 m away, followed by Hotel28 and ARA125."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Distances are walking routes on the map, rounded, at an easy pace. Allow extra time with suitcases in the evening, when the food stalls fill the street."
   },
   {
    "t": "h2",
@@ -1063,7 +1087,7 @@
   },
   {
    "t": "p",
-   "text": "Myeongdong suits first-time visitors, short trips and anyone who wants shopping and food right outside the door. It's less ideal if you want nightlife (Hongdae is better), a quieter traditional atmosphere (try Jongno and Insadong) or newer, larger hotels (look at Gangnam)."
+   "text": "Myeongdong suits first-time visitors, short trips and anyone who wants shopping and food right outside the door. It's less ideal if you want nightlife (Hongdae is better), a quieter traditional atmosphere (try Jongno and Insadong) or newer, larger hotels (look at Gangnam). Not sure which of the two areas to choose? Compare prices and airport routes in <a href=\"/myeongdong-or-hongdae/\">Myeongdong or Hongdae</a>."
   },
   {
    "t": "img",
@@ -1114,6 +1138,10 @@
     {
      "q": "Is Myeongdong a good area to stay in Seoul?",
      "a": "Yes, especially for a first trip. It has direct airport buses, Line 4 and nearby Line 2, a huge choice of hotels, and you can walk to Namdaemun Market, Namsan and City Hall."
+    },
+    {
+     "q": "Which hotels are closest to the Myeongdong Nanta Theatre?",
+     "a": "Hotel28 Myeongdong is about 150 m away, Sotetsu Fresa Inn about 200 m and ARA125 about 220 m. Solaria Nishitetsu, Moxy and Le Méridien are all within about 350 m. The theatre is in the UNESCO Building on the main shopping street."
     },
     {
      "q": "What is the best luxury hotel in Myeongdong?",

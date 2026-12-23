@@ -311,7 +311,13 @@
    "volume": 140,
    "kd": "0",
    "cpc": "0.28",
-   "status": "queued"
+   "status": "published",
+   "post_ids": [
+    1149,
+    1150,
+    1151
+   ],
+   "date": "2026-12-23"
   },
   {
    "keyword": "incheon airport to seoul station",

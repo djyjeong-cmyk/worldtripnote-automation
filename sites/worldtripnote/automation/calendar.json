@@ -343,14 +343,19 @@
    "category": "stay",
    "angle": "Whole-house hanok with a private bath or hot tub; different from hanok-stays-in-seoul (rooms on a budget), link both",
    "tier": "money",
-   "status": "queued",
-   "needs": "chrome (Booking facts)",
+   "status": "published",
    "priority": "luxury-2026-12-25",
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown. Phrases: luxury hanok stay (+seoul), luxury hanok private bathtub, hanok private house",
     "serp": "3 blogs, CN Traveler; Booking 2 and Agoda 1 are single hotels",
     "checked": "2026-12-25"
-   }
+   },
+   "date": "2026-12-25",
+   "post_ids": [
+    1272,
+    1273,
+    1274
+   ]
   },
   {
    "keyword": "luxury hanok gyeongju",

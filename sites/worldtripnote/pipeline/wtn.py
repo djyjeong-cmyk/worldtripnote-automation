@@ -997,6 +997,7 @@ def cmd_qa(spec, body=None):
         warns.append('title year: make sure it is current')
     h2 = sum(1 for b in spec['blocks'] if b['t'] == 'h2') + (1 if any(b['t'] == 'faq' for b in spec['blocks']) else 0)
     need(h2 >= 4, f'only {h2} H2 sections')
+    need('Method note.' not in body, 'placeholder "Method note." is visible: use the standard box title (How we chose / 選び方 / 我們怎麼選)')
 
     print(f'QA {spec["slug"]} ({spec["type"]}): words {words}, images {n_img}, aff ~{aff}, maps {maps}, H2 {h2}')
     for w in warns:

@@ -337,6 +337,38 @@
    "date": "2026-12-23"
   },
   {
+   "keyword": "luxury hanok stay seoul",
+   "slug": "luxury-hanok-stay-seoul",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "Whole-house hanok with a private bath or hot tub; different from hanok-stays-in-seoul (rooms on a budget), link both",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "luxury-2026-12-25",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown. Phrases: luxury hanok stay (+seoul), luxury hanok private bathtub, hanok private house",
+    "serp": "3 blogs, CN Traveler; Booking 2 and Agoda 1 are single hotels",
+    "checked": "2026-12-25"
+   }
+  },
+  {
+   "keyword": "luxury hanok gyeongju",
+   "slug": "luxury-hanok-gyeongju",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "Private hanok with a bath near Hwangnidan-gil; link where-to-stay-in-gyeongju",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "luxury-2026-12-25",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown. Phrases: gyeongju luxury hanok, gyeongju luxury hotels",
+    "serp": "2 blogs, Reddit; Booking, Tripadvisor, Agoda 1 each",
+    "checked": "2026-12-25"
+   }
+  },
+  {
    "keyword": "myeongdong or insadong to stay",
    "slug": "myeongdong-or-insadong",
    "type": "where-to-stay",
@@ -729,5 +761,6 @@
  ],
  "_strategy": "2026-12-19 money-first: hotel-area, luxury/budget, and tour (GYG/Klook) posts before essentials/itineraries; each ships en+ja+zh-tw. Long-tail hotel+place queries rank top 15 within a week (GSC). Refresh old posts after ~30 posts.",
  "_strategy_conversion": "2026-12-19: hotel posts now use photo strips + photo picks (theme 2.6.0). New posts: high-intent long-tail first (luxury hotels Seoul, hotels near COEX, hotels with pool, hotel A vs B), reuse collected Booking data.",
- "_strategy_longtail": "2026-12-22 (user): win long-tail booking queries first. Gate for every money post: (1) demand signal, (2) page 1 has blogs/forums, not only OTAs, (3) leads to a booking; record it in \"evidence\". Winnable: \"A or B to stay\", \"ryokan with private onsen in <smaller town>\", \"without a car\". Skip: \"hotels near X\", \"hotels in terminal 2\", COEX (OTA-only page 1). Tattoo pages for Kusatsu/Beppu are held by specialist sites: cover tattoos inside the lists instead. Checked 2026-12-24 and skipped: Seoul jacuzzi, KSPO Dome (OTA-only page 1), Han River view (1 blog). Also skipped: Busan ocean view, Jeju resort for kids (OTAs and hotel sites)."
+ "_strategy_longtail": "2026-12-22 (user): win long-tail booking queries first. Gate for every money post: (1) demand signal, (2) page 1 has blogs/forums, not only OTAs, (3) leads to a booking; record it in \"evidence\". Winnable: \"A or B to stay\", \"ryokan with private onsen in <smaller town>\", \"without a car\". Skip: \"hotels near X\", \"hotels in terminal 2\", COEX (OTA-only page 1). Tattoo pages for Kusatsu/Beppu are held by specialist sites: cover tattoos inside the lists instead. Checked 2026-12-24 and skipped: Seoul jacuzzi, KSPO Dome (OTA-only page 1), Han River view (1 blog). Also skipped: Busan ocean view, Jeju resort for kids (OTAs and hotel sites).",
+ "_strategy_luxury": "2026-12-25: luxury long-tail check (research/luxury-autocomplete-2026-12-25.json). Skipped, page 1 is OTA or hotel sites: Seoul jacuzzi, Jeju pool villa, honeymoon hotel Seoul, Korea hot spring hotel, Han River view."
 }

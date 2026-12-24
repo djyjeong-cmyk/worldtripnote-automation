@@ -347,6 +347,74 @@
    ]
   },
   {
+   "keyword": "ryokan with private onsen near osaka",
+   "slug": "ryokan-with-private-onsen-near-osaka",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "One night out of Osaka without a car: Arima as the core, plus other areas about an hour away; which room baths use gold or silver spring; same-date prices. Merges arima-onsen-ryokan",
+   "tier": "money",
+   "status": "published",
+   "priority": "luxury-2026-12-25",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown. Phrases: ryokan with private onsen near osaka, best ryokan..., onsen ryokan near osaka, arima onsen ryokan",
+    "serp": "5 blogs (ryokougirl, erikastravelventures, wanderlicious, tinytotintokyo, selected-ryokan), Reddit; Tripadvisor, Expedia, Wotif 1 each",
+    "checked": "2026-12-25"
+   },
+   "date": "2026-12-30",
+   "post_ids": [
+    832,
+    833
+   ]
+  },
+  {
+   "keyword": "ryokan for honeymoon japan",
+   "slug": "ryokan-for-honeymoon",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "Couples: private bath, dinner in the room, adults only; pick from ryokan already checked for other posts",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "luxury-2026-12-25",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown. Phrases: ryokan for honeymoon (+best, reddit), ryokan honeymoon japan",
+    "serp": "4 small sites, Reddit; Tripadvisor 1",
+    "checked": "2026-12-25"
+   }
+  },
+  {
+   "keyword": "hokkaido ryokan with private onsen",
+   "slug": "hokkaido-ryokan-with-private-onsen",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "Noboribetsu, Jozankei, Lake Toya, Niseko: reach without a car",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "luxury-2026-12-25",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown. Phrases: hokkaido ryokan with private onsen (+best)",
+    "serp": "erikastravelventures, wheresjanice, luxuryhotelkyoto, selected-ryokan, Reddit; no OTA",
+    "checked": "2026-12-25"
+   }
+  },
+  {
+   "keyword": "luxury ryokan kyushu",
+   "slug": "luxury-ryokan-kyushu",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "Yufuin, Kurokawa, Beppu, Kirishima; links the Beppu and Kurokawa posts",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "luxury-2026-12-25",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown. Phrases: luxury ryokan kyushu, luxury onsen kyushu, best luxury ryokan in kyushu",
+    "serp": "2 blogs, Reddit, japan.travel; Tripadvisor 1",
+    "checked": "2026-12-25"
+   }
+  },
+  {
    "keyword": "where to stay in nikko without a car",
    "slug": "where-to-stay-in-nikko",
    "type": "where-to-stay",
@@ -359,22 +427,6 @@
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown. Phrases: where to stay in nikko (japan) without a car",
     "serp": "6 blogs, Reddit, Facebook; Tripadvisor 2 (forum, review)",
-    "checked": "2026-12-24"
-   }
-  },
-  {
-   "keyword": "arima onsen ryokan with private onsen",
-   "slug": "arima-onsen-ryokan",
-   "type": "hotel-list",
-   "category": "stay",
-   "angle": "Gold vs silver spring in the room; day trip or overnight from Osaka and Kobe",
-   "tier": "money",
-   "status": "queued",
-   "needs": "chrome (Booking facts)",
-   "priority": "longtail-2026-12-24",
-   "evidence": {
-    "demand": "Google autocomplete (US, en); volume unknown. Phrases: arima onsen ryokan (+recommendations, tattoo friendly, osaka)",
-    "serp": "tattoofriendlyonsen, japanryokanguide, japanese-onsen, Reddit; Tripadvisor and Rakuten 1 each",
     "checked": "2026-12-24"
    }
   },
@@ -496,5 +548,6 @@
    "status": "queued"
   }
  ],
- "_strategy_longtail": "2026-12-22 (user): win long-tail booking queries first. Gate for every money post: (1) demand signal, (2) page 1 has blogs/forums, not only OTAs, (3) leads to a booking; record it in \"evidence\". Winnable: \"A or B to stay\", \"ryokan with private onsen in <smaller town>\", \"without a car\". Skip: \"hotels near X\", \"hotels in terminal 2\", COEX (OTA-only page 1). Tattoo pages for Kusatsu/Beppu are held by specialist sites: cover tattoos inside the lists instead. Checked 2026-12-24 and skipped: Hakuba, Niseko (Booking + local lodge firms), Koyasan temple stay (official booking sites), Ginzan (demand and SERP good, but few inns bookable online: check Booking stock first), Noboribetsu (medium)."
+ "_strategy_longtail": "2026-12-22 (user): win long-tail booking queries first. Gate for every money post: (1) demand signal, (2) page 1 has blogs/forums, not only OTAs, (3) leads to a booking; record it in \"evidence\". Winnable: \"A or B to stay\", \"ryokan with private onsen in <smaller town>\", \"without a car\". Skip: \"hotels near X\", \"hotels in terminal 2\", COEX (OTA-only page 1). Tattoo pages for Kusatsu/Beppu are held by specialist sites: cover tattoos inside the lists instead. Checked 2026-12-24 and skipped: Hakuba, Niseko (Booking + local lodge firms), Koyasan temple stay (official booking sites), Ginzan (demand and SERP good, but few inns bookable online: check Booking stock first), Noboribetsu (medium).",
+ "_strategy_luxury": "2026-12-25: luxury long-tail check (research/luxury-autocomplete-2026-12-25.json). Skipped, page 1 is OTA or hotel sites: Seoul jacuzzi, Jeju pool villa, honeymoon hotel Seoul, Korea hot spring hotel, Han River view."
 }

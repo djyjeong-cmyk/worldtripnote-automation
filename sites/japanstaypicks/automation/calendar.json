@@ -231,7 +231,12 @@
    "destination": "hakone",
    "angle": "One-day Hakone loop from Tokyo by yourself vs guided tours (GYG tour blocks); timing, luggage; staying overnight as the upgrade",
    "tier": "support",
-   "status": "queued"
+   "status": "published",
+   "post_ids": [
+    582,
+    583
+   ],
+   "date": "2026-12-24"
   },
   {
    "keyword": "things to do in hakone",

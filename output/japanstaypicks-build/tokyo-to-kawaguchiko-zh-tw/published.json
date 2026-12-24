@@ -1,0 +1,126 @@
+{
+ "media": {
+  "hotel-villa-resort-yumefuji": {
+   "id": 781,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/tokyo-to-kawaguchiko-hotel-villa-resort-yumefuji.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-villa-resort-yumefuji-g1": {
+   "id": 782,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/tokyo-to-kawaguchiko-hotel-villa-resort-yumefuji-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-villa-resort-yumefuji-g2": {
+   "id": 783,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/tokyo-to-kawaguchiko-hotel-villa-resort-yumefuji-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-villa-resort-yumefuji-g3": {
+   "id": 784,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/tokyo-to-kawaguchiko-hotel-villa-resort-yumefuji-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-fuji-lake": {
+   "id": 785,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/tokyo-to-kawaguchiko-hotel-fuji-lake.webp",
+   "w": 2048,
+   "h": 1430
+  },
+  "hotel-fuji-lake-g1": {
+   "id": 786,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/tokyo-to-kawaguchiko-hotel-fuji-lake-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-fuji-lake-g2": {
+   "id": 787,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/tokyo-to-kawaguchiko-hotel-fuji-lake-g2.webp",
+   "w": 900,
+   "h": 609
+  },
+  "hotel-fuji-lake-g3": {
+   "id": 788,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/tokyo-to-kawaguchiko-hotel-fuji-lake-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-kaneyamaen": {
+   "id": 789,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/tokyo-to-kawaguchiko-hotel-kaneyamaen.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-kaneyamaen-g1": {
+   "id": 790,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/tokyo-to-kawaguchiko-hotel-kaneyamaen-g1.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-kaneyamaen-g2": {
+   "id": 791,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/tokyo-to-kawaguchiko-hotel-kaneyamaen-g2.webp",
+   "w": 900,
+   "h": 554
+  },
+  "hotel-kaneyamaen-g3": {
+   "id": 792,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/tokyo-to-kawaguchiko-hotel-kaneyamaen-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "featured": {
+   "id": 793,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/tokyo-to-kawaguchiko-featured-1920px-fujik.webp",
+   "w": 1920,
+   "h": 1280
+  },
+  "img-20100728-kawaguchiko-station-662": {
+   "id": 794,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/tokyo-to-kawaguchiko-img-20100728-kawaguchiko-station-662-1920px-20100.webp",
+   "w": 1920,
+   "h": 1281
+  },
+  "img-bustashinjuku-closer-sept10-2016": {
+   "id": 795,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/tokyo-to-kawaguchiko-img-bustashinjuku-closer-sept10-2016-1920px-busta.webp",
+   "w": 1920,
+   "h": 1440
+  },
+  "img-shinjuku-expressway-bus-terminal": {
+   "id": 796,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/tokyo-to-kawaguchiko-img-shinjuku-expressway-bus-terminal-1920px-shinj.webp",
+   "w": 1920,
+   "h": 1280
+  },
+  "img-jre-series-e353-s211-fuji-kaiyu-": {
+   "id": 797,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/tokyo-to-kawaguchiko-img-jre-series-e353-s211-fuji-kaiyu-1920px-jre-s.webp",
+   "w": 1920,
+   "h": 1280
+  },
+  "img-jr-east-e353-fuji-excursion-at-k": {
+   "id": 798,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/tokyo-to-kawaguchiko-img-jr-east-e353-fuji-excursion-at-k-1920px-jr-ea.webp",
+   "w": 1920,
+   "h": 1440
+  },
+  "img-kawaguchiko-part-iii-kawaguchiko": {
+   "id": 799,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/tokyo-to-kawaguchiko-img-kawaguchiko-part-iii-kawaguchiko-1920px-kawag.webp",
+   "w": 1920,
+   "h": 1280
+  },
+  "img-kawaguchiko-part-iii-kawaguchiko-2": {
+   "id": 800,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/tokyo-to-kawaguchiko-img-kawaguchiko-part-iii-kawaguchiko-2-1920px-kawag.webp",
+   "w": 1920,
+   "h": 1280
+  }
+ },
+ "translation_of_id": 801,
+ "post_id": 802
+}

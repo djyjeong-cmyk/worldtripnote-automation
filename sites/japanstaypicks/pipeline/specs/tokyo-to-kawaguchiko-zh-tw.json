@@ -1,0 +1,426 @@
+{
+ "site": "japanstaypicks",
+ "type": "how-to",
+ "category": "transport",
+ "destination": "kawaguchiko",
+ "checked": "2026-12-25",
+ "agoda_city": "fujikawaguchiko-jp",
+ "slug": "tokyo-to-kawaguchiko-zh-tw",
+ "lang": "zh-tw",
+ "translation_of": "tokyo-to-kawaguchiko",
+ "title": "東京到河口湖怎麼去？高速巴士、富士回遊票價時刻表與末班車【2027】",
+ "keyword": "東京到河口湖",
+ "year": 2027,
+ "excerpt": "東京到河口湖交通比較：新宿高速巴士、富士回遊特急、東京車站和羽田機場出發的巴士，整理票價、首末班車、訂位方式，以及幾點出發才趕得上旅館入住。",
+ "summary": [
+  "平日搭新宿高速巴士：約1小時45分，2,200日圓，線上付款2,000日圓。",
+  "週末和連假搭富士回遊：4,200日圓，不塞車，提前一個月訂。",
+  "固定班次的富士回遊，最後一班上午10:30從新宿開。之後就搭巴士。"
+ ],
+ "cta": {
+  "label": "比較河口湖的飯店",
+  "search": "Fujikawaguchiko",
+  "button": "查看河口湖的飯店",
+  "note": "先確定房間，再訂同一天的巴士或火車。"
+ },
+ "featured": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Fujikyuko-Line_Series6000-6551_Mt.Fuji.jpg/1920px-Fujikyuko-Line_Series6000-6551_Mt.Fuji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Photo: MaedaAkihiko / CC0 via Wikimedia Commons",
+  "query": "Fujikyu Railway Mount Fuji",
+  "alt": "富士急行線的電車和後方的富士山，前往河口湖的路線"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>從東京到河口湖，大多數人搭新宿出發的高速巴士最划算：</strong>不用轉車，約1小時45分，2,200日圓（約NT$450），線上付款只要2,000日圓（約NT$410）。「富士回遊」特急要4,200日圓（約NT$860），貴了一倍，時間差不多，但不會塞車。所以平日搭巴士，週六日或連假搭火車。"
+  },
+  {
+   "t": "p",
+   "text": "另一個要先想好的是幾點出發。每天固定班次的富士回遊，最後一班上午就從新宿開走了，而很多溫泉旅館的晚餐時間很早。下面整理了票價、首末班車，還有搭哪一班才趕得上入住。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "快速解答",
+   "text": "平日：從新宿巴士總站搭高速巴士。週六日或連假早上：提前一個月訂富士回遊。住東京車站附近：從八重洲南口搭巴士（2,300日圓）。抵達羽田機場：直達巴士一天只有2班，先看時間。有JR Pass：只能用到大月站，後面那段要另外付錢。"
+  },
+  {
+   "t": "h2",
+   "text": "東京到河口湖：巴士和火車比一比"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>交通方式</th><th>時間</th><th>成人單程</th><th>重點</th></tr></thead><tbody><tr><td><strong>新宿出發的高速巴士</strong></td><td>約1小時45分</td><td>2,200日圓（線上2,000日圓）</td><td>每天超過50班</td></tr><tr><td><strong>新宿出發的富士回遊特急</strong></td><td>1小時53分～2小時</td><td>4,200日圓</td><td>每天只有4～5班，全車對號座</td></tr><tr><td>東京車站出發的巴士</td><td>約2小時</td><td>2,300日圓</td><td>每天17班</td></tr><tr><td>澀谷出發的巴士</td><td>2小時～2小時45分</td><td>2,300日圓（線上2,100日圓）</td><td>約1～2小時一班</td></tr><tr><td>普通電車，在大月轉車</td><td>2小時30分～3小時</td><td>新宿出發2,580日圓</td><td>不用訂位</td></tr><tr><td>羽田機場出發的巴士</td><td>第3航廈出發2小時50分</td><td>3,300日圓</td><td>每天只有2班</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "票價和時刻表來自富士急巴士和富士急行線的官網，查詢日期是2026年12月25日。巴士的兒童票是半價。"
+  },
+  {
+   "t": "img",
+   "query": "20100728 Kawaguchiko Station 6622",
+   "alt": "河口湖站，東京出發的巴士和火車都到這裡",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/20100728_Kawaguchiko_Station_6622.jpg/1920px-20100728_Kawaguchiko_Station_6622.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Jakub Hałun / CC BY-SA 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "h2",
+   "text": "巴士還是火車？這樣選"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>想省錢：</strong>搭新宿出發的巴士，並在線上付款。來回4,000日圓（約NT$820），富士回遊來回要8,400日圓（約NT$1,720）。",
+    "<strong>週六、連假或紅葉季去：</strong>搭火車。富士急巴士自己也說，塞車時可能要2小時到2小時30分。",
+    "<strong>有大行李箱：</strong>搭巴士。行李放進車底行李艙，到河口湖再拿就好。",
+    "<strong>容易暈車：</strong>搭火車。東京車站和澀谷出發的巴士中途不停休息站。",
+    "<strong>上午11點以後才離開東京：</strong>通常只能搭巴士，因為固定班次的富士回遊都開走了。",
+    "<strong>想先去忠靈塔（新倉山淺間公園）：</strong>搭火車。富士回遊會停下吉田站，就是去忠靈塔的車站。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "新宿到河口湖：高速巴士"
+  },
+  {
+   "t": "p",
+   "text": "搭車地點是新宿車站南口上方的「Busta新宿」巴士總站，乘車處在4樓。早上大約每10分鐘就有一班，會先停富士急樂園，再過5分鐘到河口湖站。"
+  },
+  {
+   "t": "img",
+   "query": "BustaShinjuku-closer-Sept10-2016",
+   "alt": "新宿巴士總站，往河口湖的高速巴士從這裡出發",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/BustaShinjuku-closer-Sept10-2016.jpg/1920px-BustaShinjuku-closer-Sept10-2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Nesnad / CC BY-SA 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>票價：</strong>成人2,200日圓，兒童1,100日圓。線上訂位並付款，成人只要2,000日圓。",
+    "<strong>首班和末班：</strong>早上6:45和晚上10:25。末班車半夜0:11才到。",
+    "<strong>什麼時候訂：</strong>搭車日前一個月開放訂位。早上和傍晚的班次最先客滿，多數人大約一週前訂。",
+    "<strong>車票：</strong>最晚在發車前10分鐘買好。錯過班次，車票就失效。",
+    "<strong>行李：</strong>行李箱放在行李艙，但不能預訂空間，人多的話建議先寄一部分。行動電源不能放行李艙，要隨身帶著。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "建議搭比預定早一班的車。塞車晚到不會退費，旅館的懷石料理也不會等人。"
+  },
+  {
+   "t": "img",
+   "query": "Shinjuku-Expressway-Bus-Terminal C-Platforms",
+   "alt": "新宿巴士總站裡的乘車處",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Shinjuku-Expressway-Bus-Terminal_C-Platforms.jpg/1920px-Shinjuku-Expressway-Bus-Terminal_C-Platforms.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: MaedaAkihiko / CC BY-SA 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "h2",
+   "text": "新宿到河口湖：富士回遊特急"
+  },
+  {
+   "t": "p",
+   "text": "「富士回遊」是唯一從新宿直達河口湖的特急。票價分兩部分：車資2,580日圓，加上特急券1,620日圓。過了大月之後，火車一路往富士山的方向爬，天氣好的話，從車窗就看得到富士山。"
+  },
+  {
+   "t": "img",
+   "query": "JRE Series-E353-S211 Fuji-kaiyu-15",
+   "alt": "富士回遊特急，從新宿直達河口湖的火車",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/JRE_Series-E353-S211_Fuji-kaiyu-15.jpg/1920px-JRE_Series-E353-S211_Fuji-kaiyu-15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: MaedaAkihiko / CC0 via Wikimedia Commons"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>車次</th><th>新宿發車</th><th>下吉田</th><th>抵達河口湖</th></tr></thead><tbody><tr><td>富士回遊3號</td><td>7:30</td><td>9:13</td><td>9:28</td></tr><tr><td>富士回遊7號</td><td>8:30</td><td>10:13</td><td>10:26</td></tr><tr><td>富士回遊81號（部分週末）</td><td>9:02</td><td>11:03</td><td>11:15</td></tr><tr><td>富士回遊11號</td><td>9:30</td><td>11:14</td><td>11:28</td></tr><tr><td>富士回遊15號</td><td>10:30</td><td>12:12</td><td>12:24</td></tr><tr><td>富士回遊93號（部分平日）</td><td>11:34</td><td>13:18</td><td>13:31</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "81號在2027年2月28日以前的週六、週日行駛。93號在平日行駛，到12月29日為止，之後是2027年1月12日～2月26日。農曆春節（2月4日～10日）在這段期間內，但車票照樣要搶。12月30日和31日使用假日時刻表。"
+  },
+  {
+   "t": "h3",
+   "text": "怎麼訂位？"
+  },
+  {
+   "t": "p",
+   "text": "車票在搭車日前一個月的日本時間上午10點開賣，台灣時間是上午9點。可以在JR東日本給外國旅客用的「JR-EAST Train Reservation」網站訂，也可以到JR東日本的售票處或指定席售票機買。富士回遊沒有自由座。訂不到就搭巴士，很多人本來就這樣去。"
+  },
+  {
+   "t": "p",
+   "text": "在新宿上車要小心：這班車到大月以前，會和「甲斐路」（Kaiji）或「梓」（Azusa）特急連在一起，到大月才分開。一定要坐車票上寫的車廂，不然可能會一路坐到甲府。"
+  },
+  {
+   "t": "img",
+   "query": "JR East E353 Fuji Excursion at Kawaguchiko Station",
+   "alt": "停在河口湖站月台的富士回遊特急",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/JR_East_E353_Fuji_Excursion_at_Kawaguchiko_Station.jpg/1920px-JR_East_E353_Fuji_Excursion_at_Kawaguchiko_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Suikotei / CC BY-SA 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "h2",
+   "text": "從東京車站或澀谷搭巴士"
+  },
+  {
+   "t": "p",
+   "text": "飯店在東京車站附近，或是搭新幹線到東京車站，就不用特地跑去新宿。巴士從八重洲南口的JR巴士總站出發，通常在8號乘車處，票價2,300日圓（約NT$470），約2小時。首班早上6:20，末班傍晚6:10。"
+  },
+  {
+   "t": "p",
+   "text": "有些班次也會停八重洲北口旁的鐵鋼大樓（Tekko Building）。這是兩個不同的地方，記得看清楚車票上的乘車地點。在乘車處付錢只收現金，不能用Suica或PASMO。"
+  },
+  {
+   "t": "p",
+   "text": "澀谷的巴士從澀谷Mark City裡的巴士總站出發，票價2,300日圓，線上2,100日圓。時刻表上一天有12班，從早上6:05到晚上7點。有幾班會繞去御殿場或二子玉川，時間比較久。"
+  },
+  {
+   "t": "h2",
+   "text": "普通電車：在大月轉車"
+  },
+  {
+   "t": "p",
+   "text": "也可以搭JR中央線的普通電車到大月，再轉富士急行線。從新宿出發2,580日圓（約NT$530），要2小時30分到3小時。比巴士貴又比較慢，適合巴士和特急都客滿時當備案。優點是不用訂位，可以刷Suica或PASMO。"
+  },
+  {
+   "t": "p",
+   "text": "傍晚還有2班普通電車不用轉車。平日從東京車站18:06和19:04發車，21:06和22:08到河口湖；假日是18:21和19:09發車。"
+  },
+  {
+   "t": "h2",
+   "text": "JR Pass可以用嗎？"
+  },
+  {
+   "t": "p",
+   "text": "只能用一段。全國版JR Pass可以搭到大月，從大月到河口湖是私鐵，搭富士回遊的話，單程要補1,770日圓（約NT$360）：車資1,170日圓，加上特急券600日圓。高速巴士不能用JR Pass。"
+  },
+  {
+   "t": "p",
+   "text": "JR東京廣域周遊券（JR TOKYO Wide Pass）就包含全程的火車，連續3天16,000日圓（約NT$3,280）。富士回遊來回是8,400日圓，所以三天內還要去日光或輕井澤這類比較遠的地方，買這張才划算。"
+  },
+  {
+   "t": "h2",
+   "text": "羽田、成田機場怎麼到河口湖？"
+  },
+  {
+   "t": "p",
+   "text": "<strong>羽田機場：</strong>直達巴士從第3航廈出發，只有早上6:45和11:50兩班，3,300日圓（約NT$675），晚的那班下午2:40到河口湖。從台北松山飛羽田，時間剛好對得上才適合搭；對不上的話，先到新宿或東京車站再搭巴士比較快。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>成田機場：</strong>根據旅遊網站的資料，直達巴士只有早上少數幾班。我們沒辦法確認最新的時刻表，排行程前請先向巴士公司確認。如果下午才抵達，建議先在東京住一晚。同一天要搭飛機、長途轉車，再趕旅館晚餐，太累了。"
+  },
+  {
+   "t": "h2",
+   "text": "幾點離開東京比較好？"
+  },
+  {
+   "t": "p",
+   "text": "多數溫泉旅館下午3點左右開放入住，而晚餐往往是這筆房費的重點。訂了含晚餐的方案，最好下午3～4點就到河口湖站。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>出發地</th><th>趕下午3點入住</th><th>末班車</th></tr></thead><tbody><tr><td>新宿（巴士）</td><td>12:55發車，14:40到</td><td>22:25發車，0:11到</td></tr><tr><td>新宿（富士回遊）</td><td>10:30發車，12:24到</td><td>多數日子就是同一班</td></tr><tr><td>東京車站（巴士）</td><td>12:10發車，14:17到</td><td>18:10發車，20:10到</td></tr><tr><td>澀谷（巴士）</td><td>11:30發車，13:37到</td><td>19:00發車，21:07到</td></tr><tr><td>羽田第3航廈（巴士）</td><td>11:50發車，14:40到</td><td>就是同一班</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "專程來看富士山的話，清晨通常最清楚，之後雲會慢慢變多。在湖邊住一晚，就不用早上6點從東京出發。"
+  },
+  {
+   "t": "img",
+   "query": "Kawaguchiko, Part III - Kawaguchiko6783",
+   "alt": "秋天的河口湖畔步道，後方是富士山",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Kawaguchiko%2C_Part_III_-_Kawaguchiko6783.jpg/1920px-Kawaguchiko%2C_Part_III_-_Kawaguchiko6783.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: lumoplank / CC0 via Wikimedia Commons"
+  },
+  {
+   "t": "h2",
+   "text": "住哪裡，交通最輕鬆？"
+  },
+  {
+   "t": "p",
+   "text": "不開車的話，要先看從車站怎麼到飯店。下面三間都很方便，適合的行程各不相同。"
+  },
+  {
+   "t": "hotel",
+   "badge": "離車站最近",
+   "booking": "villa-resort-yumefuji",
+   "price": "$$$",
+   "rating": "9.5",
+   "highlight": "僅限成人，走路5分鐘到車站",
+   "area": "河口湖站走路5分鐘",
+   "reasons": [
+    "740多則評論，評分9.5；工作人員、設施和舒適度9.7",
+    "每間房都有自己的庭園和露台",
+    "石造浴池、小廚房，早餐是便當"
+   ],
+   "name": "Hananoyado Yumefuji",
+   "hcid": 3302777,
+   "lat": 35.49588,
+   "lng": 138.77027,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/941052556.jpg?k=bc73b475b15ff0e9494767b7f6e657976668fcb911161ed3d7b8e2f13270a461",
+   "photo_alt": "Hananoyado Yumefuji 附露台的庭園客房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/946249343.jpg?k=2a82bd86e97e36979c1296033aa3b67890bc660279bb2dc50bff56fd2b103f63",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/874523354.jpg?k=bc81bdbc01afd1f37ed93ccb8b48e744c465c0b680286b2942b0c167928dfd9f",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/941053879.jpg?k=f149801a12c43102049e09e599811bf34f144ff2929b02d7c8ad552fb80e3f44"
+   ],
+   "name_en": "Hananoyado Yumefuji",
+   "agoda": "https://www.agoda.com/hananoyado-yumefuji/hotel/fujikawaguchiko-jp.html"
+  },
+  {
+   "t": "p",
+   "text": "晚到或隔天一早要走，就選這間，從車站走路5分鐘就到。只接待成人，規模小又安靜，每間房都有自己的庭園。"
+  },
+  {
+   "t": "hotel",
+   "badge": "不開車最方便",
+   "booking": "fuji-lake",
+   "price": "$$$",
+   "rating": "9.0",
+   "highlight": "1,578則評論；工作人員9.5、地點9.6",
+   "area": "河口湖畔，走路12分鐘到河口湖站",
+   "reasons": [
+    "露天浴池客房用的是溫泉",
+    "出門就是湖，離車站近",
+    "車站免費接送"
+   ],
+   "name": "富士湖飯店（Fuji Lake Hotel）",
+   "hcid": 412326,
+   "lat": 35.503952,
+   "lng": 138.766307,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/655259572.jpg?k=63f70cdc4821c0e8f8960a17d90af500c34f356d8da014bce319122837ee8098",
+   "photo_alt": "河口湖畔的富士湖飯店，後方是富士山",
+   "agoda": "https://www.agoda.com/fuji-lake-hotel/hotel/fujikawaguchiko-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/525930958.jpg?k=1493339ada1005a01af6518c98eb5240241ca001bd543d9b3c51bac6027a2e20",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/640215467.jpg?k=edc412e3e7c8fb274454665945d684e7c7943c3d0c5c867b2ffa7daf1c2ae312",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/640193876.jpg?k=e8bd6eef5dbd369b2179f86a0bf4cf9444d67ca2bd3500d1b33c769ab624b51e"
+   ],
+   "name_en": "Fuji Lake Hotel"
+  },
+  {
+   "t": "p",
+   "text": "第一次來河口湖，選這間最不會出錯。飯店就在湖邊，還會到車站接你。想在房間裡泡溫泉，就訂附露天浴池的客房。"
+  },
+  {
+   "t": "hotel",
+   "badge": "搭火車去的首選旅館",
+   "booking": "kaneyamaen",
+   "price": "$$$$",
+   "rating": "9.3",
+   "highlight": "900則評論；工作人員、舒適度和清潔度9.6",
+   "area": "富士吉田，從富士山站搭接駁車10分鐘",
+   "reasons": [
+    "自己的露天浴池就是真溫泉",
+    "浴池和房間都看得到富士山",
+    "有瀑布的大庭園"
+   ],
+   "name": "鐘山苑（Hotel Kaneyamaen）",
+   "hcid": 9198242,
+   "lat": 35.466703,
+   "lng": 138.813393,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/405466361.jpg?k=2a63e29c5af3e33228dc8349f59684e4d82f5a46c3fde3fc765f7ff535cdf518",
+   "photo_alt": "鐘山苑客房裡正對富士山的私人露天溫泉",
+   "agoda": "https://www.agoda.com/hotel-kaneyamaen/hotel/fujikawaguchiko-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/405466366.jpg?k=698f08a4858f403650ce5ba616ea1f69c1a4dda39fe32cccdde7bccae774455c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/407372905.jpg?k=692c75057feac93a5b5225c71afe7636e06e79deccba1aa71389386f0506dfcb",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/405466351.jpg?k=12095d1bb263f1a620dd689fa306ff18e7dd1902397103c03d81877c8f8b707a"
+   ],
+   "name_en": "Kaneyamaen"
+  },
+  {
+   "t": "p",
+   "text": "去這間旅館，要提早下車。富士回遊會停富士山站，從那裡搭旅館接駁車10分鐘就到。建議早點到，趁天還亮著逛逛庭園。"
+  },
+  {
+   "t": "p",
+   "text": "想看更多選擇，可以參考<a href=\"https://japanstaypicks.com/kawaguchiko-ryokan-mt-fuji-view/\">看得到富士山的河口湖溫泉旅館</a>（英文），或<a href=\"https://japanstaypicks.com/zh-tw/mt-fuji-view-hotels-with-private-onsen/\">富士山景加私人溫泉的飯店</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "到了河口湖站，接下來怎麼做？"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>寄放行李：</strong>車站的富士急大樓1樓有投幣置物櫃，旺季常常客滿，不過車站附近也有寄放行李的服務。",
+    "<strong>把行李送到飯店：</strong>「Fujiyama Luggage Delivery」可以在車站和住宿之間運送行李，你就能先去玩。先問清楚你的飯店能不能送。",
+    "<strong>環湖交通：</strong>紅線周遊巴士會到河口湖周邊的主要景點，綠線則會開到西湖。",
+    "<strong>先問接駁：</strong>很多飯店會到車站接客人，但常常只有固定時間。訂好巴士或火車後，記得把抵達時間告訴飯店。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "一日遊，還是住一晚？"
+  },
+  {
+   "t": "p",
+   "text": "一日遊沒問題。搭7:30的富士回遊或早班巴士去，買票時就把回程一起訂好，因為傍晚的班次常常客滿。從河口湖回新宿的末班巴士是晚上8:15，回東京車站是7:30，富士回遊的末班是下午5:41。"
+  },
+  {
+   "t": "img",
+   "query": "Kawaguchiko, Part III - Kawaguchiko6776",
+   "alt": "河口湖和遠方的富士山",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Kawaguchiko%2C_Part_III_-_Kawaguchiko6776.jpg/1920px-Kawaguchiko%2C_Part_III_-_Kawaguchiko6776.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: lumoplank / CC0 via Wikimedia Commons"
+  },
+  {
+   "t": "p",
+   "text": "風險是天氣。中午雲把富士山遮住，一日遊就沒有第二次機會。不想自己研究當地巴士的話，可以參加東京出發的一日遊，一天看完主要的觀景點。"
+  },
+  {
+   "t": "tour",
+   "badge": "輕鬆一日遊",
+   "name": "東京出發：富士山、大石公園、河口湖和忍野八海一日遊",
+   "duration": "東京出發一日遊，停留景點請看商品頁",
+   "url": "https://www.getyourguide.com/tokyo-l193/tokyo-mt-fujichureito-pagodalake-kawaguchioshino-hakkai-t792363/",
+   "reasons": [
+    "不用轉當地巴士，就能去好幾個富士山觀景點",
+    "不用自己訂來回車票",
+    "先看取消規定和天氣預報"
+   ],
+   "name_en": "Tokyo: Mt Fuji & Oishi Park & Lake Kawaguchi & Oshino Hakkai"
+  },
+  {
+   "t": "p",
+   "text": "還在考慮要不要去河口湖？可以先看<a href=\"https://japanstaypicks.com/zh-tw/hakone-vs-kawaguchiko/\">箱根還是河口湖</a>。"
+  },
+  {
+   "t": "faq",
+   "title": "東京到河口湖常見問題",
+   "items": [
+    {
+     "q": "東京到河口湖怎麼去最好？",
+     "a": "平日搭新宿出發的高速巴士，約1小時45分，2,200日圓，線上付款2,000日圓。週末和連假搭富士回遊特急，不會塞車。"
+    },
+    {
+     "q": "富士回遊票價多少？",
+     "a": "新宿到河口湖成人單程4,200日圓（約NT$860）：車資2,580日圓，加上特急券1,620日圓。"
+    },
+    {
+     "q": "東京到河口湖有直達火車嗎？",
+     "a": "有。富士回遊每天從新宿開4班，部分日期加開1班。傍晚還有2班普通電車從東京車站直達。"
+    },
+    {
+     "q": "高速巴士要先訂位嗎？",
+     "a": "要，全車對號座，搭車日前一個月開放訂位。平日人少時，當天可能還有位子，但早上的班次不要賭。"
+    },
+    {
+     "q": "河口湖回東京的末班巴士是幾點？",
+     "a": "往新宿晚上8:15，往東京車站7:30，往澀谷7:20（富士急巴士時刻表，2026年12月）。"
+    },
+    {
+     "q": "可以刷Suica去河口湖嗎？",
+     "a": "搭普通電車在大月轉車，就可以刷。搭富士回遊還要另外買特急券。"
+    },
+    {
+     "q": "河口湖可以直接去箱根嗎？",
+     "a": "可以搭巴士，在御殿場站轉車，大約抓3小時。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

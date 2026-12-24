@@ -438,7 +438,12 @@
    "destination": "kawaguchiko",
    "angle": "Highway bus vs Fuji Excursion train vs JR + Fujikyu: time, fare (official sources), reservations; link Kawaguchiko ryokan guide",
    "tier": "support",
-   "status": "queued"
+   "status": "published",
+   "date": "2026-12-29",
+   "post_ids": [
+    801,
+    802
+   ]
   },
   {
    "keyword": "things to do in kawaguchiko",

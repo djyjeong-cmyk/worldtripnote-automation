@@ -313,14 +313,18 @@
    "category": "stay",
    "angle": "Private bath in room vs free kashikiri baths; no car access",
    "tier": "money",
-   "status": "queued",
-   "needs": "chrome (Booking facts)",
+   "status": "published",
    "priority": "longtail-2026-12-24",
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown. Phrases: kurokawa onsen ryokan (+booking, recommendations, tattoo friendly)",
     "serp": "3 small sites (whereandwander, nipponstays, luxuryhotelkyoto), Reddit, Facebook; no Booking or Tripadvisor",
     "checked": "2026-12-24"
-   }
+   },
+   "date": "2026-12-27",
+   "post_ids": [
+    748,
+    749
+   ]
   },
   {
    "keyword": "tokyo hotel with private onsen in room",

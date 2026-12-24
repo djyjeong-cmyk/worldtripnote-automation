@@ -1,0 +1,227 @@
+{
+ "featured": {
+  "file": "seoul-at-night-featured-4062103.webp",
+  "query": "Seoul night view|서울 야경",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/03/4062103.jpg",
+  "alt": "The Han River and a lit bridge at dusk, with Namsan Seoul Tower on the skyline",
+  "credit": "Photo: Korea Tourism Organization / 정규진",
+  "source": "chosen",
+  "title": "The Han River and a lit bridge at dusk, with Namsan Seoul Tower on the skyline",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-seoul-lantern-festival": {
+  "file": "seoul-at-night-img-seoul-lantern-festival-2586778.webp",
+  "query": "Seoul Lantern Festival|서울빛초롱축제",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/78/2586778.jpg",
+  "alt": "Lit lanterns floating on Cheonggyecheon Stream during a past Seoul Lantern Festival",
+  "credit": "Photo: Korea Tourism Organization / 라이브스튜디오",
+  "source": "chosen",
+  "title": "Lit lanterns floating on Cheonggyecheon Stream during a past Seoul Lantern Festival",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-gwanghwamun-square-night": {
+  "file": "seoul-at-night-img-gwanghwamun-square-night-4120485.webp",
+  "query": "Gwanghwamun Square night|광화문광장 야경",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/85/4120485.JPG",
+  "alt": "Gwanghwamun Gate lit up at dusk, seen from above",
+  "credit": "Photo: Korea Tourism Organization / 임귀빈",
+  "source": "chosen",
+  "title": "Gwanghwamun Gate lit up at dusk, seen from above",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-dongdaemun-design-plaza-night": {
+  "file": "seoul-at-night-img-dongdaemun-design-plaza-night-2540173.webp",
+  "query": "Dongdaemun Design Plaza night|동대문디자인플라자 야경",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/73/2540173.jpg",
+  "alt": "Dongdaemun Design Plaza and the surrounding streets at night, seen from above",
+  "credit": "Photo: Korea Tourism Organization / IR 스튜디오",
+  "source": "chosen",
+  "title": "Dongdaemun Design Plaza and the surrounding streets at night, seen from above",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-seoul-city-hall": {
+  "file": "seoul-at-night-img-seoul-city-hall-3510514-imag.webp",
+  "query": "Seoul City Hall|서울시청",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/14/3510514_image2_1.jpg",
+  "alt": "Seoul City Hall behind the lawn of Seoul Plaza",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+  "source": "chosen",
+  "title": "Seoul City Hall behind the lawn of Seoul Plaza",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.14
+  ]
+ },
+ "img-naksan-park-night": {
+  "file": "seoul-at-night-img-naksan-park-night-3506726-imag.webp",
+  "query": "Naksan Park night|낙산공원 야경",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/26/3506726_image2_1.jpg",
+  "alt": "The Seoul City Wall curving through Naksan Park by day",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+  "source": "chosen",
+  "title": "The Seoul City Wall curving through Naksan Park by day",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.14
+  ]
+ },
+ "img-lotte-world-tower-night": {
+  "file": "seoul-at-night-img-lotte-world-tower-night-3092577-imag.webp",
+  "query": "Lotte World Tower night|롯데월드타워 야경",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/77/3092577_image2_1.jpg",
+  "alt": "Lotte World Tower and Seokchon Lake at sunset",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+  "source": "chosen",
+  "title": "Lotte World Tower and Seokchon Lake at sunset",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-n-seoul-tower-night": {
+  "file": "seoul-at-night-img-n-seoul-tower-night-3089670-imag.webp",
+  "query": "N Seoul Tower night|남산서울타워 야경",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/70/3089670_image2_1.jpg",
+  "alt": "Namsan Seoul Tower above the trees of Namsan",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+  "source": "chosen",
+  "title": "Namsan Seoul Tower above the trees of Namsan",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-deoksugung-night": {
+  "file": "seoul-at-night-img-deoksugung-night-1920px-deoks.webp",
+  "query": "Deoksugung night|덕수궁 야경",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Deoksu_Palace_at_night%2C_Seoul.2.jpg/1920px-Deoksu_Palace_at_night%2C_Seoul.2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Junghwamun Gate at Deoksugung Palace lit up at night",
+  "credit": "Photo: Rtflakfizer / CC BY-SA 4.0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "Junghwamun Gate at Deoksugung Palace lit up at night",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-changgyeonggung-night": {
+  "file": "seoul-at-night-img-changgyeonggung-night-3536799-imag.webp",
+  "query": "Changgyeonggung night|창경궁 야경",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/99/3536799_image2_1.jpg",
+  "alt": "A lit gate at Changgyeonggung Palace after dark",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+  "source": "chosen",
+  "title": "A lit gate at Changgyeonggung Palace after dark",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.14
+  ]
+ },
+ "img-gwangjang-market": {
+  "file": "seoul-at-night-img-gwangjang-market-2506207.webp",
+  "query": "Gwangjang Market|광장시장",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/07/2506207.jpg",
+  "alt": "Diners on benches at the food stalls in Gwangjang Market",
+  "credit": "Photo: Korea Tourism Organization / IR 스튜디오",
+  "source": "chosen",
+  "title": "Diners on benches at the food stalls in Gwangjang Market",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-myeongdong-night": {
+  "file": "seoul-at-night-img-myeongdong-night-2546304.webp",
+  "query": "Myeongdong night|명동 야경",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/04/2546304.jpg",
+  "alt": "Crowds on the main shopping street in Myeongdong by day",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "source": "chosen",
+  "title": "Crowds on the main shopping street in Myeongdong by day",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-hongdae-street": {
+  "file": "seoul-at-night-img-hongdae-street-2553353.webp",
+  "query": "Hongdae street|홍대거리",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/53/2553353.jpg",
+  "alt": "Shops and stalls on a pedestrian street in Hongdae by day",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "source": "chosen",
+  "title": "Shops and stalls on a pedestrian street in Hongdae by day",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-yeouido-hangang-park-night": {
+  "file": "seoul-at-night-img-yeouido-hangang-park-night-2658339.webp",
+  "query": "Yeouido Hangang Park night|여의도한강공원 야경",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/39/2658339.jpg",
+  "alt": "A bridge over the Han River lit up at night, with Namsan Seoul Tower in the distance",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "source": "chosen",
+  "title": "A bridge over the Han River lit up at night, with Namsan Seoul Tower in the distance",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-banpo-bridge-rainbow-fountain": {
+  "file": "seoul-at-night-img-banpo-bridge-rainbow-fountain-4150857.webp",
+  "query": "Banpo Bridge Rainbow Fountain|반포대교 달빛무지개분수",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/57/4150857.JPG",
+  "alt": "The Moonlight Rainbow Fountain in color on Banpo Bridge at night",
+  "credit": "Photo: Korea Tourism Organization / 장현호",
+  "source": "chosen",
+  "title": "The Moonlight Rainbow Fountain in color on Banpo Bridge at night",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

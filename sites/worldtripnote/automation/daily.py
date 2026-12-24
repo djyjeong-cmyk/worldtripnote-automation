@@ -15,6 +15,7 @@ import os
 import re
 import subprocess
 import sys
+import urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -39,6 +40,37 @@ SPECS, CAL, BRIEFS = CFG['specs'], CFG['cal'], CFG['briefs']
 # Translated editions to build and publish; a site's calendar can switch them off ("langs": []) while it is new.
 _cal_langs = json.loads(CAL.read_text(encoding='utf-8')).get('langs') if CAL.exists() else None
 LANGS = tuple(_cal_langs) if _cal_langs is not None else CFG['langs']
+
+
+# Most new English posts per day, automatic and hand-made together. Hand-made hotel posts come first: the runner rests.
+DAILY_CAP = {'worldtripnote': 2, 'japanstaypicks': 1}
+
+
+def today():
+    """Date in Korea: the cloud clock is UTC, where the 08:40 run would still be yesterday."""
+    return datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date()
+
+
+def live_dates():
+    """Publish dates (site time, Korea) of the newest live English posts, hand-made ones included; None if the site can't be read."""
+    url = f'https://{SITE_KEY}.com/wp-json/wp/v2/posts?per_page=60&_fields=date,link'
+    try:
+        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            posts = json.load(r)
+        return [p['date'][:10] for p in posts if '/ja/' not in p['link'] and '/zh-tw/' not in p['link']]
+    except Exception:
+        return None
+
+
+def slots_left(cal, day=None):
+    """Posts still allowed today; anything over the cap yesterday is taken off today."""
+    day, cap = day or today(), DAILY_CAP[SITE_KEY]
+    dates = live_dates()
+    if dates is None:
+        dates = [x.get('date') for x in cal['queue'] if x.get('status') in ('drafted', 'published')]
+    done, before = (dates.count(d.isoformat()) for d in (day, day - datetime.timedelta(days=1)))
+    return cap - done - max(0, before - cap)
 
 
 def say(msg):
@@ -66,12 +98,15 @@ def wtn(cmd, spec):
 
 def cmd_next():
     cal = load_cal()
+    if slots_left(cal) <= 0:
+        say('calendar is empty for today: the daily post limit is reached, so nothing to write (this is normal, not an error)')
+        return 0
     item = next((x for x in cal['queue'] if x.get('status') == 'queued' and not x.get('needs')), None)
     if not item:
         say('calendar is empty: nothing to write today')
         return 0
     brief = (BRIEFS / 'prompt-write.md').read_text(encoding='utf-8').format(
-        **item, today=datetime.date.today().isoformat(), published=', '.join(published_slugs(cal)))
+        **item, today=today().isoformat(), published=', '.join(published_slugs(cal)))
     print(json.dumps(item, ensure_ascii=False))
     print('\n' + brief)
     if not LANGS:
@@ -133,7 +168,7 @@ def cmd_publish(slug):
             say(f'live: post {pid} {p.get("status")} {p.get("link", "")}')
     if item:
         item.update(status=('published' if live else 'drafted') if ids else 'failed-publish',
-                    post_ids=ids, date=datetime.date.today().isoformat())
+                    post_ids=ids, date=today().isoformat())
         save_cal(cal)
     say(f'result: {item["status"] if item else "not in calendar"}')
     return 0 if ids else 1
@@ -143,7 +178,7 @@ def cmd_fail(slug, why):
     cal = load_cal()
     for x in cal['queue']:
         if x['slug'] == slug:
-            x.update(status='failed', reason=why[:200], date=datetime.date.today().isoformat())
+            x.update(status='failed', reason=why[:200], date=today().isoformat())
     save_cal(cal)
     say(f'{slug}: marked failed')
     return 0

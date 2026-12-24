@@ -1,0 +1,255 @@
+{
+ "hotel-bessho-sasa": {
+  "file": "ryokan-for-honeymoon-hotel-bessho-sasa.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/405473075.jpg?k=8efce86fe86a50a15e65310c29a9a41d69327bd9d62d32508a9aad0eefe24387",
+  "alt": "Mt. Fuji at night from a terrace with a private open-air bath at Bessho Sasa",
+  "credit": "Photo: Bessho Sasa",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-bessho-sasa-g1": {
+  "file": "ryokan-for-honeymoon-hotel-bessho-sasa-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/405473050.jpg?k=7d45bc11b4d6c3877a41f4f01431ec54c93c9cd59458d73a5fe3e298c4f28fcc",
+  "alt": "Bessho Sasa (1)",
+  "credit": "Photo: Bessho Sasa",
+  "hotel": true
+ },
+ "hotel-bessho-sasa-g2": {
+  "file": "ryokan-for-honeymoon-hotel-bessho-sasa-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/405473053.jpg?k=1a8a639936f573add7c30e355221bce1f460faf669b702016894cf49c1543b48",
+  "alt": "Bessho Sasa (2)",
+  "credit": "Photo: Bessho Sasa",
+  "hotel": true
+ },
+ "hotel-bessho-sasa-g3": {
+  "file": "ryokan-for-honeymoon-hotel-bessho-sasa-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/405473052.jpg?k=b16d3488617c5c3064bb231ac5f28290184f3b0fa880a743d4416d2a27bc9f2a",
+  "alt": "Bessho Sasa (3)",
+  "credit": "Photo: Bessho Sasa",
+  "hotel": true
+ },
+ "hotel-kinnotake-tonosawa": {
+  "file": "ryokan-for-honeymoon-hotel-kinnotake-tonosawa.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/72490402.jpg?k=04fca4a34f385622f675e35ec149fa0e677857cc553e90eb77605bd2a30445dc",
+  "alt": "A wooden terrace with a private open-air bath in the bamboo forest at Kinnotake Tonosawa",
+  "credit": "Photo: Kinnotake Tonosawa",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-kinnotake-tonosawa-g1": {
+  "file": "ryokan-for-honeymoon-hotel-kinnotake-tonosawa-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/48168892.jpg?k=82fde9d92825efc8bc522aba49e45e75499581aafb56c1651bd1a42356fe20d9",
+  "alt": "Kinnotake Tonosawa (1)",
+  "credit": "Photo: Kinnotake Tonosawa",
+  "hotel": true
+ },
+ "hotel-kinnotake-tonosawa-g2": {
+  "file": "ryokan-for-honeymoon-hotel-kinnotake-tonosawa-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/494220364.jpg?k=78f095e32e88710958bc848b1950854259c4227cd3528b28a77a2b33ad81121a",
+  "alt": "Kinnotake Tonosawa (2)",
+  "credit": "Photo: Kinnotake Tonosawa",
+  "hotel": true
+ },
+ "hotel-kinnotake-tonosawa-g3": {
+  "file": "ryokan-for-honeymoon-hotel-kinnotake-tonosawa-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/494220343.jpg?k=e9bac893c7fd8a5f870bbfc1b8ef3844264d94c5913ccd458f532aeb50569da5",
+  "alt": "Kinnotake Tonosawa (3)",
+  "credit": "Photo: Kinnotake Tonosawa",
+  "hotel": true
+ },
+ "hotel-suiran-luxury-collection-kyoto": {
+  "file": "ryokan-for-honeymoon-hotel-suiran-luxury-collection-kyoto.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/467560089.jpg?k=5b48cd3355ee287277c5df32fd124a15769412a04a1574a073d9cb10473be2e5",
+  "alt": "Suiran beside the river in Arashiyama, Kyoto",
+  "credit": "Photo: Suiran",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-suiran-luxury-collection-kyoto-g1": {
+  "file": "ryokan-for-honeymoon-hotel-suiran-luxury-collection-kyoto-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/513938148.jpg?k=43702624381cef7d8013e65a9522a2ac3ade5cf47fbeddf24c986eaf0292f3c4",
+  "alt": "Suiran (1)",
+  "credit": "Photo: Suiran",
+  "hotel": true
+ },
+ "hotel-suiran-luxury-collection-kyoto-g2": {
+  "file": "ryokan-for-honeymoon-hotel-suiran-luxury-collection-kyoto-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/468526401.jpg?k=f0f560b0a7b348769d09c0268f993b5dc910e4e7c58405c13e334fb10628a3ef",
+  "alt": "Suiran (2)",
+  "credit": "Photo: Suiran",
+  "hotel": true
+ },
+ "hotel-suiran-luxury-collection-kyoto-g3": {
+  "file": "ryokan-for-honeymoon-hotel-suiran-luxury-collection-kyoto-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/505516177.jpg?k=df07d81dcb00198ce6c1b91bb94c1f881a922dbb5f5a3eee6522ec36654e2afe",
+  "alt": "Suiran (3)",
+  "credit": "Photo: Suiran",
+  "hotel": true
+ },
+ "hotel-takayamaso-hanano": {
+  "file": "ryokan-for-honeymoon-hotel-takayamaso-hanano.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/553056412.jpg?k=5cef6508f28f2b6edc5294d1a14dd446f3b19be40ea8437df0af6aee2d4724fc",
+  "alt": "The hot spring bath by the window in the Junior Suite at Takayamaso Hanano",
+  "credit": "Photo: Arima Onsen Takayamaso Hanano",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-takayamaso-hanano-g1": {
+  "file": "ryokan-for-honeymoon-hotel-takayamaso-hanano-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/553056989.jpg?k=0248d40fd3a5c4bdce664c4cec95f1c7086e9b2c4358886574f47f0f9069c33e",
+  "alt": "Arima Onsen Takayamaso Hanano (1)",
+  "credit": "Photo: Arima Onsen Takayamaso Hanano",
+  "hotel": true
+ },
+ "hotel-takayamaso-hanano-g2": {
+  "file": "ryokan-for-honeymoon-hotel-takayamaso-hanano-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/553056768.jpg?k=3a39e32ba4021e28ea2c7eb6e316ba49a4bedc22a36bb27a8e7f7fc13b9ed58e",
+  "alt": "Arima Onsen Takayamaso Hanano (2)",
+  "credit": "Photo: Arima Onsen Takayamaso Hanano",
+  "hotel": true
+ },
+ "hotel-takayamaso-hanano-g3": {
+  "file": "ryokan-for-honeymoon-hotel-takayamaso-hanano-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/640680464.jpg?k=6af103413ee66f64da3907cb5d683b6c4d4b47014fe3349ddd4b91e092c8a308",
+  "alt": "Arima Onsen Takayamaso Hanano (3)",
+  "credit": "Photo: Arima Onsen Takayamaso Hanano",
+  "hotel": true
+ },
+ "hotel-hidaji": {
+  "file": "ryokan-for-honeymoon-hotel-hidaji.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/514089752.jpg?k=6d82f6e2eca24f393df03cadad9b56dbc03c8aa6800b286990604149835bd88d",
+  "alt": "A private open-air rock bath in the forest at Hidaji in Okuhida",
+  "credit": "Photo: Hidaji",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-hidaji-g1": {
+  "file": "ryokan-for-honeymoon-hotel-hidaji-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/240386999.jpg?k=7f5a7c24e45fc537a1eaebaaa1b476f6e2d16e11c3d565dee091ad277b2be17a",
+  "alt": "Hidaji (1)",
+  "credit": "Photo: Hidaji",
+  "hotel": true
+ },
+ "hotel-hidaji-g2": {
+  "file": "ryokan-for-honeymoon-hotel-hidaji-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514089704.jpg?k=8dd1d88bccb79a484e3b8911664b70f81f22a6f789ff6247a04ddd75a60ee31d",
+  "alt": "Hidaji (2)",
+  "credit": "Photo: Hidaji",
+  "hotel": true
+ },
+ "hotel-hidaji-g3": {
+  "file": "ryokan-for-honeymoon-hotel-hidaji-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/240386964.jpg?k=c392509b0503d74f0780e77a58ef3d708ddbe4c87c38a77f151101669e8c97df",
+  "alt": "Hidaji (3)",
+  "credit": "Photo: Hidaji",
+  "hotel": true
+ },
+ "hotel-yufuin-bettei-itsuki": {
+  "file": "ryokan-for-honeymoon-hotel-yufuin-bettei-itsuki.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/339927198.jpg?k=b57c8ef5d55b2c9cfe073db0877fd3903aa6db71b2c29f65f8630bf3709f191b",
+  "alt": "A round private hot spring bath beside a garden at Yufuin Bettei Itsuki",
+  "credit": "Photo: Yufuin Bettei Itsuki",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-yufuin-bettei-itsuki-g1": {
+  "file": "ryokan-for-honeymoon-hotel-yufuin-bettei-itsuki-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/262982540.jpg?k=94fa2f60407c37d70eca8d3bdf95713459ee71af71e3b562326b4b3a115dd61b",
+  "alt": "Yufuin Bettei Itsuki (1)",
+  "credit": "Photo: Yufuin Bettei Itsuki",
+  "hotel": true
+ },
+ "hotel-yufuin-bettei-itsuki-g2": {
+  "file": "ryokan-for-honeymoon-hotel-yufuin-bettei-itsuki-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/339927169.jpg?k=b5ca869a509b820c4e2eb11671cd18397fede898dd0a0584338df62ba83b072b",
+  "alt": "Yufuin Bettei Itsuki (2)",
+  "credit": "Photo: Yufuin Bettei Itsuki",
+  "hotel": true
+ },
+ "hotel-yufuin-bettei-itsuki-g3": {
+  "file": "ryokan-for-honeymoon-hotel-yufuin-bettei-itsuki-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/339927281.jpg?k=8b7dfc501ce69be1159fc873d0b56f4a8fe6004b089e95fc63b75572229ece6a",
+  "alt": "Yufuin Bettei Itsuki (3)",
+  "credit": "Photo: Yufuin Bettei Itsuki",
+  "hotel": true
+ },
+ "hotel-ryokan-nagomitsuki": {
+  "file": "ryokan-for-honeymoon-hotel-ryokan-nagomitsuki.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/594957965.jpg?k=9b8dbc01ca07e45b4659cdf6f22e87f210879a9b968b671c4a64568b33940988",
+  "alt": "A stone bathtub in a half-open bathroom at Beppu Nagomitsuki",
+  "credit": "Photo: Beppu Nagomitsuki",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-ryokan-nagomitsuki-g1": {
+  "file": "ryokan-for-honeymoon-hotel-ryokan-nagomitsuki-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/350404789.jpg?k=a4d2964df45c347202cff55b1eaaee7df8137c381472e8f594a8a15ff5a134d5",
+  "alt": "Beppu Nagomitsuki (1)",
+  "credit": "Photo: Beppu Nagomitsuki",
+  "hotel": true
+ },
+ "hotel-ryokan-nagomitsuki-g2": {
+  "file": "ryokan-for-honeymoon-hotel-ryokan-nagomitsuki-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/554654702.jpg?k=30c706cb5b171734ce37c49a6f987308d5e85f8334c6924c61233c74c1ea98c4",
+  "alt": "Beppu Nagomitsuki (2)",
+  "credit": "Photo: Beppu Nagomitsuki",
+  "hotel": true
+ },
+ "hotel-ryokan-nagomitsuki-g3": {
+  "file": "ryokan-for-honeymoon-hotel-ryokan-nagomitsuki-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/594957866.jpg?k=c17b8182cbd6f9da188ce0234d4e563ec1153abf125f49100dd71fc1229e1b85",
+  "alt": "Beppu Nagomitsuki (3)",
+  "credit": "Photo: Beppu Nagomitsuki",
+  "hotel": true
+ },
+ "featured": {
+  "file": "ryokan-for-honeymoon-featured-405473075.webp",
+  "query": "",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/405473075.jpg?k=8efce86fe86a50a15e65310c29a9a41d69327bd9d62d32508a9aad0eefe24387",
+  "alt": "Mt. Fuji at night from a terrace with a private open-air bath at Bessho Sasa",
+  "credit": "Photo: Bessho Sasa",
+  "source": "chosen",
+  "title": "Mt. Fuji at night from a terrace with a private open-air bath at Bessho Sasa",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

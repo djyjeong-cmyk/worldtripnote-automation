@@ -1,0 +1,572 @@
+{
+ "site": "japanstaypicks",
+ "slug": "ryokan-for-honeymoon-zh-tw",
+ "title": "日本蜜月溫泉旅館推薦7間｜私人溫泉、房內晚餐、慶祝方案比較【2027】",
+ "type": "hotel-list",
+ "category": "stay",
+ "keyword": "日本 蜜月 溫泉旅館 推薦",
+ "checked": "2026-12-25",
+ "agoda_city": "kyoto-jp",
+ "excerpt": "7間適合蜜月的日本溫泉旅館：哪間有香檳蛋糕慶祝方案、能在房內用餐、只接待成人？附兩人含餐房價與蜜月路線建議。",
+ "summary": [
+  "綜合首選：富士山附近的河口湖 別墅然然（Bessho Sasa）（評分9.5），兩人含晚餐和早餐US$640起，多數方案可在房內用餐。",
+  "箱根首選：箱根 金乃竹塔之澤（Kinnotake Tonosawa）（9.3），US$846起。預算有限：只接待成人的別府 和水月（Beppu Nagomitsuki），US$275起。",
+  "蛋糕和花束要事先預訂，建議入住前一週傳訊息給旅館。"
+ ],
+ "cta": {
+  "label": "比較有私人溫泉的旅館",
+  "search": "Hakone",
+  "button": "查看箱根的旅館",
+  "note": "週日到週四入住，通常便宜US$200以上。"
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/405473075.jpg?k=8efce86fe86a50a15e65310c29a9a41d69327bd9d62d32508a9aad0eefe24387",
+  "alt": "別墅然然客房露台上的露天浴池和夜晚的富士山",
+  "credit": "Photo: Bessho Sasa"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>日本蜜月溫泉旅館，首選富士山附近的河口湖 別墅然然（Bessho Sasa）（評分9.5）：每間客房都有露天溫泉，多數方案可在房內享用晚餐，還有附香檳、蛋糕和花束的雙人慶祝方案。</strong>兩人含晚餐和早餐US$640起。想在箱根竹林裡安靜度過，選箱根 金乃竹塔之澤（Kinnotake Tonosawa）（9.3），US$846起。預算有限的話，別府 和水月（Beppu Nagomitsuki）含兩餐只要US$275。"
+  },
+  {
+   "t": "p",
+   "text": "很多蜜月推薦只放美照，實際的問題卻沒回答。我們看的是兩個人真正在意的事：有沒有只屬於你們的溫泉、晚餐在哪裡吃、有沒有一張大床、會不會有小孩，還有旅館到底會為特別的日子準備什麼。這7間也都對應到常見的旅行路線，不用為了一晚大改行程。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "我們怎麼選",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "沒時間看完？日本蜜月溫泉旅館推薦",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "綜合首選，近富士山",
+     "hotel": "河口湖 別墅然然（Bessho Sasa）"
+    },
+    {
+     "icon": "🎋",
+     "label": "箱根首選",
+     "hotel": "箱根 金乃竹塔之澤（Kinnotake Tonosawa）"
+    },
+    {
+     "icon": "⛩️",
+     "label": "京都首選",
+     "hotel": "京都嵐山 翠嵐（Suiran）"
+    },
+    {
+     "icon": "🤫",
+     "label": "大阪近郊的安靜之選",
+     "hotel": "有馬溫泉 高山莊華野（Takayamaso Hanano）"
+    },
+    {
+     "icon": "🏔️",
+     "label": "山中祕湯首選",
+     "hotel": "奧飛驒 Hidaji"
+    },
+    {
+     "icon": "🎂",
+     "label": "九州首選，車站接送免費",
+     "hotel": "由布院別邸 樹（Yufuin Bettei Itsuki）"
+    },
+    {
+     "icon": "💰",
+     "label": "預算有限",
+     "hotel": "別府 和水月（Beppu Nagomitsuki）"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "還是不知道選哪間？",
+   "text": "想看富士山就選別墅然然，想整天待在房間裡就選金乃竹塔之澤，兩間都很容易排進東京和京都之間。盡量選週日到週四：在我們查的日期，最低價比週六便宜US$200到290。"
+  },
+  {
+   "t": "h2",
+   "text": "7間蜜月溫泉旅館一覽"
+  },
+  {
+   "t": "p",
+   "text": "點選名稱，就能查看你入住日期的即時房價。"
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "日本",
+   "hotels": "all",
+   "lat": 34.8,
+   "lng": 135.6,
+   "zoom": "6",
+   "height": "420",
+   "lead": "兩間在東京和京都之間，三間在京都、大阪和北阿爾卑斯山一帶，兩間在九州："
+  },
+  {
+   "t": "h2",
+   "text": "旅館會為蜜月準備什麼？"
+  },
+  {
+   "t": "p",
+   "text": "什麼都不說，就別期待會有驚喜。在日本，慶祝通常是要事先預訂的方案或服務。下面是各旅館官網寫的內容。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>旅館</th><th>特別的日子</th><th>晚餐在哪裡吃</th></tr></thead><tbody><tr><td>別墅然然</td><td><strong>雙人慶祝方案</strong>：半瓶Moët香檳、可寫字的12公分蛋糕、附卡片的花束</td><td><strong>客房內</strong></td></tr><tr><td>由布院別邸 樹</td><td><strong>紀念日方案</strong>，蜜月也適用：晚餐時送上12公分蛋糕，或在房間放香皂花</td><td>餐廳，18:00或19:00</td></tr><tr><td>金乃竹塔之澤</td><td>官網沒有慶祝方案；泳池和桑拿可以兩人包場</td><td>餐廳，17:30或19:30</td></tr><tr><td>高山莊華野</td><td>官網沒有慶祝方案</td><td>包廂或餐廳</td></tr><tr><td>翠嵐</td><td>請寫信詢問</td><td>訂房時確認</td></tr><tr><td>Hidaji</td><td>請傳訊息詢問</td><td>訂房時確認</td></tr><tr><td>和水月</td><td>請傳訊息詢問</td><td>訂房時確認</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "別墅然然的方案含晚餐和早餐，每人60,500日圓起。香檳什麼時候送來由你決定，蛋糕上的字在訂房時告訴旅館。由布院別邸 樹的蛋糕內容在前一天之前都能更改。這些方案是在日文官網上販售的，如果用Booking.com訂房，請先傳訊息問能不能加購。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>可以直接複製的訊息：</strong>「This is our honeymoon. Could you prepare a small cake for dinner? We are happy to pay for it. Our dinner time is 18:00.」（這是我們的蜜月，可以幫我們準備晚餐的小蛋糕嗎？費用由我們支付。晚餐時間是18:00。）最晚在入住前一週送出。"
+  },
+  {
+   "t": "h2",
+   "text": "蜜月溫泉旅館一晚多少錢？"
+  },
+  {
+   "t": "p",
+   "text": "大多數旅館兩人含晚餐和早餐，一晚約US$500到1,100。下表是2026年12月25日在Booking.com查到的兩人最低價，只計算有私人浴池的客房。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>旅館</th><th>3月2日（二）</th><th>3月13日（六）</th><th>4月13日（二）</th><th>餐點</th></tr></thead><tbody><tr><td>別墅然然</td><td>US$640</td><td>US$842</td><td>客滿</td><td>晚餐和早餐</td></tr><tr><td>金乃竹塔之澤</td><td>US$846</td><td>US$1,137</td><td>US$1,047</td><td>晚餐和早餐</td></tr><tr><td>翠嵐，Yuzunoha客房</td><td>US$723</td><td>US$865</td><td>US$1,143</td><td>不含餐</td></tr><tr><td>高山莊華野，Junior Suite</td><td>US$792</td><td>US$882</td><td>客滿</td><td>晚餐和早餐</td></tr><tr><td>Hidaji</td><td>US$598</td><td>US$557</td><td>客滿</td><td>晚餐和早餐</td></tr><tr><td>由布院別邸 樹</td><td>US$517</td><td>US$589</td><td>US$517</td><td>晚餐和早餐</td></tr><tr><td>和水月</td><td>US$275</td><td>US$383</td><td>US$332</td><td>晚餐和早餐</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "覺得旅館太貴之前，先看含餐的價格。兩個人的會席晚餐和豐盛早餐都包含在內，而且溫泉小鎮晚上本來就沒幾間餐廳。4月中旬已經是旺季，7間裡有3間，上面的客房在我們查的日期已經客滿。"
+  },
+  {
+   "t": "h2",
+   "text": "綜合首選：富士山附近"
+  },
+  {
+   "t": "hotel",
+   "badge": "綜合首選",
+   "booking": "bessho-sasa",
+   "price": "$$$$",
+   "rating": "9.5",
+   "highlight": "182則評論；共17間客房",
+   "area": "富士吉田，靠近富士山站和河口湖",
+   "reasons": [
+    "17間客房都有露天溫泉",
+    "多數方案可在房內用晚餐",
+    "有香檳、蛋糕、花束的雙人方案"
+   ],
+   "name": "河口湖 別墅然然（Bessho Sasa）",
+   "hcid": 9198259,
+   "lat": 35.466585,
+   "lng": 138.813131,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/405473075.jpg?k=8efce86fe86a50a15e65310c29a9a41d69327bd9d62d32508a9aad0eefe24387",
+   "photo_alt": "別墅然然客房露台上的露天浴池和夜晚的富士山",
+   "agoda": "https://www.agoda.com/bessho-sasa-hotel/hotel/fujikawaguchiko-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/405473050.jpg?k=7d45bc11b4d6c3877a41f4f01431ec54c93c9cd59458d73a5fe3e298c4f28fcc",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/405473053.jpg?k=1a8a639936f573add7c30e355221bce1f460faf669b702016894cf49c1543b48",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/405473052.jpg?k=b16d3488617c5c3064bb231ac5f28290184f3b0fa880a743d4416d2a27bc9f2a"
+   ],
+   "name_en": "Bessho Sasa"
+  },
+  {
+   "t": "p",
+   "text": "別墅然然位於一間大型飯店的其中兩層，等於兩種好處都有：既是有專屬交誼廳的小旅館，又能使用隔壁的大庭園和頂樓浴場。多數方案的晚餐會送到房間，泡完湯穿著浴衣就能直接入座。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>有客人形容「貴，但每一分錢都值得」。要注意的是景觀：旅館說Fukuchi客房面向富士山，但介紹Mizuho客房時寫的是森林景。就算訂對房型，山也可能被雲遮住，尤其是夏天。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Deluxe Suite」，3月平日含兩餐US$640，比較小又不含餐的Mizuho客房還便宜。如果就是為了富士山而來，先寫信指定Fukuchi客房。"
+  },
+  {
+   "t": "take",
+   "text": "適合想拍經典蜜月照，又不想自己費心安排的人。"
+  },
+  {
+   "t": "h2",
+   "text": "箱根首選"
+  },
+  {
+   "t": "hotel",
+   "badge": "箱根首選",
+   "booking": "kinnotake-tonosawa",
+   "price": "$$$$$",
+   "rating": "9.3",
+   "highlight": "255則評論；工作人員和舒適度9.6",
+   "area": "塔之澤，離箱根湯本站約10分鐘",
+   "reasons": [
+    "每間客房的露台都有露天溫泉",
+    "泳池和桑拿可以兩人包場",
+    "不接待小小孩"
+   ],
+   "name": "箱根 金乃竹塔之澤（Kinnotake Tonosawa）",
+   "hcid": 1048093,
+   "lat": 35.23384,
+   "lng": 139.08892,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/72490402.jpg?k=04fca4a34f385622f675e35ec149fa0e677857cc553e90eb77605bd2a30445dc",
+   "photo_alt": "竹林中的金乃竹塔之澤客房露台與私人露天浴池",
+   "agoda": "https://www.agoda.com/kinnotake-tonosawa_2/hotel/hakone-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/48168892.jpg?k=82fde9d92825efc8bc522aba49e45e75499581aafb56c1651bd1a42356fe20d9",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/494220364.jpg?k=78f095e32e88710958bc848b1950854259c4227cd3528b28a77a2b33ad81121a",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/494220343.jpg?k=e9bac893c7fd8a5f870bbfc1b8ef3844264d94c5913ccd458f532aeb50569da5"
+   ],
+   "name_en": "Kinnotake Tonosawa"
+  },
+  {
+   "t": "p",
+   "text": "寬敞的木製露台就在竹林裡，露天浴池也在露台上。晚上竹林會點燈，旁邊就是溪流。每人付3,000日圓，泳池和桑拿就能包場一小時。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>很多情侶來這裡求婚或慶祝紀念日，大家都稱讚房間超大、接待很用心。這是7間裡最貴的，附近也沒什麼好逛。官網寫不接待未滿12歲的兒童，Booking.com則標示僅限成人，不管怎樣都很安靜。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>從最便宜的「Standard Room with Open-Air Bath」看起就好，3月含晚餐和早餐US$846，已經有58到66平方公尺。方案名稱要看清楚，有些只含早餐的方案反而更貴。請在19:00前辦理入住。"
+  },
+  {
+   "t": "take",
+   "text": "適合覺得「泡湯、小睡、再泡湯」就是完美一天的兩個人。"
+  },
+  {
+   "t": "p",
+   "text": "箱根還有很多類似的客房，有些價格只要一半。可以參考<a href=\"https://japanstaypicks.com/zh-tw/ryokan-with-private-onsen-hakone/\">箱根私人溫泉旅館</a>，或是<a href=\"https://japanstaypicks.com/zh-tw/luxury-ryokan-hakone/\">箱根奢華旅館</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "京都首選"
+  },
+  {
+   "t": "hotel",
+   "badge": "京都首選",
+   "booking": "suiran-luxury-collection-kyoto",
+   "price": "$$$$$",
+   "rating": "9.3",
+   "highlight": "66則評論；地點9.5",
+   "area": "嵐山，河畔",
+   "reasons": [
+    "就在河邊，走路就能到竹林",
+    "有一張特大床的客房",
+    "事先預約，京都站免費計程車接送"
+   ],
+   "name": "京都嵐山 翠嵐（Suiran）",
+   "hcid": 1310515,
+   "lat": 35.013311,
+   "lng": 135.673466,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/467560089.jpg?k=5b48cd3355ee287277c5df32fd124a15769412a04a1574a073d9cb10473be2e5",
+   "photo_alt": "京都嵐山河畔的翠嵐",
+   "agoda": "https://www.agoda.com/suiran-a-luxury-collection-hotel-kyoto/hotel/kyoto-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/513938148.jpg?k=43702624381cef7d8013e65a9522a2ac3ade5cf47fbeddf24c986eaf0292f3c4",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/468526401.jpg?k=f0f560b0a7b348769d09c0268f993b5dc910e4e7c58405c13e334fb10628a3ef",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/505516177.jpg?k=df07d81dcb00198ce6c1b91bb94c1f881a922dbb5f5a3eee6522ec36654e2afe"
+   ],
+   "name_en": "Suiran"
+  },
+  {
+   "t": "p",
+   "text": "翠嵐是帶有旅館風情的飯店，有真正的床，還有河畔庭園。最棒的是傍晚五點以後，觀光客都離開了，嵐山就屬於你們。隔天早上，還能在第一批旅行團抵達前走進竹林。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>客人很喜歡地點和服務。但CP值只有7.9，櫻花季房價會漲超過五成。而且不是每間客房都有露天浴池，訂房時要看清楚房型名稱。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Yuzunoha」客房，3月不含餐US$723。日本訂房網站標示這個房型有溫泉露天浴池，但英文頁面只寫「庭園景觀」，請先向飯店確認。比較便宜的「Tsukinone」客房看得到山，但我們沒有查到有這種浴池。"
+  },
+  {
+   "t": "take",
+   "text": "適合行程以京都為主、又想睡在床上的情侶。"
+  },
+  {
+   "t": "p",
+   "text": "京都市區的其他選擇，請看<a href=\"https://japanstaypicks.com/zh-tw/kyoto-ryokan-with-private-onsen/\">京都私人溫泉旅館</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "大阪近郊的安靜之選"
+  },
+  {
+   "t": "hotel",
+   "badge": "大阪近郊首選",
+   "booking": "takayamaso-hanano",
+   "price": "$$$$",
+   "rating": "9.3",
+   "highlight": "273則評論；工作人員9.7、舒適度9.7",
+   "area": "有馬溫泉，從大阪搭巴士約1小時",
+   "reasons": [
+    "Junior Suite有溫泉浴池和特大床",
+    "12歲以下不能入住",
+    "館內有兩種溫泉"
+   ],
+   "name": "有馬溫泉 高山莊華野（Takayamaso Hanano）",
+   "hcid": 303892,
+   "lat": 34.796982,
+   "lng": 135.249435,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/553056412.jpg?k=5cef6508f28f2b6edc5294d1a14dd446f3b19be40ea8437df0af6aee2d4724fc",
+   "photo_alt": "高山莊華野Junior Suite窗邊的溫泉浴池",
+   "agoda": "https://www.agoda.com/arima-onsen-takayamaso-hanano_3/hotel/kobe-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/553056989.jpg?k=0248d40fd3a5c4bdce664c4cec95f1c7086e9b2c4358886574f47f0f9069c33e",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/553056768.jpg?k=3a39e32ba4021e28ea2c7eb6e316ba49a4bedc22a36bb27a8e7f7fc13b9ed58e",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/640680464.jpg?k=6af103413ee66f64da3907cb5d683b6c4d4b47014fe3349ddd4b91e092c8a308"
+   ],
+   "name_en": "Arima Onsen Takayamaso Hanano"
+  },
+  {
+   "t": "p",
+   "text": "館名「華野」是開滿花的原野，館內各處也真的擺著新鮮野花。全館只有15間客房，套房風格現代，窗邊有很深的石造浴池。頂樓的兩間套房甚至有兩個浴池，一個是褐色的「金泉」，一個是透明的「銀泉」。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>工作人員和舒適度都是9.7，是7間裡最高的。Junior Suite的浴池在室內，不是庭園露天浴池。旅館在坡上，館內樓梯多，而且只有5間套房有自己的溫泉。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Junior Suite with King Bed with Private Hot Spring」，65平方公尺，不含餐US$523，含晚餐和早餐US$792。4月那天已經客滿，春天要趁早訂。"
+  },
+  {
+   "t": "take",
+   "text": "適合從大阪進出、想安靜住一晚的人。"
+  },
+  {
+   "t": "p",
+   "text": "也可以看看其他<a href=\"https://japanstaypicks.com/zh-tw/ryokan-with-private-onsen-near-osaka/\">大阪近郊的私人溫泉旅館</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "山中祕湯首選"
+  },
+  {
+   "t": "hotel",
+   "badge": "山中祕湯首選",
+   "booking": "hidaji",
+   "price": "$$$$",
+   "rating": "9.7",
+   "highlight": "545則評論；僅限成人",
+   "area": "福地溫泉，從高山搭巴士約60分鐘",
+   "reasons": [
+    "每間客房都有露天溫泉",
+    "晚餐吃得到飛驒牛",
+    "7間裡評分最高"
+   ],
+   "name": "奧飛驒 Hidaji",
+   "hcid": 395453,
+   "lat": 36.22251,
+   "lng": 137.53186,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/514089752.jpg?k=6d82f6e2eca24f393df03cadad9b56dbc03c8aa6800b286990604149835bd88d",
+   "photo_alt": "奧飛驒Hidaji森林裡的私人岩石露天浴池",
+   "agoda": "https://www.agoda.com/hidaji/hotel/takayama-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/240386999.jpg?k=7f5a7c24e45fc537a1eaebaaa1b476f6e2d16e11c3d565dee091ad277b2be17a",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/514089704.jpg?k=8dd1d88bccb79a484e3b8911664b70f81f22a6f789ff6247a04ddd75a60ee31d",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/240386964.jpg?k=c392509b0503d74f0780e77a58ef3d708ddbe4c87c38a77f151101669e8c97df"
+   ],
+   "name_en": "Hidaji"
+  },
+  {
+   "t": "p",
+   "text": "Hidaji在北阿爾卑斯山的一個小小溫泉村裡。露天浴池用大岩石砌成，四周都是樹，冬天屋頂和樹上會積雪。如果你嚮往遠離城市的老木造旅館，就是這裡了。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>有好幾位客人說，這是他們住過最棒的一次。地點偏遠，周邊沒什麼可逛，也不供應午餐。廚房無法準備純素、無麩質或清真餐。來這裡住一兩晚，是為了休息，不是為了觀光。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>3月2日的「Suite」，50平方公尺，含兩餐US$598。3月13日週六的「Japanese-Style Twin Room」更便宜，US$557。請在14:00到17:00之間抵達。"
+  },
+  {
+   "t": "take",
+   "text": "適合冬天，排在高山之後當第二站。"
+  },
+  {
+   "t": "p",
+   "text": "可以先在高山市區住一晚，請看<a href=\"https://japanstaypicks.com/zh-tw/takayama-ryokan/\">高山溫泉旅館推薦</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "九州首選"
+  },
+  {
+   "t": "hotel",
+   "badge": "九州首選",
+   "booking": "yufuin-bettei-itsuki",
+   "price": "$$$",
+   "rating": "9.1",
+   "highlight": "745則評論；每間客房都有浴池",
+   "area": "由布院，車站免費計程車接送",
+   "reasons": [
+    "每間客房都有私人溫泉",
+    "紀念日方案有蛋糕或花",
+    "可預訂純素晚餐"
+   ],
+   "name": "由布院別邸 樹（Yufuin Bettei Itsuki）",
+   "hcid": 842561,
+   "lat": 33.26459,
+   "lng": 131.36565,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/339927198.jpg?k=b57c8ef5d55b2c9cfe073db0877fd3903aa6db71b2c29f65f8630bf3709f191b",
+   "photo_alt": "由布院別邸 樹面對庭園的圓形私人溫泉",
+   "agoda": "https://www.agoda.com/yufuin-bettei-itsuki-ryokan/hotel/yufu-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/262982540.jpg?k=94fa2f60407c37d70eca8d3bdf95713459ee71af71e3b562326b4b3a115dd61b",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/339927169.jpg?k=b5ca869a509b820c4e2eb11671cd18397fede898dd0a0584338df62ba83b072b",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/339927281.jpg?k=8b7dfc501ce69be1159fc873d0b56f4a8fe6004b089e95fc63b75572229ece6a"
+   ],
+   "name_en": "Yufuin Bettei Itsuki"
+  },
+  {
+   "t": "p",
+   "text": "14間客房分散在13棟小屋裡，幾乎感覺不到鄰居。這裡沒有大浴場，因為每間客房都有自己的溫泉。由布院本身也很適合散步，有湖、有咖啡館，背後還有一座山。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>客人很喜歡寬敞的房間和晚餐，早餐的評價稍微低一點。從車站走路要25到30分鐘，但來回的計程車費都由旅館支付。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Superior Room with Semi-Open Air Bath and Indoor Bath」含兩餐US$543，有兩個浴池，只比US$517的Standard Twin貴US$26。晚餐最晚要在前一天預約，可選18:00或19:00。"
+  },
+  {
+   "t": "take",
+   "text": "適合其中一人不吃肉，或已經去過東京和京都的情侶。"
+  },
+  {
+   "t": "h2",
+   "text": "預算有限的首選"
+  },
+  {
+   "t": "hotel",
+   "badge": "預算有限",
+   "booking": "ryokan-nagomitsuki",
+   "price": "$$",
+   "rating": "8.8",
+   "highlight": "1,033則評論；僅限成人",
+   "area": "別府，車站有免費接駁車",
+   "reasons": [
+    "每間客房都有半露天溫泉",
+    "兩人含晚餐和早餐US$275起",
+    "滿18歲才能入住"
+   ],
+   "name": "別府 和水月（Beppu Nagomitsuki）",
+   "hcid": 1246023,
+   "lat": 33.31676,
+   "lng": 131.49668,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/594957965.jpg?k=9b8dbc01ca07e45b4659cdf6f22e87f210879a9b968b671c4a64568b33940988",
+   "photo_alt": "別府和水月半露天浴室裡的石造浴缸",
+   "agoda": "https://www.agoda.com/beppu-nagomitsuki/hotel/beppu-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/350404789.jpg?k=a4d2964df45c347202cff55b1eaaee7df8137c381472e8f594a8a15ff5a134d5",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/554654702.jpg?k=30c706cb5b171734ce37c49a6f987308d5e85f8334c6924c61233c74c1ea98c4",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/594957866.jpg?k=c17b8182cbd6f9da188ce0234d4e563ec1153abf125f49100dd71fc1229e1b85"
+   ],
+   "name_en": "Beppu Nagomitsuki"
+  },
+  {
+   "t": "p",
+   "text": "浪漫的溫泉之夜不一定要花US$800。和水月小巧安靜，只接待成人，每間客房都有半露天浴室和石造浴缸。別府的溫泉湧出量是日本第一，來這裡泡湯準沒錯。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>客人最常稱讚的是料理和工作人員。房間比其他6間簡單，床很低，幾乎貼近地面。不在市中心，建議搭接駁車。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Standard Twin Room」，36平方公尺，平日含兩餐US$275。想要兩人一張大床，可以找「Superior Double Room」，4月那天是US$332。有訂晚餐的話，17:30前要辦理入住。"
+  },
+  {
+   "t": "take",
+   "text": "適合想把錢省下來，在日本多玩一週的兩個人。"
+  },
+  {
+   "t": "p",
+   "text": "兩個溫泉鄉怎麼選？請看<a href=\"https://japanstaypicks.com/zh-tw/beppu-or-yufuin/\">別府還是由布院</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "哪一間適合你的蜜月路線？"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>東京、富士山、京都（7到10天）：</strong>別墅然然。從新宿搭巴士或電車約兩小時，請看<a href=\"https://japanstaypicks.com/zh-tw/tokyo-to-kawaguchiko/\">東京到河口湖的交通</a>。",
+    "<strong>東京、箱根、京都（7到10天）：</strong>金乃竹塔之澤。箱根就在往京都的路上，不會多花時間。",
+    "<strong>只去京都和大阪：</strong>第一晚或最後一晚住翠嵐，或在關西機場搭機前住高山莊華野。",
+    "<strong>冬天的北阿爾卑斯山：</strong>金澤、高山，再到Hidaji。",
+    "<strong>第二次去日本：</strong>飛福岡，住由布院別邸 樹和和水月，兩個溫泉鄉離得很近。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "溫泉旅館最好排在行程中段或最後。第一晚剛下飛機很累，而且旅館的晚餐很早，通常17:30到19:30就開始。太晚到的話，可能就錯過整趟旅行最好的一餐。"
+  },
+  {
+   "t": "h2",
+   "text": "訂房前，兩個人要確認的5件事"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>浴池真的在房間裡嗎？</strong>「private bath」也可能是租用45分鐘的包場浴池。房型名稱有「open-air bath」才對。",
+    "<strong>一張床還是兩張床？</strong>很多日本客房是兩張單人床或兩組被褥。翠嵐和高山莊華野有特大床，和水月有雙人床房。其他旅館可以請他們把床併在一起。",
+    "<strong>可以一起泡嗎？</strong>只有自己房間的浴池或包場浴池可以。大浴場男女分開。",
+    "<strong>有刺青怎麼辦？</strong>泡自己房間的浴池沒有問題，大浴場就不一定了。",
+    "<strong>有不吃的東西嗎？</strong>訂房時就要說。晚餐好幾天前就開始準備，有些小廚房沒辦法更換。"
+   ]
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>旅館</th><th>入住和退房</th><th>兒童</th></tr></thead><tbody><tr><td>別墅然然</td><td>14:30到18:00，11:00退房</td><td>可以；夜間酒吧交誼廳限13歲以上</td></tr><tr><td>金乃竹塔之澤</td><td>15:00到19:00，11:00退房</td><td>未滿12歲不可</td></tr><tr><td>翠嵐</td><td>15:00起，12:00退房</td><td>可以</td></tr><tr><td>高山莊華野</td><td>15:00到18:00，11:00退房</td><td>12歲以下不可</td></tr><tr><td>Hidaji</td><td>14:00到17:00，11:00退房</td><td>僅限成人</td></tr><tr><td>由布院別邸 樹</td><td>15:00到18:00，11:00退房</td><td>可以</td></tr><tr><td>和水月</td><td>15:00到17:30，10:00退房</td><td>僅限成人</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "要住幾晚？泡湯、晚餐、早餐，一晚就能享受到。預算夠的話住兩晚更好，可以整天哪裡都不去。如果7間都客滿，還有兩間同樣適合情侶：只有10間客房的Hakone Yuyado Zen，以及<a href=\"https://japanstaypicks.com/zh-tw/kurokawa-onsen-ryokan/\">黑川溫泉</a>的Ryokan Kono-Yu，含兩餐US$462起。"
+  },
+  {
+   "t": "faq",
+   "title": "日本蜜月溫泉旅館：常見問題",
+   "items": [
+    {
+     "q": "日本最推薦的蜜月溫泉旅館是哪間？",
+     "a": "富士山附近的河口湖 別墅然然（Bessho Sasa）。每間客房都有露天溫泉，多數方案可在房內用晚餐，還有附香檳、蛋糕和花束的慶祝方案。箱根則推薦箱根 金乃竹塔之澤（Kinnotake Tonosawa）。"
+    },
+    {
+     "q": "一晚大概多少錢？",
+     "a": "兩人含晚餐和早餐，大多US$500到1,100。每間客房都有溫泉的和水月，US$275起。"
+    },
+    {
+     "q": "有只接待成人的溫泉旅館嗎？",
+     "a": "有。Hidaji和和水月僅限成人。高山莊華野不接待12歲以下兒童，金乃竹塔之澤不接待未滿12歲兒童。"
+    },
+    {
+     "q": "情侶可以一起泡溫泉嗎？",
+     "a": "可以，在自己房間的浴池，或按時間租用的包場浴池。一般的大浴場是男女分開的。"
+    },
+    {
+     "q": "要告訴旅館我們是蜜月旅行嗎？",
+     "a": "要，建議入住前一週左右說。有些旅館可以準備蛋糕或花，通常要另外付費。別期待免費升等。"
+    },
+    {
+     "q": "要多早訂房？",
+     "a": "3月底到4月的櫻花季和11月的紅葉季，建議提前三到六個月。這些旅館規模都很小，有的只有14到17間客房，浴池最好的房間總是最先客滿。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "zh-tw",
+ "translation_of": "ryokan-for-honeymoon",
+ "year": 2026
+}

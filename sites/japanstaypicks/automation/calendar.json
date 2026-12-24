@@ -373,14 +373,18 @@
    "category": "stay",
    "angle": "Couples: private bath, dinner in the room, adults only; pick from ryokan already checked for other posts",
    "tier": "money",
-   "status": "queued",
-   "needs": "chrome (Booking facts)",
+   "status": "published",
    "priority": "luxury-2026-12-25",
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown. Phrases: ryokan for honeymoon (+best, reddit), ryokan honeymoon japan",
     "serp": "4 small sites, Reddit; Tripadvisor 1",
     "checked": "2026-12-25"
-   }
+   },
+   "date": "2026-12-31",
+   "post_ids": [
+    865,
+    866
+   ]
   },
   {
    "keyword": "hokkaido ryokan with private onsen",

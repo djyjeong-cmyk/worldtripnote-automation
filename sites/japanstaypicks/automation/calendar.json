@@ -292,14 +292,19 @@
    "category": "stay",
    "angle": "Kawaguchiko and Hakone together; Fuji visible from the bath itself, not only the room. Keep apart from kawaguchiko-ryokan-mt-fuji-view and link both ways",
    "tier": "money",
-   "status": "queued",
+   "status": "published",
    "needs": "chrome (Booking facts)",
    "priority": "longtail-2026-12-24",
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown. Phrases: hotels with mt fuji view and private onsen (+hakone, kawaguchiko)",
     "serp": "4 blogs (bassettsbouken, cerealforlunch, helenonherholidays, erikastravelventures); Booking and Tripadvisor 1 each",
     "checked": "2026-12-24"
-   }
+   },
+   "date": "2026-12-26",
+   "post_ids": [
+    719,
+    720
+   ]
   },
   {
    "keyword": "kurokawa onsen ryokan with private onsen",

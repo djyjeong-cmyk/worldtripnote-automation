@@ -1,0 +1,156 @@
+{
+ "media": {
+  "hotel-kaneyamaen": {
+   "id": 694,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/mt-fuji-view-hotels-with-private-onsen-hotel-kaneyamaen.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-kaneyamaen-g1": {
+   "id": 695,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/mt-fuji-view-hotels-with-private-onsen-hotel-kaneyamaen-g1.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-kaneyamaen-g2": {
+   "id": 696,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/mt-fuji-view-hotels-with-private-onsen-hotel-kaneyamaen-g2.webp",
+   "w": 900,
+   "h": 554
+  },
+  "hotel-kaneyamaen-g3": {
+   "id": 697,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/mt-fuji-view-hotels-with-private-onsen-hotel-kaneyamaen-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-fuji-lake": {
+   "id": 698,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/mt-fuji-view-hotels-with-private-onsen-hotel-fuji-lake.webp",
+   "w": 2048,
+   "h": 1430
+  },
+  "hotel-fuji-lake-g1": {
+   "id": 699,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/mt-fuji-view-hotels-with-private-onsen-hotel-fuji-lake-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-fuji-lake-g2": {
+   "id": 700,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/mt-fuji-view-hotels-with-private-onsen-hotel-fuji-lake-g2.webp",
+   "w": 900,
+   "h": 609
+  },
+  "hotel-fuji-lake-g3": {
+   "id": 701,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/mt-fuji-view-hotels-with-private-onsen-hotel-fuji-lake-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-bessho-sasa": {
+   "id": 702,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/mt-fuji-view-hotels-with-private-onsen-hotel-bessho-sasa.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-bessho-sasa-g1": {
+   "id": 703,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/mt-fuji-view-hotels-with-private-onsen-hotel-bessho-sasa-g1.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-bessho-sasa-g2": {
+   "id": 704,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/mt-fuji-view-hotels-with-private-onsen-hotel-bessho-sasa-g2.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-bessho-sasa-g3": {
+   "id": 705,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/mt-fuji-view-hotels-with-private-onsen-hotel-bessho-sasa-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-hakone-yuyado-zen": {
+   "id": 706,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/mt-fuji-view-hotels-with-private-onsen-hotel-hakone-yuyado-zen.webp",
+   "w": 1600,
+   "h": 1200
+  },
+  "hotel-hakone-yuyado-zen-g1": {
+   "id": 707,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/mt-fuji-view-hotels-with-private-onsen-hotel-hakone-yuyado-zen-g1.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-hakone-yuyado-zen-g2": {
+   "id": 708,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/mt-fuji-view-hotels-with-private-onsen-hotel-hakone-yuyado-zen-g2.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-hakone-yuyado-zen-g3": {
+   "id": 709,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/mt-fuji-view-hotels-with-private-onsen-hotel-hakone-yuyado-zen-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-lakeland-mizunosato": {
+   "id": 710,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/mt-fuji-view-hotels-with-private-onsen-hotel-lakeland-mizunosato.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-lakeland-mizunosato-g1": {
+   "id": 711,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/mt-fuji-view-hotels-with-private-onsen-hotel-lakeland-mizunosato-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-lakeland-mizunosato-g2": {
+   "id": 712,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/mt-fuji-view-hotels-with-private-onsen-hotel-lakeland-mizunosato-g2.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-lakeland-mizunosato-g3": {
+   "id": 713,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/mt-fuji-view-hotels-with-private-onsen-hotel-lakeland-mizunosato-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-green-plaza-hakone": {
+   "id": 714,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/mt-fuji-view-hotels-with-private-onsen-hotel-green-plaza-hakone.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-green-plaza-hakone-g1": {
+   "id": 715,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/mt-fuji-view-hotels-with-private-onsen-hotel-green-plaza-hakone-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-green-plaza-hakone-g2": {
+   "id": 716,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/mt-fuji-view-hotels-with-private-onsen-hotel-green-plaza-hakone-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-green-plaza-hakone-g3": {
+   "id": 717,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/mt-fuji-view-hotels-with-private-onsen-hotel-green-plaza-hakone-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "featured": {
+   "id": 718,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/mt-fuji-view-hotels-with-private-onsen-featured-405466361.webp",
+   "w": 2064,
+   "h": 1548
+  }
+ },
+ "translation_of_id": 719,
+ "post_id": 720
+}

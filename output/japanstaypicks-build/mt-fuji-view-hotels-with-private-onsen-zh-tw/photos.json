@@ -1,0 +1,221 @@
+{
+ "hotel-kaneyamaen": {
+  "file": "mt-fuji-view-hotels-with-private-onsen-zh-tw-hotel-kaneyamaen.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/405466361.jpg?k=2a63e29c5af3e33228dc8349f59684e4d82f5a46c3fde3fc765f7ff535cdf518",
+  "alt": "鐘山苑客房裡正對富士山的私人露天溫泉",
+  "credit": "Photo: 鐘山苑（Hotel Kaneyamaen）",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-kaneyamaen-g1": {
+  "file": "mt-fuji-view-hotels-with-private-onsen-zh-tw-hotel-kaneyamaen-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/405466366.jpg?k=698f08a4858f403650ce5ba616ea1f69c1a4dda39fe32cccdde7bccae774455c",
+  "alt": "鐘山苑（Hotel Kaneyamaen） (1)",
+  "credit": "Photo: Kaneyamaen",
+  "hotel": true
+ },
+ "hotel-kaneyamaen-g2": {
+  "file": "mt-fuji-view-hotels-with-private-onsen-zh-tw-hotel-kaneyamaen-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/407372905.jpg?k=692c75057feac93a5b5225c71afe7636e06e79deccba1aa71389386f0506dfcb",
+  "alt": "鐘山苑（Hotel Kaneyamaen） (2)",
+  "credit": "Photo: Kaneyamaen",
+  "hotel": true
+ },
+ "hotel-kaneyamaen-g3": {
+  "file": "mt-fuji-view-hotels-with-private-onsen-zh-tw-hotel-kaneyamaen-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/405466351.jpg?k=12095d1bb263f1a620dd689fa306ff18e7dd1902397103c03d81877c8f8b707a",
+  "alt": "鐘山苑（Hotel Kaneyamaen） (3)",
+  "credit": "Photo: Kaneyamaen",
+  "hotel": true
+ },
+ "hotel-fuji-lake": {
+  "file": "mt-fuji-view-hotels-with-private-onsen-zh-tw-hotel-fuji-lake.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/655259572.jpg?k=63f70cdc4821c0e8f8960a17d90af500c34f356d8da014bce319122837ee8098",
+  "alt": "河口湖畔的富士湖飯店，後方是富士山",
+  "credit": "Photo: 富士湖飯店（Fuji Lake Hotel）",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-fuji-lake-g1": {
+  "file": "mt-fuji-view-hotels-with-private-onsen-zh-tw-hotel-fuji-lake-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/525930958.jpg?k=1493339ada1005a01af6518c98eb5240241ca001bd543d9b3c51bac6027a2e20",
+  "alt": "富士湖飯店（Fuji Lake Hotel） (1)",
+  "credit": "Photo: Fuji Lake Hotel",
+  "hotel": true
+ },
+ "hotel-fuji-lake-g2": {
+  "file": "mt-fuji-view-hotels-with-private-onsen-zh-tw-hotel-fuji-lake-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/640215467.jpg?k=edc412e3e7c8fb274454665945d684e7c7943c3d0c5c867b2ffa7daf1c2ae312",
+  "alt": "富士湖飯店（Fuji Lake Hotel） (2)",
+  "credit": "Photo: Fuji Lake Hotel",
+  "hotel": true
+ },
+ "hotel-fuji-lake-g3": {
+  "file": "mt-fuji-view-hotels-with-private-onsen-zh-tw-hotel-fuji-lake-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/640193876.jpg?k=e8bd6eef5dbd369b2179f86a0bf4cf9444d67ca2bd3500d1b33c769ab624b51e",
+  "alt": "富士湖飯店（Fuji Lake Hotel） (3)",
+  "credit": "Photo: Fuji Lake Hotel",
+  "hotel": true
+ },
+ "hotel-bessho-sasa": {
+  "file": "mt-fuji-view-hotels-with-private-onsen-zh-tw-hotel-bessho-sasa.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/405473075.jpg?k=8efce86fe86a50a15e65310c29a9a41d69327bd9d62d32508a9aad0eefe24387",
+  "alt": "別墅然然的私人露台，傍晚看得到露天浴池和富士山",
+  "credit": "Photo: 別墅然然（Bessho Sasa）",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-bessho-sasa-g1": {
+  "file": "mt-fuji-view-hotels-with-private-onsen-zh-tw-hotel-bessho-sasa-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/405473050.jpg?k=7d45bc11b4d6c3877a41f4f01431ec54c93c9cd59458d73a5fe3e298c4f28fcc",
+  "alt": "別墅然然（Bessho Sasa） (1)",
+  "credit": "Photo: Bessho Sasa",
+  "hotel": true
+ },
+ "hotel-bessho-sasa-g2": {
+  "file": "mt-fuji-view-hotels-with-private-onsen-zh-tw-hotel-bessho-sasa-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/405473053.jpg?k=1a8a639936f573add7c30e355221bce1f460faf669b702016894cf49c1543b48",
+  "alt": "別墅然然（Bessho Sasa） (2)",
+  "credit": "Photo: Bessho Sasa",
+  "hotel": true
+ },
+ "hotel-bessho-sasa-g3": {
+  "file": "mt-fuji-view-hotels-with-private-onsen-zh-tw-hotel-bessho-sasa-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/405473052.jpg?k=b16d3488617c5c3064bb231ac5f28290184f3b0fa880a743d4416d2a27bc9f2a",
+  "alt": "別墅然然（Bessho Sasa） (3)",
+  "credit": "Photo: Bessho Sasa",
+  "hotel": true
+ },
+ "hotel-hakone-yuyado-zen": {
+  "file": "mt-fuji-view-hotels-with-private-onsen-zh-tw-hotel-hakone-yuyado-zen.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/104113276.jpg?k=075b402a6824615c1f9bc5886f08f1a141d619d7534da7acdd2b0e66f15e5063",
+  "alt": "箱根湯宿 然客房裡的檜木半露天溫泉",
+  "credit": "Photo: 箱根湯宿 然（Hakone Yuyado Zen）",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-hakone-yuyado-zen-g1": {
+  "file": "mt-fuji-view-hotels-with-private-onsen-zh-tw-hotel-hakone-yuyado-zen-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/106446973.jpg?k=5abc4fd8a1fae7f3b8fbff5d3af6b17a9a16e4e33a080cbeedccd39bedf878e5",
+  "alt": "箱根湯宿 然（Hakone Yuyado Zen） (1)",
+  "credit": "Photo: Hakone Yuyado Zen",
+  "hotel": true
+ },
+ "hotel-hakone-yuyado-zen-g2": {
+  "file": "mt-fuji-view-hotels-with-private-onsen-zh-tw-hotel-hakone-yuyado-zen-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/155942388.jpg?k=805df28821b5cef419223db7684a66eb9f75bc2d980242b485131f876b260e60",
+  "alt": "箱根湯宿 然（Hakone Yuyado Zen） (2)",
+  "credit": "Photo: Hakone Yuyado Zen",
+  "hotel": true
+ },
+ "hotel-hakone-yuyado-zen-g3": {
+  "file": "mt-fuji-view-hotels-with-private-onsen-zh-tw-hotel-hakone-yuyado-zen-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/106446979.jpg?k=4e4522a1b6fdc9cd7bec66e7c7647747617f85fcc59d09455a6c0bb9eae34e2f",
+  "alt": "箱根湯宿 然（Hakone Yuyado Zen） (3)",
+  "credit": "Photo: Hakone Yuyado Zen",
+  "hotel": true
+ },
+ "hotel-lakeland-mizunosato": {
+  "file": "mt-fuji-view-hotels-with-private-onsen-zh-tw-hotel-lakeland-mizunosato.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/23884253.jpg?k=0aaed43a1467f7626586678334102c50ecb7a245ad8d500a9c5795b6e6f0fcc1",
+  "alt": "Lakeland Hotel Mizunosato有私人浴池又看得到富士山的客房",
+  "credit": "Photo: Lakeland Hotel Mizunosato",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-lakeland-mizunosato-g1": {
+  "file": "mt-fuji-view-hotels-with-private-onsen-zh-tw-hotel-lakeland-mizunosato-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/606562682.jpg?k=cee74680ea7169e461f5ae5be54d6c5945e0440fde1fac6e7121a4459be8f478",
+  "alt": "Lakeland Hotel Mizunosato (1)",
+  "credit": "Photo: Lakeland Hotel Mizunosato",
+  "hotel": true
+ },
+ "hotel-lakeland-mizunosato-g2": {
+  "file": "mt-fuji-view-hotels-with-private-onsen-zh-tw-hotel-lakeland-mizunosato-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/23884193.jpg?k=e4f9b1ec2d0ebe4681fb8c5ab985e1a20a4930415a537b11118933069be96df6",
+  "alt": "Lakeland Hotel Mizunosato (2)",
+  "credit": "Photo: Lakeland Hotel Mizunosato",
+  "hotel": true
+ },
+ "hotel-lakeland-mizunosato-g3": {
+  "file": "mt-fuji-view-hotels-with-private-onsen-zh-tw-hotel-lakeland-mizunosato-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/40325396.jpg?k=cf62aa7181fe64aedfcff189c2f757cf5c53a2caa22007a34006bc88460776db",
+  "alt": "Lakeland Hotel Mizunosato (3)",
+  "credit": "Photo: Lakeland Hotel Mizunosato",
+  "hotel": true
+ },
+ "hotel-green-plaza-hakone": {
+  "file": "mt-fuji-view-hotels-with-private-onsen-zh-tw-hotel-green-plaza-hakone.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/65765684.jpg?k=b34330b23fa86414152452b2639a1fd7535aff149e20c2d174cbee8dbccd91ed",
+  "alt": "箱根綠色廣場飯店正對富士山的露天大浴場",
+  "credit": "Photo: 箱根綠色廣場飯店（Hotel Green Plaza Hakone）",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-green-plaza-hakone-g1": {
+  "file": "mt-fuji-view-hotels-with-private-onsen-zh-tw-hotel-green-plaza-hakone-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/874247967.jpg?k=c9949ecef5cad04233d1fc34146de583fa5112c1f07f3c27e7078bd8f6cf01ac",
+  "alt": "箱根綠色廣場飯店（Hotel Green Plaza Hakone） (1)",
+  "credit": "Photo: Hotel Green Plaza Hakone",
+  "hotel": true
+ },
+ "hotel-green-plaza-hakone-g2": {
+  "file": "mt-fuji-view-hotels-with-private-onsen-zh-tw-hotel-green-plaza-hakone-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/442491782.jpg?k=e19d99be23997f1a1d48a005ab4771fa9ab2a65bd204c3f0c78a33f1ab776511",
+  "alt": "箱根綠色廣場飯店（Hotel Green Plaza Hakone） (2)",
+  "credit": "Photo: Hotel Green Plaza Hakone",
+  "hotel": true
+ },
+ "hotel-green-plaza-hakone-g3": {
+  "file": "mt-fuji-view-hotels-with-private-onsen-zh-tw-hotel-green-plaza-hakone-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/16631273.jpg?k=960b13d05e2931776d4cd74022832b750ae768c853dd667259d1dda129fad04b",
+  "alt": "箱根綠色廣場飯店（Hotel Green Plaza Hakone） (3)",
+  "credit": "Photo: Hotel Green Plaza Hakone",
+  "hotel": true
+ },
+ "featured": {
+  "file": "mt-fuji-view-hotels-with-private-onsen-z-featured-405466361.webp",
+  "query": "",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/405466361.jpg?k=2a63e29c5af3e33228dc8349f59684e4d82f5a46c3fde3fc765f7ff535cdf518",
+  "alt": "鐘山苑客房裡正對富士山的私人露天溫泉",
+  "credit": "Photo: Kaneyamaen",
+  "source": "chosen",
+  "title": "鐘山苑客房裡正對富士山的私人露天溫泉",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

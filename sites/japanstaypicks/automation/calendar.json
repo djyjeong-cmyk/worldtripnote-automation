@@ -272,14 +272,18 @@
    "category": "stay",
    "angle": "Real hot spring in the room in the city vs 30-60 min away (Arima, Minoh)",
    "tier": "money",
-   "status": "queued",
-   "needs": "chrome (Booking facts)",
+   "status": "published",
    "priority": "longtail-2026-12-24",
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown. Phrases: osaka hotel with private onsen (in room), onsen ryokan near osaka",
     "serp": "2 blogs (ryokougirl titled 2024, erikastravelventures), hotel sites; Booking and Tripadvisor 1 each",
     "checked": "2026-12-24"
-   }
+   },
+   "date": "2026-12-25",
+   "post_ids": [
+    688,
+    689
+   ]
   },
   {
    "keyword": "hotels with mt fuji view and private onsen",

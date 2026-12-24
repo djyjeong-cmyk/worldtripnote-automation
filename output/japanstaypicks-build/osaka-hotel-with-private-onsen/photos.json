@@ -1,0 +1,187 @@
+{
+ "hotel-hotelhanshin": {
+  "file": "osaka-hotel-with-private-onsen-hotel-hotelhanshin.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/170267785.jpg?k=63ced442c8ac02e04c15f3ae285575bc1511a12fb3842f3ab6ca669ccbf46227",
+  "alt": "A guest room with a city view at Hotel Hanshin Osaka",
+  "credit": "Photo: Hotel Hanshin Osaka",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-hotelhanshin-g1": {
+  "file": "osaka-hotel-with-private-onsen-hotel-hotelhanshin-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/853019496.jpg?k=bb76d2ad0d169dd0126367484d56c0b68317b7bc4099acbf896019a14389dbc5",
+  "alt": "Hotel Hanshin Osaka (1)",
+  "credit": "Photo: Hotel Hanshin Osaka",
+  "hotel": true
+ },
+ "hotel-hotelhanshin-g2": {
+  "file": "osaka-hotel-with-private-onsen-hotel-hotelhanshin-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/280046125.jpg?k=092f0d655eed5e3433fd55542e44d4fece29869478f2d51884861ce62b658a8e",
+  "alt": "Hotel Hanshin Osaka (2)",
+  "credit": "Photo: Hotel Hanshin Osaka",
+  "hotel": true
+ },
+ "hotel-hotelhanshin-g3": {
+  "file": "osaka-hotel-with-private-onsen-hotel-hotelhanshin-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/853025264.jpg?k=7dcb1372b25f996af6dee2ee9bbdc0978ea21cf72c5f9e369dd84da016a80c51",
+  "alt": "Hotel Hanshin Osaka (3)",
+  "credit": "Photo: Hotel Hanshin Osaka",
+  "hotel": true
+ },
+ "hotel-art-osaka-bay-tower": {
+  "file": "osaka-hotel-with-private-onsen-hotel-art-osaka-bay-tower.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/166539051.jpg?k=0c5828f107aa11acaad995d2f14e842f4dd3efb29c13db881a2f6367521df26b",
+  "alt": "Sunset over Osaka Bay from Art Hotel Osaka Bay Tower",
+  "credit": "Photo: Art Hotel Osaka Bay Tower",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-art-osaka-bay-tower-g1": {
+  "file": "osaka-hotel-with-private-onsen-hotel-art-osaka-bay-tower-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/137884601.jpg?k=7c0e735aacbac155c89a45ed4e1c10d158aeeec2bb927faaad3f0316334fe1ea",
+  "alt": "Art Hotel Osaka Bay Tower (1)",
+  "credit": "Photo: Art Hotel Osaka Bay Tower",
+  "hotel": true
+ },
+ "hotel-art-osaka-bay-tower-g2": {
+  "file": "osaka-hotel-with-private-onsen-hotel-art-osaka-bay-tower-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/123292006.jpg?k=d7f0ec19863a281dafb6ebf3e7f54ceb72f87dc1fdc3275a227550723a922820",
+  "alt": "Art Hotel Osaka Bay Tower (2)",
+  "credit": "Photo: Art Hotel Osaka Bay Tower",
+  "hotel": true
+ },
+ "hotel-art-osaka-bay-tower-g3": {
+  "file": "osaka-hotel-with-private-onsen-hotel-art-osaka-bay-tower-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/137895668.jpg?k=492219db4350a7f3709750a19322a0b8c9017436901a342009df2a8fa5ddc5bd",
+  "alt": "Art Hotel Osaka Bay Tower (3)",
+  "credit": "Photo: Art Hotel Osaka Bay Tower",
+  "hotel": true
+ },
+ "hotel-hinode": {
+  "file": "osaka-hotel-with-private-onsen-hotel-hinode.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/207269195.jpg?k=f749cd62c2590713a920b1622ea3df1f8be724488c47e4c5c3814a913cf96e72",
+  "alt": "A wooden bath at Osaka Hinode Hotel Nipponbashi",
+  "credit": "Photo: Osaka Hinode Hotel Nipponbashi",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-hinode-g1": {
+  "file": "osaka-hotel-with-private-onsen-hotel-hinode-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/207269183.jpg?k=7d83079571d0f7cfe266fe7ce0a07ace049514cc5a3754db5014149ac9a45499",
+  "alt": "Osaka Hinode Hotel Nipponbashi (1)",
+  "credit": "Photo: Osaka Hinode Hotel Nipponbashi",
+  "hotel": true
+ },
+ "hotel-hinode-g2": {
+  "file": "osaka-hotel-with-private-onsen-hotel-hinode-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/270233296.jpg?k=6b74e78b9acfb6e4dc7fc23f9e9a6d7ba8b07baa8a843e3c89d549116619b0a5",
+  "alt": "Osaka Hinode Hotel Nipponbashi (2)",
+  "credit": "Photo: Osaka Hinode Hotel Nipponbashi",
+  "hotel": true
+ },
+ "hotel-hinode-g3": {
+  "file": "osaka-hotel-with-private-onsen-hotel-hinode-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/270233342.jpg?k=020224648cf5f4cb27f476ae47e47a02cb4b3b5fe1305f62bf989c9f0ac17830",
+  "alt": "Osaka Hinode Hotel Nipponbashi (3)",
+  "credit": "Photo: Osaka Hinode Hotel Nipponbashi",
+  "hotel": true
+ },
+ "hotel-cuvee-j2-osaka-by-wen-gu-zhi-xin": {
+  "file": "osaka-hotel-with-private-onsen-hotel-cuvee-j2-osaka-by-wen-gu-zhi-xin.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/517650059.jpg?k=a5cfcae001ef645e3ac023c9b4df21c4e33cf07ced6f513411a1c032f836d68e",
+  "alt": "The always-warm bath beside a window at Cuvee J2 Hotel Osaka",
+  "credit": "Photo: Cuvee J2 Hotel Osaka",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-cuvee-j2-osaka-by-wen-gu-zhi-xin-g1": {
+  "file": "osaka-hotel-with-private-onsen-hotel-cuvee-j2-osaka-by-wen-gu-zhi-xin-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/601255175.jpg?k=102fcea3705aafc918d996ae7b40bba0aef2744d943b4195c6b8c8e2f1963836",
+  "alt": "Cuvee J2 Hotel Osaka (1)",
+  "credit": "Photo: Cuvee J2 Hotel Osaka",
+  "hotel": true
+ },
+ "hotel-cuvee-j2-osaka-by-wen-gu-zhi-xin-g2": {
+  "file": "osaka-hotel-with-private-onsen-hotel-cuvee-j2-osaka-by-wen-gu-zhi-xin-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/613289317.jpg?k=56ad9a457dd8a74fed731ed17a1ac4a4b99658b6039a478d3ef6c4f78f8c900c",
+  "alt": "Cuvee J2 Hotel Osaka (2)",
+  "credit": "Photo: Cuvee J2 Hotel Osaka",
+  "hotel": true
+ },
+ "hotel-cuvee-j2-osaka-by-wen-gu-zhi-xin-g3": {
+  "file": "osaka-hotel-with-private-onsen-hotel-cuvee-j2-osaka-by-wen-gu-zhi-xin-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/613288330.jpg?k=b5dfe71107021648665e27ecc108261950bb6f5c712e39d07c8c89c476574b0b",
+  "alt": "Cuvee J2 Hotel Osaka (3)",
+  "credit": "Photo: Cuvee J2 Hotel Osaka",
+  "hotel": true
+ },
+ "hotel-fushiokaku": {
+  "file": "osaka-hotel-with-private-onsen-hotel-fushiokaku.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/42842344.jpg?k=5e3e8c90624327dfb9dec5383d32fa23125d2dd4d796cb67241ab6ec055106e8",
+  "alt": "A private open-air bath with a forest view at Ryokan Fushioukaku in Ikeda, Osaka",
+  "credit": "Photo: Ryokan Fushioukaku",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-fushiokaku-g1": {
+  "file": "osaka-hotel-with-private-onsen-hotel-fushiokaku-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/668427274.jpg?k=3e64658258e2034ed548bc8dd8153e9e1803d24592a0a89f152e2cd09779280d",
+  "alt": "Ryokan Fushioukaku (1)",
+  "credit": "Photo: Ryokan Fushioukaku",
+  "hotel": true
+ },
+ "hotel-fushiokaku-g2": {
+  "file": "osaka-hotel-with-private-onsen-hotel-fushiokaku-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/42842117.jpg?k=aedfa8b6c1c3f3866203e6d0fca19d0ac7da419d92a67366d3ba0b1f59883e48",
+  "alt": "Ryokan Fushioukaku (2)",
+  "credit": "Photo: Ryokan Fushioukaku",
+  "hotel": true
+ },
+ "hotel-fushiokaku-g3": {
+  "file": "osaka-hotel-with-private-onsen-hotel-fushiokaku-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/504078428.jpg?k=23d666f9f805d442329b271e7fb9ed7119c1c3e28838e71cc644b17405969de5",
+  "alt": "Ryokan Fushioukaku (3)",
+  "credit": "Photo: Ryokan Fushioukaku",
+  "hotel": true
+ },
+ "featured": {
+  "file": "osaka-hotel-with-private-onsen-featured-207269195.webp",
+  "query": "",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/207269195.jpg?k=f749cd62c2590713a920b1622ea3df1f8be724488c47e4c5c3814a913cf96e72",
+  "alt": "A wooden bath at Osaka Hinode Hotel Nipponbashi",
+  "credit": "Photo: Osaka Hinode Hotel Nipponbashi",
+  "source": "chosen",
+  "title": "A wooden bath at Osaka Hinode Hotel Nipponbashi",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

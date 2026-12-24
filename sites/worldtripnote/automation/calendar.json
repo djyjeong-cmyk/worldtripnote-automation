@@ -337,6 +337,102 @@
    "date": "2026-12-23"
   },
   {
+   "keyword": "myeongdong or insadong to stay",
+   "slug": "myeongdong-or-insadong",
+   "type": "where-to-stay",
+   "category": "stay",
+   "angle": "Same pattern as myeongdong-or-hongdae: same-date prices, walk times, airport bus",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-24",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown. Phrases: myeongdong or insadong, insadong or myeongdong which is better",
+    "serp": "6 blogs, Reddit, Facebook; Tripadvisor forum only",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "keyword": "where to stay in jeonju hanok village",
+   "slug": "where-to-stay-in-jeonju",
+   "type": "where-to-stay",
+   "category": "stay",
+   "angle": "Inside the hanok village vs Gaeksa; private bathroom, floor bed, noise",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-24",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown. Phrases: where to stay in jeonju (hanok village), jeonju hanok stay",
+    "serp": "4 blogs, Reddit; Tripadvisor, Booking, Agoda, Expedia 1 each",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "keyword": "seoul hotel for family of 5",
+   "slug": "seoul-hotels-for-family-of-5",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "Rooms that legally sleep 4 and 5: bed layout and total price for the real party",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-24",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown. Phrases: seoul hotel for family of 5, family of 4, family suite, for 4 people",
+    "serp": "3 blogs (moving-jack, ourplayday, famileetravel), Reddit, Facebook; OTAs 3",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "keyword": "seoul hotel with washing machine in room",
+   "slug": "seoul-hotels-with-washing-machine",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "Washer in the room vs shared coin laundry; dryer or not; kitchen",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-24",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown. Phrases: seoul hotel with washing machine (in room), myeongdong hotel with washing machine, with kitchenette",
+    "serp": "2 blogs (alovelettertoasia, longweekendhaus), Reddit, Facebook, Lemon8; OTAs 2",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "keyword": "seoul hotel with namsan tower view",
+   "slug": "seoul-hotels-with-namsan-tower-view",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "Which room type really faces the tower",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-24",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown. Phrases: seoul hotel with namsan tower view",
+    "serp": "1 free-platform blog, 1 newspaper, hotel sites; OTAs 3",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "keyword": "gangnam or myeongdong to stay",
+   "slug": "gangnam-or-myeongdong",
+   "type": "where-to-stay",
+   "category": "stay",
+   "angle": "Same pattern as the other A-or-B posts",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-24",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown. Phrases: gangnam or myeongdong (to stay), myeongdong or gangnam which is better",
+    "serp": "mostly Reddit, Facebook, Tripadvisor forum; 2 blogs",
+    "checked": "2026-12-24"
+   }
+  },
+  {
    "keyword": "seoul layover tour",
    "slug": "seoul-layover-tour",
    "type": "tour-compare",
@@ -629,5 +725,5 @@
  ],
  "_strategy": "2026-12-19 money-first: hotel-area, luxury/budget, and tour (GYG/Klook) posts before essentials/itineraries; each ships en+ja+zh-tw. Long-tail hotel+place queries rank top 15 within a week (GSC). Refresh old posts after ~30 posts.",
  "_strategy_conversion": "2026-12-19: hotel posts now use photo strips + photo picks (theme 2.6.0). New posts: high-intent long-tail first (luxury hotels Seoul, hotels near COEX, hotels with pool, hotel A vs B), reuse collected Booking data.",
- "_strategy_longtail": "2026-12-22 (user): win long-tail booking queries first. Gate for every money post: (1) demand signal, (2) page 1 has blogs/forums, not only OTAs, (3) leads to a booking; record it in \"evidence\". Winnable: \"A or B to stay\", \"ryokan with private onsen in <smaller town>\", \"without a car\". Skip: \"hotels near X\", \"hotels in terminal 2\", COEX (OTA-only page 1). Tattoo pages for Kusatsu/Beppu are held by specialist sites: cover tattoos inside the lists instead."
+ "_strategy_longtail": "2026-12-22 (user): win long-tail booking queries first. Gate for every money post: (1) demand signal, (2) page 1 has blogs/forums, not only OTAs, (3) leads to a booking; record it in \"evidence\". Winnable: \"A or B to stay\", \"ryokan with private onsen in <smaller town>\", \"without a car\". Skip: \"hotels near X\", \"hotels in terminal 2\", COEX (OTA-only page 1). Tattoo pages for Kusatsu/Beppu are held by specialist sites: cover tattoos inside the lists instead. Checked 2026-12-24 and skipped: Seoul jacuzzi, KSPO Dome (OTA-only page 1), Han River view (1 blog). Page 1 not checked: Busan ocean view, Seoul for families, Jeju resort for kids."
 }

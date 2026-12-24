@@ -244,6 +244,150 @@
    "date": "2026-12-24"
   },
   {
+   "keyword": "kyoto ryokan with private onsen",
+   "slug": "kyoto-ryokan-with-private-onsen",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "Which Kyoto baths are real hot spring water vs heated tap water; near-station and tattoo-friendly options",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-24",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown. Phrases: kyoto ryokan with private onsen (+tattoo friendly, near kyoto station, affordable, luxury)",
+    "serp": "4 blogs (feastographyblog, erikastravelventures, hannahonhorizon, insidekyoto), Reddit, Facebook; Tripadvisor forum and Rakuten, no Booking",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "keyword": "osaka hotel with private onsen in room",
+   "slug": "osaka-hotel-with-private-onsen",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "Real hot spring in the room in the city vs 30-60 min away (Arima, Minoh)",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-24",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown. Phrases: osaka hotel with private onsen (in room), onsen ryokan near osaka",
+    "serp": "2 blogs (ryokougirl titled 2024, erikastravelventures), hotel sites; Booking and Tripadvisor 1 each",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "keyword": "hotels with mt fuji view and private onsen",
+   "slug": "mt-fuji-view-hotels-with-private-onsen",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "Kawaguchiko and Hakone together; Fuji visible from the bath itself, not only the room. Keep apart from kawaguchiko-ryokan-mt-fuji-view and link both ways",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-24",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown. Phrases: hotels with mt fuji view and private onsen (+hakone, kawaguchiko)",
+    "serp": "4 blogs (bassettsbouken, cerealforlunch, helenonherholidays, erikastravelventures); Booking and Tripadvisor 1 each",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "keyword": "kurokawa onsen ryokan with private onsen",
+   "slug": "kurokawa-onsen-ryokan",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "Private bath in room vs free kashikiri baths; no car access",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-24",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown. Phrases: kurokawa onsen ryokan (+booking, recommendations, tattoo friendly)",
+    "serp": "3 small sites (whereandwander, nipponstays, luxuryhotelkyoto), Reddit, Facebook; no Booking or Tripadvisor",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "keyword": "tokyo hotel with private onsen in room",
+   "slug": "tokyo-hotel-with-private-onsen",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "Real hot spring vs artificial bath in Tokyo rooms",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-24",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown. Phrases: tokyo hotel with private onsen (in room), tokyo ryokan with private open air bath",
+    "serp": "3 blogs (erikastravelventures, asiatravelbug, tinytotintokyo), Reddit; Tripadvisor 1",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "keyword": "where to stay in nikko without a car",
+   "slug": "where-to-stay-in-nikko",
+   "type": "where-to-stay",
+   "category": "stay",
+   "angle": "Station area vs Chuzenji vs Kinugawa without a car; ryokan with onsen",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-24",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown. Phrases: where to stay in nikko (japan) without a car",
+    "serp": "6 blogs, Reddit, Facebook; Tripadvisor 2 (forum, review)",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "keyword": "arima onsen ryokan with private onsen",
+   "slug": "arima-onsen-ryokan",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "Gold vs silver spring in the room; day trip or overnight from Osaka and Kobe",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-24",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown. Phrases: arima onsen ryokan (+recommendations, tattoo friendly, osaka)",
+    "serp": "tattoofriendlyonsen, japanryokanguide, japanese-onsen, Reddit; Tripadvisor and Rakuten 1 each",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "keyword": "namba or umeda to stay",
+   "slug": "namba-or-umeda",
+   "type": "where-to-stay",
+   "category": "stay",
+   "angle": "Same-date prices, airport and Kyoto transport, walk times",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-24",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown. Phrases: namba or umeda (to stay, hotel, reddit)",
+    "serp": "6 small sites, Reddit, Facebook; Tripadvisor forum only",
+    "checked": "2026-12-24"
+   }
+  },
+  {
+   "keyword": "izu peninsula ryokan private onsen",
+   "slug": "izu-ryokan-with-private-onsen",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "Atami, Ito, Shuzenji by train from Tokyo",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-24",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown. Phrases: izu ryokan (peninsula, private onsen, shuzenji)",
+    "serp": "3 blogs, Reddit; Booking and Tripadvisor 1 each",
+    "checked": "2026-12-24"
+   }
+  },
+  {
    "keyword": "things to do in hakone",
    "slug": "things-to-do-in-hakone",
    "type": "list",
@@ -324,5 +468,5 @@
    "status": "queued"
   }
  ],
- "_strategy_longtail": "2026-12-22 (user): win long-tail booking queries first. Gate for every money post: (1) demand signal, (2) page 1 has blogs/forums, not only OTAs, (3) leads to a booking; record it in \"evidence\". Winnable: \"A or B to stay\", \"ryokan with private onsen in <smaller town>\", \"without a car\". Skip: \"hotels near X\", \"hotels in terminal 2\", COEX (OTA-only page 1). Tattoo pages for Kusatsu/Beppu are held by specialist sites: cover tattoos inside the lists instead."
+ "_strategy_longtail": "2026-12-22 (user): win long-tail booking queries first. Gate for every money post: (1) demand signal, (2) page 1 has blogs/forums, not only OTAs, (3) leads to a booking; record it in \"evidence\". Winnable: \"A or B to stay\", \"ryokan with private onsen in <smaller town>\", \"without a car\". Skip: \"hotels near X\", \"hotels in terminal 2\", COEX (OTA-only page 1). Tattoo pages for Kusatsu/Beppu are held by specialist sites: cover tattoos inside the lists instead. Checked 2026-12-24 and skipped: Hakuba, Niseko (Booking + local lodge firms), Koyasan temple stay (official booking sites), Ginzan (demand and SERP good, but few inns bookable online: check Booking stock first), Noboribetsu (medium)."
 }

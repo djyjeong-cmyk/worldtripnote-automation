@@ -1,0 +1,572 @@
+{
+ "site": "japanstaypicks",
+ "slug": "kanazawa-ryokan-zh-tw",
+ "title": "金澤溫泉旅館推薦7間｜房內私人溫泉是真的嗎？加賀溫泉一起比較【2027】",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "kanazawa",
+ "keyword": "金澤 溫泉旅館 推薦",
+ "checked": "2026-12-24",
+ "agoda_city": "kanazawa-jp",
+ "excerpt": "金澤溫泉旅館怎麼選？比較7間有私人溫泉的旅館：哪些房內浴池是真溫泉、刺青規定、免費接駁和兩人實際房價。",
+ "summary": [
+  "房內私人溫泉首選加賀溫泉的橘四季亭（Tachibana Shikitei）（評分9.2）：房內就是真溫泉，兩人含兩餐US$600起。",
+  "想住金澤市中心選鶴幸（Tsuruko）：只有4間套房，都有露天浴池，兩人不含餐US$963起。",
+  "省錢選葉渡莉（Hatori）：US$143起，包場溫泉另付3,300日圓。它的客房浴池不是溫泉。"
+ ],
+ "cta": {
+  "label": "比較金澤附近的溫泉旅館",
+  "search": "Kaga Onsen",
+  "button": "查看加賀溫泉的旅館",
+  "note": "附私人浴池的房間最先客滿，週六更快。"
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/767499624.jpg?k=88ccd23d9a0db41084e9439a9ccd819691fd0b9ccb744c7e213e4bb490c7db4a",
+  "alt": "金澤鶴幸套房裡面向小庭園的石造浴池",
+  "credit": "Photo: Tsuruko"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>金澤附近想在房間裡泡真正的溫泉，首選山代溫泉的橘四季亭（Tachibana Shikitei）（評分9.2），兩人含晚餐和早餐US$600起。</strong>想住市區，就選走路到近江町市場約6分鐘的鶴幸（Tsuruko），只有4間套房，不含餐US$963起。預算有限，就訂葉渡莉（Hatori）的標準房，US$143起，再花3,300日圓包場泡溫泉。"
+  },
+  {
+   "t": "p",
+   "text": "付錢之前，先確認兩件事。第一，房間寫著「附露天浴池」，不代表泡的是溫泉。這份名單裡就有一間在官網寫明，客房浴池不是溫泉。第二，有私人溫泉的旅館大多不在金澤市中心，車程要30～60分鐘。下面會告訴你哪幾間有免費接駁。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "我們怎麼選",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "沒時間看完？金澤溫泉旅館推薦",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "房內私人溫泉首選",
+     "hotel": "橘四季亭（Tachibana Shikitei）"
+    },
+    {
+     "icon": "🏙️",
+     "label": "市中心首選",
+     "hotel": "鶴幸（Tsuruko）"
+    },
+    {
+     "icon": "🌊",
+     "label": "河景浴池首選",
+     "hotel": "白鷺湯俵屋（Shirasagiyu Tawaraya）"
+    },
+    {
+     "icon": "♨️",
+     "label": "免費包場溫泉首選",
+     "hotel": "吉祥山中（Kissho Yamanaka）"
+    },
+    {
+     "icon": "🌲",
+     "label": "金澤近郊、大人專屬首選",
+     "hotel": "金澤 百樂莊（Kanazawa Hyakurakusou）"
+    },
+    {
+     "icon": "⭐",
+     "label": "服務與晚餐首選",
+     "hotel": "川端湯宿 滝亭（TAKITEI）"
+    },
+    {
+     "icon": "💰",
+     "label": "平價、刺青友善首選",
+     "hotel": "葉渡莉（Hatori）"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "還是不知道選哪間？",
+   "text": "在橘四季亭（Tachibana Shikitei）住一晚，其他晚住金澤市區的一般飯店，方便逛景點。不想離開市區，就訂鶴幸（Tsuruko）。"
+  },
+  {
+   "t": "h2",
+   "text": "哪些旅館的房內浴池是真溫泉？"
+  },
+  {
+   "t": "p",
+   "text": "訂房網站很少寫明浴池裡是什麼水，所以我們查了各旅館的官網和日文訂房頁。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>旅館</th><th>房內浴池</th><th>是溫泉嗎？</th><th>兩人可用的包場浴池</th></tr></thead><tbody><tr><td>橘四季亭</td><td>露天浴池</td><td>是，引入山代溫泉源泉</td><td>不需要</td></tr><tr><td>俵屋</td><td>特別室有露天浴池</td><td>是，100%源泉</td><td>有，請洽旅館</td></tr><tr><td>吉祥山中</td><td>「華」「雅」客房有觀景浴池</td><td>是，源泉放流</td><td>免費包場溫泉</td></tr><tr><td>鶴幸</td><td>4間套房都有露天浴池</td><td>旅館說是，詳見下文</td><td>沒有</td></tr><tr><td>滝亭</td><td>部分客房有露天浴池</td><td>部分客房是，請先問哪些</td><td>沒有列出</td></tr><tr><td>百樂莊</td><td>部分客房有半露天浴池</td><td>沒有寫明，請先詢問</td><td>1～4個，依館別不同</td></tr><tr><td>葉渡莉</td><td>6間客房有露天浴池</td><td><strong>不是</strong>，官網有寫明</td><td>50分鐘3,300日圓</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "如果你很在意水質，訂房前先傳一句話問旅館：「この部屋のお風呂は天然温泉ですか？」（這間房的浴池是天然溫泉嗎？）附真溫泉的房間，常比標準房貴US$200以上，值得先問清楚。"
+  },
+  {
+   "t": "h2",
+   "text": "住金澤市區，還是住加賀溫泉？"
+  },
+  {
+   "t": "p",
+   "text": "金澤是城下町，不是溫泉鄉。有名的溫泉在西南方的加賀溫泉，那是幾個溫泉小鎮的總稱。這7間裡，3間在金澤，4間在加賀。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>地區</th><th>從金澤站出發</th><th>適合這樣的人</th></tr></thead><tbody><tr><td>金澤市中心</td><td>計程車約6分鐘</td><td>想走路去市場和兼六園</td></tr><tr><td>犀川河畔</td><td>計程車約15～30分鐘</td><td>想親近自然，又想離市區近</td></tr><tr><td>湯涌溫泉</td><td>計程車約30～50分鐘</td><td>喜歡安靜的溫泉小村</td></tr><tr><td>山代溫泉</td><td>新幹線19分鐘，再搭接駁車15分鐘</td><td>想在房間裡泡私人溫泉</td></tr><tr><td>山中溫泉</td><td>新幹線19分鐘，再搭接駁車20～25分鐘</td><td>想看河景、散步</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "建議白天逛金澤，下午搭車到加賀溫泉，晚上好好泡湯。大行李可以放在車站寄物櫃，或寄放在金澤的飯店。"
+  },
+  {
+   "t": "h2",
+   "text": "金澤溫泉旅館7間一覽"
+  },
+  {
+   "t": "p",
+   "text": "點旅館名稱，就能查看你日期的即時價格。"
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "金澤與加賀溫泉",
+   "hotels": "all",
+   "lat": 36.415,
+   "lng": 136.555,
+   "zoom": "10",
+   "height": "480",
+   "lead": "7間旅館都在這張地圖上。右上方3間在金澤，左下方4間在加賀溫泉："
+  },
+  {
+   "t": "h2",
+   "text": "金澤溫泉旅館一晚多少錢？"
+  },
+  {
+   "t": "p",
+   "text": "附私人浴池的房間，兩人含晚餐和早餐約US$545～730。下表是2026年12月24日在Booking.com查到、可免費取消的兩位成人最低價。部分旅館入住時會另收少額住宿稅。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>旅館與房型</th><th>2月2日（二）</th><th>3月9日（二）</th><th>3月13日（六）</th></tr></thead><tbody><tr><td>橘四季亭，附私人浴池，含兩餐</td><td>US$600</td><td>US$600</td><td>US$640</td></tr><tr><td>俵屋，附私人浴池，含兩餐</td><td>US$605</td><td>US$605</td><td>US$801</td></tr><tr><td>吉祥山中「華」，含兩餐</td><td>US$510</td><td>US$545</td><td>US$619</td></tr><tr><td>百樂莊，附半露天浴池，含兩餐</td><td>US$473</td><td>US$611</td><td>US$730</td></tr><tr><td>滝亭，標準房，含兩餐</td><td>沒有顯示空房</td><td>US$481</td><td>沒有顯示空房</td></tr><tr><td>鶴幸，套房，不含餐</td><td>US$1,075</td><td>US$963</td><td>US$1,594</td></tr><tr><td>葉渡莉，附浴池客房，不含餐</td><td>US$286</td><td>US$286</td><td>US$361</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "週六漲最多的是俵屋和鶴幸。橘四季亭只貴US$40，週末去就選這間。"
+  },
+  {
+   "t": "h2",
+   "text": "房內就有真溫泉的旅館推薦"
+  },
+  {
+   "t": "hotel",
+   "badge": "私人溫泉首選",
+   "booking": "tachibana-shikitei",
+   "price": "$$$$",
+   "rating": "9.2",
+   "highlight": "109則評論；工作人員與舒適度9.7",
+   "area": "加賀・山代溫泉，車站免費接送",
+   "reasons": [
+    "露天浴池引入山代溫泉源泉",
+    "房間78～101平方公尺",
+    "中午12:00才退房"
+   ],
+   "name": "橘四季亭（Tachibana Shikitei）",
+   "hcid": 339697,
+   "lat": 36.28817,
+   "lng": 136.36035,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/477168729.jpg?k=4711ceeb674e0b0b83455d0c3804189aa97efde7024cc476eab32fc0633f7633",
+   "photo_alt": "橘四季亭客房陽台上的私人溫泉",
+   "agoda": "https://www.agoda.com/tachibana-shikitei_2/hotel/kaga-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/477168692.jpg?k=41e19b5abbd32843bd1080d128e9fc751df404a94973698aefbb930354811718",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/477173662.jpg?k=edff34c17f681d0c06ac7600ebc47ace8db16d44a185b5d49af455807657868e",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/450142614.jpg?k=0694bd1ae8513f35f037d65cd48cea1d3e3a57d51fb019b41648f6769c232131"
+   ],
+   "name_en": "Tachibana Shikitei"
+  },
+  {
+   "t": "p",
+   "text": "如果這趟就是為了私人溫泉，選這間最安心。官網寫明，附露天浴池的房間引入山代溫泉的1號源泉，住宿期間隨時都能泡。以日本來說房間非常大，有榻榻米區和陽台，很多房型還有真正的床。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客稱讚工作人員、早餐和陽台上的浴池。工作人員英文不多，但會用翻譯機努力溝通。6歲以上算成人價，19:00前要辦理入住。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>78平方公尺、附露天浴池的雙床房，含兩餐US$600，入住一週前可免費取消。也看到類似房型的合作夥伴方案US$545，但要先付款。"
+  },
+  {
+   "t": "take",
+   "text": "情侶或家庭想在房裡泡真溫泉，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "河景浴池首選",
+   "booking": "shirasagiyu-tawaraya",
+   "price": "$$$",
+   "rating": "9.1",
+   "highlight": "300則評論；工作人員9.5",
+   "area": "加賀・山中溫泉，免費接駁需預約",
+   "reasons": [
+    "特別室的露天浴池就在溪谷上方",
+    "部分客房有私人桑拿",
+    "標準房含早餐US$139起"
+   ],
+   "name": "白鷺湯俵屋（Shirasagiyu Tawaraya）",
+   "hcid": 3331126,
+   "lat": 36.24806,
+   "lng": 136.37551,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/469339304.jpg?k=9e7f2b0d2c2c488eb0772d4db68781c7032eaaa555462114117cf9249200dce3",
+   "photo_alt": "山中溫泉白鷺湯俵屋溪流旁的露天溫泉",
+   "agoda": "https://www.agoda.com/shirasagiyu-tawaraya/hotel/kaga-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/766401202.jpg?k=6dfbdf10d37eb039fcba7507a2bd8a0a21258b4b79097492966ec01f7343d280",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/590052816.jpg?k=7746395e718e747330f2555d1f1892db7b754c5d494b9e6fe8ad77b0ab11b68c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/590056185.jpg?k=70218bb0548af8ad0ebb2320dccbe5bb6741548af9455d132cdb0d6507c59672"
+   ],
+   "name_en": "Shirasagiyu Tawaraya"
+  },
+  {
+   "t": "p",
+   "text": "俵屋就在鶴仙溪上方，據說有800年歷史。大露天浴池正對著一片樹林。最好的房間反而很新，分別在2022、2023和2025年推出，附自己的溫泉浴池，其中兩種房型還有桑拿。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客最喜歡溪流旁的浴池、晚餐和親切的接駁車司機。建築比較舊，最新的雙床房只有17平方公尺。有刺青不能進大浴場，除非夠小、能用貼紙完全遮住；包場浴池則可以使用。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>附半露天浴池的特別室，含兩餐US$605。附溫泉和桑拿的雙床房，平日US$670，週六US$801。"
+  },
+  {
+   "t": "take",
+   "text": "想邊泡湯邊看溪谷，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "免費包場溫泉首選",
+   "booking": "ji-xiang-yamanaka",
+   "price": "$$$",
+   "rating": "8.8",
+   "highlight": "215則評論；清潔度9.4",
+   "area": "加賀・山中溫泉，免費接駁需預約",
+   "reasons": [
+    "包場溫泉不另外收費",
+    "兩種房型有源泉放流浴池",
+    "含兩餐US$327起"
+   ],
+   "name": "吉祥山中（Kissho Yamanaka）",
+   "hcid": 1370154,
+   "lat": 36.25183,
+   "lng": 136.37605,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/858583132.jpg?k=6eefd0edd5d3f0dfb2fe8c1205c0246933e08b5effe7979639ff26052ddffff1",
+   "photo_alt": "山中溫泉吉祥山中的石造浴池",
+   "agoda": "https://www.agoda.com/kissho-yamanaka/hotel/kaga-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/858582024.jpg?k=b563bedbe55f19e2ce52450405c46501715d80666566c2924d6ec0df6e0d9da3",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/220467790.jpg?k=825c697f084c3d132acc8a1931d2dcdf263968f0e89de77be59fb591f7050482",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/831660224.jpg?k=94e8ebe0f99e840b2efe023b798a904c516d4c495325e9191bff973f78a0c346"
+   ],
+   "name_en": "Yamanaka Onsen Kissho Yamanaka"
+  },
+  {
+   "t": "p",
+   "text": "吉祥山中有兩種方式可以獨享溫泉。訂房頁寫明包場溫泉免費，所以訂最便宜的房間也能用。另一種是訂「華」或「雅」，房裡的觀景浴池有源泉不斷流入，還看得到河。這兩種房型的迷你吧飲料也免費。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>最受好評的是工作人員和餐點，也有人說很適合第一次住溫泉旅館。其他房型只有一般浴室，有的甚至沒有浴室，訂房時要看清楚房名。接駁車至少要3天前預約。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「華」54平方公尺，含兩餐US$545。沒有浴室的小房間US$327，搭配免費包場溫泉很划算。"
+  },
+  {
+   "t": "take",
+   "text": "第一次住溫泉旅館，或想少花點錢泡包場溫泉，就訂這間。"
+  },
+  {
+   "t": "h2",
+   "text": "金澤市內有私人浴池的旅館推薦"
+  },
+  {
+   "t": "hotel",
+   "badge": "市中心首選",
+   "booking": "turuxing",
+   "price": "$$$$",
+   "rating": "10",
+   "highlight": "新開幕，5則評論；只有4間套房",
+   "area": "市中心，走路約6分鐘到近江町市場",
+   "reasons": [
+    "每間套房都有露天浴池",
+    "套房90～100平方公尺",
+    "只接待成人"
+   ],
+   "name": "鶴幸（Tsuruko）",
+   "hcid": 15033638,
+   "lat": 36.5701,
+   "lng": 136.65268,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/767499624.jpg?k=88ccd23d9a0db41084e9439a9ccd819691fd0b9ccb744c7e213e4bb490c7db4a",
+   "photo_alt": "金澤鶴幸套房裡面向小庭園的石造浴池",
+   "agoda": "https://www.agoda.com/tsuruko/hotel/kanazawa-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/767489225.jpg?k=e6f85deb11ca19e0932830a9274b743a1891581ae4379ba3215d8eea9efbdc79",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/767489364.jpg?k=5a03d113576b260d4c6eba816c15e725308bfc481570248fa9f5c0ad13cf4340",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/767501187.jpg?k=6a8e266242d3c1b25c9614c0b2838c86819503ce636a08db75a13606076c3fee"
+   ],
+   "name_en": "Tsuruko"
+  },
+  {
+   "t": "p",
+   "text": "鶴幸原本是知名料亭，2025年11月起也可以住宿。只有4間套房，都有客廳和露天浴池，其中兩種房型還有桑拿。白天走路逛市場和兼六園，晚上回來泡自己的浴池，這份名單裡只有它做得到。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客說它低調奢華，魚料理非常好吃。不過目前只有5則評論，滿分10分參考就好。旅館說浴池是溫泉，但有一個日本訂房網站的設施欄寫「溫泉：無」，很在意的話請先問。大門在0:00～6:00關閉。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>90平方公尺的套房，含稅US$963。附桑拿的豪華套房US$1,075。晚餐另外付費。30天前才能免費取消。"
+  },
+  {
+   "t": "take",
+   "text": "想住市區，又想過一個特別的夜晚，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "大人專屬首選",
+   "booking": "jin-ze-tang-yong-wen-quan-bai-le-zhuang",
+   "price": "$$$$",
+   "rating": "8.9",
+   "highlight": "25則評論；舒適度9.6",
+   "area": "湯涌溫泉，從兼六園開車約20～30分鐘",
+   "reasons": [
+    "兩人可以一起泡的包場露天浴池",
+    "金澤免費接駁，需預約",
+    "只接待成人，有撞球和飛鏢"
+   ],
+   "name": "金澤 百樂莊（Kanazawa Hyakurakusou）",
+   "hcid": 4112621,
+   "lat": 36.48949,
+   "lng": 136.75553,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/383561881.jpg?k=222e60343a7794ccaed9926f6cf8ac4e7ba4f1981875f070783aed18e0b780bb",
+   "photo_alt": "湯涌溫泉金澤百樂莊看得到山景的大浴池",
+   "agoda": "https://www.agoda.com/kanazawa-hyakurakusou/hotel/kanazawa-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/217409033.jpg?k=9b6e5345ed00a72313f198e8a6c27095fefd6a5ae62014f037b0d0a7c842ef3c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/383562789.jpg?k=55f3c43ed8b711551e42253d3e655a35af9a606d1f17ee23e9a8714732adcf56",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/383561869.jpg?k=f0194251cc88962622c41367840341f1b9fb127317df6a4272794cdcd524a3b7"
+   ],
+   "name_en": "Kanazawa Hyakurakusou"
+  },
+  {
+   "t": "p",
+   "text": "百樂莊在湯涌溫泉，是山裡的溫泉小村，但仍屬於金澤市。旅館有兩館：本館「彩心」有1個包場露天浴池，別邸「神樂」有4個包場浴池，只給自己的住客使用。抵達時還會送上下午茶點。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客喜歡安靜的環境、晚餐，以及會說英文的工作人員。CP值8.4分，是各項裡偏低的。最便宜的房型沒有半露天浴池，大門在午夜關閉。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>附半露天浴池的房間，含兩餐US$611。標準房的合作夥伴方案含兩餐US$350，但要先付款。訂房時請問清楚住哪一館，住「彩心」不能使用「神樂」的4個浴池。"
+  },
+  {
+   "t": "take",
+   "text": "情侶想在金澤附近安靜住一晚，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "服務與晚餐首選",
+   "booking": "takitei",
+   "price": "$$$",
+   "rating": "9.7",
+   "highlight": "241則評論；工作人員9.9",
+   "area": "犀川河畔，距離金澤站約11公里",
+   "reasons": [
+    "超過200則評論的旅館中評分最高",
+    "含晚餐和早餐US$481",
+    "在瀑布旁泡溫泉"
+   ],
+   "name": "川端湯宿 滝亭（TAKITEI）",
+   "hcid": 2468809,
+   "lat": 36.51244,
+   "lng": 136.69218,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/428187806.jpg?k=37ef72329b98a3315e436ba7409dae966d301a195b631759c81239f57c94a3b7",
+   "photo_alt": "傍晚的金澤川端湯宿滝亭",
+   "agoda": "https://www.agoda.com/takitei/hotel/kanazawa-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/647162675.jpg?k=6b394fc95a5b9eca9af3a2bc225615312d6d07dbb51e4526e760724c9e046bef",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/644824590.jpg?k=30001a4e9739bdde3d949b968fbcf61db9f92fa541111065e42e70e4dd579e24",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/644824585.jpg?k=4541ffbfaddb0884ec487d723307890b8af4ead7971ea29c9f6e81e9cef9676e"
+   ],
+   "name_en": "TAKITEI Riverside Onsen"
+  },
+  {
+   "t": "p",
+   "text": "滝亭的住客評分是7間裡數一數二的，大家寫最多的是工作人員。它在市區外的河邊，有瀑布、庭園浴池和豐盛的季節料理。其中一棟「離れ 犀川」，每間房都有面向河流的露天浴池。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>工作人員和清潔度都是9.9分。但要注意：我們在Booking.com只看到一種房型，寫的是私人浴室，沒有寫附露天浴池。有刺青要遮住才能進大浴場。大門在午夜關閉。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>含兩餐的和室，US$481。訂房前先問旅館，有沒有附露天浴池的房間、要加多少錢。"
+  },
+  {
+   "t": "take",
+   "text": "最重視服務和料理，私人浴池是加分，就訂這間。"
+  },
+  {
+   "t": "h2",
+   "text": "平價又有包場溫泉的旅館推薦"
+  },
+  {
+   "t": "hotel",
+   "badge": "平價首選",
+   "booking": "hatori",
+   "price": "$$",
+   "rating": "8.4",
+   "highlight": "694則評論；清潔度8.9",
+   "area": "加賀・山代溫泉，免費接駁15分鐘",
+   "reasons": [
+    "包場溫泉50分鐘3,300日圓",
+    "有刺青也能進大浴場",
+    "標準房兩人US$143起"
+   ],
+   "name": "葉渡莉（Hatori）",
+   "hcid": 389643,
+   "lat": 36.29111,
+   "lng": 136.36277,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/62289245.jpg?k=f339311f96e804888ef2c0afa5142e7531f62b771ede5fcaddf53a3b1d352c61",
+   "photo_alt": "山代溫泉葉渡莉小庭園旁的露天浴池",
+   "agoda": "https://www.agoda.com/hatori/hotel/kaga-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/244510835.jpg?k=cdf617fe7615d15beb0e7e92ac46892e4f5caff6d0f6c37201e2e1dbbf06ebea",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/27987171.jpg?k=12a7ddc9f8d77d10a2530a99e850f40ddbbd66d2fa41afc717dc10708fc941bc",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/119104404.jpg?k=4f255b88720f2ba2f2c21ba5c9de8707f2adc5a289f76e2338485118cfbb828f"
+   ],
+   "name_en": "Hatori"
+  },
+  {
+   "t": "p",
+   "text": "葉渡莉是規模較大的溫泉飯店，包場泡湯不用花很多錢。包場浴池有檜木和石造兩種，7:00～22:00可以預約。就算是標準房，也有42平方公尺。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客喜歡寬敞的房間、晚餐和晚上的表演。CP值7.9分，服務沒有小旅館那麼貼身。附露天浴池的客房很漂亮，但官網寫明，那不是溫泉。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>標準和室，不含餐US$143，含早餐US$168，再加包場溫泉。附浴池的客房要US$286，等於多花一倍的錢泡一般熱水。"
+  },
+  {
+   "t": "take",
+   "text": "想用不到US$200泡到私人溫泉，或身上有刺青，就訂這間。"
+  },
+  {
+   "t": "h2",
+   "text": "有刺青可以泡溫泉嗎？"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>葉渡莉：</strong>大浴場可以使用。",
+    "<strong>滝亭：</strong>要遮住，例如用護具包起來。",
+    "<strong>俵屋：</strong>大浴場不行，除非夠小、能用貼紙完全遮住。包場浴池可以。",
+    "<strong>橘四季亭、吉祥山中、百樂莊：</strong>沒有找到明確規定，請先詢問，或泡私人浴池。",
+    "<strong>鶴幸：</strong>沒有大浴場，只有房內自己的浴池。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "只要房裡有自己的浴池，在哪裡都不用擔心。想看更多選擇，可以參考<a href=\"https://japanstaypicks.com/tattoo-friendly-ryokan-hakone/\">箱根刺青友善旅館（英文）</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "從金澤怎麼去加賀溫泉？"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>搭北陸新幹線到加賀溫泉站。</strong>約19分鐘。不是每班車都停，上車前先確認。",
+    "<strong>訂房時一起預約免費接駁。</strong>吉祥山中要3天前預約。橘四季亭告知抵達時間後，14:30～18:00可以到車站接人。",
+    "<strong>也可以搭計程車。</strong>從車站到山代溫泉約10分鐘。",
+    "<strong>下午就到。</strong>14:00或15:00開始入住，天黑才到就太可惜了。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "去湯涌溫泉，從金澤站搭計程車約5,000～6,000日圓，所以百樂莊的免費接駁值得預約。去滝亭可以先搭約35分鐘的公車，上車前打電話給旅館，他們會到公車站接你。"
+  },
+  {
+   "t": "h2",
+   "text": "訂房前要確認的旅館規定"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>旅館</th><th>入住時間</th><th>兒童</th><th>免費取消（3月9日）</th></tr></thead><tbody><tr><td>橘四季亭</td><td>15:00～19:00</td><td>不限年齡</td><td>7天前</td></tr><tr><td>俵屋</td><td>15:00～20:00</td><td>6歲以上</td><td>3天前</td></tr><tr><td>吉祥山中</td><td>14:00～19:00</td><td>不限年齡</td><td>3天前</td></tr><tr><td>鶴幸</td><td>15:00～23:00</td><td>不接待</td><td>30天前</td></tr><tr><td>百樂莊</td><td>15:00～19:00</td><td>不接待</td><td>30天前</td></tr><tr><td>滝亭</td><td>15:00～18:00</td><td>不限年齡</td><td>7天前</td></tr><tr><td>葉渡莉</td><td>15:00～19:00</td><td>不限年齡</td><td>3天前</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "faq",
+   "title": "金澤溫泉旅館：常見問題",
+   "items": [
+    {
+     "q": "金澤有溫泉嗎？",
+     "a": "有，但市中心很少。湯涌溫泉是金澤山裡的小溫泉村，從車站搭計程車約30～50分鐘。規模較大的溫泉鄉在加賀溫泉，搭新幹線19分鐘就到。"
+    },
+    {
+     "q": "哪間金澤旅館的房間裡有私人溫泉？",
+     "a": "市中心是鶴幸，4間套房都有露天浴池。加賀溫泉的橘四季亭、俵屋和吉祥山中，則有引入真溫泉的房間。"
+    },
+    {
+     "q": "怎麼泡私人溫泉最省錢？",
+     "a": "選山代溫泉的葉渡莉。標準房兩人US$143，包場溫泉50分鐘3,300日圓。想含兩餐，吉祥山中的小房間US$327，還能免費泡包場溫泉。"
+    },
+    {
+     "q": "山代溫泉和山中溫泉怎麼選？",
+     "a": "山代離車站較近，附私人浴池的房間也好。山中風景更美，有溪谷和好走的步道。想出門散步選山中，想一直泡湯選山代。"
+    },
+    {
+     "q": "加賀溫泉住一晚夠嗎？",
+     "a": "夠。15:00入住，晚餐前泡一次，隔天早上再泡一次，中午前就能回到金澤。還想慢慢走山中的溪谷步道，再住兩晚。"
+    },
+    {
+     "q": "需要租車嗎？",
+     "a": "不用。加賀的4間旅館都有加賀溫泉站的免費接駁，但要先預約。想去海邊或鄉間的寺廟，租車才比較方便。"
+    },
+    {
+     "q": "帶小孩可以住哪幾間？",
+     "a": "橘四季亭、吉祥山中、滝亭和葉渡莉不限年齡，俵屋要6歲以上。鶴幸和百樂莊不接待兒童。橘四季亭從6歲起算成人價，訂房時記得填小孩年齡再看總價。"
+    },
+    {
+     "q": "第一次住溫泉旅館，選哪間比較好？",
+     "a": "吉祥山中。含晚餐和早餐，包場溫泉免費，還有車站接駁，住客也常說很適合第一次體驗。想要房間更大、在自己房裡泡湯，就選橘四季亭。"
+    },
+    {
+     "q": "兩天一夜怎麼安排？",
+     "a": "第一天早上逛近江町市場和兼六園，下午搭新幹線到加賀溫泉站，轉旅館接駁車，15:00左右入住。晚餐前後各泡一次。第二天早上再泡一次，退房後在溫泉街走走，中午前後搭車回金澤，或繼續往京都、大阪方向移動。"
+    },
+    {
+     "q": "什麼時候要先訂房？",
+     "a": "附私人浴池的房間數量少，日期確定就先訂。鶴幸只有4間套房，2月2日和3月13日都只剩一種房型。滝亭在我們查的三天裡，也只有一天有空房。先選可以免費取消的方案，之後要改也比較安心。"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": "還在比較其他溫泉鄉？可以看<a href=\"https://japanstaypicks.com/zh-tw/kinosaki-ryokan-with-private-onsen/\">城崎溫泉旅館推薦</a>、<a href=\"https://japanstaypicks.com/zh-tw/beppu-ryokan-with-private-onsen/\">別府附私人溫泉的旅館</a>和<a href=\"https://japanstaypicks.com/zh-tw/takayama-ryokan/\">高山旅館推薦</a>。"
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "zh-tw",
+ "translation_of": "kanazawa-ryokan",
+ "year": 2026
+}

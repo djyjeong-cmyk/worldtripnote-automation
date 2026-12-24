@@ -183,7 +183,7 @@
    "category": "stay",
    "angle": "City ryokan vs Yuwaku/Yamashiro onsen: where a private onsen is really possible",
    "tier": "money",
-   "status": "queued",
+   "status": "published",
    "needs": "chrome (Booking facts)",
    "priority": "longtail-2026-12-22",
    "evidence": {
@@ -191,7 +191,12 @@
     "serp": "small sites + tourism board; Booking and Tripadvisor hold 2 spots",
     "checked": "2026-12-22"
    },
-   "destination": "kanazawa"
+   "destination": "kanazawa",
+   "date": "2026-12-24",
+   "post_ids": [
+    615,
+    616
+   ]
   },
   {
    "keyword": "hakone freepass",

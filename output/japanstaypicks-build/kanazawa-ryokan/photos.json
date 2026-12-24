@@ -1,0 +1,255 @@
+{
+ "hotel-tachibana-shikitei": {
+  "file": "kanazawa-ryokan-hotel-tachibana-shikitei.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/477168729.jpg?k=4711ceeb674e0b0b83455d0c3804189aa97efde7024cc476eab32fc0633f7633",
+  "alt": "A private hot spring bath on the balcony of a room at Tachibana Shikitei in Yamashiro Onsen",
+  "credit": "Photo: Tachibana Shikitei",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-tachibana-shikitei-g1": {
+  "file": "kanazawa-ryokan-hotel-tachibana-shikitei-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/477168692.jpg?k=41e19b5abbd32843bd1080d128e9fc751df404a94973698aefbb930354811718",
+  "alt": "Tachibana Shikitei (1)",
+  "credit": "Photo: Tachibana Shikitei",
+  "hotel": true
+ },
+ "hotel-tachibana-shikitei-g2": {
+  "file": "kanazawa-ryokan-hotel-tachibana-shikitei-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/477173662.jpg?k=edff34c17f681d0c06ac7600ebc47ace8db16d44a185b5d49af455807657868e",
+  "alt": "Tachibana Shikitei (2)",
+  "credit": "Photo: Tachibana Shikitei",
+  "hotel": true
+ },
+ "hotel-tachibana-shikitei-g3": {
+  "file": "kanazawa-ryokan-hotel-tachibana-shikitei-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/450142614.jpg?k=0694bd1ae8513f35f037d65cd48cea1d3e3a57d51fb019b41648f6769c232131",
+  "alt": "Tachibana Shikitei (3)",
+  "credit": "Photo: Tachibana Shikitei",
+  "hotel": true
+ },
+ "hotel-shirasagiyu-tawaraya": {
+  "file": "kanazawa-ryokan-hotel-shirasagiyu-tawaraya.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/469339304.jpg?k=9e7f2b0d2c2c488eb0772d4db68781c7032eaaa555462114117cf9249200dce3",
+  "alt": "The open-air hot spring bath above the river at Shirasagiyu Tawaraya in Yamanaka Onsen",
+  "credit": "Photo: Shirasagiyu Tawaraya",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-shirasagiyu-tawaraya-g1": {
+  "file": "kanazawa-ryokan-hotel-shirasagiyu-tawaraya-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/766401202.jpg?k=6dfbdf10d37eb039fcba7507a2bd8a0a21258b4b79097492966ec01f7343d280",
+  "alt": "Shirasagiyu Tawaraya (1)",
+  "credit": "Photo: Shirasagiyu Tawaraya",
+  "hotel": true
+ },
+ "hotel-shirasagiyu-tawaraya-g2": {
+  "file": "kanazawa-ryokan-hotel-shirasagiyu-tawaraya-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/590052816.jpg?k=7746395e718e747330f2555d1f1892db7b754c5d494b9e6fe8ad77b0ab11b68c",
+  "alt": "Shirasagiyu Tawaraya (2)",
+  "credit": "Photo: Shirasagiyu Tawaraya",
+  "hotel": true
+ },
+ "hotel-shirasagiyu-tawaraya-g3": {
+  "file": "kanazawa-ryokan-hotel-shirasagiyu-tawaraya-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/590056185.jpg?k=70218bb0548af8ad0ebb2320dccbe5bb6741548af9455d132cdb0d6507c59672",
+  "alt": "Shirasagiyu Tawaraya (3)",
+  "credit": "Photo: Shirasagiyu Tawaraya",
+  "hotel": true
+ },
+ "hotel-ji-xiang-yamanaka": {
+  "file": "kanazawa-ryokan-hotel-ji-xiang-yamanaka.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/858583132.jpg?k=6eefd0edd5d3f0dfb2fe8c1205c0246933e08b5effe7979639ff26052ddffff1",
+  "alt": "A stone bath at Kissho Yamanaka in Yamanaka Onsen",
+  "credit": "Photo: Yamanaka Onsen Kissho Yamanaka",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-ji-xiang-yamanaka-g1": {
+  "file": "kanazawa-ryokan-hotel-ji-xiang-yamanaka-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/858582024.jpg?k=b563bedbe55f19e2ce52450405c46501715d80666566c2924d6ec0df6e0d9da3",
+  "alt": "Yamanaka Onsen Kissho Yamanaka (1)",
+  "credit": "Photo: Yamanaka Onsen Kissho Yamanaka",
+  "hotel": true
+ },
+ "hotel-ji-xiang-yamanaka-g2": {
+  "file": "kanazawa-ryokan-hotel-ji-xiang-yamanaka-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/220467790.jpg?k=825c697f084c3d132acc8a1931d2dcdf263968f0e89de77be59fb591f7050482",
+  "alt": "Yamanaka Onsen Kissho Yamanaka (2)",
+  "credit": "Photo: Yamanaka Onsen Kissho Yamanaka",
+  "hotel": true
+ },
+ "hotel-ji-xiang-yamanaka-g3": {
+  "file": "kanazawa-ryokan-hotel-ji-xiang-yamanaka-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/831660224.jpg?k=94e8ebe0f99e840b2efe023b798a904c516d4c495325e9191bff973f78a0c346",
+  "alt": "Yamanaka Onsen Kissho Yamanaka (3)",
+  "credit": "Photo: Yamanaka Onsen Kissho Yamanaka",
+  "hotel": true
+ },
+ "hotel-turuxing": {
+  "file": "kanazawa-ryokan-hotel-turuxing.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/767499624.jpg?k=88ccd23d9a0db41084e9439a9ccd819691fd0b9ccb744c7e213e4bb490c7db4a",
+  "alt": "A stone bath that opens to a small garden in a suite at Tsuruko in Kanazawa",
+  "credit": "Photo: Tsuruko",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-turuxing-g1": {
+  "file": "kanazawa-ryokan-hotel-turuxing-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/767489225.jpg?k=e6f85deb11ca19e0932830a9274b743a1891581ae4379ba3215d8eea9efbdc79",
+  "alt": "Tsuruko (1)",
+  "credit": "Photo: Tsuruko",
+  "hotel": true
+ },
+ "hotel-turuxing-g2": {
+  "file": "kanazawa-ryokan-hotel-turuxing-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/767489364.jpg?k=5a03d113576b260d4c6eba816c15e725308bfc481570248fa9f5c0ad13cf4340",
+  "alt": "Tsuruko (2)",
+  "credit": "Photo: Tsuruko",
+  "hotel": true
+ },
+ "hotel-turuxing-g3": {
+  "file": "kanazawa-ryokan-hotel-turuxing-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/767501187.jpg?k=6a8e266242d3c1b25c9614c0b2838c86819503ce636a08db75a13606076c3fee",
+  "alt": "Tsuruko (3)",
+  "credit": "Photo: Tsuruko",
+  "hotel": true
+ },
+ "hotel-jin-ze-tang-yong-wen-quan-bai-le-zhuang": {
+  "file": "kanazawa-ryokan-hotel-jin-ze-tang-yong-wen-quan-bai-le-zhuang.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/383561881.jpg?k=222e60343a7794ccaed9926f6cf8ac4e7ba4f1981875f070783aed18e0b780bb",
+  "alt": "A large bath with a hillside view at Kanazawa Hyakurakusou in Yuwaku Onsen",
+  "credit": "Photo: Kanazawa Hyakurakusou",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-jin-ze-tang-yong-wen-quan-bai-le-zhuang-g1": {
+  "file": "kanazawa-ryokan-hotel-jin-ze-tang-yong-wen-quan-bai-le-zhuang-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/217409033.jpg?k=9b6e5345ed00a72313f198e8a6c27095fefd6a5ae62014f037b0d0a7c842ef3c",
+  "alt": "Kanazawa Hyakurakusou (1)",
+  "credit": "Photo: Kanazawa Hyakurakusou",
+  "hotel": true
+ },
+ "hotel-jin-ze-tang-yong-wen-quan-bai-le-zhuang-g2": {
+  "file": "kanazawa-ryokan-hotel-jin-ze-tang-yong-wen-quan-bai-le-zhuang-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/383562789.jpg?k=55f3c43ed8b711551e42253d3e655a35af9a606d1f17ee23e9a8714732adcf56",
+  "alt": "Kanazawa Hyakurakusou (2)",
+  "credit": "Photo: Kanazawa Hyakurakusou",
+  "hotel": true
+ },
+ "hotel-jin-ze-tang-yong-wen-quan-bai-le-zhuang-g3": {
+  "file": "kanazawa-ryokan-hotel-jin-ze-tang-yong-wen-quan-bai-le-zhuang-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/383561869.jpg?k=f0194251cc88962622c41367840341f1b9fb127317df6a4272794cdcd524a3b7",
+  "alt": "Kanazawa Hyakurakusou (3)",
+  "credit": "Photo: Kanazawa Hyakurakusou",
+  "hotel": true
+ },
+ "hotel-takitei": {
+  "file": "kanazawa-ryokan-hotel-takitei.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/428187806.jpg?k=37ef72329b98a3315e436ba7409dae966d301a195b631759c81239f57c94a3b7",
+  "alt": "TAKITEI Riverside Onsen in Kanazawa at dusk",
+  "credit": "Photo: TAKITEI Riverside Onsen",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-takitei-g1": {
+  "file": "kanazawa-ryokan-hotel-takitei-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/647162675.jpg?k=6b394fc95a5b9eca9af3a2bc225615312d6d07dbb51e4526e760724c9e046bef",
+  "alt": "TAKITEI Riverside Onsen (1)",
+  "credit": "Photo: TAKITEI Riverside Onsen",
+  "hotel": true
+ },
+ "hotel-takitei-g2": {
+  "file": "kanazawa-ryokan-hotel-takitei-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/644824590.jpg?k=30001a4e9739bdde3d949b968fbcf61db9f92fa541111065e42e70e4dd579e24",
+  "alt": "TAKITEI Riverside Onsen (2)",
+  "credit": "Photo: TAKITEI Riverside Onsen",
+  "hotel": true
+ },
+ "hotel-takitei-g3": {
+  "file": "kanazawa-ryokan-hotel-takitei-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/644824585.jpg?k=4541ffbfaddb0884ec487d723307890b8af4ead7971ea29c9f6e81e9cef9676e",
+  "alt": "TAKITEI Riverside Onsen (3)",
+  "credit": "Photo: TAKITEI Riverside Onsen",
+  "hotel": true
+ },
+ "hotel-hatori": {
+  "file": "kanazawa-ryokan-hotel-hatori.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/62289245.jpg?k=f339311f96e804888ef2c0afa5142e7531f62b771ede5fcaddf53a3b1d352c61",
+  "alt": "An open-air bath beside a small garden at Hatori in Yamashiro Onsen",
+  "credit": "Photo: Hatori",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-hatori-g1": {
+  "file": "kanazawa-ryokan-hotel-hatori-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/244510835.jpg?k=cdf617fe7615d15beb0e7e92ac46892e4f5caff6d0f6c37201e2e1dbbf06ebea",
+  "alt": "Hatori (1)",
+  "credit": "Photo: Hatori",
+  "hotel": true
+ },
+ "hotel-hatori-g2": {
+  "file": "kanazawa-ryokan-hotel-hatori-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/27987171.jpg?k=12a7ddc9f8d77d10a2530a99e850f40ddbbd66d2fa41afc717dc10708fc941bc",
+  "alt": "Hatori (2)",
+  "credit": "Photo: Hatori",
+  "hotel": true
+ },
+ "hotel-hatori-g3": {
+  "file": "kanazawa-ryokan-hotel-hatori-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/119104404.jpg?k=4f255b88720f2ba2f2c21ba5c9de8707f2adc5a289f76e2338485118cfbb828f",
+  "alt": "Hatori (3)",
+  "credit": "Photo: Hatori",
+  "hotel": true
+ },
+ "featured": {
+  "file": "kanazawa-ryokan-featured-767499624.webp",
+  "query": "",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/767499624.jpg?k=88ccd23d9a0db41084e9439a9ccd819691fd0b9ccb744c7e213e4bb490c7db4a",
+  "alt": "A stone bath that opens to a small garden in a suite at Tsuruko in Kanazawa",
+  "credit": "Photo: Tsuruko",
+  "source": "chosen",
+  "title": "A stone bath that opens to a small garden in a suite at Tsuruko in Kanazawa",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

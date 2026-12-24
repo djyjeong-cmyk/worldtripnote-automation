@@ -1,0 +1,565 @@
+{
+ "site": "japanstaypicks",
+ "slug": "hokkaido-ryokan-with-private-onsen-zh-tw",
+ "title": "北海道私人溫泉旅館推薦7間｜客房溫泉、免費接駁、不用開車【2027】",
+ "type": "hotel-list",
+ "category": "stay",
+ "keyword": "北海道 私人溫泉 旅館 推薦",
+ "checked": "2026-12-25",
+ "agoda_city": "sapporo-jp",
+ "excerpt": "北海道7間客房有私人溫泉的旅館比較：哪間房內是真正的溫泉、從札幌出發的免費接駁巴士、兩人含餐房價，不用開車也能到。",
+ "summary": [
+  "綜合首選：奧定山溪溫泉 佳松御苑（Kasho Gyoen）（評分9.4），每間客房都有溫泉，札幌站有免費巴士，兩人含兩餐US$518起。",
+  "CP值首選：定山溪 Grand Blissen Hotel（9.3），含兩餐US$324起。泉質首選：登別的花由樂，US$408起。",
+  "7間都不用開車就能到，但免費巴士要在前一天到三天前預約。"
+ ],
+ "cta": {
+  "label": "比較札幌近郊的溫泉旅館",
+  "search": "Jozankei",
+  "button": "查看定山溪的旅館",
+  "note": "訂好房間後，當天就順便預約免費巴士。"
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/406095968.jpg?k=b307e362d964823001622ad70e1f541503fe5e853829c8ff938f956315c18a45",
+  "alt": "Grand Blissen Hotel定山溪的客房溫泉，窗外是雪山",
+  "credit": "Photo: Grand Blissen Hotel Jozankei"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>北海道私人溫泉旅館，首選札幌近郊森林裡的奧定山溪溫泉 佳松御苑（Kasho Gyoen）（評分9.4）：每間客房都有自己的溫泉，含晚餐和早餐，札幌站還有免費巴士接送。</strong>兩人US$518起。想省預算，選定山溪 Grand Blissen Hotel（9.3），含兩餐US$324起。想泡乳白色硫磺泉的露天浴池，就去登別的登別 旅亭花由樂（Ryotei Hanayura），US$408起。"
+  },
+  {
+   "t": "p",
+   "text": "很多北海道溫泉旅館的推薦，最後都叫你租車。這7間都不用。冬天路面結冰，不敢開車也沒關係。下面整理了每間旅館的巴士和電車、哪些客房的浴池真的是溫泉，以及冬天和夏天的房價。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "我們怎麼選",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "沒時間看完？北海道私人溫泉旅館推薦",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "綜合首選，近札幌",
+     "hotel": "奧定山溪溫泉 佳松御苑（Kasho Gyoen）"
+    },
+    {
+     "icon": "💰",
+     "label": "CP值首選",
+     "hotel": "定山溪 Grand Blissen Hotel"
+    },
+    {
+     "icon": "♨️",
+     "label": "泉質首選",
+     "hotel": "登別 旅亭花由樂（Ryotei Hanayura）"
+    },
+    {
+     "icon": "🏞️",
+     "label": "洞爺湖首選",
+     "hotel": "洞爺湖鶴雅度假村 光之歌（Hikarinouta）"
+    },
+    {
+     "icon": "⛷️",
+     "label": "新雪谷首選",
+     "hotel": "新雪谷昆布溫泉 鶴雅別莊 杢之抄（Moku-no-sho）"
+    },
+    {
+     "icon": "🌊",
+     "label": "海景首選，函館",
+     "hotel": "函館 平成館潮騷亭別館 花月（Hanatsuki）"
+    },
+    {
+     "icon": "✨",
+     "label": "奢華首選，近機場",
+     "hotel": "支笏湖鶴雅別莊 碧之座（Ao no Za）"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "還是不知道選哪間？",
+   "text": "從札幌出發住一晚：選佳松御苑，想省錢就選Grand Blissen，兩間共用同一班從札幌站出發的免費巴士。搭機前的最後一晚：選碧之座，有免費巴士到新千歲機場。"
+  },
+  {
+   "t": "h2",
+   "text": "7間北海道溫泉旅館一覽"
+  },
+  {
+   "t": "p",
+   "text": "點選名稱，就能查看你入住日期的即時房價。"
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "北海道",
+   "hotels": "all",
+   "lat": 42.4,
+   "lng": 140.95,
+   "zoom": "8",
+   "height": "460",
+   "lead": "6間在札幌和新千歲機場可以到達的範圍內，函館則在最南邊："
+  },
+  {
+   "t": "h2",
+   "text": "不開車怎麼去？"
+  },
+  {
+   "t": "p",
+   "text": "選旅館時，這個問題最關鍵。好幾間旅館有自己的巴士，有些還是免費的。不過全部都要預約，有的巴士沒人預約就不開。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>旅館</th><th>不開車的交通方式</th><th>預約期限</th></tr></thead><tbody><tr><td>佳松御苑、Grand Blissen</td><td><strong>免費巴士</strong>，札幌站北口13:00出發</td><td>前一天17:00前</td></tr><tr><td>光之歌</td><td><strong>免費巴士</strong>，JR洞爺站14:30出發；或札幌站北口13:15出發的巴士，1,100日圓</td><td>洞爺站：前一天20:00前；札幌：7天前</td></tr><tr><td>碧之座</td><td><strong>免費巴士</strong>，新千歲機場11:20、14:30、16:30出發，也會停JR千歲站</td><td>三天前的19:00前</td></tr><tr><td>杢之抄</td><td><strong>免費巴士</strong>，從JR新雪谷站出發，一天數班</td><td>兩天前的19:00前</td></tr><tr><td>花由樂</td><td>札幌出發的高速巴士約1小時50分，2,500日圓；或搭電車到登別站再轉公車，約1小時40分</td><td>高速巴士：出發2小時前</td></tr><tr><td>花月</td><td>從函館站搭市區公車；離函館機場約1公里</td><td>不用預約</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "以上是我們在2026年12月查到的時刻，不同季節可能會調整，訂房時請寫信跟旅館確認，順便預約巴士。花由樂的官網還有從札幌電視塔出發、單程1,000日圓的巴士，但也註明可能停駛。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>沒搭到往定山溪的免費巴士？</strong>可以從札幌站搭「河童號」（Kappa Liner）巴士，大約1小時，1,700日圓，前一天17:00前要預約。也可以搭地鐵到真駒內站，再轉公車，總共1,040日圓。"
+  },
+  {
+   "t": "h2",
+   "text": "客房裡的真的是溫泉嗎？"
+  },
+  {
+   "t": "p",
+   "text": "不一定。在日本，「露天風呂」只表示浴池的位置，不代表裡面是溫泉。下面是旅館官網和訂房網站對客房浴池的說明。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>旅館</th><th>有私人浴池的客房</th><th>客房浴池的水</th></tr></thead><tbody><tr><td>花由樂</td><td>27間有露天浴池</td><td>其中23間和室是<strong>源泉放流的硫磺泉</strong></td></tr><tr><td>佳松御苑</td><td>全部客房</td><td>自家源泉的溫泉</td></tr><tr><td>Grand Blissen</td><td>68間裡的58間</td><td>溫泉</td></tr><tr><td>光之歌</td><td>30間，另有套房</td><td>溫泉，經加溫、過濾和加氯消毒</td></tr><tr><td>杢之抄</td><td>只有套房</td><td>溫泉；部分客房是源泉放流，其他是循環式</td></tr><tr><td>碧之座</td><td>全部25間</td><td>溫泉，經過濾和加氯消毒</td></tr><tr><td>花月</td><td>全部20間</td><td>官網沒有寫清楚，在意的話請先詢問</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "重視泉質就選花由樂。硫磺味很明顯，銀飾碰到會變黑，泡湯前先把戒指收進保險箱。如果重視的是景色和安靜，過濾過的溫泉一樣放鬆，也沒有味道。"
+  },
+  {
+   "t": "h2",
+   "text": "北海道私人溫泉旅館一晚多少錢？"
+  },
+  {
+   "t": "p",
+   "text": "兩人含晚餐和早餐，一晚大約US$320到720。下表是2026年12月25日在Booking.com查到的兩人最低價，只計算有私人浴池的客房。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>旅館</th><th>3月2日（二）</th><th>3月13日（六）</th><th>7月13日（二）</th></tr></thead><tbody><tr><td>佳松御苑</td><td>US$518</td><td>US$589</td><td>US$524</td></tr><tr><td>Grand Blissen</td><td>US$324</td><td>US$388</td><td>US$332</td></tr><tr><td>花由樂</td><td>US$408</td><td>US$601</td><td>US$541</td></tr><tr><td>光之歌</td><td>US$577</td><td>US$624</td><td>查無空房</td></tr><tr><td>杢之抄</td><td>US$716</td><td>US$666</td><td>US$468</td></tr><tr><td>花月</td><td>US$441</td><td>US$467</td><td>US$467</td></tr><tr><td>碧之座</td><td>US$1,122</td><td>US$1,122</td><td>US$1,060</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "以上價格都含晚餐和早餐。有兩點值得注意：新雪谷是滑雪勝地，同類型的客房7月比3月初便宜US$248。另外，花由樂在我們查的週二剛好剩一個US$408的便宜方案，平常是US$601。看到這種價格就早點訂。"
+  },
+  {
+   "t": "h2",
+   "text": "綜合首選：札幌近郊的森林裡"
+  },
+  {
+   "t": "hotel",
+   "badge": "綜合首選",
+   "booking": "ao-ding-shan-tani-wen-quan-jia-song-yu-yuan",
+   "price": "$$$$",
+   "rating": "9.4",
+   "highlight": "158則評論；舒適度9.8、工作人員9.7",
+   "area": "奧定山溪，離定山溪開車幾分鐘",
+   "reasons": [
+    "每間客房都有溫泉",
+    "晚餐讓客人讚不絕口",
+    "札幌站免費巴士"
+   ],
+   "name": "奧定山溪溫泉 佳松御苑（Kasho Gyoen）",
+   "hcid": 3063102,
+   "lat": 42.942036,
+   "lng": 141.128963,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/229991856.jpg?k=976382401e026913882105c7a4c3292bb0a057615a8cf405d9c269902efdecb5",
+   "photo_alt": "佳松御苑客房的私人溫泉，大窗外是綠色森林",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/229006670.jpg?k=8b059f2c662a73de5c22e041853a29f923e16eb854e17a36156cf45456f5d9c6",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/229240755.jpg?k=e02b51ce87162ca062e3423064a3014f7fb445b5779e8ff307f5a3fcff58f6f1",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/229211744.jpg?k=ae6c3b8c73d984b26fdcfbcf27da8242d997f3dc45244f3e5d0ecc41c379b2e0"
+   ],
+   "name_en": "Okujozankei Onsen Kasho Gyoen"
+  },
+  {
+   "t": "p",
+   "text": "佳松御苑是一間低矮的小旅館，有大庭園和池塘，四周都是森林。感覺離城市很遠，其實還在札幌市內。浴池是很深的深色石造浴池，旁邊是整面大窗，冬天可以一邊泡湯一邊看雪。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>工作人員、舒適度和清潔度都有9.7以上，連CP值都有9.1，這個價位很少見。有客人說，在這裡住的兩晚是三週旅行的亮點。這裡沒有大浴場，只能泡自己房間的溫泉。晚上附近也沒有什麼可以逛。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Standard Twin Room」含晚餐和早餐US$518，空間已經很大，也有溫泉。「Deluxe Quadruple Room」只貴US$42，看得到庭園。"
+  },
+  {
+   "t": "take",
+   "text": "適合在札幌多出一晚，想讓它變成整趟旅行最棒一晚的人。"
+  },
+  {
+   "t": "h2",
+   "text": "CP值首選"
+  },
+  {
+   "t": "hotel",
+   "badge": "CP值首選",
+   "booking": "jozankei-grand-hotel-zuien",
+   "price": "$$$",
+   "rating": "9.3",
+   "highlight": "390則評論；清潔度9.7、舒適度9.7",
+   "area": "定山溪溫泉，離公車站走路2分鐘",
+   "reasons": [
+    "山景客房溫泉，不含餐US$254起",
+    "札幌站免費巴士",
+    "也有附桑拿的大浴場"
+   ],
+   "name": "定山溪 Grand Blissen Hotel",
+   "hcid": 356323,
+   "lat": 42.963361,
+   "lng": 141.160191,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/406095968.jpg?k=b307e362d964823001622ad70e1f541503fe5e853829c8ff938f956315c18a45",
+   "photo_alt": "Grand Blissen Hotel定山溪的客房溫泉，窗外是雪山",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/406096000.jpg?k=de41dda2f8471954ea57c96cd8e351253c090cc5621775e732737fad603e5637",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/406095912.jpg?k=8d9cf4ce6024d4878580990e45504a9394cc1a658730cc3bf1924236f8acf3b1",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/406275595.jpg?k=abf279e5630598fbda8c3acb0032ed52843846d254ecba5e62105bdb94ca4620"
+   ],
+   "name_en": "Grand Blissen Hotel Jozankei"
+  },
+  {
+   "t": "p",
+   "text": "這裡是飯店，不是老旅館，所以價格比較親切。客房很新、很大，42平方公尺起，而且全部面向溪谷。溫泉就在客廳旁邊的玻璃後面。到了秋天，窗外整座山都是紅色和黃色。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>分數跟第一名差不多，含兩餐卻便宜US$190左右。客人最喜歡客房溫泉和札幌站的接送。餐點的評價比較兩極，大部分人喜歡，也有人希望選擇多一點。有刺青的客人可能不能使用大浴場。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Twin Room with Onsen View Bath」，不含餐US$254，含兩餐US$324。一定要看到「Onsen View Bath」這幾個字，因為68間裡有10間沒有溫泉。有榻榻米區的客房多US$41。"
+  },
+  {
+   "t": "take",
+   "text": "適合想用最低的價格，在北海道享受私人溫泉的人。"
+  },
+  {
+   "t": "h2",
+   "text": "泉質首選"
+  },
+  {
+   "t": "hotel",
+   "badge": "泉質首選",
+   "booking": "lu-ting-hua-yura",
+   "price": "$$$$",
+   "rating": "8.9",
+   "highlight": "438則評論；工作人員9.5、地點9.3",
+   "area": "登別溫泉，走路就能到地獄谷",
+   "reasons": [
+    "乳白色硫磺泉直接流進客房浴池",
+    "晚餐在包廂裡吃",
+    "走路就能到冒著白煙的地獄谷"
+   ],
+   "name": "登別 旅亭花由樂（Ryotei Hanayura）",
+   "hcid": 1121874,
+   "lat": 42.495736,
+   "lng": 141.141494,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/562267968.jpg?k=0db960ea9cb44b968e10520aebb745d357818323c020fdfe0b927dcdb808d6b0",
+   "photo_alt": "旅亭花由樂客房的露天浴池，乳白色溫泉和山景",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/34055684.jpg?k=0b828b9eb788ac23021808298ec9fefcfb994b393630f540e620c1a538625313",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/34055643.jpg?k=da12b0716c95ef24284d143d0ee51e1902d3ccdde20cd77d17e6266494ad1daa",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/137264979.jpg?k=76dd96507b13ac1c33cf94fd648cfbc115f4da7d2f3b87a50009db7f4f3d7fde"
+   ],
+   "name_en": "Ryotei Hanayura"
+  },
+  {
+   "t": "p",
+   "text": "登別是北海道最有名的溫泉鄉，泉水來自後方冒著白煙的地獄谷。住在花由樂，可以走路去地獄谷，回來再到自己的陽台泡同樣的溫泉。水是白色的，很熱，還有濃濃的火山味。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>這是7間裡最傳統的一間：榻榻米、被褥、一道道上菜的晚餐，還有非常親切的工作人員。建築不算新，CP值是8.2。走到主要街道要一小段路。有些客人不喜歡大廳的硫磺味。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Japanese-Style Room with Open-Air Bath」，54平方公尺，US$408起。別訂成普通的「Japanese-Style Room」，那種房間沒有溫泉。晚餐在18:00到19:00之間開始。"
+  },
+  {
+   "t": "take",
+   "text": "適合就是為了好溫泉而來的人。"
+  },
+  {
+   "t": "h2",
+   "text": "洞爺湖首選"
+  },
+  {
+   "t": "hotel",
+   "badge": "洞爺湖首選",
+   "booking": "dong-ye-hu-he-ya-rizoto-guang-noge",
+   "price": "$$$$",
+   "rating": "9.4",
+   "highlight": "200則評論；工作人員9.7、舒適度9.7",
+   "area": "壯瞥溫泉，洞爺湖比較安靜的一側",
+   "reasons": [
+    "有湖景露天溫泉的客房",
+    "晚餐可選法式或日式",
+    "札幌站出發的巴士只要1,100日圓"
+   ],
+   "name": "洞爺湖鶴雅度假村 光之歌（Hikarinouta）",
+   "hcid": 9508493,
+   "lat": 42.55358,
+   "lng": 140.859414,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/458338761.jpg?k=658d8893deb0761598d8aff7449a52c1d3561d65f7f24d0de950d9a74e5a9309",
+   "photo_alt": "洞爺湖鶴雅度假村光之歌的客房露天溫泉和山景",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/458335155.jpg?k=1029545f04a37c5f1fd82a27e44736633559ec04bec1195f6ea90e1196e02c19",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/458341865.jpg?k=401dc8d2ae14a5a758482516803243d338bbcf5452b5e95601ddd05d7aa58725",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/458341552.jpg?k=4aea357b1f0e52bd27e5ff5d3f3696f8fd519155126522367345647ff894d1b1"
+   ],
+   "name_en": "Lake Toya Tsuruga Resort Hikarinouta"
+  },
+  {
+   "t": "p",
+   "text": "光之歌是7間裡最現代的一間：挑高的木造大廳、書房、酒吧，還有設計飯店般的客房。天氣好的時候，可以看到洞爺湖和後面的山。一個人想泡溫泉、另一個人想住度假村的話，選這間剛剛好。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>客人都說服務很好、客房一塵不染。有幾位覺得餐點普通，或希望免費飲料多一點。這裡不在主要的洞爺湖溫泉街，晚上搭計程車去看煙火不便宜。刺青規定很嚴格：不能進大浴場，也沒有可以租用的包場浴池。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Design Twin Room with Onsen Open Air Bath」含晚餐和早餐US$577，有木製露台。再加US$12，就能住有榻榻米區和湖景的客房。最便宜的客房US$447起，但只有淋浴間。"
+  },
+  {
+   "t": "take",
+   "text": "適合春天到秋天，順便在湖邊玩一天的人。"
+  },
+  {
+   "t": "h2",
+   "text": "新雪谷首選"
+  },
+  {
+   "t": "hotel",
+   "badge": "新雪谷首選",
+   "booking": "niseko-kombu-onsen-tsuruga-mokunosho",
+   "price": "$$$$",
+   "rating": "9.4",
+   "highlight": "135則評論；設施9.7、CP值9.0",
+   "area": "昆布溫泉，開車約10分鐘到安努普利滑雪場",
+   "reasons": [
+    "套房有露天溫泉",
+    "冬天有免費巴士到滑雪場",
+    "夏天便宜很多"
+   ],
+   "name": "新雪谷昆布溫泉 鶴雅別莊 杢之抄（Moku-no-sho）",
+   "hcid": 550219,
+   "lat": 42.839349,
+   "lng": 140.622227,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/216493288.jpg?k=f75f94f15b899cbb1df4a47a3de6c2f386b2405083097dea274eeb4930b4329b",
+   "photo_alt": "鶴雅別莊杢之抄的木製露台和私人浴池，前面是雪中的樹林",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/216494066.jpg?k=5bc36a8d37b7dac9650d6586b942721d2e28aac4d349cf356f708700d1e78f66",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/216498416.jpg?k=cb38fa24e0db8dbab9dbb1f10f89796488ef7d6f6f839a9673283beee1795390",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/216495703.jpg?k=33c5aa7e0355f7b890ca67467961d1be14ef90e2b7c7dcd3ede9e42992355740"
+   ],
+   "name_en": "Niseko Konbu Onsen Tsuruga Moku-no-sho"
+  },
+  {
+   "t": "p",
+   "text": "滑了一整天雪，坐在自己的木製露台上泡溫泉，雪就落在旁邊，這就是住杢之抄的理由。旅館在小溪旁邊，很安靜，遠離比羅夫的熱鬧酒吧。下午還可以烤棉花糖。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>每一項分數都很高，連CP值也有9.0。晚餐和早餐都是日式，道數很多，早上想吃麵包和蛋的人可能會失望。有刺青的客人不能進大浴場，但有可以租用的包場浴池，50分鐘2,000日圓。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Twin Suite Room with Onsen Open-Air Bath」，52平方公尺，含兩餐3月初US$716，7月US$468。一般客房US$391起，只有淋浴間。"
+  },
+  {
+   "t": "take",
+   "text": "適合去滑雪的人，或是想在7月撿便宜的人。"
+  },
+  {
+   "t": "h2",
+   "text": "海景首選：函館"
+  },
+  {
+   "t": "hotel",
+   "badge": "海景首選",
+   "booking": "siosaiting-bie-guan-hua-yue",
+   "price": "$$$",
+   "rating": "8.8",
+   "highlight": "76則評論；地點9.1、工作人員9.1",
+   "area": "湯之川溫泉，海邊",
+   "reasons": [
+    "每間客房都有面海的露天浴池",
+    "我們查的日期房價都差不多",
+    "離函館機場只有約1公里"
+   ],
+   "name": "函館 平成館潮騷亭別館 花月（Hanatsuki）",
+   "hcid": 3161028,
+   "lat": 41.774186,
+   "lng": 140.786498,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/132151190.jpg?k=88be1dd560950c3f9b00f81254ccc205c51d7ad408bfe3424200ae4f89b6856d",
+   "photo_alt": "函館花月的客房露天浴池，正下方就是大海",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/132151183.jpg?k=89a1df9226726ed62c211e251c88713ce30d161f9a917b6b19bf82a4f4e827db",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/137340440.jpg?k=fb87e2cc94dcdbbc5cdce59bcc422cd0e03a0b0dc77d80f79dfca03081788e92",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/132151166.jpg?k=b65cdc6bd9802af4eddf6c2ae162b5c958a4cf54cbf571c97d3ccffb2c41bf23"
+   ],
+   "name_en": "Heiseikan Shiosaitei Hanatsuki"
+  },
+  {
+   "t": "p",
+   "text": "浴池就在陽台上，前面只有海。晚上可以看到黑色海面上的燈光。函館本身也是很好玩的城市，有知名的朝市和函館山夜景，不想整天待在旅館的話，選這裡最適合。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>最受好評的是海景和早餐自助餐。客房有點舊，有客人覺得有菸味，也有人反映空調只開暖氣，房間沒辦法降溫。很多方案的晚餐是大型自助餐。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Japanese & Western Style Room with Private Open Air Bath, Ocean View」有兩張真正的床，含晚餐和早餐US$441。睡被褥的和室價格一樣。"
+  },
+  {
+   "t": "take",
+   "text": "適合從東京搭新幹線來，或是比起山更喜歡海的人。"
+  },
+  {
+   "t": "h2",
+   "text": "奢華首選：離機場近"
+  },
+  {
+   "t": "hotel",
+   "badge": "奢華首選",
+   "booking": "lake-shikotsu-tsuruga-bessou-ao-no-za",
+   "price": "$$$$$",
+   "rating": "9.8",
+   "highlight": "62則評論；舒適度10、清潔度10",
+   "area": "支笏湖，新千歲機場有免費巴士",
+   "reasons": [
+    "只有25間套房，全部有露天溫泉",
+    "餐點和飲料都包含在內",
+    "7間裡評分最高"
+   ],
+   "name": "支笏湖鶴雅別莊 碧之座（Ao no Za）",
+   "hcid": 4280680,
+   "lat": 42.774043,
+   "lng": 141.405332,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/195725229.jpg?k=166e5786c858196bcac24c20726231c3b08429b3637042e078f6f21c25e50297",
+   "photo_alt": "支笏湖碧之座套房的石造露天溫泉",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/197962264.jpg?k=0ebac45c840c2d04a35fb877003cdb6f50160abe008241891ff15fd533828f99",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/198008544.jpg?k=bd44686764c745d3900150a0f4a1697e3d531767ab78e41351abc056ba76b64b",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/194178411.jpg?k=ffd301a0110578bc11a64fb4219ecea65ae52ebcd93ca2b85b482a2936775db6"
+   ],
+   "name_en": "Lake Shikotsu Tsuruga Bessou Ao no Za"
+  },
+  {
+   "t": "p",
+   "text": "碧之座是7間裡評分最高的，舒適度和清潔度都是滿分10分。每間套房都有露天溫泉、室內按摩浴缸，客廳比很多飯店的整間客房還大。用餐在包廂，或是在只有8個座位的鐵板燒吧台。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>很多客人都說想馬上再來，唯一的問題就是價格。巴士一天只有幾班，有客人提到只停國內線航廈，搭國際線的話要多留一點時間。兩個航廈之間有室內通道相連。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Suite Resort Low-Floor」含晚餐和早餐US$1,122，在二樓。三樓的套房多US$187。"
+  },
+  {
+   "t": "take",
+   "text": "適合北海道的最後一晚，或非常特別的日子。"
+  },
+  {
+   "t": "p",
+   "text": "正在規劃蜜月嗎？可以跟我們推薦的<a href=\"https://japanstaypicks.com/zh-tw/ryokan-for-honeymoon/\">日本蜜月溫泉旅館</a>比較看看。"
+  },
+  {
+   "t": "h2",
+   "text": "哪個地區適合你？"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>定山溪：</strong>住在札幌，只有一晚的時間。搭巴士大約1小時。",
+    "<strong>登別：</strong>想泡最濃的溫泉，也想去火山谷散步。搭電車很方便，從函館過來也可以。",
+    "<strong>洞爺湖：</strong>想看風景、慢慢玩，5月到10月最好。",
+    "<strong>新雪谷：</strong>去滑雪，或夏天想避暑。",
+    "<strong>函館：</strong>從東京搭新幹線來，或也想逛城市。",
+    "<strong>支笏湖：</strong>下午的飛機，想在回家前再泡一次。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "<strong>不用開車的5天行程：</strong>札幌住2晚，搭免費巴士到定山溪住1晚，登別住1晚，再搭電車去機場或函館。行程短的話，不要把新雪谷和登別排在一起，兩邊在不同的鐵路線上。"
+  },
+  {
+   "t": "h2",
+   "text": "訂房前要知道的事"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>旅館</th><th>入住和退房</th><th>兒童</th><th>刺青</th></tr></thead><tbody><tr><td>佳松御苑</td><td>14:00到20:00，11:00退房</td><td>13歲以上</td><td>沒有大浴場，不受影響</td></tr><tr><td>Grand Blissen</td><td>14:00到19:00，11:00退房</td><td>可以；3歲起算成人價</td><td>可能不能進大浴場</td></tr><tr><td>花由樂</td><td>14:00到18:30，10:00退房</td><td>可以；13歲起算成人價</td><td>可能不能進大浴場</td></tr><tr><td>光之歌</td><td>15:00到19:00，11:00退房</td><td>可以；7歲起算成人價</td><td>不能進大浴場</td></tr><tr><td>杢之抄</td><td>15:00到19:00，11:00退房</td><td>可以；7歲起算成人價</td><td>不能進大浴場</td></tr><tr><td>花月</td><td>14:00到19:00，10:00退房</td><td>可以；13歲起算成人價</td><td>可能不能進大浴場</td></tr><tr><td>碧之座</td><td>14:00到19:00，11:00退房</td><td>可以；3歲起算成人價</td><td>沒有大浴場，不受影響</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>泡自己房間的溫泉，刺青完全不是問題。</strong>這也是多花錢住私人溫泉客房的好理由。",
+    "<strong>晚餐前要到。</strong>冬天電車可能因為下雪誤點，請搭早一班車。",
+    "<strong>雪景最美是2月</strong>，但通常也比較貴。3月初還有很多雪，空房也比較多。",
+    "<strong>都客滿了？</strong>可以看定山溪的Jozankei Onsen Yurakusoan（9.2），客房有溫泉，含兩餐US$449起；或是僅限成人的Bourou Noguchi Noboribetsu（8.9），US$614起。"
+   ]
+  },
+  {
+   "t": "faq",
+   "title": "北海道私人溫泉旅館：常見問題",
+   "items": [
+    {
+     "q": "北海道最推薦的私人溫泉旅館是哪間？",
+     "a": "札幌近郊的奧定山溪溫泉 佳松御苑（Kasho Gyoen）。每間客房都有溫泉，兩人含晚餐和早餐US$518起。CP值最高的是定山溪 Grand Blissen Hotel，US$324起。"
+    },
+    {
+     "q": "不開車，可以從札幌去溫泉旅館嗎？",
+     "a": "可以。到定山溪搭巴士約1小時，佳松御苑和Grand Blissen還有共用的免費巴士，從札幌站出發，前一天17:00前要預約。"
+    },
+    {
+     "q": "登別和定山溪選哪個？",
+     "a": "定山溪離札幌比較近，只住一晚選這裡。登別有更濃的硫磺泉和地獄谷，喜歡溫泉的話，多花一點車程也值得。"
+    },
+    {
+     "q": "哪間溫泉旅館離新千歲機場近？",
+     "a": "支笏湖的碧之座。三天前預約，就能搭機場的免費巴士。"
+    },
+    {
+     "q": "有刺青可以泡溫泉嗎？",
+     "a": "自己房間的溫泉可以。光之歌和杢之抄不讓有刺青的客人進大浴場，另外有三間可能會拒絕。"
+    },
+    {
+     "q": "要多早訂房？",
+     "a": "2月和10月的紅葉季，建議提前三到六個月。3月或6月的話，一到兩個月前通常還來得及。"
+    },
+    {
+     "q": "從新千歲機場怎麼直接去定山溪？",
+     "a": "搭JR到札幌站，轉地鐵到真駒內站，再搭公車，大約1小時45分，總共2,270日圓。行李多的話，搭機場巴士到札幌站再轉河童號比較輕鬆，大約2小時10分，3,200日圓。如果下午一點前能到札幌站，就能搭旅館的免費巴士，記得前一天先預約。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "zh-tw",
+ "translation_of": "hokkaido-ryokan-with-private-onsen",
+ "year": 2026
+}

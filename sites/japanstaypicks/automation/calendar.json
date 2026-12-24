@@ -393,14 +393,18 @@
    "category": "stay",
    "angle": "Noboribetsu, Jozankei, Lake Toya, Niseko: reach without a car",
    "tier": "money",
-   "status": "queued",
-   "needs": "chrome (Booking facts)",
+   "status": "published",
    "priority": "luxury-2026-12-25",
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown. Phrases: hokkaido ryokan with private onsen (+best)",
     "serp": "erikastravelventures, wheresjanice, luxuryhotelkyoto, selected-ryokan, Reddit; no OTA",
     "checked": "2026-12-25"
-   }
+   },
+   "date": "2027-01-02",
+   "post_ids": [
+    929,
+    930
+   ]
   },
   {
    "keyword": "luxury ryokan kyushu",

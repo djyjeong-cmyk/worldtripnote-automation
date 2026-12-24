@@ -184,7 +184,7 @@ def url_ok(url):
     rq = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (Macintosh) Chrome/131'})
     try:
         with urllib.request.urlopen(rq, timeout=20) as r:
-            return r.status == 200 and 'pagenotfound' not in r.geturl()
+            return r.status == 200 and 'pagenotfound' not in r.geturl() and '/city/' not in r.geturl()  # unknown hotels redirect to the city list
     except Exception:
         return False
 

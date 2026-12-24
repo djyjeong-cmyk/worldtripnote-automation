@@ -1,0 +1,498 @@
+{
+ "site": "japanstaypicks",
+ "type": "attraction",
+ "category": "essentials",
+ "destination": "kawaguchiko",
+ "checked": "2026-12-25",
+ "agoda_city": "fujikawaguchiko-jp",
+ "slug": "best-time-to-see-mount-fuji-zh-tw",
+ "lang": "zh-tw",
+ "translation_of": "best-time-to-see-mount-fuji",
+ "title": "富士山幾月最容易看到？35年觀測紀錄告訴你每月機率與最佳時段",
+ "keyword": "富士山幾月最容易看到",
+ "excerpt": "幾月去最容易看到富士山？用富士市35年的每日觀測紀錄，整理每個月的機率、一天中最好的時段、晴天也看不到的原因，以及早上起床就看得到山的飯店。",
+ "summary": [
+  "最好的時間：11月～2月。12月有62%的早上看得到整座山。",
+  "最難的時間：6月～8月。7月只有10%。",
+  "越早看越好，早上8點比中午好很多。最好住1晚，可以的話住2晚。"
+ ],
+ "cta": {
+  "label": "早上起床就看得到富士山",
+  "search": "Fujikawaguchiko",
+  "button": "查看河口湖的飯店",
+  "note": "房型名稱要有「Mt. Fuji View」。"
+ },
+ "featured": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Fuji_Kawaguchi_452.JPG/1920px-Fuji_Kawaguchi_452.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Photo: Marion & Christoph Aistleitner / CC0 via Wikimedia Commons",
+  "query": "fuji featured",
+  "alt": "1月晴天，富士山倒映在河口湖湖面"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>看富士山最好的時間是11月到2月的清晨。</strong>靜岡縣富士市從1991年開始，每天記錄看不看得到富士山。12月和1月的早上8點，10天裡大約有6天看得到完整的富士山。7月則是10天裡只有1天。"
+  },
+  {
+   "t": "p",
+   "text": "所以，選對月份比什麼都重要。這篇整理了每個月的機率、一天之中最好的時段，還有只能夏天去的人該怎麼安排。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "快速解答",
+   "text": "最好的月份：12月和1月，其次是11月和2月。最好的時段：清晨。最難看到的月份：6月、7月、8月。最好的方法：在富士山附近住1～2晚，訂面向富士山的房間，早上天一開就看得到。"
+  },
+  {
+   "t": "h2",
+   "text": "每個月看到富士山的機率"
+  },
+  {
+   "t": "p",
+   "text": "下面這張圖是35年、共12,784天的紀錄，也就是早上8點從富士市看得到富士山的比例。"
+  },
+  {
+   "t": "img",
+   "query": "visibility chart zh",
+   "alt": "每個月早上8點看得到富士山的機率長條圖，12月最高62%，7月最低10%",
+   "url": "file:///Users/djyjeong/Desktop/CODEX/blog-automation/sites/japanstaypicks/pipeline/builders/best-time-fuji/chart-zh.png",
+   "credit": "Chart: Japan Stay Picks. Data: Fuji City"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>月份</th><th>看得到整座山</th><th>至少看得到一部分</th><th>完全看不到</th></tr></thead><tbody><tr><td><strong>1月</strong></td><td><strong>60%</strong></td><td>82%</td><td>18%</td></tr><tr><td><strong>2月</strong></td><td><strong>53%</strong></td><td>75%</td><td>25%</td></tr><tr><td>3月</td><td>41%</td><td>61%</td><td>39%</td></tr><tr><td>4月</td><td>36%</td><td>58%</td><td>42%</td></tr><tr><td>5月</td><td>30%</td><td>51%</td><td>49%</td></tr><tr><td>6月</td><td>12%</td><td>34%</td><td>66%</td></tr><tr><td>7月</td><td>10%</td><td>25%</td><td>75%</td></tr><tr><td>8月</td><td>15%</td><td>36%</td><td>64%</td></tr><tr><td>9月</td><td>27%</td><td>54%</td><td>46%</td></tr><tr><td>10月</td><td>41%</td><td>69%</td><td>31%</td></tr><tr><td><strong>11月</strong></td><td><strong>54%</strong></td><td>79%</td><td>21%</td></tr><tr><td><strong>12月</strong></td><td><strong>62%</strong></td><td>85%</td><td>15%</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "有一點要先說明：富士市在富士山南邊，靠近海；河口湖在北邊，所以河口湖的實際機率不會完全一樣。北邊我們沒有找到這麼長期的紀錄。這張表適合用來比較月份，不能保證某一天一定看得到。"
+  },
+  {
+   "t": "h3",
+   "text": "一年之中最容易和最難看到的日子"
+  },
+  {
+   "t": "p",
+   "text": "富士市還有一份日曆，用33年的紀錄算出每一天的機率。最幸運的是12月26日，71%的觀測都看得到整座山。12月21日、23日，還有1月1日、9日，也都超過61%。最難的是7月2日：33年來，這一天一次都沒有看到完整的富士山。"
+  },
+  {
+   "t": "h2",
+   "text": "一天之中什麼時候最容易看到富士山"
+  },
+  {
+   "t": "p",
+   "text": "越早越好。富士市每天觀測三次，早上的機率明顯最高。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>時間</th><th>看得到整座山</th><th>完全看不到</th></tr></thead><tbody><tr><td><strong>早上8點</strong></td><td><strong>37%</strong></td><td>41%</td></tr><tr><td>中午12點</td><td>23%</td><td>47%</td></tr><tr><td>下午4點</td><td>23%</td><td>50%</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "同一天裡，天氣也常常會變。2025年有62天，三次觀測都看得到整座山；有77天三次都完全看不到；其他226天則是介於中間。換句話說，今天中午看不到，不代表明天早上也看不到；早餐時還很清楚的山，中午也可能就不見了。"
+  },
+  {
+   "t": "img",
+   "query": "fuji sunrise",
+   "alt": "1月的河口湖，朝陽照在富士山頂",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Fuji_Kawaguchi_214.JPG/1920px-Fuji_Kawaguchi_214.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Marion & Christoph Aistleitner / CC0 via Wikimedia Commons"
+  },
+  {
+   "t": "p",
+   "text": "河口湖的日出時間，1月大約是早上快7點，6月大約是4點半。冬天可以先看富士山被朝陽染成粉紅色，再回旅館吃早餐，時間剛剛好。6月就得很早起床了。"
+  },
+  {
+   "t": "h2",
+   "text": "出太陽，不等於看得到富士山"
+  },
+  {
+   "t": "p",
+   "text": "夏天去的人常常會嚇一跳：天氣預報是晴天，頭上也是藍天，富士山卻躲在自己的雲裡。富士市也記錄了早上放晴的天數，一比就知道差多少。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>月份</th><th>早上放晴的天數（平均）</th><th>看得到整座山的天數</th></tr></thead><tbody><tr><td>1月</td><td>22天</td><td>19天</td></tr><tr><td>4月</td><td>17天</td><td>11天</td></tr><tr><td>6月</td><td>11天</td><td>4天</td></tr><tr><td>7月</td><td>13天</td><td>3天</td></tr><tr><td>8月</td><td>17天</td><td>5天</td></tr><tr><td>10月</td><td>17天</td><td>13天</td></tr><tr><td>12月</td><td>23天</td><td>20天</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "12月和1月，兩個數字很接近，早上放晴的話，通常就看得到富士山。8月就差很多。所以夏天不要只看城鎮的天氣預報，出門前先看對著富士山的即時影像。"
+  },
+  {
+   "t": "img",
+   "query": "fuji cloud",
+   "alt": "5月的山中湖，富士山前面有一條雲帶",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/170504_Lake_Yamanaka_Japan02bs3.jpg/1920px-170504_Lake_Yamanaka_Japan02bs3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: 663highland / CC BY-SA 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "h2",
+   "text": "四季的富士山，看點不一樣"
+  },
+  {
+   "t": "h3",
+   "text": "冬天：12月～2月"
+  },
+  {
+   "t": "p",
+   "text": "想看富士山，就選冬天。空氣乾燥、山頂積雪，平日遊客也比較少。代價是冷：富士五湖海拔高，晚上常常在零度以下。早起看日出，記得戴毛帽和手套。看完再泡溫泉，特別舒服。"
+  },
+  {
+   "t": "img",
+   "query": "fuji winter",
+   "alt": "12月早晨的山中湖，天鵝和積雪的富士山",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Cygnus_olor_%28flocks%29_and_Mount_Fuji.jpg/1920px-Cygnus_olor_%28flocks%29_and_Mount_Fuji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Alpsdake / CC BY-SA 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "h3",
+   "text": "春天：3月～5月"
+  },
+  {
+   "t": "p",
+   "text": "可以拍到櫻花和富士山同框，河口湖一帶通常在4月上旬到中旬開花，比東京晚一到兩週。看到整座山的機率大約三分之一，不算低，但也不保險，最好留兩個早上。4月底到5月第一週是日本的黃金週，人多，房價也高。"
+  },
+  {
+   "t": "img",
+   "query": "fuji spring",
+   "alt": "4月河口湖畔的櫻花和富士山",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Lake_Kawaguchiko_Sakura_Mount_Fuji_3.JPG/1920px-Lake_Kawaguchiko_Sakura_Mount_Fuji_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Midori / CC BY 3.0 via Wikimedia Commons"
+  },
+  {
+   "t": "h3",
+   "text": "夏天：6月～8月"
+  },
+  {
+   "t": "p",
+   "text": "6月和7月大部分是梅雨季。這時候去，最好有別的目的，例如大石公園的薰衣草或登山，看到富士山就當作賺到。夏天的富士山也不一樣：雪融了，山是褐色和灰色的。2026年的登山路線依路線不同，從7月1日或7月10日開放到9月10日。"
+  },
+  {
+   "t": "img",
+   "query": "fuji summer",
+   "alt": "7月從忠靈塔看到的富士山，四周都是雲",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Flickr_-_Shinrya_-_Mt_Fuji_from_Chureito_Pagoda.jpg/1920px-Flickr_-_Shinrya_-_Mt_Fuji_from_Chureito_Pagoda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Pete Stewart from Perth, Australia / CC BY-SA 2.0 via Wikimedia Commons"
+  },
+  {
+   "t": "h3",
+   "text": "秋天：9月～11月"
+  },
+  {
+   "t": "p",
+   "text": "9月雲還很多，也可能遇到颱風。10月開始變好，11月是最均衡的月份：湖邊楓葉變紅，天氣不會太冷，超過一半的早上看得到整座山。楓葉通常在11月上旬到中旬最漂亮，週末的房間很早就會訂滿。"
+  },
+  {
+   "t": "img",
+   "query": "fuji autumn",
+   "alt": "10月下旬河口湖的紅葉和富士山",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Autumn_leaf_color_and_Mount_Fuji_from_Lake_Kawaguchi.jpg/1920px-Autumn_leaf_color_and_Mount_Fuji_from_Lake_Kawaguchi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Alpsdake / CC BY-SA 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "h2",
+   "text": "在哪裡看富士山最漂亮？什麼時候去？"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>地點</th><th>看得到什麼</th><th>最好的時間</th></tr></thead><tbody><tr><td><strong>大石公園</strong>（河口湖北岸）</td><td>隔著湖面看富士山，前面是花田</td><td>清晨；薰衣草在6月下旬到7月中旬</td></tr><tr><td><strong>忠靈塔</strong>（新倉山淺間公園，富士吉田）</td><td>紅色五重塔和後方的富士山</td><td>早上8點以前，櫻花季要更早。要爬大約400階</td></tr><tr><td><strong>長崎公園</strong>（河口湖）</td><td>視野開闊的湖景，從河口湖大橋過去很方便</td><td>沒有風的早晨，湖面有時會像鏡子一樣</td></tr><tr><td><strong>山中湖</strong></td><td>離富士山很近，湖上常有天鵝</td><td>冬天晴朗的早晨和傍晚</td></tr><tr><td><strong>蘆之湖</strong>（箱根）</td><td>湖和紅色鳥居後方的富士山頂</td><td>11月到2月，寒冷晴朗的早晨</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "只有一個早上的話，選一個地點就好，不要趕場。住在河口湖北岸，走路或搭短程巴士就能到大石公園。想拍忠靈塔，住富士吉田或河口湖站附近比較方便，從富士急行線的下吉田站走過去就到。"
+  },
+  {
+   "t": "h3",
+   "text": "一個早上怎麼安排"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>日出前30分鐘：</strong>先在房間或用即時影像確認山有沒有露臉，再決定要不要出門。",
+    "<strong>日出到早上8點：</strong>光線最好，風通常也比較小，先去最想拍的地點。",
+    "<strong>早上8點到10點：</strong>回旅館吃早餐、泡湯，把行李寄放在櫃檯。",
+    "<strong>10點以後：</strong>遊客變多，雲也可能開始出現。這時候再排逛街、博物館或移動。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "富士山什麼時候有雪？"
+  },
+  {
+   "t": "p",
+   "text": "想拍山頂白白的富士山，秋天不要太早去。初雪的長期平均是10月2日，但最近三年都比平均晚：2024年是11月7日，2025年是10月23日，2026年是10月30日。初雪通常很薄，也可能又融掉。12月到4月去，基本上都有雪。到了7月，雪就融光了。"
+  },
+  {
+   "t": "h2",
+   "text": "你適合哪個月去？"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>只想看到富士山：</strong>12月或1月。避開跨年前後，房價才正常。",
+    "<strong>想看山，又怕太冷：</strong>11月。",
+    "<strong>想拍櫻花和富士山：</strong>4月上半，住2晚。",
+    "<strong>只能暑假去：</strong>8月下旬比7月初好一點。住2晚，早點起床。",
+    "<strong>想省錢：</strong>1月連假後或2月的平日。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "提高看到富士山機率的5個方法"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>住在富士山附近。</strong>從東京當天來回，到的時候通常已經快中午，最好的時段過了。",
+    "<strong>專程來看山，就住2晚。</strong>這樣有兩個早上、兩個傍晚的機會。",
+    "<strong>排在日本行程的中段。</strong>訂可以免費取消的房間，預報不好時還能改日期。",
+    "<strong>出門前先看即時影像。</strong>用「富士山 ライブカメラ」加上湖的名字搜尋。",
+    "<strong>看一次沒看到，不要放棄。</strong>大多數的日子，早晚看到的都不一樣。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "住哪裡，早上起床就看得到富士山？"
+  },
+  {
+   "t": "p",
+   "text": "住面向富士山的房間，拉開窗簾就好。下面有3間在河口湖周邊，1間在箱根。比起選飯店，選對房型更重要：要訂名稱裡有「富士山景」（Mt. Fuji View）的房間。價格是2026年12月24日在Booking.com查到的2月、3月兩人價格。"
+  },
+  {
+   "t": "map",
+   "name": "富士山",
+   "hotels": "all",
+   "lat": 35.39,
+   "lng": 138.88,
+   "zoom": "10",
+   "height": "480",
+   "lead": "4間都在這張地圖上。河口湖在富士山北邊，箱根在東南邊："
+  },
+  {
+   "t": "hotel",
+   "badge": "不開車最方便",
+   "booking": "fuji-lake",
+   "price": "$$$",
+   "rating": "9.0",
+   "highlight": "1,578則評論；工作人員9.5、地點9.6",
+   "area": "河口湖畔，走路12分鐘到河口湖站",
+   "reasons": [
+    "露天浴池客房用的是溫泉",
+    "出門就是湖，離車站近",
+    "車站免費接送"
+   ],
+   "name": "富士湖飯店（Fuji Lake Hotel）",
+   "hcid": 412326,
+   "lat": 35.503952,
+   "lng": 138.766307,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/655259572.jpg?k=63f70cdc4821c0e8f8960a17d90af500c34f356d8da014bce319122837ee8098",
+   "photo_alt": "河口湖畔的富士湖飯店，後方是富士山",
+   "agoda": "https://www.agoda.com/fuji-lake-hotel/hotel/fujikawaguchiko-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/525930958.jpg?k=1493339ada1005a01af6518c98eb5240241ca001bd543d9b3c51bac6027a2e20",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/640215467.jpg?k=edc412e3e7c8fb274454665945d684e7c7943c3d0c5c867b2ffa7daf1c2ae312",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/640193876.jpg?k=e8bd6eef5dbd369b2179f86a0bf4cf9444d67ca2bd3500d1b33c769ab624b51e"
+   ],
+   "name_en": "Fuji Lake Hotel"
+  },
+  {
+   "t": "p",
+   "text": "搭巴士或火車來，選這間最輕鬆。飯店就在湖邊，從河口湖站走路12分鐘。東館的「Deluxe Room with Tatami Area and Mt. Fuji View」有看得到富士山的溫泉浴池，含早晚餐US$476。"
+  },
+  {
+   "t": "hotel",
+   "badge": "富士山景房CP值首選",
+   "booking": "lakeland-mizunosato",
+   "price": "$$$",
+   "rating": "8.7",
+   "highlight": "1,662則評論；工作人員9.5",
+   "area": "河口湖八木崎公園旁，開車6分鐘到車站",
+   "reasons": [
+    "私人露天浴池正對富士山",
+    "兩人US$324起",
+    "大浴場是溫泉"
+   ],
+   "name": "Lakeland Hotel Mizunosato",
+   "hcid": 827413,
+   "lat": 35.510399,
+   "lng": 138.756718,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/23884253.jpg?k=0aaed43a1467f7626586678334102c50ecb7a245ad8d500a9c5795b6e6f0fcc1",
+   "photo_alt": "Lakeland Hotel Mizunosato有私人浴池又看得到富士山的客房",
+   "agoda": "https://www.agoda.com/lakeland-hotel-mizunosato/hotel/fujikawaguchiko-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/606562682.jpg?k=cee74680ea7169e461f5ae5be54d6c5945e0440fde1fac6e7121a4459be8f478",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/23884193.jpg?k=e4f9b1ec2d0ebe4681fb8c5ab985e1a20a4930415a537b11118933069be96df6",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/40325396.jpg?k=cf62aa7181fe64aedfcff189c2f757cf5c53a2caa22007a34006bc88460776db"
+   ],
+   "name_en": "Lakeland Hotel Mizunosato"
+  },
+  {
+   "t": "p",
+   "text": "飯店比較舊，但工作人員很親切，價格也低很多。「Japanese-Style Twin Room with Open-Air Bath and Mt. Fuji View」是US$324。房間裡的私人浴池是一般熱水，不是溫泉；大浴場才是溫泉。"
+  },
+  {
+   "t": "hotel",
+   "badge": "看富士山的首選旅館",
+   "booking": "kaneyamaen",
+   "price": "$$$$",
+   "rating": "9.3",
+   "highlight": "900則評論；工作人員、舒適度和清潔度9.6",
+   "area": "富士吉田，從富士山站搭接駁車10分鐘",
+   "reasons": [
+    "自己的露天浴池就是真溫泉",
+    "浴池和房間都看得到富士山",
+    "有瀑布的大庭園"
+   ],
+   "name": "鐘山苑（Hotel Kaneyamaen）",
+   "hcid": 9198242,
+   "lat": 35.466703,
+   "lng": 138.813393,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/405466361.jpg?k=2a63e29c5af3e33228dc8349f59684e4d82f5a46c3fde3fc765f7ff535cdf518",
+   "photo_alt": "鐘山苑客房裡正對富士山的私人露天溫泉",
+   "agoda": "https://www.agoda.com/hotel-kaneyamaen/hotel/fujikawaguchiko-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/405466366.jpg?k=698f08a4858f403650ce5ba616ea1f69c1a4dda39fe32cccdde7bccae774455c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/407372905.jpg?k=692c75057feac93a5b5225c71afe7636e06e79deccba1aa71389386f0506dfcb",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/405466351.jpg?k=12095d1bb263f1a620dd689fa306ff18e7dd1902397103c03d81877c8f8b707a"
+   ],
+   "name_en": "Kaneyamaen"
+  },
+  {
+   "t": "p",
+   "text": "想把住旅館當成重點，就選這間。Yuraku Deluxe Western Twin有正對富士山的露天溫泉，含早晚餐US$625。要小心「Yaraku」房型，名字很像，但面向的是庭園。"
+  },
+  {
+   "t": "hotel",
+   "badge": "箱根首選",
+   "booking": "hakone-yuyado-zen",
+   "price": "$$$$",
+   "rating": "9.6",
+   "highlight": "162則評論；工作人員9.9",
+   "area": "箱根仙石原，姥子站免費接送約3分鐘",
+   "reasons": [
+    "只有10間客房，每間都有溫泉",
+    "源泉放流，隨時都是新鮮的溫泉",
+    "只接待12歲以上"
+   ],
+   "name": "箱根湯宿 然（Hakone Yuyado Zen）",
+   "hcid": 2503985,
+   "lat": 35.24558,
+   "lng": 139.002205,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/104113276.jpg?k=075b402a6824615c1f9bc5886f08f1a141d619d7534da7acdd2b0e66f15e5063",
+   "photo_alt": "箱根湯宿 然客房裡的檜木半露天溫泉",
+   "agoda": "https://www.agoda.com/hakone-yuyado-zen/hotel/hakone-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/106446973.jpg?k=5abc4fd8a1fae7f3b8fbff5d3af6b17a9a16e4e33a080cbeedccd39bedf878e5",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/155942388.jpg?k=805df28821b5cef419223db7684a66eb9f75bc2d980242b485131f876b260e60",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/106446979.jpg?k=4e4522a1b6fdc9cd7bec66e7c7647747617f85fcc59d09455a6c0bb9eae34e2f"
+   ],
+   "name_en": "Hakone Yuyado Zen"
+  },
+  {
+   "t": "p",
+   "text": "箱根的主角是溫泉，看到富士山算是加分。這間只有10間房，其中一部分才看得到富士山，要訂名稱有「Mt. Fuji View」的房間，不含餐US$556～611。"
+  },
+  {
+   "t": "p",
+   "text": "想看更多選擇，可以參考<a href=\"https://japanstaypicks.com/zh-tw/mt-fuji-view-hotels-with-private-onsen/\">看得到富士山又有私人溫泉的飯店</a>，或是英文版的<a href=\"https://japanstaypicks.com/kawaguchiko-ryokan-mt-fuji-view/\">河口湖富士山景旅館</a>。"
+  },
+  {
+   "t": "h3",
+   "text": "3天2夜的簡單排法"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>第1天：</strong>中午前後從新宿搭巴士，下午3點左右入住。傍晚先到湖邊看一次，看不到也沒關係，後面還有兩個早上。",
+    "<strong>第2天：</strong>日出前起床看山。天氣好就去大石公園或忠靈塔，下午回旅館泡湯。如果整個早上都是雲，就把室內景點排在今天，拍照留到明天。",
+    "<strong>第3天：</strong>再看一次日出，吃完早餐退房，中午回東京，或是經御殿場去箱根。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "這樣排的好處是，就算有一天天氣不好，也不用整趟重來。選房型時，寧可少一餐，也要訂看得到富士山的房間。因為在房間裡就能看到山，你不用摸黑出門，也不用在零度的湖邊等雲散開。"
+  },
+  {
+   "t": "h2",
+   "text": "看富士山，選河口湖還是箱根？"
+  },
+  {
+   "t": "p",
+   "text": "專程來看富士山，就選河口湖。山就在湖的後面，又大又近。箱根離得比較遠，主要在蘆之湖和纜車上看得到，很多山谷裡的旅館完全看不到。"
+  },
+  {
+   "t": "img",
+   "query": "fuji ashi",
+   "alt": "箱根蘆之湖的觀光船、紅色鳥居和後方的富士山",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Classic_Hakone_shot_with_boat_%40_Lake_Ashi_%40_Hakone_%2813776900724%29.jpg/1920px-Classic_Hakone_shot_with_boat_%40_Lake_Ashi_%40_Hakone_%2813776900724%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Guilhem Vellut from Annecy, France / CC BY 2.0 via Wikimedia Commons"
+  },
+  {
+   "t": "p",
+   "text": "兩個地方的詳細比較，請看<a href=\"https://japanstaypicks.com/zh-tw/hakone-vs-kawaguchiko/\">箱根和河口湖怎麼選</a>。決定去河口湖的話，交通方式整理在<a href=\"https://japanstaypicks.com/zh-tw/tokyo-to-kawaguchiko/\">東京到河口湖怎麼去</a>。"
+  },
+  {
+   "t": "h3",
+   "text": "從新幹線上看"
+  },
+  {
+   "t": "p",
+   "text": "從東京搭新幹線去京都或大阪，可以坐右邊，也就是普通車廂的E座位。天氣好的話，東京出發後大約40～45分鐘，在新富士站附近就看得到。同樣的道理，搭早上的車比較好。如果是從京都或大阪回東京，一樣選E座位，不過這時候山會在左手邊。A座位在靠海的另一側，劃位時不要選錯。"
+  },
+  {
+   "t": "img",
+   "query": "fuji shinkansen",
+   "alt": "4月從東海道新幹線車窗看到的富士山",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/View_of_Mount_Fuji_from_Tokaido_Shinkansen_2018-04-10.jpg/1920px-View_of_Mount_Fuji_from_Tokaido_Shinkansen_2018-04-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: jessedyck / CC0 via Wikimedia Commons"
+  },
+  {
+   "t": "h2",
+   "text": "到了現場看不到富士山怎麼辦？"
+  },
+  {
+   "t": "p",
+   "text": "就算是1月，也會遇到。先把早上的時間空下來，每隔一個小時再看一次。在河口湖，可以先去音樂盒博物館，或是走走楓葉步道。也可以換個地方看，因為有時候只有山的一邊有雲。如果整天都是陰天，好好泡溫泉、吃一頓會席料理，本來就是很多人來這裡的理由。"
+  },
+  {
+   "t": "faq",
+   "title": "看富士山的最佳時間：常見問題",
+   "items": [
+    {
+     "q": "幾月最容易看到富士山？",
+     "a": "12月。35年的紀錄裡，12月早上8點有62%的日子，從富士市看得到整座山。1月也有60%，差不多。"
+    },
+    {
+     "q": "夏天看得到富士山嗎？",
+     "a": "看得到，但要靠運氣。7月有10%的早上看得到整座山，25%至少看得到一部分。8月是15%和36%。"
+    },
+    {
+     "q": "幾點最容易看到富士山？",
+     "a": "清晨。全年平均，早上8點有37%的日子看得到整座山，中午和下午4點都只有23%。"
+    },
+    {
+     "q": "4月看得到富士山嗎？",
+     "a": "大約三個早上有一個看得到整座山。至少看得到一部分的早上有58%。"
+    },
+    {
+     "q": "要住幾晚才夠？",
+     "a": "住1晚，有一個早上的機會。很想看到的話就住2晚，3月到10月更建議這樣排。"
+    },
+    {
+     "q": "陰天就看不到富士山嗎？",
+     "a": "不一定。有時候雲比山頂低，還是看得到山頂。先看即時影像，不要只看天氣預報。"
+    },
+    {
+     "q": "這些數字是哪裡來的？",
+     "a": "來自靜岡縣富士市的年度報告。市政府每天早上8點、中午12點、下午4點觀測，2025年版報告收錄了1991年到2025年的紀錄。"
+    },
+    {
+     "q": "看富士山要穿什麼？",
+     "a": "冬天清晨在湖邊很冷，羽絨外套、毛帽、手套都要帶。夏天的早晚也比東京涼，帶一件薄外套。鞋子選好走的，因為忠靈塔要爬樓梯，湖邊的地面早上也常常是濕的。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

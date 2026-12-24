@@ -1,0 +1,455 @@
+{
+ "site": "japanstaypicks",
+ "type": "attraction",
+ "category": "essentials",
+ "destination": "kawaguchiko",
+ "checked": "2026-12-25",
+ "agoda_city": "fujikawaguchiko-jp",
+ "slug": "best-time-to-see-mount-fuji",
+ "title": "Best Time to See Mount Fuji: 35 Years of Daily Records by Month",
+ "keyword": "best time to see mount fuji",
+ "excerpt": "When can you see Mt. Fuji? Month-by-month odds from 35 years of daily records, the best hour of the day, sunny days vs clear views, and where to stay.",
+ "summary": [
+  "Best: November to February. In December the whole mountain was visible on 62% of mornings.",
+  "Hardest: June to August. In July it was only 10%.",
+  "Look early: 8 am is much better than noon. Stay the night, two if you can."
+ ],
+ "cta": {
+  "label": "Wake up to Mt. Fuji",
+  "search": "Fujikawaguchiko",
+  "button": "See hotels at Lake Kawaguchiko",
+  "note": "Look for \"Mt. Fuji View\" in the room name."
+ },
+ "featured": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Fuji_Kawaguchi_452.JPG/1920px-Fuji_Kawaguchi_452.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Photo: Marion & Christoph Aistleitner / CC0 via Wikimedia Commons",
+  "query": "fuji featured",
+  "alt": "Mt. Fuji reflected in Lake Kawaguchi on a clear January day"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>The best time to see Mount Fuji is from November to February, early in the morning.</strong> Fuji City has written down every day since 1991 whether the mountain can be seen. At 8 am in December and January, the whole mountain was visible on about 6 days out of 10. In July it was 1 day out of 10."
+  },
+  {
+   "t": "p",
+   "text": "So the month you choose matters more than anything else you plan. Below you find the numbers for each month, the best hour of the day, and what to do if you can only come in summer."
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "Quick answer",
+   "text": "Best months: December and January, then November and February. Best hour: early morning. Hardest months: June, July and August. Best plan: sleep one or two nights near the mountain, in a room that faces it, so you are already there when the sky opens in the morning."
+  },
+  {
+   "t": "h2",
+   "text": "Mount Fuji visibility by month"
+  },
+  {
+   "t": "p",
+   "text": "This chart shows how often people in Fuji City could see the mountain at 8 am, over 35 years and 12,784 days."
+  },
+  {
+   "t": "img",
+   "query": "visibility chart en",
+   "alt": "Bar chart of how often Mt. Fuji is visible at 8 am in each month, from 62% in December down to 10% in July",
+   "url": "file:///Users/djyjeong/Desktop/CODEX/blog-automation/sites/japanstaypicks/pipeline/builders/best-time-fuji/chart-en.png",
+   "credit": "Chart: Japan Stay Picks. Data: Fuji City"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Month</th><th>Whole mountain</th><th>At least a part</th><th>Nothing at all</th></tr></thead><tbody><tr><td><strong>January</strong></td><td><strong>60%</strong></td><td>82%</td><td>18%</td></tr><tr><td><strong>February</strong></td><td><strong>53%</strong></td><td>75%</td><td>25%</td></tr><tr><td>March</td><td>41%</td><td>61%</td><td>39%</td></tr><tr><td>April</td><td>36%</td><td>58%</td><td>42%</td></tr><tr><td>May</td><td>30%</td><td>51%</td><td>49%</td></tr><tr><td>June</td><td>12%</td><td>34%</td><td>66%</td></tr><tr><td>July</td><td>10%</td><td>25%</td><td>75%</td></tr><tr><td>August</td><td>15%</td><td>36%</td><td>64%</td></tr><tr><td>September</td><td>27%</td><td>54%</td><td>46%</td></tr><tr><td>October</td><td>41%</td><td>69%</td><td>31%</td></tr><tr><td><strong>November</strong></td><td><strong>54%</strong></td><td>79%</td><td>21%</td></tr><tr><td><strong>December</strong></td><td><strong>62%</strong></td><td>85%</td><td>15%</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "One thing to know: Fuji City is on the south side of the mountain, near the sea. Lake Kawaguchiko is on the north side, so the numbers there will not be exactly the same. We found no record this long from the north side. Use the table to compare the months, not as a promise for one day."
+  },
+  {
+   "t": "h3",
+   "text": "The best and the worst days of the year"
+  },
+  {
+   "t": "p",
+   "text": "The city also has a calendar with a number for every single date, based on 33 years. The luckiest date is December 26: the whole mountain was visible in 71% of the checks. December 21 and 23, January 1 and January 9 are all above 61%. The unluckiest is July 2. On that date, nobody saw the whole mountain even once in 33 years."
+  },
+  {
+   "t": "h2",
+   "text": "The best time of day to see Mt. Fuji"
+  },
+  {
+   "t": "p",
+   "text": "Go early. The city looks at the mountain three times a day, and the morning wins clearly."
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Time</th><th>Whole mountain visible</th><th>Nothing at all</th></tr></thead><tbody><tr><td><strong>8 am</strong></td><td><strong>37% of days</strong></td><td>41%</td></tr><tr><td>12 noon</td><td>23%</td><td>47%</td></tr><tr><td>4 pm</td><td>23%</td><td>50%</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "The sky often changes during the day. In 2025 the whole mountain was visible at all three checks on 62 days, and at none of them on 77 days. On the other 226 days it was something in between. This is good news: a grey noon does not mean a grey morning tomorrow, and a clear breakfast view can be gone by lunch."
+  },
+  {
+   "t": "img",
+   "query": "fuji sunrise",
+   "alt": "Morning light on the top of Mt. Fuji, seen across Lake Kawaguchi in January",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Fuji_Kawaguchi_214.JPG/1920px-Fuji_Kawaguchi_214.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Marion & Christoph Aistleitner / CC0 via Wikimedia Commons"
+  },
+  {
+   "t": "p",
+   "text": "Sunrise at Lake Kawaguchiko is a little before 7 am in January and around 4:30 am in June. In winter you can see the mountain turn pink and still be on time for a ryokan breakfast. In June you need a very early alarm."
+  },
+  {
+   "t": "h2",
+   "text": "A sunny day does not always mean you see Mt. Fuji"
+  },
+  {
+   "t": "p",
+   "text": "This surprises many visitors in summer. The weather app shows a sun, the sky above you is blue, and the mountain is still hidden behind its own clouds. The city counts sunny mornings too, so you can see the difference."
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Month</th><th>Sunny mornings (average)</th><th>Mornings with the whole mountain</th></tr></thead><tbody><tr><td>January</td><td>22</td><td>19</td></tr><tr><td>April</td><td>17</td><td>11</td></tr><tr><td>June</td><td>11</td><td>4</td></tr><tr><td>July</td><td>13</td><td>3</td></tr><tr><td>August</td><td>17</td><td>5</td></tr><tr><td>October</td><td>17</td><td>13</td></tr><tr><td>December</td><td>23</td><td>20</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "In December and January, the two numbers are close: when the morning is sunny, you will usually see the mountain. In August they are far apart. So in summer, do not trust the forecast for the town. Look at a live camera that points at the mountain."
+  },
+  {
+   "t": "img",
+   "query": "fuji cloud",
+   "alt": "A band of clouds in front of Mt. Fuji at Lake Yamanaka in May",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/170504_Lake_Yamanaka_Japan02bs3.jpg/1920px-170504_Lake_Yamanaka_Japan02bs3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: 663highland / CC BY-SA 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "h2",
+   "text": "Mt. Fuji season by season"
+  },
+  {
+   "t": "h3",
+   "text": "Winter: December to February"
+  },
+  {
+   "t": "p",
+   "text": "This is the season for the view. The air is dry, the top is white, and there are fewer visitors on weekdays. The price is the cold: the lakes are high in the mountains, and nights are often below zero. Bring a warm hat and gloves for the sunrise. A hot spring bath afterwards feels twice as good."
+  },
+  {
+   "t": "img",
+   "query": "fuji winter",
+   "alt": "Swans on Lake Yamanaka and a snow-covered Mt. Fuji on a December morning",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Cygnus_olor_%28flocks%29_and_Mount_Fuji.jpg/1920px-Cygnus_olor_%28flocks%29_and_Mount_Fuji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Alpsdake / CC BY-SA 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "h3",
+   "text": "Spring: March to May"
+  },
+  {
+   "t": "p",
+   "text": "You get the mountain with cherry blossoms, usually in early to mid April around Lake Kawaguchiko, a week or two later than in Tokyo. The chance of a full view is about one in three. That is fair, but not safe, so give it two mornings. The last days of April and the first week of May are Golden Week, when Japan is on holiday and rooms are expensive."
+  },
+  {
+   "t": "img",
+   "query": "fuji spring",
+   "alt": "Cherry blossoms at Lake Kawaguchi with Mt. Fuji behind them in April",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Lake_Kawaguchiko_Sakura_Mount_Fuji_3.JPG/1920px-Lake_Kawaguchiko_Sakura_Mount_Fuji_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Midori / CC BY 3.0 via Wikimedia Commons"
+  },
+  {
+   "t": "h3",
+   "text": "Summer: June to August"
+  },
+  {
+   "t": "p",
+   "text": "June and most of July are the rainy season. If you come now, come for other reasons, such as the lavender at Oishi Park or the climb, and see the mountain as a bonus. It also looks different: the snow is gone and the mountain is brown and grey. In 2026 the trails to the top were open from July 1 or July 10, depending on the trail, until September 10."
+  },
+  {
+   "t": "img",
+   "query": "fuji summer",
+   "alt": "Clouds around Mt. Fuji behind Chureito Pagoda in July",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Flickr_-_Shinrya_-_Mt_Fuji_from_Chureito_Pagoda.jpg/1920px-Flickr_-_Shinrya_-_Mt_Fuji_from_Chureito_Pagoda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Pete Stewart from Perth, Australia / CC BY-SA 2.0 via Wikimedia Commons"
+  },
+  {
+   "t": "h3",
+   "text": "Autumn: September to November"
+  },
+  {
+   "t": "p",
+   "text": "September is still cloudy, and typhoons can come. October gets better, and November is the best mix of the year: red maple leaves around the lake, mild days and a full view on more than half of the mornings. Leaves are normally at their best in early to mid November, and weekends book out early."
+  },
+  {
+   "t": "img",
+   "query": "fuji autumn",
+   "alt": "Red maple leaves and Mt. Fuji at Lake Kawaguchi in late October",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Autumn_leaf_color_and_Mount_Fuji_from_Lake_Kawaguchi.jpg/1920px-Autumn_leaf_color_and_Mount_Fuji_from_Lake_Kawaguchi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Alpsdake / CC BY-SA 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "h2",
+   "text": "The best places to look at Mt. Fuji, and when to go"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Place</th><th>What you see</th><th>Best time</th></tr></thead><tbody><tr><td><strong>Oishi Park</strong>, north shore of Lake Kawaguchiko</td><td>The mountain across the water, with flowers in front</td><td>Early morning; lavender from late June to mid July</td></tr><tr><td><strong>Chureito Pagoda</strong>, Fujiyoshida</td><td>The red pagoda with the mountain behind it</td><td>Before 8 am, in cherry blossom season even earlier. You climb about 400 steps</td></tr><tr><td><strong>Nagasaki Park</strong>, Lake Kawaguchiko</td><td>A wide view over the lake, easy from the Ohashi Bridge</td><td>Calm mornings, when the lake can work like a mirror</td></tr><tr><td><strong>Lake Yamanaka</strong></td><td>The mountain very close, often with swans</td><td>Clear winter mornings and sunsets</td></tr><tr><td><strong>Lake Ashi</strong>, Hakone</td><td>The top of the mountain behind the lake and the red gate</td><td>Cold, clear mornings from November to February</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "h2",
+   "text": "When does Mt. Fuji have snow on top?"
+  },
+  {
+   "t": "p",
+   "text": "If you want the classic picture with a white top, do not come too early in autumn. The long-time average for the first snow is October 2, but the last three years were later: November 7 in 2024, October 23 in 2025 and October 30 in 2026. The first snow is often thin and can melt again. From December to April you can count on a white mountain. By July it is gone."
+  },
+  {
+   "t": "h2",
+   "text": "Which month should you choose?"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>You only care about the view:</strong> December or January. Avoid the days around New Year if you want normal room prices.",
+    "<strong>You want the view and mild weather:</strong> November.",
+    "<strong>You want cherry blossoms and the mountain:</strong> the first half of April, with two nights.",
+    "<strong>You can only travel in summer:</strong> late August is a little better than early July. Stay two nights and get up early.",
+    "<strong>You want the lowest price:</strong> a weekday in January after the holidays, or in February."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "How to improve your chances"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Sleep near the mountain.</strong> A day trip from Tokyo usually arrives late in the morning, when the best hours are already over.",
+    "<strong>Stay two nights if the view is the reason for your trip.</strong> You get two mornings and two evenings instead of one.",
+    "<strong>Put it in the middle of your Japan trip.</strong> With a room that you can cancel for free, you can still move the date when the forecast is bad.",
+    "<strong>Look at a live camera before you leave the hotel.</strong> Search for \"Mt. Fuji live camera\" with the name of the lake.",
+    "<strong>Do not give up after one look.</strong> On most days the view changes between morning and evening."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Where to stay to see Mt. Fuji in the morning"
+  },
+  {
+   "t": "p",
+   "text": "With a room that faces the mountain, you only have to open the curtain. Three of these are around Lake Kawaguchiko and one is in Hakone. The room name matters more than the hotel: book one that says \"Mt. Fuji View\". The prices are for two people on Booking.com, checked on December 24, 2026 for February and March."
+  },
+  {
+   "t": "map",
+   "name": "Mt. Fuji",
+   "hotels": "all",
+   "lat": 35.39,
+   "lng": 138.88,
+   "zoom": "10",
+   "height": "480",
+   "lead": "All four on one map. Lake Kawaguchiko is on the north side of Mt. Fuji, and Hakone is in the south-east:"
+  },
+  {
+   "t": "hotel",
+   "badge": "Easiest without a car",
+   "booking": "fuji-lake",
+   "price": "$$$",
+   "rating": "9.0",
+   "highlight": "1,578 reviews; staff 9.5, location 9.6",
+   "area": "On Lake Kawaguchi, 12 min walk to Kawaguchiko Station",
+   "reasons": [
+    "Hot spring water in the open-air bath rooms",
+    "Lake at the door, station nearby",
+    "Pick-up from the station"
+   ],
+   "name": "Fuji Lake Hotel",
+   "hcid": 412326,
+   "lat": 35.503952,
+   "lng": 138.766307,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/655259572.jpg?k=63f70cdc4821c0e8f8960a17d90af500c34f356d8da014bce319122837ee8098",
+   "photo_alt": "Fuji Lake Hotel on Lake Kawaguchi with Mt. Fuji behind it",
+   "agoda": "https://www.agoda.com/fuji-lake-hotel/hotel/fujikawaguchiko-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/525930958.jpg?k=1493339ada1005a01af6518c98eb5240241ca001bd543d9b3c51bac6027a2e20",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/640215467.jpg?k=edc412e3e7c8fb274454665945d684e7c7943c3d0c5c867b2ffa7daf1c2ae312",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/640193876.jpg?k=e8bd6eef5dbd369b2179f86a0bf4cf9444d67ca2bd3500d1b33c769ab624b51e"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Choose this one if you come by bus or train. It is on the lake, 12 minutes on foot from Kawaguchiko Station. The \"Deluxe Room with Tatami Area and Mt. Fuji View\" in the East Building has a hot spring bath with the view, for $476 with dinner and breakfast."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best value room with the view",
+   "booking": "lakeland-mizunosato",
+   "price": "$$$",
+   "rating": "8.7",
+   "highlight": "1,662 reviews; staff 9.5",
+   "area": "By Yagisaki Park on Lake Kawaguchi, 6 min drive to the station",
+   "reasons": [
+    "Private open-air bath facing Mt. Fuji",
+    "From $324 for two",
+    "Hot spring in the shared baths"
+   ],
+   "name": "Lakeland Hotel Mizunosato",
+   "hcid": 827413,
+   "lat": 35.510399,
+   "lng": 138.756718,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/23884253.jpg?k=0aaed43a1467f7626586678334102c50ecb7a245ad8d500a9c5795b6e6f0fcc1",
+   "photo_alt": "A room with its own bath and a Mt. Fuji view at Lakeland Hotel Mizunosato",
+   "agoda": "https://www.agoda.com/lakeland-hotel-mizunosato/hotel/fujikawaguchiko-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/606562682.jpg?k=cee74680ea7169e461f5ae5be54d6c5945e0440fde1fac6e7121a4459be8f478",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/23884193.jpg?k=e4f9b1ec2d0ebe4681fb8c5ab985e1a20a4930415a537b11118933069be96df6",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/40325396.jpg?k=cf62aa7181fe64aedfcff189c2f757cf5c53a2caa22007a34006bc88460776db"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "An older hotel with very kind staff, and the price is much lower. The \"Japanese-Style Twin Room with Open-Air Bath and Mt. Fuji View\" was $324. The water in the private bath is heated, not a hot spring, but the big shared bath is one."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best ryokan for the view",
+   "booking": "kaneyamaen",
+   "price": "$$$$",
+   "rating": "9.3",
+   "highlight": "900 reviews; staff, comfort and cleanliness 9.6",
+   "area": "Fujiyoshida, 10 min by shuttle from Mt. Fuji Station",
+   "reasons": [
+    "Real hot spring in your own open-air bath",
+    "Mt. Fuji from the tub and the room",
+    "Large garden with a waterfall"
+   ],
+   "name": "Kaneyamaen",
+   "hcid": 9198242,
+   "lat": 35.466703,
+   "lng": 138.813393,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/405466361.jpg?k=2a63e29c5af3e33228dc8349f59684e4d82f5a46c3fde3fc765f7ff535cdf518",
+   "photo_alt": "A private open-air hot spring bath facing Mt. Fuji at Kaneyamaen",
+   "agoda": "https://www.agoda.com/hotel-kaneyamaen/hotel/fujikawaguchiko-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/405466366.jpg?k=698f08a4858f403650ce5ba616ea1f69c1a4dda39fe32cccdde7bccae774455c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/407372905.jpg?k=692c75057feac93a5b5225c71afe7636e06e79deccba1aa71389386f0506dfcb",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/405466351.jpg?k=12095d1bb263f1a620dd689fa306ff18e7dd1902397103c03d81877c8f8b707a"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Come here if the ryokan itself should be a highlight. The Yuraku Deluxe Western Twin has an open-air hot spring bath that faces the mountain, for $625 with two meals. Be careful: the \"Yaraku\" rooms look almost the same by name, but they face the garden."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best in Hakone",
+   "booking": "hakone-yuyado-zen",
+   "price": "$$$$",
+   "rating": "9.6",
+   "highlight": "162 reviews; staff 9.9",
+   "area": "Sengokuhara, Hakone, 3 min by free pick-up from Ubako Station",
+   "reasons": [
+    "Only 10 rooms, each with its own onsen",
+    "Fresh hot spring water, always flowing",
+    "Ages 12 and over only"
+   ],
+   "name": "Hakone Yuyado Zen",
+   "hcid": 2503985,
+   "lat": 35.24558,
+   "lng": 139.002205,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/104113276.jpg?k=075b402a6824615c1f9bc5886f08f1a141d619d7534da7acdd2b0e66f15e5063",
+   "photo_alt": "The semi-open-air cypress hot spring bath in a room at Hakone Yuyado Zen",
+   "agoda": "https://www.agoda.com/hakone-yuyado-zen/hotel/hakone-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/106446973.jpg?k=5abc4fd8a1fae7f3b8fbff5d3af6b17a9a16e4e33a080cbeedccd39bedf878e5",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/155942388.jpg?k=805df28821b5cef419223db7684a66eb9f75bc2d980242b485131f876b260e60",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/106446979.jpg?k=4e4522a1b6fdc9cd7bec66e7c7647747617f85fcc59d09455a6c0bb9eae34e2f"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Hakone is a hot spring area first, and the mountain is a bonus. Only some of the 10 rooms can see it, so book one with \"Mt. Fuji View\" in the name. They cost $556 to $611 without meals."
+  },
+  {
+   "t": "p",
+   "text": "For more choice, see our <a href=\"https://japanstaypicks.com/mt-fuji-view-hotels-with-private-onsen/\">hotels with a private onsen and a Mt. Fuji view</a> and our guide to <a href=\"https://japanstaypicks.com/kawaguchiko-ryokan-mt-fuji-view/\">Kawaguchiko ryokan with a Mt. Fuji view</a>."
+  },
+  {
+   "t": "h2",
+   "text": "Kawaguchiko or Hakone for the view?"
+  },
+  {
+   "t": "p",
+   "text": "Kawaguchiko, if the mountain is the reason you go. It stands right behind the lake, and it is big. In Hakone you see it from farther away, mainly from Lake Ashi and the ropeway, and many valleys have no view at all."
+  },
+  {
+   "t": "img",
+   "query": "fuji ashi",
+   "alt": "Mt. Fuji behind a sightseeing boat and the red torii gate on Lake Ashi in Hakone",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Classic_Hakone_shot_with_boat_%40_Lake_Ashi_%40_Hakone_%2813776900724%29.jpg/1920px-Classic_Hakone_shot_with_boat_%40_Lake_Ashi_%40_Hakone_%2813776900724%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Guilhem Vellut from Annecy, France / CC BY 2.0 via Wikimedia Commons"
+  },
+  {
+   "t": "p",
+   "text": "We compare the two areas in detail in <a href=\"https://japanstaypicks.com/hakone-vs-kawaguchiko/\">Hakone or Kawaguchiko</a>. Once you decide, here is how to get <a href=\"https://japanstaypicks.com/tokyo-to-kawaguchiko/\">from Tokyo to Kawaguchiko</a> and <a href=\"https://japanstaypicks.com/tokyo-to-hakone/\">from Tokyo to Hakone</a>."
+  },
+  {
+   "t": "h3",
+   "text": "From the Shinkansen"
+  },
+  {
+   "t": "p",
+   "text": "Going from Tokyo to Kyoto or Osaka? Sit on the right side, in seat E of a normal car. On a clear day the mountain appears about 40 to 45 minutes after Tokyo, near Shin-Fuji Station. Take a morning train, for the same reason as above. On the way back to Tokyo, seat E is still the right one, but the mountain is then on your left."
+  },
+  {
+   "t": "img",
+   "query": "fuji shinkansen",
+   "alt": "Mt. Fuji from a Tokaido Shinkansen window in April",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/View_of_Mount_Fuji_from_Tokaido_Shinkansen_2018-04-10.jpg/1920px-View_of_Mount_Fuji_from_Tokaido_Shinkansen_2018-04-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: jessedyck / CC0 via Wikimedia Commons"
+  },
+  {
+   "t": "h2",
+   "text": "What to do if Mt. Fuji is hidden"
+  },
+  {
+   "t": "p",
+   "text": "It happens, even in January. Keep the morning free and look again every hour. At Lake Kawaguchiko you can visit the music box museum or the maple path. You can also try another place: the clouds can sit on one side of the mountain only. And if it stays grey, a long bath and a good dinner are why many people come here anyway."
+  },
+  {
+   "t": "faq",
+   "title": "Best time to see Mount Fuji: FAQ",
+   "items": [
+    {
+     "q": "What is the best month to see Mount Fuji?",
+     "a": "December. Over 35 years, the whole mountain was visible at 8 am on 62% of December days in Fuji City. January is almost the same, with 60%."
+    },
+    {
+     "q": "Can you see Mount Fuji in summer?",
+     "a": "Yes, but you need luck. In July the whole mountain was visible on 10% of mornings, and at least a part of it on 25%. In August it was 15% and 36%."
+    },
+    {
+     "q": "What time of day is Mount Fuji most visible?",
+     "a": "Early morning. At 8 am the whole mountain was visible on 37% of all days, against 23% at noon and at 4 pm."
+    },
+    {
+     "q": "Can you see Mount Fuji in April?",
+     "a": "On about one morning in three, you see all of it. On 58% of mornings, you see at least a part."
+    },
+    {
+     "q": "How many days do I need?",
+     "a": "One night gives you one good morning. If the view is important to you, stay two nights, and from March to October we would not plan less."
+    },
+    {
+     "q": "Is Mount Fuji visible when it is cloudy?",
+     "a": "Sometimes. The clouds can be lower than the top, so you may see the peak above them. Look at a live camera and do not decide by the weather app only."
+    },
+    {
+     "q": "Where do these numbers come from?",
+     "a": "From the yearly report of Fuji City in Shizuoka. City staff have looked at the mountain at 8 am, noon and 4 pm every day, and the 2025 report covers 1991 to 2025."
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

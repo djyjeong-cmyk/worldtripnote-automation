@@ -519,7 +519,12 @@
    "destination": "fuji",
    "angle": "Month-by-month visibility, time of day, where to stay for a morning view; link Kawaguchiko and Hakone guides",
    "tier": "support",
-   "status": "queued"
+   "status": "published",
+   "date": "2027-01-01",
+   "post_ids": [
+    896,
+    897
+   ]
   },
   {
    "keyword": "hakone in winter",

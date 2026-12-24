@@ -1,0 +1,303 @@
+{
+ "hotel-fuji-lake": {
+  "file": "best-time-to-see-mount-fuji-hotel-fuji-lake.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/655259572.jpg?k=63f70cdc4821c0e8f8960a17d90af500c34f356d8da014bce319122837ee8098",
+  "alt": "Fuji Lake Hotel on Lake Kawaguchi with Mt. Fuji behind it",
+  "credit": "Photo: Fuji Lake Hotel",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-fuji-lake-g1": {
+  "file": "best-time-to-see-mount-fuji-hotel-fuji-lake-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/525930958.jpg?k=1493339ada1005a01af6518c98eb5240241ca001bd543d9b3c51bac6027a2e20",
+  "alt": "Fuji Lake Hotel (1)",
+  "credit": "Photo: Fuji Lake Hotel",
+  "hotel": true
+ },
+ "hotel-fuji-lake-g2": {
+  "file": "best-time-to-see-mount-fuji-hotel-fuji-lake-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/640215467.jpg?k=edc412e3e7c8fb274454665945d684e7c7943c3d0c5c867b2ffa7daf1c2ae312",
+  "alt": "Fuji Lake Hotel (2)",
+  "credit": "Photo: Fuji Lake Hotel",
+  "hotel": true
+ },
+ "hotel-fuji-lake-g3": {
+  "file": "best-time-to-see-mount-fuji-hotel-fuji-lake-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/640193876.jpg?k=e8bd6eef5dbd369b2179f86a0bf4cf9444d67ca2bd3500d1b33c769ab624b51e",
+  "alt": "Fuji Lake Hotel (3)",
+  "credit": "Photo: Fuji Lake Hotel",
+  "hotel": true
+ },
+ "hotel-lakeland-mizunosato": {
+  "file": "best-time-to-see-mount-fuji-hotel-lakeland-mizunosato.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/23884253.jpg?k=0aaed43a1467f7626586678334102c50ecb7a245ad8d500a9c5795b6e6f0fcc1",
+  "alt": "A room with its own bath and a Mt. Fuji view at Lakeland Hotel Mizunosato",
+  "credit": "Photo: Lakeland Hotel Mizunosato",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-lakeland-mizunosato-g1": {
+  "file": "best-time-to-see-mount-fuji-hotel-lakeland-mizunosato-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/606562682.jpg?k=cee74680ea7169e461f5ae5be54d6c5945e0440fde1fac6e7121a4459be8f478",
+  "alt": "Lakeland Hotel Mizunosato (1)",
+  "credit": "Photo: Lakeland Hotel Mizunosato",
+  "hotel": true
+ },
+ "hotel-lakeland-mizunosato-g2": {
+  "file": "best-time-to-see-mount-fuji-hotel-lakeland-mizunosato-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/23884193.jpg?k=e4f9b1ec2d0ebe4681fb8c5ab985e1a20a4930415a537b11118933069be96df6",
+  "alt": "Lakeland Hotel Mizunosato (2)",
+  "credit": "Photo: Lakeland Hotel Mizunosato",
+  "hotel": true
+ },
+ "hotel-lakeland-mizunosato-g3": {
+  "file": "best-time-to-see-mount-fuji-hotel-lakeland-mizunosato-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/40325396.jpg?k=cf62aa7181fe64aedfcff189c2f757cf5c53a2caa22007a34006bc88460776db",
+  "alt": "Lakeland Hotel Mizunosato (3)",
+  "credit": "Photo: Lakeland Hotel Mizunosato",
+  "hotel": true
+ },
+ "hotel-kaneyamaen": {
+  "file": "best-time-to-see-mount-fuji-hotel-kaneyamaen.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/405466361.jpg?k=2a63e29c5af3e33228dc8349f59684e4d82f5a46c3fde3fc765f7ff535cdf518",
+  "alt": "A private open-air hot spring bath facing Mt. Fuji at Kaneyamaen",
+  "credit": "Photo: Kaneyamaen",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-kaneyamaen-g1": {
+  "file": "best-time-to-see-mount-fuji-hotel-kaneyamaen-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/405466366.jpg?k=698f08a4858f403650ce5ba616ea1f69c1a4dda39fe32cccdde7bccae774455c",
+  "alt": "Kaneyamaen (1)",
+  "credit": "Photo: Kaneyamaen",
+  "hotel": true
+ },
+ "hotel-kaneyamaen-g2": {
+  "file": "best-time-to-see-mount-fuji-hotel-kaneyamaen-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/407372905.jpg?k=692c75057feac93a5b5225c71afe7636e06e79deccba1aa71389386f0506dfcb",
+  "alt": "Kaneyamaen (2)",
+  "credit": "Photo: Kaneyamaen",
+  "hotel": true
+ },
+ "hotel-kaneyamaen-g3": {
+  "file": "best-time-to-see-mount-fuji-hotel-kaneyamaen-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/405466351.jpg?k=12095d1bb263f1a620dd689fa306ff18e7dd1902397103c03d81877c8f8b707a",
+  "alt": "Kaneyamaen (3)",
+  "credit": "Photo: Kaneyamaen",
+  "hotel": true
+ },
+ "hotel-hakone-yuyado-zen": {
+  "file": "best-time-to-see-mount-fuji-hotel-hakone-yuyado-zen.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/104113276.jpg?k=075b402a6824615c1f9bc5886f08f1a141d619d7534da7acdd2b0e66f15e5063",
+  "alt": "The semi-open-air cypress hot spring bath in a room at Hakone Yuyado Zen",
+  "credit": "Photo: Hakone Yuyado Zen",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-hakone-yuyado-zen-g1": {
+  "file": "best-time-to-see-mount-fuji-hotel-hakone-yuyado-zen-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/106446973.jpg?k=5abc4fd8a1fae7f3b8fbff5d3af6b17a9a16e4e33a080cbeedccd39bedf878e5",
+  "alt": "Hakone Yuyado Zen (1)",
+  "credit": "Photo: Hakone Yuyado Zen",
+  "hotel": true
+ },
+ "hotel-hakone-yuyado-zen-g2": {
+  "file": "best-time-to-see-mount-fuji-hotel-hakone-yuyado-zen-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/155942388.jpg?k=805df28821b5cef419223db7684a66eb9f75bc2d980242b485131f876b260e60",
+  "alt": "Hakone Yuyado Zen (2)",
+  "credit": "Photo: Hakone Yuyado Zen",
+  "hotel": true
+ },
+ "hotel-hakone-yuyado-zen-g3": {
+  "file": "best-time-to-see-mount-fuji-hotel-hakone-yuyado-zen-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/106446979.jpg?k=4e4522a1b6fdc9cd7bec66e7c7647747617f85fcc59d09455a6c0bb9eae34e2f",
+  "alt": "Hakone Yuyado Zen (3)",
+  "credit": "Photo: Hakone Yuyado Zen",
+  "hotel": true
+ },
+ "featured": {
+  "file": "best-time-to-see-mount-fuji-featured-1920px-fuji-.webp",
+  "query": "fuji featured",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Fuji_Kawaguchi_452.JPG/1920px-Fuji_Kawaguchi_452.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Mt. Fuji reflected in Lake Kawaguchi on a clear January day",
+  "credit": "Photo: Marion & Christoph Aistleitner / CC0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "Mt. Fuji reflected in Lake Kawaguchi on a clear January day",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-visibility-chart-en": {
+  "file": "best-time-to-see-mount-fuji-img-visibility-chart-en-chart-en.webp",
+  "query": "visibility chart en",
+  "url": "file:///Users/djyjeong/Desktop/CODEX/blog-automation/sites/japanstaypicks/pipeline/builders/best-time-fuji/chart-en.png",
+  "alt": "Bar chart of how often Mt. Fuji is visible at 8 am in each month, from 62% in December down to 10% in July",
+  "credit": "Chart: Japan Stay Picks. Data: Fuji City",
+  "source": "chosen",
+  "title": "Bar chart of how often Mt. Fuji is visible at 8 am in each month, from 62% in December down to 10% in July",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-fuji-sunrise": {
+  "file": "best-time-to-see-mount-fuji-img-fuji-sunrise-1920px-fuji-.webp",
+  "query": "fuji sunrise",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Fuji_Kawaguchi_214.JPG/1920px-Fuji_Kawaguchi_214.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Morning light on the top of Mt. Fuji, seen across Lake Kawaguchi in January",
+  "credit": "Photo: Marion & Christoph Aistleitner / CC0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "Morning light on the top of Mt. Fuji, seen across Lake Kawaguchi in January",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-fuji-cloud": {
+  "file": "best-time-to-see-mount-fuji-img-fuji-cloud-1920px-17050.webp",
+  "query": "fuji cloud",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/170504_Lake_Yamanaka_Japan02bs3.jpg/1920px-170504_Lake_Yamanaka_Japan02bs3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "A band of clouds in front of Mt. Fuji at Lake Yamanaka in May",
+  "credit": "Photo: 663highland / CC BY-SA 4.0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "A band of clouds in front of Mt. Fuji at Lake Yamanaka in May",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-fuji-winter": {
+  "file": "best-time-to-see-mount-fuji-img-fuji-winter-1920px-cygnu.webp",
+  "query": "fuji winter",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Cygnus_olor_%28flocks%29_and_Mount_Fuji.jpg/1920px-Cygnus_olor_%28flocks%29_and_Mount_Fuji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Swans on Lake Yamanaka and a snow-covered Mt. Fuji on a December morning",
+  "credit": "Photo: Alpsdake / CC BY-SA 4.0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "Swans on Lake Yamanaka and a snow-covered Mt. Fuji on a December morning",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-fuji-spring": {
+  "file": "best-time-to-see-mount-fuji-img-fuji-spring-1920px-lake-.webp",
+  "query": "fuji spring",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Lake_Kawaguchiko_Sakura_Mount_Fuji_3.JPG/1920px-Lake_Kawaguchiko_Sakura_Mount_Fuji_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Cherry blossoms at Lake Kawaguchi with Mt. Fuji behind them in April",
+  "credit": "Photo: Midori / CC BY 3.0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "Cherry blossoms at Lake Kawaguchi with Mt. Fuji behind them in April",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-fuji-summer": {
+  "file": "best-time-to-see-mount-fuji-img-fuji-summer-1920px-flick.webp",
+  "query": "fuji summer",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Flickr_-_Shinrya_-_Mt_Fuji_from_Chureito_Pagoda.jpg/1920px-Flickr_-_Shinrya_-_Mt_Fuji_from_Chureito_Pagoda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Clouds around Mt. Fuji behind Chureito Pagoda in July",
+  "credit": "Photo: Pete Stewart from Perth, Australia / CC BY-SA 2.0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "Clouds around Mt. Fuji behind Chureito Pagoda in July",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-fuji-autumn": {
+  "file": "best-time-to-see-mount-fuji-img-fuji-autumn-1920px-autum.webp",
+  "query": "fuji autumn",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Autumn_leaf_color_and_Mount_Fuji_from_Lake_Kawaguchi.jpg/1920px-Autumn_leaf_color_and_Mount_Fuji_from_Lake_Kawaguchi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Red maple leaves and Mt. Fuji at Lake Kawaguchi in late October",
+  "credit": "Photo: Alpsdake / CC BY-SA 4.0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "Red maple leaves and Mt. Fuji at Lake Kawaguchi in late October",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-fuji-ashi": {
+  "file": "best-time-to-see-mount-fuji-img-fuji-ashi-1920px-class.webp",
+  "query": "fuji ashi",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Classic_Hakone_shot_with_boat_%40_Lake_Ashi_%40_Hakone_%2813776900724%29.jpg/1920px-Classic_Hakone_shot_with_boat_%40_Lake_Ashi_%40_Hakone_%2813776900724%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Mt. Fuji behind a sightseeing boat and the red torii gate on Lake Ashi in Hakone",
+  "credit": "Photo: Guilhem Vellut from Annecy, France / CC BY 2.0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "Mt. Fuji behind a sightseeing boat and the red torii gate on Lake Ashi in Hakone",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-fuji-shinkansen": {
+  "file": "best-time-to-see-mount-fuji-img-fuji-shinkansen-1920px-view-.webp",
+  "query": "fuji shinkansen",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/View_of_Mount_Fuji_from_Tokaido_Shinkansen_2018-04-10.jpg/1920px-View_of_Mount_Fuji_from_Tokaido_Shinkansen_2018-04-10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Mt. Fuji from a Tokaido Shinkansen window in April",
+  "credit": "Photo: jessedyck / CC0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "Mt. Fuji from a Tokaido Shinkansen window in April",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-visibility-chart-zh": {
+  "file": "best-time-to-see-mount-fuji-img-visibility-chart-zh.webp",
+  "query": "visibility chart en",
+  "url": "file:///Users/djyjeong/Desktop/CODEX/blog-automation/sites/japanstaypicks/pipeline/builders/best-time-fuji/chart-zh.png",
+  "alt": "每個月早上8點看得到富士山的機率長條圖",
+  "credit": "Chart: Japan Stay Picks. Data: Fuji City",
+  "source": "chosen",
+  "title": "Bar chart of how often Mt. Fuji is visible at 8 am in each month, from 62% in December down to 10% in July",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

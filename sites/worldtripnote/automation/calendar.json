@@ -380,9 +380,13 @@
    "priority": "longtail-2026-12-24",
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown. Phrases: seoul hotel for family of 5, family of 4, family suite, for 4 people",
-    "serp": "3 blogs (moving-jack, ourplayday, famileetravel), Reddit, Facebook; OTAs 3",
+    "serp": "3 blogs (moving-jack, ourplayday, famileetravel), Reddit, Facebook; OTAs 3. Secondary \"where to stay in seoul for families\": 6 small sites, Reddit, Facebook; Tripadvisor 1. Cover both in this one post.",
     "checked": "2026-12-24"
-   }
+   },
+   "secondary": [
+    "where to stay in seoul for families",
+    "where to stay in seoul with kids"
+   ]
   },
   {
    "keyword": "seoul hotel with washing machine in room",
@@ -725,5 +729,5 @@
  ],
  "_strategy": "2026-12-19 money-first: hotel-area, luxury/budget, and tour (GYG/Klook) posts before essentials/itineraries; each ships en+ja+zh-tw. Long-tail hotel+place queries rank top 15 within a week (GSC). Refresh old posts after ~30 posts.",
  "_strategy_conversion": "2026-12-19: hotel posts now use photo strips + photo picks (theme 2.6.0). New posts: high-intent long-tail first (luxury hotels Seoul, hotels near COEX, hotels with pool, hotel A vs B), reuse collected Booking data.",
- "_strategy_longtail": "2026-12-22 (user): win long-tail booking queries first. Gate for every money post: (1) demand signal, (2) page 1 has blogs/forums, not only OTAs, (3) leads to a booking; record it in \"evidence\". Winnable: \"A or B to stay\", \"ryokan with private onsen in <smaller town>\", \"without a car\". Skip: \"hotels near X\", \"hotels in terminal 2\", COEX (OTA-only page 1). Tattoo pages for Kusatsu/Beppu are held by specialist sites: cover tattoos inside the lists instead. Checked 2026-12-24 and skipped: Seoul jacuzzi, KSPO Dome (OTA-only page 1), Han River view (1 blog). Page 1 not checked: Busan ocean view, Seoul for families, Jeju resort for kids."
+ "_strategy_longtail": "2026-12-22 (user): win long-tail booking queries first. Gate for every money post: (1) demand signal, (2) page 1 has blogs/forums, not only OTAs, (3) leads to a booking; record it in \"evidence\". Winnable: \"A or B to stay\", \"ryokan with private onsen in <smaller town>\", \"without a car\". Skip: \"hotels near X\", \"hotels in terminal 2\", COEX (OTA-only page 1). Tattoo pages for Kusatsu/Beppu are held by specialist sites: cover tattoos inside the lists instead. Checked 2026-12-24 and skipped: Seoul jacuzzi, KSPO Dome (OTA-only page 1), Han River view (1 blog). Also skipped: Busan ocean view, Jeju resort for kids (OTAs and hotel sites)."
 }

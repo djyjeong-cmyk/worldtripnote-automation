@@ -201,7 +201,8 @@
     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/249114994.jpg?k=a3c8e74068ad7f08b064b311164f80e5f3d7cd454259b3e39e4abc2ab96b2945",
     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/249114997.jpg?k=3c19dad47a33270df8e1953ae26838696b7ea5379e4e8a768e74f01a9a413e6a"
    ],
-   "name_en": "Siwoowadang"
+   "name_en": "Siwoowadang",
+   "agoda": "siwoowadang"
   },
   {
    "t": "p",
@@ -239,7 +240,8 @@
     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/606328297.jpg?k=304c4d52d18a7bc13004c311005121f30fc662eb818a104aadcf4fcd487caeec",
     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/606328296.jpg?k=f9a9999b8dac948def2b49932b1ee3dcff52ddbe74e0d989162460af5b776311"
    ],
-   "name_en": "Hanok Stay Dagagam"
+   "name_en": "Hanok Stay Dagagam",
+   "agoda": "h58886481"
   },
   {
    "t": "p",
@@ -277,7 +279,8 @@
     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/648498250.jpg?k=be04875fd036d31bdc10ca7b5e134b4f29d7f00cbb5823bc118a66b3d43491a5",
     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/646010377.jpg?k=8071155a0e890b0d1be25fb55058595bbba3db88b35856f3744a9e9e1a2fbb13"
    ],
-   "name_en": "Hanok Stay Seowa"
+   "name_en": "Hanok Stay Seowa",
+   "agoda": "h62103443"
   },
   {
    "t": "p",
@@ -366,7 +369,8 @@
     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/714428503.jpg?k=dd2d910e75d354b9bffa5e327b3e7062499bd242f5648e2e8bd367a9f28bc3a9",
     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/714428561.jpg?k=06a6896d20539f5cb92b6549f8177595f1b2f7222755651f5f2621f99d647c5f"
    ],
-   "name_en": "Dorandoran Guesthouse"
+   "name_en": "Dorandoran Guesthouse",
+   "agoda": "doran-doran-guesthouse"
   },
   {
    "t": "p",
@@ -404,7 +408,8 @@
     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/891619212.jpg?k=6e860ae0b1e354cd7fa6e324da2524305c3abe528b34a3905c55421e50c735ed",
     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/891619211.jpg?k=807069f7b03ac42de6595bd6aaf7446d7075782a3d323ca03b5ebac82de06719"
    ],
-   "name_en": "Gyeongju SHIHYO Hotel"
+   "name_en": "Gyeongju SHIHYO Hotel",
+   "agoda": "gyeongju-blue-more"
   },
   {
    "t": "p",
@@ -446,7 +451,8 @@
     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/491735619.jpg?k=9b359f99770f66191d5b4e707ea8eeea8434394317b9c7c0d2dd461d6e8c6516",
     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/491735621.jpg?k=5863ed662409baeb37912978db34f3008fc706e5c8d555353b92a9c4608821cf"
    ],
-   "name_en": "Hwangridan Stay"
+   "name_en": "Hwangridan Stay",
+   "agoda": "hwangridan-stay"
   },
   {
    "t": "p",
@@ -535,7 +541,8 @@
     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/926890185.jpg?k=60f1afa91e87b529f2d8df9ac23dad68d82fde09149b3e742deecf694fb370cc",
     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/926890320.jpg?k=8e3db7105c3c4783c2fd39747af7439b1ddff6f424f575082ccae1723a54ae68"
    ],
-   "name_en": "Hilton Gyeongju"
+   "name_en": "Hilton Gyeongju",
+   "agoda": "hilton-gyeongju"
   },
   {
    "t": "p",
@@ -582,7 +589,8 @@
     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/521926479.jpg?k=dce9431a7140aff41bb69ef80a1f36b3aade41622efb580f7d4f35b35db016f8",
     "https://cf.bstatic.com/xdata/images/hotel/max1024x768/521925861.jpg?k=e922487755b8ad7d54a581de5fc71642dd062f2b35fcd9bcdf8049ff85a15f8a"
    ],
-   "name_en": "H Avenue Gyeongju Bulkuk Temple"
+   "name_en": "H Avenue Gyeongju Bulkuk Temple",
+   "agoda": "h-avenue-hotel-gyeongju-bulguksa"
   },
   {
    "t": "p",
@@ -773,5 +781,6 @@
  ],
  "lang": "zh-tw",
  "translation_of": "where-to-stay-in-gyeongju",
- "year": 2026
+ "year": 2026,
+ "agoda_city": "gyeongju-si-kr"
 }

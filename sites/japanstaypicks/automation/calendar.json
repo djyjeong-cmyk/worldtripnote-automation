@@ -333,14 +333,18 @@
    "category": "stay",
    "angle": "Real hot spring vs artificial bath in Tokyo rooms",
    "tier": "money",
-   "status": "queued",
-   "needs": "chrome (Booking facts)",
+   "status": "published",
    "priority": "longtail-2026-12-24",
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown. Phrases: tokyo hotel with private onsen (in room), tokyo ryokan with private open air bath",
     "serp": "3 blogs (erikastravelventures, asiatravelbug, tinytotintokyo), Reddit; Tripadvisor 1",
     "checked": "2026-12-24"
-   }
+   },
+   "date": "2026-12-28",
+   "post_ids": [
+    777,
+    778
+   ]
   },
   {
    "keyword": "where to stay in nikko without a car",

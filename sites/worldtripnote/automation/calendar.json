@@ -364,14 +364,19 @@
    "category": "stay",
    "angle": "Private hanok with a bath near Hwangnidan-gil; link where-to-stay-in-gyeongju",
    "tier": "money",
-   "status": "queued",
-   "needs": "chrome (Booking facts)",
+   "status": "published",
    "priority": "luxury-2026-12-25",
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown. Phrases: gyeongju luxury hanok, gyeongju luxury hotels",
     "serp": "2 blogs, Reddit; Booking, Tripadvisor, Agoda 1 each",
     "checked": "2026-12-25"
-   }
+   },
+   "date": "2026-12-26",
+   "post_ids": [
+    1312,
+    1313,
+    1314
+   ]
   },
   {
    "keyword": "myeongdong or insadong to stay",

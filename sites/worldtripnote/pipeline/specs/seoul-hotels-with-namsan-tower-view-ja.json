@@ -1,0 +1,601 @@
+{
+ "slug": "seoul-hotels-with-namsan-tower-view-ja",
+ "title": "南山タワーが見えるソウルのホテル7選｜137ドルから、予約すべき部屋名も【2027年】",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "seoul",
+ "keyword": "ソウル ホテル 南山タワー 見える",
+ "checked": "2026-12-25",
+ "excerpt": "南山タワー（Nソウルタワー）が見えるソウルのホテル7軒。予約すべき部屋の名前、眺めのある部屋の追加料金、タワーがきれいに見える時間を紹介します。",
+ "summary": [
+  "多くの方におすすめなのはvoco ソウル明洞（評価8.7）。Mountain Viewの部屋が225ドルから。",
+  "眺めの迫力はグランドハイアット ソウル（評価8.6）が一番で432ドルから。最安はホテル マーガレット ソウル（評価8.7）の137ドル。",
+  "眺めはホテルではなく部屋で決まります。平日の追加料金は10〜33ドルのところが多めです。"
+ ],
+ "cta": {
+  "label": "南山の近くのホテルを比較",
+  "search": "Myeongdong, Seoul",
+  "button": "明洞のホテルを見る",
+  "note": "部屋名に「Namsan」か「Mountain View」があるか確認しましょう。"
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/195553913.jpg?k=d48b838ed44d4e938db05087f5252c8dd872bb40342c9ac1118a98eac006ee81",
+  "alt": "窓からNソウルタワーが見えるグランドハイアット ソウルの部屋",
+  "credit": "Photo: Grand Hyatt Seoul"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>南山タワーが見えるソウルのホテルなら、いちばんのおすすめはvoco ソウル明洞（評価8.7）です。「Mountain View」の部屋を選びましょう。2名225ドルからで、タワーまでは直線で1.2kmです。</strong>眺めの迫力ならグランドハイアット ソウル（評価8.6）が432ドルから。いちばん安いのはホテル マーガレット ソウル（評価8.7）で、137ドルからです。"
+  },
+  {
+   "t": "p",
+   "text": "「南山の近く」と書いてあるホテルは多いのに、カーテンを開けたらビルしか見えなかった、ということがよくあります。眺めはホテルではなく、部屋で決まるからです。そこで、南山の眺めつきとして<strong>販売されている部屋</strong>を探し、普通の部屋との料金差と、ホテルの窓の写真に本当にタワーが写っているかを確認しました。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "選び方",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "時間がない人へ：南山タワーが見えるホテル",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "多くの方におすすめ",
+     "hotel": "voco ソウル明洞"
+    },
+    {
+     "icon": "🗼",
+     "label": "眺めの迫力なら",
+     "hotel": "グランドハイアット ソウル"
+    },
+    {
+     "icon": "💎",
+     "label": "特別な夜に",
+     "hotel": "アンバサダーソウル プルマンホテル"
+    },
+    {
+     "icon": "🛍️",
+     "label": "明洞の真ん中なら",
+     "hotel": "L7明洞 by ロッテ"
+    },
+    {
+     "icon": "💰",
+     "label": "コスパで選ぶなら",
+     "hotel": "ナインツリー バイ パルナス ソウル明洞2"
+    },
+    {
+     "icon": "🌿",
+     "label": "バルコニーつきなら",
+     "hotel": "ホテル ザ ボタニク 世運明洞"
+    },
+    {
+     "icon": "🎒",
+     "label": "とにかく安く",
+     "hotel": "ホテル マーガレット ソウル"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "迷ったらここ",
+   "text": "初めてのソウルならvoco ソウル明洞。記念日ならグランドハイアット。180ドル以下ならナインツリー明洞2。眺めのある部屋が満室なら、ホテルを変える前に日程をずらしてみましょう。"
+  },
+  {
+   "t": "h2",
+   "text": "南山タワーが見えるホテル7軒を一覧で比較"
+  },
+  {
+   "t": "p",
+   "text": "料金は最安の部屋ではなく、眺めのある部屋のものです。名前をタップすると、泊まりたい日の料金を確認できます。"
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "明洞と南山",
+   "hotels": "all",
+   "lat": 37.555,
+   "lng": 126.99,
+   "zoom": "14",
+   "height": "480",
+   "lead": "真ん中の山の上にタワーがあります。6軒はその北側、グランドハイアットだけが南側です："
+  },
+  {
+   "t": "h2",
+   "text": "どの部屋を予約すればいい？"
+  },
+  {
+   "t": "p",
+   "text": "この記事でいちばん大切な表です。同じホテルでも、普通の部屋は反対側を向いていることがあります。部屋名をそのまま控えておきましょう。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>ホテル</th><th>Booking.comでの部屋名</th><th>公式写真にタワーは写っている？</th><th>タワーまで</th></tr></thead><tbody><tr><td>voco</td><td>Deluxe King / Twin Room with Mountain View</td><td>写っている</td><td>1.2km</td></tr><tr><td>グランドハイアット</td><td>King / Twin Room with Mountain View</td><td>大きく写っている</td><td>1.5km</td></tr><tr><td>アンバサダー</td><td>Namsan King Room</td><td>写っている</td><td>1.6km</td></tr><tr><td>L7</td><td>Superior Room with Namsan Mountain View</td><td>写っている</td><td>1.1km</td></tr><tr><td>ナインツリー明洞2</td><td>Panoramic Double with Namsan Mountain View</td><td>写っている</td><td>1.5km</td></tr><tr><td>ザ ボタニク</td><td>Superior Double with Namsan View</td><td>はっきりとは確認できず</td><td>1.9km</td></tr><tr><td>マーガレット</td><td>Deluxe Double Room with Namsan View</td><td>写っている</td><td>1.0km</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "<strong>「マウンテンビュー」と「タワービュー」は違う？</strong>ホテルが約束しているのは、たいてい山の眺めだけです。多くの部屋ではタワーも見えますが、低い階だと隠れることがあります。予約したら「Nソウルタワーが見える高い階を希望します」と一言送っておきましょう。お金はかかりません。"
+  },
+  {
+   "t": "h2",
+   "text": "眺めのある部屋はいくら高い？"
+  },
+  {
+   "t": "p",
+   "text": "平日なら、7軒のうち5軒が10〜33ドルの差でした。2026年12月25日にBooking.comで、大人2人の税込み最安料金を比べた結果です。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>ホテル</th><th>3月9日（火）眺めあり／普通</th><th>3月13日（土）眺めあり／普通</th><th>4月3日（土）眺めあり／普通</th></tr></thead><tbody><tr><td>voco</td><td>225／202ドル</td><td>345／311ドル</td><td>387／336ドル</td></tr><tr><td>グランドハイアット</td><td>554／356ドル</td><td>432／359ドル</td><td>795／719ドル</td></tr><tr><td>アンバサダー</td><td>357／252ドル</td><td>519／408ドル</td><td>602／519ドル</td></tr><tr><td>L7</td><td>247／214ドル</td><td>354／321ドル</td><td>420／387ドル</td></tr><tr><td>ナインツリー明洞2</td><td>174／151ドル</td><td>325／269ドル</td><td>383／320ドル</td></tr><tr><td>ザ ボタニク</td><td>170／160ドル</td><td>270／260ドル</td><td>286／275ドル</td></tr><tr><td>マーガレット</td><td>137／120ドル</td><td>291／263ドル</td><td>291／263ドル</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "意外なことが2つわかりました。まず、眺めより曜日の影響のほうが大きいこと。7軒のうち6軒で、火曜日の眺めのある部屋は、土曜日の普通の部屋より安くなっています。もう1つは、グランドハイアットだけは逆だったこと。眺めのある部屋は、火曜日より3月13日の土曜日のほうが122ドル安くなっていました。"
+  },
+  {
+   "t": "h2",
+   "text": "多くの方におすすめ"
+  },
+  {
+   "t": "hotel",
+   "badge": "多くの方に",
+   "name": "voco ソウル明洞",
+   "booking": "voco-seoul-myeongdong",
+   "hcid": 1745011,
+   "lat": 37.558545,
+   "lng": 126.97862,
+   "price": "$$",
+   "rating": "8.7",
+   "highlight": "口コミ492件。立地9.3、スタッフ9.1",
+   "area": "南山のふもと、会賢駅まで徒歩約1分",
+   "reasons": [
+    "山側の眺めの部屋がそろっている",
+    "タワーまで直線で1.2km",
+    "空港バスがホテルの前に停まる",
+    "室内プール"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/582934188.jpg?k=7b1cee67df54741ff92a71cd7240e3c6cb7102cace354353aff1a7959bfefcd7",
+   "photo_alt": "voco ソウル明洞のキングルーム",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/614684138.jpg?k=7a44c2256d5291ed56e0e4f2594dd2d8b07487c4ed19560bf6a20d3c05fc81d8",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/615721568.jpg?k=e1b141d88c91f0e0b1ebab85c243b24b3197641228ab1db40dab2f07e051a1fb",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/624247957.jpg?k=05710b4b1366dd9b3a093e1e299e4736e0bd87ad639c73529a25394c98270809"
+   ],
+   "agoda": "https://www.agoda.com/tmark-grand-hotel-myeongdong_12/hotel/seoul-kr.html",
+   "name_en": "voco Seoul Myeongdong"
+  },
+  {
+   "t": "p",
+   "text": "カーテンを開けると、緑の山と小さな家並み、そして山の上にタワー。ホテルの写真には、バスタブからタワーが見える部屋もあります。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>良い点・気になる点：</strong>南大門市場と明洞の間という立地と、清潔で新しい部屋が好評です。眺めのある部屋は24㎡とやや小さめ。料金が高いという声や、エアコンの温度を変えられなかったという声もあります。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>おすすめの部屋：</strong>「Deluxe King Room with Mountain View」が225ドル。街側の部屋は202ドルです。23ドルの差なら、ひと晩中楽しめる眺めを選びましょう。"
+  },
+  {
+   "t": "take",
+   "text": "初めてのソウル旅行に。"
+  },
+  {
+   "t": "h2",
+   "text": "眺めの迫力で選ぶなら"
+  },
+  {
+   "t": "hotel",
+   "badge": "迫力の眺め",
+   "name": "グランドハイアット ソウル",
+   "booking": "grand-hyatt-seoul",
+   "hcid": 679794,
+   "lat": 37.53962,
+   "lng": 126.996525,
+   "price": "$$$",
+   "rating": "8.6",
+   "highlight": "口コミ679件。スタッフ9.2、快適さ9.2",
+   "area": "南山の南側、梨泰院の上",
+   "reasons": [
+    "壁いっぱいの大きな窓",
+    "山側の部屋は高い階にある",
+    "プール、冬はアイスリンクも"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/195553913.jpg?k=d48b838ed44d4e938db05087f5252c8dd872bb40342c9ac1118a98eac006ee81",
+   "photo_alt": "窓からNソウルタワーが見えるグランドハイアット ソウルの部屋",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/195555213.jpg?k=b68a87090c9092efa4c510d8c463deb3d2ec21fa6dd6083b6496ecdcdc79a8f7",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/168494236.jpg?k=64b57e6004398f2a21fa1d91a1716ce7ee61b1b518f21e896199ade5684d0abc",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/311482139.jpg?k=db4b70f3805e5384e5796b52dd209485b5c411c6b9aab88f9ccffb81c056e0d1"
+   ],
+   "agoda": "https://www.agoda.com/grand-hyatt-seoul/hotel/seoul-kr.html",
+   "name_en": "Grand Hyatt Seoul"
+  },
+  {
+   "t": "p",
+   "text": "ビルの間に小さく見えるのではなく、ソファの正面に、森の上に立つタワーが見えます。秋には窓いっぱいに紅葉が広がります。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>良い点・気になる点：</strong>スタッフ、ベッド、眺めが好評です。急な坂の上にあるので、どこへ行くにもタクシーが必要です。サウナは毎月第1月曜日が休みで、歯ブラシは有料です。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>おすすめの部屋：</strong>「King Room with Mountain View」が3月13日（土）で432ドル。普通の部屋は街側です。45㎡の「Corner King Room」からも南山が見えます。"
+  },
+  {
+   "t": "take",
+   "text": "プロポーズや記念日に。<a href=\"/ja/luxury-hotels-in-seoul/\">ソウルの高級ホテル</a>もどうぞ。"
+  },
+  {
+   "t": "h2",
+   "text": "特別な夜に選ぶなら"
+  },
+  {
+   "t": "hotel",
+   "badge": "特別な夜に",
+   "name": "アンバサダーソウル プルマンホテル",
+   "booking": "grand-ambassador-seoul-associated-with-pullman",
+   "hcid": 99179,
+   "lat": 37.560239,
+   "lng": 127.002487,
+   "price": "$$$",
+   "rating": "8.8",
+   "highlight": "口コミ984件。快適さ9.4、清潔さ9.3",
+   "area": "奨忠洞、東大入口駅まで徒歩約5分",
+   "reasons": [
+    "その名も「Namsan Room」",
+    "普通の部屋の27㎡に対して40㎡",
+    "快適さはこの記事で最高点"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/340284070.jpg?k=07e21a2c39332eb5378dd590bc6a64ca1a39ba1bf3b1cc02dc398be141b51059",
+   "photo_alt": "ベッドの向こうに南山とタワーが見えるアンバサダーソウルの部屋",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/340284021.jpg?k=026774dd19316fa0767b5dc7e50f148a7836cd25dcf450cb11745b19c7ce0a9b",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/494761668.jpg?k=837ba9d541569fa3ca750b97a2217ab22cbb5212ca335b60c0aa6738b121d9d9",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/391488377.jpg?k=6bbb48b2a3259dc16a260486530c87e9c3721b74b4883a1f4cd0b5dcf1064112"
+   ],
+   "agoda": "https://www.agoda.com/grand-ambassador-seoul/hotel/seoul-kr.html",
+   "name_en": "The Ambassador Seoul - A Pullman Hotel"
+  },
+  {
+   "t": "p",
+   "text": "1955年からの歴史がある、落ち着いた5つ星ホテルです。ナムサンルームには大きなベッドがあり、窓の向こうに南山とタワーが見えます。部屋の明かりを消して、夜景が始まるのを待ちましょう。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>良い点・気になる点：</strong>清潔さ、朝食、ラウンジが好評です。観光地や買い物へはタクシーが便利。屋外プールが別料金だったという声があるので、水着を持って行く前に料金を確認しましょう。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>おすすめの部屋：</strong>「Namsan King Room」が357ドル。デラックスルームのほうが安いのですが、説明には「シティビューまたは南山ビュー」とあり、どちらになるかわかりません。"
+  },
+  {
+   "t": "take",
+   "text": "静かで上質な時間を過ごしたい方に。"
+  },
+  {
+   "t": "h2",
+   "text": "明洞の真ん中で選ぶなら"
+  },
+  {
+   "t": "hotel",
+   "badge": "明洞の中心",
+   "name": "L7明洞 by ロッテ",
+   "booking": "l7-myeongdong-by-lotte",
+   "hcid": 1446347,
+   "lat": 37.561293,
+   "lng": 126.986956,
+   "price": "$$",
+   "rating": "8.8",
+   "highlight": "口コミ3,279件。立地9.7、スタッフ9.2",
+   "area": "明洞の中心、明洞駅まで徒歩約2分",
+   "reasons": [
+    "立地の評価は9.7",
+    "南山側と明洞聖堂側の部屋がある",
+    "ルーフトップバーとコインランドリー",
+    "眺めの追加料金は33ドル"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/581120178.jpg?k=856a4531e35321a1f22401fe94fcbd5d8e6da38b7dd23d0ea0e06f5aecad03bd",
+   "photo_alt": "南山が見えるL7明洞のツインルーム",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/756009585.jpg?k=4d342a2e884a4980f8d969d2b1cc824f68396f05defaf0ddbd63940e44690cbb",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/533381328.jpg?k=cfab32e92a2caa4611f162448f51178d6cdb80a7bcaf229dfcb7167f264d52a3",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/391030109.jpg?k=85b1f168948fb175c1abfc4ada616085282d1d3c5b5f8d6786057f0b297f87f2"
+   ],
+   "agoda": "https://www.agoda.com/l7-myeongdong-by-lotte/hotel/seoul-kr.html",
+   "name_en": "L7 Myeongdong by Lotte"
+  },
+  {
+   "t": "p",
+   "text": "黄色いクッションと黄色い椅子、窓の外には山。下に降りれば屋台とコスメの店、上にはルーフトップバーがあります。南山のケーブルカー乗り場までは歩いて10分ほどです。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>良い点・気になる点：</strong>明洞でいちばんの立地という口コミがあります。部屋は25㎡で、このエリアでは十分な広さです。カードキーを差すとテレビが勝手につくのが気になった、荷物を手伝ってほしかったという声もあります。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>おすすめの部屋：</strong>「Superior Double Room with Namsan Mountain View」が247ドル。明洞聖堂が見える部屋は239ドルで、こちらもすてきです。"
+  },
+  {
+   "t": "take",
+   "text": "買い物も眺めも楽しみたい方に。ほかの<a href=\"/ja/hotels-in-myeongdong/\">明洞のおすすめホテル</a>とも比べてみましょう。"
+  },
+  {
+   "t": "h2",
+   "text": "コスパで選ぶなら"
+  },
+  {
+   "t": "hotel",
+   "badge": "コスパ1位",
+   "name": "ナインツリー バイ パルナス ソウル明洞2",
+   "booking": "nine-tree-premier-myeongdong",
+   "hcid": 2134603,
+   "lat": 37.564501,
+   "lng": 126.991,
+   "price": "$$",
+   "rating": "8.6",
+   "highlight": "口コミ2,389件。立地9.2、快適さ9.0",
+   "area": "明洞の北側、乙支路3街駅まで徒歩約4分",
+   "reasons": [
+    "南山の眺めが174ドルから",
+    "27㎡でvocoやL7より広い",
+    "眺めのある部屋は3タイプ",
+    "ジムと朝食ビュッフェ"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/619114345.jpg?k=201fc2d885b93a84bcba1697fed15a48d1c34440529e5ea71eb1eb040b8a8962",
+   "photo_alt": "南山側に大きな窓があるナインツリー明洞2の部屋",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/619113620.jpg?k=59041aa6799e6ac6b50b7bdc3ce35c38b0b580da08b92a969617f8554a672029",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/520972622.jpg?k=8d684bc15813232c6bb33d3e2a4cf16e1b0f1e3ba455a72981dc8f0ea25f4502",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/356641084.jpg?k=3992dbd8895b448f6c970aaef018f227ffba25cd30f3f958c0d8adc17eaca2b1"
+   ],
+   "agoda": "https://www.agoda.com/nine-tree-premier-hotel-myeong-dong-2/hotel/seoul-kr.html",
+   "name_en": "Nine Tree by Parnas Seoul Myeongdong 2"
+  },
+  {
+   "t": "p",
+   "text": "大きな窓のすぐ前にベッドがあります。ソウルの街並みと山、そして高いビルの横にタワーが見える、都会らしい眺めです。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>良い点・気になる点：</strong>広さ、清潔さ、朝食が好評です。ベッドが硬かったという声も少しあります。繁華街からは歩いて10分ほど北なので、夜は静かに過ごせます。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>おすすめの部屋：</strong>「Panoramic Double Room with Namsan Mountain View」が174ドル。3ドル足すと、キングベッドの「Hollywood Double」に泊まれます。"
+  },
+  {
+   "t": "take",
+   "text": "料金を抑えて眺めを楽しみたい方に。"
+  },
+  {
+   "t": "h2",
+   "text": "バルコニーで選ぶなら"
+  },
+  {
+   "t": "hotel",
+   "badge": "バルコニー",
+   "name": "ホテル ザ ボタニク 世運明洞",
+   "booking": "hoteldeobotanigseunmyeongdong",
+   "hcid": 13013229,
+   "lat": 37.567472,
+   "lng": 126.994037,
+   "price": "$$",
+   "rating": "8.7",
+   "highlight": "口コミ2,825件。清潔さ9.1、設備9.0",
+   "area": "乙支路、乙支路3街駅まで徒歩約5分",
+   "reasons": [
+    "バルコニーと南山の眺めで170ドル",
+    "新しい建物にジムとラウンジ",
+    "普通の部屋との差は10ドルだけ",
+    "客室ごとに1台まで駐車無料"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/656712739.jpg?k=a492c8c7914fb6b44495d2981a5d1223a2ac45c7099a4de646405d63360e514b",
+   "photo_alt": "ホテル ザ ボタニク 世運明洞のバルコニーつきツインルーム",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/637706516.jpg?k=1f64fc2ddfbc0817d3563d286f96cddd38c3d69d7807b9af76171c4a2d500854",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/913761481.jpg?k=207d3c0b9a02c2e780d8dd907d361dc42b2bd39ccfb5045339c0abadb5b158ea",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/632412986.jpg?k=eb32d482175bfc4506b9de4551b56f70e535a6333a618fea7701197efdcea74f"
+   ],
+   "agoda": "https://www.agoda.com/hotel-the-botanik-sewoon-myeongdong/hotel/seoul-kr.html",
+   "name_en": "Hotel The Botanik Sewoon Myeongdong"
+  },
+  {
+   "t": "p",
+   "text": "昔ながらの工場街に小さなバーやカフェが増えている、乙支路の新しいホテルです。ガラス越しではなく、コーヒーを片手に外の空気を吸いながら景色を楽しめます。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>良い点・気になる点：</strong>新しさと清潔さが好評です。周りで工事をしているという口コミもあります。<strong>正直に言うと、</strong>タワーがはっきり写ったホテルの写真は見つかりませんでした。マウンテンビューとして販売されていますが、7軒の中でタワーからいちばん遠いので、高い階をお願いしておきましょう。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>おすすめの部屋：</strong>21㎡の「Superior Double with Namsan View」が170ドルで返金不可。50㎡のスイートは朝食つきで260ドルです。"
+  },
+  {
+   "t": "take",
+   "text": "新しい部屋と外の空気が好きな方に。"
+  },
+  {
+   "t": "h2",
+   "text": "とにかく安く泊まるなら"
+  },
+  {
+   "t": "hotel",
+   "badge": "安さで選ぶ",
+   "name": "ホテル マーガレット ソウル",
+   "booking": "myeongdong-guesthouse-como",
+   "hcid": 1368660,
+   "lat": 37.560391,
+   "lng": 126.987198,
+   "price": "$",
+   "rating": "8.7",
+   "highlight": "口コミ767件。立地9.8、スタッフ9.6",
+   "area": "明洞の山側、明洞駅まで徒歩約2分",
+   "reasons": [
+    "タワーにいちばん近い1.0km",
+    "南山の眺めが137ドルから",
+    "スタッフ9.6、立地9.8はこの記事で最高点",
+    "部屋のプロジェクターで映画も"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/674733037.jpg?k=4480c898a9720c8c8f764e4651c02115819752f39f50f105acafec134175e6a3",
+   "photo_alt": "ホテル マーガレット ソウルの小さくて温かみのある部屋",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/674735266.jpg?k=794d0d8bf77c80533e8fd0f0c169fba8823ae55f3979f34a22d6700a3b616d10",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/673441181.jpg?k=53650fd57270943e96449b1bcc695bd5245876f56fc8e981fcd1e9db492929fe",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/673433262.jpg?k=b27a6ffcee07c5e72eedf291ca256210a3cad0ab80fc2c4538f49b55ac43be39"
+   ],
+   "agoda": "https://www.agoda.com/myeongdong-guesthouse-como/hotel/seoul-kr.html",
+   "name_en": "Hotel Marguerite Seoul"
+  },
+  {
+   "t": "p",
+   "text": "黄色いランプがかわいい、とても親切なスタッフのいる小さなホテルです。窓からは木々と学校、そして展望台の形までわかるほど近くにタワーが見えます。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>良い点・気になる点：</strong>スタッフと静かな通りが好評です。<strong>エレベーターはありません</strong>が、荷物はスタッフが運んでくれます。部屋はかなり小さく、シャワーと洗面台が一体になった浴室もあります。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>おすすめの部屋：</strong>高い階にある「Deluxe Double Room with Namsan View」が137ドルで返金不可。眺めのある部屋は少ないので、早めに予約しましょう。"
+  },
+  {
+   "t": "take",
+   "text": "荷物が少なく、食事にお金を使いたい方に。"
+  },
+  {
+   "t": "h2",
+   "text": "ほかにもある、南山が見える部屋"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>ロッテホテルソウル（評価9.0）。</strong>南山側は部屋タイプではなく、チェックインのときに空きがあれば追加料金で泊まれます。36,300ウォンから。",
+    "<strong>バニヤンツリー。</strong>部屋に小さなプールがあり、南山の眺めと朝食つきで767ドルから。ホテルは南山の中にあります。",
+    "<strong>ホテルナル ソウル Mギャラリー。</strong>「Namsan Suite」から漢江の向こうに南山が見えます。平日352ドル。",
+    "<strong>SLホテル明洞。</strong>山側の眺めがある49㎡のスイートが269ドル。友人同士におすすめです。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "タワーがきれいに見えるのはいつ？"
+  },
+  {
+   "t": "img",
+   "query": "N서울타워|남산서울타워",
+   "alt": "南山のNソウルタワーの横に並ぶ愛の南京錠と、ソウルの街並み"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>日が沈んだ直後。</strong>空がまだ青く、明かりもつき始める30分です。この時間は部屋に戻りましょう。",
+    "<strong>色で空気がわかります。</strong>青は空気がきれい、緑は普通、黄色は悪い、赤はとても悪いという意味です。夜に青く光っていたら、翌朝は南山を散歩しましょう。",
+    "<strong>明かりは消えます。</strong>だいたい23時ごろ、冬は1時間ほど早く消えます。時間は変わることがあります。",
+    "<strong>4月初めと11月初め。</strong>桜や紅葉で山がいちばん美しい季節ですが、料金もいちばん高くなります。",
+    "<strong>雨や黄砂の日。</strong>タワーがまったく見えないこともあります。2泊すれば、もう一度チャンスがあります。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "眺めのある部屋が満室だったら？"
+  },
+  {
+   "t": "p",
+   "text": "眺めのある部屋は数が少なく、春と秋の週末から埋まっていきます。それでも方法はあります。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>曜日をずらす。</strong>平日にタワーの見える部屋に泊まり、土曜日は安いホテルに移りましょう。土曜日に泊まるより、vocoで120ドル、ナインツリーで151ドル安くなる計算です。",
+    "<strong>最後の1泊だけにする。</strong>街を歩いたあとなら、窓の下の通りがどこかわかって、もっと楽しめます。",
+    "<strong>外から眺める。</strong>忠武路駅近くの南山コル韓屋村では、韓屋の屋根の向こうにタワーが見えます。入場は無料です。",
+    "<strong>屋上へ行く。</strong>L7明洞にはルーフトップバーがあります。大人だけの利用で、予約をしておくと安心です。天気が悪いと屋外席は閉まります。宿泊しない方は、利用できるか先に確認しましょう。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "眺めより便利さを重視するなら、<a href=\"/ja/seoul-hotels-with-washing-machine/\">部屋に洗濯機があるソウルのホテル</a>もどうぞ。"
+  },
+  {
+   "t": "faq",
+   "title": "南山タワーが見えるホテル：よくある質問",
+   "items": [
+    {
+     "q": "南山タワーがいちばんきれいに見えるホテルは？",
+     "a": "グランドハイアット ソウルのマウンテンビューの部屋です。料金とのバランスなら、voco ソウル明洞をおすすめします。"
+    },
+    {
+     "q": "いちばん安いのは？",
+     "a": "明洞駅近くのホテル マーガレット ソウルです。3月の平日で2名137ドルからです。"
+    },
+    {
+     "q": "南山タワーとNソウルタワーは同じですか？",
+     "a": "同じです。Nソウルタワーが正式な名前で、南山はタワーが立つ山の名前です。"
+    },
+    {
+     "q": "どの部屋からでもタワーは見えますか？",
+     "a": "いいえ。部屋名に「Namsan」か「Mountain View」とある部屋を選び、高い階をお願いしましょう。"
+    },
+    {
+     "q": "ホテルから歩いてタワーに行けますか？",
+     "a": "voco、L7、マーガレットからは、ケーブルカー乗り場まで歩いて10分ほどです。途中に上り坂があります。山の上まで歩くと、もっと時間がかかり、階段も多くなります。"
+    },
+    {
+     "q": "明洞に泊まるのはおすすめですか？",
+     "a": "初めてのソウルならおすすめです。迷っている方は<a href=\"/ja/myeongdong-or-insadong/\">明洞と仁寺洞の比較</a>をどうぞ。"
+    },
+    {
+     "q": "子ども連れにはどこがよいですか？",
+     "a": "プールのあるvocoかグランドハイアットです。L7明洞には3人で泊まれるマウンテンビューのファミリーツインもあります。"
+    },
+    {
+     "q": "記念日のサプライズを頼めますか？",
+     "a": "予約サイトのメッセージで、記念日であることを伝えておきましょう。無料のサービスがあるとは限りませんが、眺めのよい階を考えてもらえることがあります。"
+    },
+    {
+     "q": "眺めのある部屋は無料でキャンセルできますか？",
+     "a": "プランによります。ザ ボタニクとマーガレットで見つけた眺めのある部屋は、返金不可でした。タワーが見えるかどうかは天気にも左右されるので、日程が決まっていない場合は、キャンセルできるプランを選ぶと安心です。"
+    },
+    {
+     "q": "夜景を部屋からきれいに撮るコツは？",
+     "a": "まず部屋の明かりを全部消しましょう。窓に室内が映らなくなります。スマートフォンのレンズを窓ガラスにぴったりつけると、反射をさらに減らせます。撮るなら、空に青さが残っている日没後の30分ほどがおすすめです。真っ暗になると山の形が見えなくなり、タワーだけが浮いたように写ります。"
+    },
+    {
+     "q": "タワーの展望台にも上ったほうがよいですか？",
+     "a": "展望台からはソウルの街を見渡せますが、当然ながらタワーそのものは見えません。タワーのある景色が好きなら、ホテルの部屋や南山コル韓屋村のほうが満足できます。両方楽しみたい方は、夕方に展望台へ上り、暗くなってから部屋でゆっくり眺めるとよいでしょう。"
+    },
+    {
+     "q": "グランドハイアットは地下鉄だけで行けますか？",
+     "a": "行けないことはありませんが、最寄り駅から急な上り坂が続くので、荷物があるとかなり大変です。空港からは空港バス、街なかからはタクシーを使いましょう。口コミにも、歩いて帰るなら坂を覚悟してという声がありました。食事や買い物に何度も出かけたい方には、明洞のホテルのほうが向いています。"
+    },
+    {
+     "q": "友人3人で泊まれる、眺めのある部屋はありますか？",
+     "a": "L7明洞の「Superior Family Twin Mountain View」は3人まで泊まれます。アンバサダーソウルには、キングベッドとシングルベッドが1台ずつあるナムサンルームがあります。広さで選ぶなら40㎡のアンバサダー、買い物の便利さで選ぶならL7です。3人分の朝食が料金に含まれるかも確認しましょう。"
+    },
+    {
+     "q": "桜の時期はいつ予約すればよいですか？",
+     "a": "日程が決まったら、すぐに予約するのがおすすめです。12月末に調べた時点で、4月3日（土）の料金は、3月の平日のおよそ1.4倍から2倍以上になっていました。キャンセルできるプランで先に部屋を押さえておき、出発前にもう一度料金を見直しましょう。日曜日から木曜日に泊まると安くなることが多いです。"
+    },
+    {
+     "q": "チェックインしたらタワーが見えない部屋でした。どうすればよいですか？",
+     "a": "荷物を広げる前に、すぐフロントへ伝えましょう。予約した部屋名が「Namsan」や「Mountain View」なら、予約画面を見せれば話が早く進みます。空きがあれば、別の階に替えてもらえることがあります。普通の部屋を予約していた場合は、差額を払って変更できるか聞いてみましょう。早い時間に着くほど、選べる部屋は多くなります。遅い時間に着く予定なら、前日までにメッセージでもう一度希望を伝えておくと安心です。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "ja",
+ "translation_of": "seoul-hotels-with-namsan-tower-view",
+ "year": 2026
+}

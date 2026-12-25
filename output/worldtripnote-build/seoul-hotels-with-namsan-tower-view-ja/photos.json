@@ -1,0 +1,267 @@
+{
+ "hotel-voco-seoul-myeongdong": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-hotel-voco-seoul-myeongdong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/582934188.jpg?k=7b1cee67df54741ff92a71cd7240e3c6cb7102cace354353aff1a7959bfefcd7",
+  "alt": "voco ソウル明洞のキングルーム",
+  "credit": "Photo: voco ソウル明洞",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-voco-seoul-myeongdong-g1": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-hotel-voco-seoul-myeongdong-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/614684138.jpg?k=7a44c2256d5291ed56e0e4f2594dd2d8b07487c4ed19560bf6a20d3c05fc81d8",
+  "alt": "voco ソウル明洞 (1)",
+  "credit": "Photo: voco Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-voco-seoul-myeongdong-g2": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-hotel-voco-seoul-myeongdong-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/615721568.jpg?k=e1b141d88c91f0e0b1ebab85c243b24b3197641228ab1db40dab2f07e051a1fb",
+  "alt": "voco ソウル明洞 (2)",
+  "credit": "Photo: voco Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-voco-seoul-myeongdong-g3": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-hotel-voco-seoul-myeongdong-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/624247957.jpg?k=05710b4b1366dd9b3a093e1e299e4736e0bd87ad639c73529a25394c98270809",
+  "alt": "voco ソウル明洞 (3)",
+  "credit": "Photo: voco Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-grand-hyatt-seoul": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-hotel-grand-hyatt-seoul.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/195553913.jpg?k=d48b838ed44d4e938db05087f5252c8dd872bb40342c9ac1118a98eac006ee81",
+  "alt": "窓からNソウルタワーが見えるグランドハイアット ソウルの部屋",
+  "credit": "Photo: グランドハイアット ソウル",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-grand-hyatt-seoul-g1": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-hotel-grand-hyatt-seoul-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/195555213.jpg?k=b68a87090c9092efa4c510d8c463deb3d2ec21fa6dd6083b6496ecdcdc79a8f7",
+  "alt": "グランドハイアット ソウル (1)",
+  "credit": "Photo: Grand Hyatt Seoul",
+  "hotel": true
+ },
+ "hotel-grand-hyatt-seoul-g2": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-hotel-grand-hyatt-seoul-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/168494236.jpg?k=64b57e6004398f2a21fa1d91a1716ce7ee61b1b518f21e896199ade5684d0abc",
+  "alt": "グランドハイアット ソウル (2)",
+  "credit": "Photo: Grand Hyatt Seoul",
+  "hotel": true
+ },
+ "hotel-grand-hyatt-seoul-g3": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-hotel-grand-hyatt-seoul-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/311482139.jpg?k=db4b70f3805e5384e5796b52dd209485b5c411c6b9aab88f9ccffb81c056e0d1",
+  "alt": "グランドハイアット ソウル (3)",
+  "credit": "Photo: Grand Hyatt Seoul",
+  "hotel": true
+ },
+ "hotel-grand-ambassador-seoul-associated-with-pullman": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-hotel-grand-ambassador-seoul-associated-with-pullman.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/340284070.jpg?k=07e21a2c39332eb5378dd590bc6a64ca1a39ba1bf3b1cc02dc398be141b51059",
+  "alt": "ベッドの向こうに南山とタワーが見えるアンバサダーソウルの部屋",
+  "credit": "Photo: アンバサダーソウル プルマンホテル",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-grand-ambassador-seoul-associated-with-pullman-g1": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-hotel-grand-ambassador-seoul-associated-with-pullman-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/340284021.jpg?k=026774dd19316fa0767b5dc7e50f148a7836cd25dcf450cb11745b19c7ce0a9b",
+  "alt": "アンバサダーソウル プルマンホテル (1)",
+  "credit": "Photo: The Ambassador Seoul - A Pullman Hotel",
+  "hotel": true
+ },
+ "hotel-grand-ambassador-seoul-associated-with-pullman-g2": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-hotel-grand-ambassador-seoul-associated-with-pullman-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/494761668.jpg?k=837ba9d541569fa3ca750b97a2217ab22cbb5212ca335b60c0aa6738b121d9d9",
+  "alt": "アンバサダーソウル プルマンホテル (2)",
+  "credit": "Photo: The Ambassador Seoul - A Pullman Hotel",
+  "hotel": true
+ },
+ "hotel-grand-ambassador-seoul-associated-with-pullman-g3": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-hotel-grand-ambassador-seoul-associated-with-pullman-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/391488377.jpg?k=6bbb48b2a3259dc16a260486530c87e9c3721b74b4883a1f4cd0b5dcf1064112",
+  "alt": "アンバサダーソウル プルマンホテル (3)",
+  "credit": "Photo: The Ambassador Seoul - A Pullman Hotel",
+  "hotel": true
+ },
+ "hotel-l7-myeongdong-by-lotte": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-hotel-l7-myeongdong-by-lotte.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/581120178.jpg?k=856a4531e35321a1f22401fe94fcbd5d8e6da38b7dd23d0ea0e06f5aecad03bd",
+  "alt": "南山が見えるL7明洞のツインルーム",
+  "credit": "Photo: L7明洞 by ロッテ",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-l7-myeongdong-by-lotte-g1": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-hotel-l7-myeongdong-by-lotte-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/756009585.jpg?k=4d342a2e884a4980f8d969d2b1cc824f68396f05defaf0ddbd63940e44690cbb",
+  "alt": "L7明洞 by ロッテ (1)",
+  "credit": "Photo: L7 Myeongdong by Lotte",
+  "hotel": true
+ },
+ "hotel-l7-myeongdong-by-lotte-g2": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-hotel-l7-myeongdong-by-lotte-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/533381328.jpg?k=cfab32e92a2caa4611f162448f51178d6cdb80a7bcaf229dfcb7167f264d52a3",
+  "alt": "L7明洞 by ロッテ (2)",
+  "credit": "Photo: L7 Myeongdong by Lotte",
+  "hotel": true
+ },
+ "hotel-l7-myeongdong-by-lotte-g3": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-hotel-l7-myeongdong-by-lotte-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/391030109.jpg?k=85b1f168948fb175c1abfc4ada616085282d1d3c5b5f8d6786057f0b297f87f2",
+  "alt": "L7明洞 by ロッテ (3)",
+  "credit": "Photo: L7 Myeongdong by Lotte",
+  "hotel": true
+ },
+ "hotel-nine-tree-premier-myeongdong": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-hotel-nine-tree-premier-myeongdong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/619114345.jpg?k=201fc2d885b93a84bcba1697fed15a48d1c34440529e5ea71eb1eb040b8a8962",
+  "alt": "南山側に大きな窓があるナインツリー明洞2の部屋",
+  "credit": "Photo: ナインツリー バイ パルナス ソウル明洞2",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-nine-tree-premier-myeongdong-g1": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-hotel-nine-tree-premier-myeongdong-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/619113620.jpg?k=59041aa6799e6ac6b50b7bdc3ce35c38b0b580da08b92a969617f8554a672029",
+  "alt": "ナインツリー バイ パルナス ソウル明洞2 (1)",
+  "credit": "Photo: Nine Tree by Parnas Seoul Myeongdong 2",
+  "hotel": true
+ },
+ "hotel-nine-tree-premier-myeongdong-g2": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-hotel-nine-tree-premier-myeongdong-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/520972622.jpg?k=8d684bc15813232c6bb33d3e2a4cf16e1b0f1e3ba455a72981dc8f0ea25f4502",
+  "alt": "ナインツリー バイ パルナス ソウル明洞2 (2)",
+  "credit": "Photo: Nine Tree by Parnas Seoul Myeongdong 2",
+  "hotel": true
+ },
+ "hotel-nine-tree-premier-myeongdong-g3": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-hotel-nine-tree-premier-myeongdong-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/356641084.jpg?k=3992dbd8895b448f6c970aaef018f227ffba25cd30f3f958c0d8adc17eaca2b1",
+  "alt": "ナインツリー バイ パルナス ソウル明洞2 (3)",
+  "credit": "Photo: Nine Tree by Parnas Seoul Myeongdong 2",
+  "hotel": true
+ },
+ "hotel-hoteldeobotanigseunmyeongdong": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-hotel-hoteldeobotanigseunmyeongdong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/656712739.jpg?k=a492c8c7914fb6b44495d2981a5d1223a2ac45c7099a4de646405d63360e514b",
+  "alt": "ホテル ザ ボタニク 世運明洞のバルコニーつきツインルーム",
+  "credit": "Photo: ホテル ザ ボタニク 世運明洞",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-hoteldeobotanigseunmyeongdong-g1": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-hotel-hoteldeobotanigseunmyeongdong-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/637706516.jpg?k=1f64fc2ddfbc0817d3563d286f96cddd38c3d69d7807b9af76171c4a2d500854",
+  "alt": "ホテル ザ ボタニク 世運明洞 (1)",
+  "credit": "Photo: Hotel The Botanik Sewoon Myeongdong",
+  "hotel": true
+ },
+ "hotel-hoteldeobotanigseunmyeongdong-g2": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-hotel-hoteldeobotanigseunmyeongdong-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/913761481.jpg?k=207d3c0b9a02c2e780d8dd907d361dc42b2bd39ccfb5045339c0abadb5b158ea",
+  "alt": "ホテル ザ ボタニク 世運明洞 (2)",
+  "credit": "Photo: Hotel The Botanik Sewoon Myeongdong",
+  "hotel": true
+ },
+ "hotel-hoteldeobotanigseunmyeongdong-g3": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-hotel-hoteldeobotanigseunmyeongdong-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/632412986.jpg?k=eb32d482175bfc4506b9de4551b56f70e535a6333a618fea7701197efdcea74f",
+  "alt": "ホテル ザ ボタニク 世運明洞 (3)",
+  "credit": "Photo: Hotel The Botanik Sewoon Myeongdong",
+  "hotel": true
+ },
+ "hotel-myeongdong-guesthouse-como": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-hotel-myeongdong-guesthouse-como.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/674733037.jpg?k=4480c898a9720c8c8f764e4651c02115819752f39f50f105acafec134175e6a3",
+  "alt": "ホテル マーガレット ソウルの小さくて温かみのある部屋",
+  "credit": "Photo: ホテル マーガレット ソウル",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-myeongdong-guesthouse-como-g1": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-hotel-myeongdong-guesthouse-como-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/674735266.jpg?k=794d0d8bf77c80533e8fd0f0c169fba8823ae55f3979f34a22d6700a3b616d10",
+  "alt": "ホテル マーガレット ソウル (1)",
+  "credit": "Photo: Hotel Marguerite Seoul",
+  "hotel": true
+ },
+ "hotel-myeongdong-guesthouse-como-g2": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-hotel-myeongdong-guesthouse-como-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/673441181.jpg?k=53650fd57270943e96449b1bcc695bd5245876f56fc8e981fcd1e9db492929fe",
+  "alt": "ホテル マーガレット ソウル (2)",
+  "credit": "Photo: Hotel Marguerite Seoul",
+  "hotel": true
+ },
+ "hotel-myeongdong-guesthouse-como-g3": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-hotel-myeongdong-guesthouse-como-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/673433262.jpg?k=b27a6ffcee07c5e72eedf291ca256210a3cad0ab80fc2c4538f49b55ac43be39",
+  "alt": "ホテル マーガレット ソウル (3)",
+  "credit": "Photo: Hotel Marguerite Seoul",
+  "hotel": true
+ },
+ "featured": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-featured-195553913.webp",
+  "query": "",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/195553913.jpg?k=d48b838ed44d4e938db05087f5252c8dd872bb40342c9ac1118a98eac006ee81",
+  "alt": "窓からNソウルタワーが見えるグランドハイアット ソウルの部屋",
+  "credit": "Photo: Grand Hyatt Seoul",
+  "source": "chosen",
+  "title": "窓からNソウルタワーが見えるグランドハイアット ソウルの部屋",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-n": {
+  "file": "seoul-hotels-with-namsan-tower-view-ja-img-n.webp",
+  "query": "N서울타워|남산서울타워",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/28/4151828_image2_1.jpg",
+  "alt": "南山のNソウルタワーの横に並ぶ愛の南京錠と、ソウルの街並み",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+  "link": "",
+  "license": "KOGL Type1",
+  "modifiable": true,
+  "source": "kto-tour",
+  "title": "남산서울타워"
+ }
+}

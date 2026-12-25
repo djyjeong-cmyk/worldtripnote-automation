@@ -473,14 +473,19 @@
    "category": "stay",
    "angle": "Which room type really faces the tower",
    "tier": "money",
-   "status": "queued",
-   "needs": "chrome (Booking facts)",
+   "status": "published",
    "priority": "longtail-2026-12-24",
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown. Phrases: seoul hotel with namsan tower view",
     "serp": "1 free-platform blog, 1 newspaper, hotel sites; OTAs 3",
     "checked": "2026-12-24"
-   }
+   },
+   "date": "2027-01-01",
+   "post_ids": [
+    1530,
+    1531,
+    1532
+   ]
   },
   {
    "keyword": "gangnam or myeongdong to stay",

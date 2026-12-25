@@ -1,0 +1,580 @@
+{
+ "site": "japanstaypicks",
+ "slug": "luxury-ryokan-kyushu-zh-tw",
+ "title": "九州奢華溫泉旅館推薦7間｜7大溫泉區各選一間，房價與交通比較【2027】",
+ "type": "hotel-list",
+ "category": "stay",
+ "keyword": "九州 溫泉旅館 推薦 奢華",
+ "checked": "2026-12-25",
+ "agoda_city": "ureshino-jp",
+ "excerpt": "九州奢華溫泉旅館推薦：7個溫泉區各選一間最好的，比較客房是否有真正的溫泉、怎麼搭電車去，以及兩人含餐房價。",
+ "summary": [
+  "綜合首選：嬉野八十八（Ureshino Yadoya）（評分9.4），每間客房都有溫泉，兩人含兩餐US$477起，從福岡約70分鐘。",
+  "CP值首選：霧島別邸 竹千代（Takechiyo）（9.5），有露天浴池的客房含兩餐US$437起。",
+  "7個地區裡有5個搭電車就能輕鬆到達，高千穗建議開車。"
+ ],
+ "cta": {
+  "label": "比較由布院的溫泉旅館",
+  "search": "Yufuin",
+  "button": "查看由布院的旅館",
+  "note": "週六的客房最先訂完，常常要提前好幾個月。"
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/594953409.jpg?k=b6a21ec5a1e4c659773c4e902c8e6455dd4cb0111d493a9deb0c1b42b9cbdc04",
+  "alt": "竹千代霧島別邸客房庭園裡的私人露天浴池",
+  "credit": "Photo: Takechiyo Kirishima Bettei"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>九州奢華溫泉旅館，最適合大多數人的是嬉野八十八（Ureshino Yadoya）（評分9.4）：每間客房都有自己的溫泉，含晚餐和早餐，從福岡搭電車約70分鐘就到。</strong>兩人US$477起。想用最低的價格住有露天浴池的客房，選霧島別邸 竹千代（Takechiyo）（9.5），含兩餐US$437起。想體驗由布院的傳統旅館，選由布院 旅亭田乃倉（Tanokura）（9.4），US$483起。"
+  },
+  {
+   "t": "p",
+   "text": "九州很大，好旅館也不集中在同一個地方，而是分散在7個溫泉區，有些地區之間要花上半天。所以第一個問題不是「住哪間」，而是「哪一區順路」。因此我們每一區只選一間。下面整理了交通方式、客房浴池裡到底是什麼水，還有兩個人要付多少錢。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "我們怎麼選",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "沒時間看完？九州奢華溫泉旅館推薦",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "綜合首選，福岡出發方便",
+     "hotel": "嬉野八十八（Ureshino Yadoya）"
+    },
+    {
+     "icon": "💰",
+     "label": "CP值首選，有露天浴池",
+     "hotel": "霧島別邸 竹千代（Takechiyo）"
+    },
+    {
+     "icon": "🏯",
+     "label": "傳統旅館首選，由布院",
+     "hotel": "由布院 旅亭田乃倉（Tanokura）"
+    },
+    {
+     "icon": "🌊",
+     "label": "海景首選，別府",
+     "hotel": "別府 AMANE Resort Gahama"
+    },
+    {
+     "icon": "✨",
+     "label": "服務首選，高千穗",
+     "hotel": "高千穗 旅館神仙（Shinsen）"
+    },
+    {
+     "icon": "🌋",
+     "label": "火山溫泉首選",
+     "hotel": "雲仙宮崎旅館（Miyazaki Ryokan）"
+    },
+    {
+     "icon": "🏖️",
+     "label": "砂浴首選",
+     "hotel": "指宿白水館（Hakusuikan）"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "還是不知道選哪間？",
+   "text": "住福岡或長崎：選嬉野八十八。本來就要去由布院和別府：選田乃倉。從鹿兒島進出：選竹千代。會開車：選神仙。"
+  },
+  {
+   "t": "h2",
+   "text": "7間九州奢華溫泉旅館一覽"
+  },
+  {
+   "t": "p",
+   "text": "點選名稱，就能查看你入住日期的即時房價。"
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "九州",
+   "hotels": "all",
+   "lat": 32.35,
+   "lng": 130.75,
+   "zoom": "8",
+   "height": "480",
+   "lead": "兩間在西邊，三間在東邊，兩間在最南邊："
+  },
+  {
+   "t": "h2",
+   "text": "哪個地區適合你？"
+  },
+  {
+   "t": "p",
+   "text": "先看你的路線。溫泉旅館最好就在順路的地方，15:00到，晚餐前就能先泡湯。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>地區</th><th>交通方式</th><th>適合搭配</th></tr></thead><tbody><tr><td><strong>嬉野</strong></td><td>從博多搭電車約1小時10分，在武雄溫泉站同月台轉車</td><td>福岡、長崎</td></tr><tr><td><strong>由布院</strong></td><td>從博多搭「由布院之森」約2小時15分，全車對號座</td><td>福岡、別府</td></tr><tr><td><strong>別府</strong></td><td>從博多搭JR Sonic約2小時，再搭計程車15分鐘</td><td>福岡、大分機場</td></tr><tr><td><strong>高千穗</strong></td><td>從熊本開車1小時多。直達巴士約3小時，一天只有一班</td><td>熊本、阿蘇山</td></tr><tr><td><strong>雲仙</strong></td><td>從諫早站搭巴士約80分鐘</td><td>長崎</td></tr><tr><td><strong>霧島</strong></td><td>搭電車到霧島神宮站，事先預約就有旅館接送</td><td>鹿兒島</td></tr><tr><td><strong>指宿</strong></td><td>從鹿兒島中央站搭觀光特急約50分鐘，再搭免費接駁車</td><td>鹿兒島</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "<strong>不開車的話，</strong>選嬉野、由布院、別府、霧島或指宿。雲仙也可以，但要先查好巴士時間。高千穗不開車也能到，只是會花掉大半天。"
+  },
+  {
+   "t": "p",
+   "text": "這裡沒有放黑川溫泉。黑川是九州最有氣氛的小溫泉鄉，值得單獨介紹，請看<a href=\"https://japanstaypicks.com/zh-tw/kurokawa-onsen-ryokan/\">黑川溫泉旅館推薦</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "客房裡有自己的溫泉嗎？"
+  },
+  {
+   "t": "p",
+   "text": "不要只看「奢華」兩個字。這7間裡有3間也賣沒有私人溫泉的客房，不仔細看說明不會發現。下面是旅館和訂房網站的說明："
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>旅館</th><th>客房浴池</th><th>是溫泉嗎？</th></tr></thead><tbody><tr><td>嬉野八十八</td><td><strong>全部36間</strong></td><td>是，源泉放流</td></tr><tr><td>田乃倉</td><td><strong>全部11間</strong>，其中5間還有露天浴池</td><td>是，源泉放流</td></tr><tr><td>Gahama</td><td><strong>全部客房</strong></td><td>是</td></tr><tr><td>竹千代</td><td>房名有「Open-Air Bath」的客房</td><td>旅館有自家放流溫泉，客房請先詢問</td></tr><tr><td>神仙</td><td>大部分有露天浴池，其他是檜木浴池</td><td>沒有寫明，可能是一般熱水</td></tr><tr><td>宮崎旅館</td><td>只有套房有，其他只有淋浴間</td><td>套房是溫泉</td></tr><tr><td>白水館</td><td>只有少數特別客房</td><td>重點是超大的大浴場</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "付這個價格，前5間就選有私人浴池的客房。宮崎旅館和白水館的大浴場很棒，住一般客房就夠了。"
+  },
+  {
+   "t": "h2",
+   "text": "九州奢華溫泉旅館一晚多少錢？"
+  },
+  {
+   "t": "p",
+   "text": "兩人一晚大約US$390到690，大多含晚餐和早餐，通常比箱根或京都便宜。下表是2026年12月25日在Booking.com查到的兩人最低價，已含稅："
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>旅館</th><th>3月9日（二）</th><th>3月13日（六）</th><th>4月13日（二）</th><th>餐點</th></tr></thead><tbody><tr><td>嬉野八十八</td><td>US$477</td><td>US$571</td><td>US$488</td><td>晚餐、早餐</td></tr><tr><td>竹千代，有露天浴池</td><td>US$437</td><td>US$517</td><td>US$437</td><td>晚餐、早餐</td></tr><tr><td>田乃倉</td><td>US$483</td><td>US$483</td><td>客滿</td><td>晚餐、早餐</td></tr><tr><td>Gahama</td><td>US$516</td><td>US$498</td><td>US$445</td><td>早餐</td></tr><tr><td>神仙</td><td>US$631</td><td>客滿</td><td>US$631</td><td>晚餐、早餐</td></tr><tr><td>宮崎旅館</td><td>US$451</td><td>US$412</td><td>US$387</td><td>晚餐、早餐</td></tr><tr><td>白水館</td><td>US$503</td><td>客滿</td><td>US$503</td><td>晚餐、早餐</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "看週六那一欄：入住11週前，7間裡就有2間沒房了。小旅館的好房間不會越晚越便宜，只會先被訂走。這7間都可以免費取消，有的到入住3天前，有的只到3週前，所以早點訂也不用擔心。"
+  },
+  {
+   "t": "h2",
+   "text": "綜合首選：從福岡去最方便"
+  },
+  {
+   "t": "hotel",
+   "badge": "綜合首選",
+   "booking": "ureshino-yadoya",
+   "price": "$$$$",
+   "rating": "9.4",
+   "highlight": "110則評論；舒適度9.9、CP值9.0",
+   "area": "嬉野溫泉，離車站約2公里",
+   "reasons": [
+    "每間客房都有溫泉",
+    "從博多搭電車約70分鐘",
+    "客房45平方公尺起"
+   ],
+   "name": "嬉野八十八（Ureshino Yadoya）",
+   "hcid": 9752364,
+   "lat": 33.0970366,
+   "lng": 129.9799112,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/496587108.jpg?k=28163f04487de0a08b6341efc0e1e8e3db664315e9b2f537de2ee37ca958aee0",
+   "photo_alt": "嬉野八十八明亮的客房，有低床和庭園露台",
+   "agoda": "https://www.agoda.com/ureshino-yadoya/hotel/ureshino-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/496589155.jpg?k=a856c1ec5bab21d900fb02d9e04d3f4f0a1984fd83b49d6e6c55188e429ada77",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/497308109.jpg?k=674cd6d854ded08e8b10004361ba918379e3473bb3971f61cf79a538e3161eba",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/496587284.jpg?k=89bad6350f09609706569b92e26fa3e79384f70b25ad517e53687b3e1bbea9fa"
+   ],
+   "name_en": "Ureshino Yadoya"
+  },
+  {
+   "t": "p",
+   "text": "嬉野這個小鎮有兩樣東西最有名：綠茶，還有泡完皮膚很滑的「美肌之湯」。這間旅館兩樣都有。先在房間用專門的茶具泡茶，再到庭園旁的石造浴池泡湯。建築很新，客房很大，睡的是真正的床。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>舒適度有9.9分，住客說工作人員很開朗，英文也很好。晚餐是固定的日式套餐，大約要吃兩個小時，有不吃的東西請先說。鎮上很安靜，晚上沒什麼可逛。12歲以上算成人價。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>45平方公尺的「Junior Deluxe」，含兩餐US$477。「Comfort Deluxe with Semi-Open-Air Bath」有69平方公尺，多US$92。日本訂房網站寫有免費車站接送，訂房時記得詢問。"
+  },
+  {
+   "t": "take",
+   "text": "適合想住一晚完美的溫泉旅館，又不想交通太複雜的人。"
+  },
+  {
+   "t": "h2",
+   "text": "CP值首選：有私人露天浴池"
+  },
+  {
+   "t": "hotel",
+   "badge": "CP值首選",
+   "booking": "liao-ting-lu-guan-zhu-qian-dai-wu-dao-bie-di",
+   "price": "$$$",
+   "rating": "9.5",
+   "highlight": "91則評論；工作人員9.8",
+   "area": "霧島，靠近霧島神宮",
+   "reasons": [
+    "有露天浴池的客房US$437起",
+    "預約就有車站接送",
+    "約10道菜的晚餐"
+   ],
+   "name": "霧島別邸 竹千代（Takechiyo）",
+   "hcid": 12583378,
+   "lat": 31.8495294,
+   "lng": 130.8664741,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/594953409.jpg?k=b6a21ec5a1e4c659773c4e902c8e6455dd4cb0111d493a9deb0c1b42b9cbdc04",
+   "photo_alt": "竹千代霧島別邸客房庭園裡的私人露天浴池",
+   "agoda": "https://www.agoda.com/ryokan-takechiyo-kirishima-bettei/hotel/kirishima-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/624595082.jpg?k=cbdefb922ce887ac255ebe124845e6d2f5b00342802313d50ed42588da2f995d",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/588245454.jpg?k=8a1b5a67310983f7b9b1528520661f69ed107122c4610966d5080994c2684dd8",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/586125101.jpg?k=d1f28fed5b2edb8e667652d3dede211b97e99a16f0c8286cdf72b1a498883109"
+   ],
+   "name_en": "Takechiyo Kirishima Bettei"
+  },
+  {
+   "t": "p",
+   "text": "這就是大家想像中的日本旅館：榻榻米、紙門後面的小庭園，庭園裡還有只屬於你的浴池。紅色和金色的霧島神宮就在附近的森林裡。旅館在鹿兒島北邊的山上，晚上非常安靜。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>工作人員有9.8分，有住客連續兩年都來。晚餐約有10道菜。比較弱的是設備，有住客說浴池的水溫不好調。公車班次少，不開車的話，大部分時間會待在旅館裡。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Kanmizuki」或「Fukunotake」，都有露天浴池，含兩餐US$437。便宜一點的「Miku」和「Yuukaze」US$368，沒有露天浴池。每間客房都有兩張床。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>接送方式：</strong>霧島神宮站大約14:30到18:00之間可以接，最多4人。從機場的話，搭巴士到丸尾站，旅館再來接。兩種都要在出發前預約。"
+  },
+  {
+   "t": "take",
+   "text": "適合最想要私人露天浴池的人。"
+  },
+  {
+   "t": "h2",
+   "text": "傳統旅館首選：由布院"
+  },
+  {
+   "t": "hotel",
+   "badge": "傳統旅館首選",
+   "booking": "ryotei-tanokura",
+   "price": "$$$$",
+   "rating": "9.4",
+   "highlight": "144則評論；工作人員9.9",
+   "area": "由布院，河邊，靠近金鱗湖",
+   "reasons": [
+    "只有11間客房，全部有溫泉",
+    "走路就能到金鱗湖和商店街",
+    "專人送上晚餐"
+   ],
+   "name": "由布院 旅亭田乃倉（Tanokura）",
+   "hcid": 640844,
+   "lat": 33.266194,
+   "lng": 131.367198,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/20213979.jpg?k=67d73be0e3a186f5f48e76be5d9a7321eee467e2d56c3298336a8dcaae14aaf7",
+   "photo_alt": "由布院旅亭田乃倉有屋頂的木製私人露天浴池",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/73157145.jpg?k=3cef81f651b009ae1d61adbc307302c709653487c0ca72043e4e4b3fc33cf4a6",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/20213399.jpg?k=008f0de73f59d6b7d2a609fb81f049d75ebfdb08d262cb003e98d8c90da944e1",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/20213274.jpg?k=0a02b7e65493320a9778b8b9507b592bac4b0df961b37104d48ac4ca119fc003"
+   ],
+   "name_en": "Ryotei Tanokura"
+  },
+  {
+   "t": "p",
+   "text": "由布院到下午四點左右都擠滿一日遊的旅客。等他們離開，整個小鎮就是住宿客人的。住田乃倉，早餐前就能走到金鱗湖，運氣好會看到湖面上的晨霧。旅館裡是深色木頭、庭園小徑和燈籠。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>工作人員9.9分，在Booking.com上幾乎是最高分，地點也有9.5分。建築不算新，但維護得很好。CP值是8.4分。大門23:00關閉，18:00以後才到要先通知。有刺青的客人可能不能進大浴場。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Japanese-Style Standard Room」含兩餐US$483，有室內溫泉，僅限成人入住。有露天浴池的客房US$686起。旅館可以到由布院站接送，車程約10分鐘。"
+  },
+  {
+   "t": "take",
+   "text": "適合第一次住溫泉旅館，想感受老日本的人。"
+  },
+  {
+   "t": "p",
+   "text": "還在猶豫要住哪裡，先看<a href=\"https://japanstaypicks.com/zh-tw/beppu-or-yufuin/\">別府還是由布院</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "海景首選：別府"
+  },
+  {
+   "t": "hotel",
+   "badge": "海景首選",
+   "booking": "gahama-terrace",
+   "price": "$$$$",
+   "rating": "9.3",
+   "highlight": "288則評論；舒適度9.7、設施9.6",
+   "area": "別府海邊，從車站搭計程車15分鐘",
+   "reasons": [
+    "每間客房都有溫泉",
+    "客房80平方公尺起",
+    "海景大浴場、桑拿和泳池"
+   ],
+   "name": "別府 AMANE Resort Gahama",
+   "hcid": 1808765,
+   "lat": 33.316084,
+   "lng": 131.500597,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/70469957.jpg?k=47a3e1174e45a35ce3a1a7030d98a3c95d28fb3a0b995c1cc8db6def5aacebc0",
+   "photo_alt": "別府AMANE Resort Gahama看得到海的暖色調客廳",
+   "agoda": "https://www.agoda.com/amane-resort-gahama/hotel/beppu-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/70975785.jpg?k=0cc313acf966731846fb598f036bfa909137cde3e5e8fea17fdba1f985db6809",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/77323793.jpg?k=c51c581c95f0ca946270982350238bc272012ffb2a64751cfb0c99a538fae895",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/77323679.jpg?k=d199befadb19dc4302a4d91784996b39ebb87f3d306f8f5da1495816867f1660"
+   ],
+   "name_en": "AMANE Resort Gahama"
+  },
+  {
+   "t": "p",
+   "text": "Gahama一半是旅館，一半是度假村。松樹下的低矮建築裡只有31間客房，大得像一間公寓。走路兩分鐘就是姊妹飯店Seikai，也可以去那邊泡大浴場，池水看起來像跟海連在一起。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客最喜歡寬敞的空間、海景和餐點，也有人稱讚素食晚餐。不過這個價格只含早餐，跟其他間比較時要把晚餐算進去。位置離市中心有點遠，晚上去市區吃飯要搭計程車。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>80平方公尺的「Maisonette with Open-Air Bath and Sea View」。我們查的週二是US$516，跟沒有海景的客房一樣，所以先看這一種。有私人泳池的客房是US$812。"
+  },
+  {
+   "t": "take",
+   "text": "適合想要大空間、好風景，晚餐也想自己選的人。"
+  },
+  {
+   "t": "p",
+   "text": "想看別府的其他旅館，請看<a href=\"https://japanstaypicks.com/zh-tw/beppu-ryokan-with-private-onsen/\">別府私人溫泉旅館推薦</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "服務首選：高千穗"
+  },
+  {
+   "t": "hotel",
+   "badge": "服務首選",
+   "booking": "ryokan-shinsen",
+   "price": "$$$$$",
+   "rating": "9.6",
+   "highlight": "174則評論；清潔度9.9、工作人員9.9",
+   "area": "高千穗，從巴士中心走路約15分鐘",
+   "reasons": [
+    "7間裡評分最高的一間",
+    "有庭園和露天浴池的獨棟客房",
+    "靠近高千穗峽"
+   ],
+   "name": "高千穗 旅館神仙（Shinsen）",
+   "hcid": 442609,
+   "lat": 32.707582,
+   "lng": 131.306963,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/31432751.jpg?k=c2ec26b9a9bec76c41f968ea8f276f9ddfb8677a8fd47b0948e257c2d7a26afd",
+   "photo_alt": "高千穗旅館神仙庭園裡的私人露天浴池",
+   "agoda": "https://www.agoda.com/ryokan-shinsen_2/hotel/takachiho-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/31432740.jpg?k=41aaad5380521b2199b5e89f0ac50c64ef2d01e09b21f80e3922e472a41ad1d5",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/31432741.jpg?k=62e88bd549dfa4bad6877ebbac4ae9383ffc9d55c8e5dc80d12d84513c42b3a3",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/31432737.jpg?k=f0afc75c4b951630526fab6aaa0d15c942703db1d5e7facc44951165be6a6308"
+   ],
+   "name_en": "Ryokan Shinsen"
+  },
+  {
+   "t": "p",
+   "text": "高千穗是日本神話的故鄉：深深的峽谷和瀑布、森林裡的神社，還有晚上戴著面具跳的神樂。神仙是圍繞著庭園的幾棟木造小屋。有住客說，他們搭船快遲到時，老闆娘直接開車送他們去。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>清潔度、舒適度和工作人員都是9.9分，連CP值也有9.2分，幾乎找不到負評。不過高千穗不是溫泉鄉，旅館也沒有寫明浴池是不是溫泉。來這裡是為了房子、餐點和峽谷，不是為了泉質。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Japanese-Style Room with Open-Air Bath」含兩餐US$631。獨棟客房US$884起，有沙發和庭園，空間大一倍以上。晚餐至少要在3天前預約。"
+  },
+  {
+   "t": "take",
+   "text": "適合會開車，想感受九州最好服務的人。"
+  },
+  {
+   "t": "h2",
+   "text": "火山溫泉首選：雲仙"
+  },
+  {
+   "t": "hotel",
+   "badge": "火山溫泉首選",
+   "booking": "unzen-miyazaki-ryokan",
+   "price": "$$$$",
+   "rating": "9.6",
+   "highlight": "88則評論；地點9.8、清潔度9.8",
+   "area": "雲仙溫泉，走路5分鐘到雲仙地獄",
+   "reasons": [
+    "乳白色的硫磺泉",
+    "2022年12月重建後重新開幕",
+    "走路就能到冒著白煙的雲仙地獄"
+   ],
+   "name": "雲仙宮崎旅館（Miyazaki Ryokan）",
+   "hcid": 677889,
+   "lat": 32.738208,
+   "lng": 130.263707,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/448748921.jpg?k=b42d11581da291e799a7b9917f5fd29cd7b5b0e4a4c90b6f9b5a4f2fb029b24f",
+   "photo_alt": "雲仙宮崎旅館的露台和兩張椅子，前面是秋天的山",
+   "agoda": "https://www.agoda.com/unzen-miyazaki-ryokan/hotel/unzen-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/406266193.jpg?k=018fae65c790309805aeb312e1b1a42b0ada9c253e1d7800be7fed76d1f7be15",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/448748153.jpg?k=12f74cff5cb503724f6c79aa135db33dfe86cf0afaccaaebf9ecb48c4a124c06",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/448746414.jpg?k=ff8a10155c99b2784842f47153704b9d00039c11c3d32564b8b5c54b12b7f8f9"
+   ],
+   "name_en": "Unzen Miyazaki Ryokan"
+  },
+  {
+   "t": "p",
+   "text": "在雲仙，小鎮中間的地面就會冒出白煙，還有濃濃的火山味，旅館就在旁邊。幾年前才重建，所以有歷史悠久的溫泉，也有現代的建築：大片窗戶、沉穩的大廳和日式庭園。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>餐點、客房和親切的工作人員最受好評。一對70多歲的夫妻說，從公車站走過來很近、很輕鬆。有住客白天每隔幾分鐘會聽到幫浦的聲音，晚上就沒有了。工作人員英文不多，常用翻譯機溝通。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>42平方公尺的「Twin Room with Mountain View」，含兩餐US$387到451。房內只有淋浴間，泡湯要去大浴場。想要私人溫泉，就要訂US$786的「Suite」。7歲以上算成人價，免費取消到入住3週前。"
+  },
+  {
+   "t": "take",
+   "text": "適合行程在長崎和熊本之間，喜歡濃郁硫磺泉的人。"
+  },
+  {
+   "t": "h2",
+   "text": "砂浴首選：指宿"
+  },
+  {
+   "t": "hotel",
+   "badge": "砂浴首選",
+   "booking": "hakusuikan",
+   "price": "$$$$",
+   "rating": "9.3",
+   "highlight": "62則評論；清潔度9.7、設施9.6",
+   "area": "指宿海邊，離車站10分鐘",
+   "reasons": [
+    "飯店裡就能體驗砂浴",
+    "超大的復古風大浴場",
+    "指宿站免費接駁車"
+   ],
+   "name": "指宿白水館（Hakusuikan）",
+   "hcid": 391477,
+   "lat": 31.253786,
+   "lng": 130.655377,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/18885419.jpg?k=c98a553ba312ccd2d4c3e902a8668213c9be1bd2ee5230b697b7beee3747d1b6",
+   "photo_alt": "指宿白水館的弧形海景窗和椅子",
+   "agoda": "https://www.agoda.com/ibusuki-hakusuikan/hotel/kagoshima-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/14458120.jpg?k=05698a5ff461f17b75f24c6971ed102205e4a4db56080afa5001437e1af24dac",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/17965018.jpg?k=cc15337ce136ec21d498fb02a94b7e0130d46b76192b195091bb2d361dfbd8a7",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/15294622.jpg?k=9bfde055d4616d16d46f0921605750378a9d2ca8df5ea2c6cc7b05f69b10746e"
+   ],
+   "name_en": "Ibusuki Hakusuikan"
+  },
+  {
+   "t": "p",
+   "text": "在指宿，你穿著浴衣躺下，工作人員會用熱熱的黑砂把你蓋起來。大約10分鐘就全身冒汗，沖完澡非常舒服。住白水館，在館內就能體驗，住客價1,540日圓。之後再去大浴場，裡面像是時代劇裡的小鎮。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客最喜歡海邊的庭園和超大的浴場。這裡是大型度假旅館，不是小旅館，館內要走的路很長，有住客提醒腳不方便的人要注意。10:00就要退房，比較早。有刺青的客人可能不能進大浴場。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>84平方公尺的「Superior Room with Tatami Area」，有兩張床，含兩餐US$503。免費接駁車15:15從車站出發，沒搭到的話，計程車約10分鐘。"
+  },
+  {
+   "t": "take",
+   "text": "適合想體驗箱根沒有的東西的人。"
+  },
+  {
+   "t": "h2",
+   "text": "訂房前要知道的事"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>旅館</th><th>入住和退房</th><th>兒童</th><th>刺青能進大浴場嗎</th></tr></thead><tbody><tr><td>嬉野八十八</td><td>15:00到17:00，11:00退房</td><td>可以；12歲起算成人價</td><td>可能不行</td></tr><tr><td>竹千代</td><td>15:00到19:00，11:00退房</td><td>可以</td><td>可能不行</td></tr><tr><td>田乃倉</td><td>15:00到18:00，11:00退房</td><td>只有部分客房可以</td><td>可能不行</td></tr><tr><td>Gahama</td><td>15:00起，11:00退房</td><td>可以</td><td>沒有寫明，請先詢問</td></tr><tr><td>神仙</td><td>14:00到19:00，11:00退房</td><td>可以；6歲起請先詢問價格</td><td>沒有寫明，請先詢問</td></tr><tr><td>宮崎旅館</td><td>15:00到18:00，11:00退房</td><td>可以；7歲起算成人價</td><td>可能不行</td></tr><tr><td>白水館</td><td>15:00到20:00，10:00退房</td><td>可以；要先告知</td><td>可能不行</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>有刺青的話，</strong>訂有私人浴池的客房，就不用擔心被拒絕。",
+    "<strong>要準時到。</strong>宮崎旅館規定19:00前入住才有晚餐，沒趕上也不退費。",
+    "<strong>飲食需求早點說。</strong>吃素或會過敏的話，神仙希望至少在3天前告知。",
+    "<strong>準備一點現金付入湯稅。</strong>別府和由布院通常每人每晚250日圓。2027年6月1日起，大分縣還會加收100到2,000日圓的住宿稅。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "5天住兩晚溫泉旅館的行程"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>北九州，不開車：</strong>福岡住2晚，嬉野、由布院、別府各住1晚。從嬉野到由布院要先回博多，但全程都能搭電車。",
+    "<strong>南九州，不開車：</strong>鹿兒島住2晚，霧島、指宿各住1晚，最後從鹿兒島中央站搭新幹線。",
+    "<strong>中九州，開車：</strong>熊本、阿蘇山，高千穗和黑川各住1晚。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "地圖上看起來很近，但行程短的話，不要把北邊和南邊排在一起。市區的住宿可以參考<a href=\"https://japanstaypicks.com/zh-tw/where-to-stay-in-fukuoka/\">福岡住宿推薦</a>。"
+  },
+  {
+   "t": "faq",
+   "title": "九州奢華溫泉旅館：常見問題",
+   "items": [
+    {
+     "q": "九州最推薦的奢華溫泉旅館是哪間？",
+     "a": "大多數行程選嬉野八十八（Ureshino Yadoya）。每間客房都有溫泉，含晚餐和早餐，從福岡搭電車約70分鐘。高千穗 旅館神仙（Shinsen）評分最高，但最好開車去。"
+    },
+    {
+     "q": "九州奢華溫泉旅館一晚多少錢？",
+     "a": "兩人約US$390到690，大多含晚餐和早餐。有私人露天浴池的客房，霧島別邸 竹千代（Takechiyo）US$437起。"
+    },
+    {
+     "q": "九州哪些溫泉不用開車？",
+     "a": "從福岡搭電車可以到嬉野、由布院和別府，從鹿兒島搭電車可以到霧島和指宿。高千穗還是開車方便很多。"
+    },
+    {
+     "q": "由布院和黑川溫泉選哪個？",
+     "a": "由布院搭電車就能到，商店和咖啡廳也多。黑川比較小、比較安靜，要搭巴士或開車去。"
+    },
+    {
+     "q": "九州哪些旅館客房有私人溫泉？",
+     "a": "嬉野八十八、田乃倉和Gahama每間客房都有溫泉。宮崎旅館只有套房有。"
+    },
+    {
+     "q": "什麼時候去最好？",
+     "a": "3月和4月天氣舒服，11月有紅葉。6月和7月雨多又悶熱。冬天最適合泡湯，雲仙還有機會看到雪。"
+    },
+    {
+     "q": "行程可能會變，怎麼訂比較安心？",
+     "a": "先訂可以免費取消的方案，並記下期限。以3月9日入住為例，白水館到3月6日、田乃倉和竹千代到3月2日、Gahama和嬉野八十八到2月23日、宮崎旅館到2月16日。小旅館週六最先客滿，日期確定後就先訂。"
+    },
+    {
+     "q": "第一次住溫泉旅館，要注意什麼？",
+     "a": "晚餐時間通常固定，最好18:00前就到旅館。進大浴場前要先洗澡，也不能穿泳衣。不習慣跟別人一起泡湯的話，選客房有溫泉的旅館最自在。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "zh-tw",
+ "translation_of": "luxury-ryokan-kyushu",
+ "year": 2026
+}

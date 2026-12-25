@@ -1,0 +1,255 @@
+{
+ "hotel-ureshino-yadoya": {
+  "file": "luxury-ryokan-kyushu-hotel-ureshino-yadoya.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/496587108.jpg?k=28163f04487de0a08b6341efc0e1e8e3db664315e9b2f537de2ee37ca958aee0",
+  "alt": "A bright room with low beds and a garden terrace at Ureshino Yadoya",
+  "credit": "Photo: Ureshino Yadoya",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-ureshino-yadoya-g1": {
+  "file": "luxury-ryokan-kyushu-hotel-ureshino-yadoya-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/496589155.jpg?k=a856c1ec5bab21d900fb02d9e04d3f4f0a1984fd83b49d6e6c55188e429ada77",
+  "alt": "Ureshino Yadoya (1)",
+  "credit": "Photo: Ureshino Yadoya",
+  "hotel": true
+ },
+ "hotel-ureshino-yadoya-g2": {
+  "file": "luxury-ryokan-kyushu-hotel-ureshino-yadoya-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/497308109.jpg?k=674cd6d854ded08e8b10004361ba918379e3473bb3971f61cf79a538e3161eba",
+  "alt": "Ureshino Yadoya (2)",
+  "credit": "Photo: Ureshino Yadoya",
+  "hotel": true
+ },
+ "hotel-ureshino-yadoya-g3": {
+  "file": "luxury-ryokan-kyushu-hotel-ureshino-yadoya-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/496587284.jpg?k=89bad6350f09609706569b92e26fa3e79384f70b25ad517e53687b3e1bbea9fa",
+  "alt": "Ureshino Yadoya (3)",
+  "credit": "Photo: Ureshino Yadoya",
+  "hotel": true
+ },
+ "hotel-liao-ting-lu-guan-zhu-qian-dai-wu-dao-bie-di": {
+  "file": "luxury-ryokan-kyushu-hotel-liao-ting-lu-guan-zhu-qian-dai-wu-dao-bie-di.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/594953409.jpg?k=b6a21ec5a1e4c659773c4e902c8e6455dd4cb0111d493a9deb0c1b42b9cbdc04",
+  "alt": "A private open-air bath in the garden of a room at Takechiyo Kirishima Bettei",
+  "credit": "Photo: Takechiyo Kirishima Bettei",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-liao-ting-lu-guan-zhu-qian-dai-wu-dao-bie-di-g1": {
+  "file": "luxury-ryokan-kyushu-hotel-liao-ting-lu-guan-zhu-qian-dai-wu-dao-bie-di-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/624595082.jpg?k=cbdefb922ce887ac255ebe124845e6d2f5b00342802313d50ed42588da2f995d",
+  "alt": "Takechiyo Kirishima Bettei (1)",
+  "credit": "Photo: Takechiyo Kirishima Bettei",
+  "hotel": true
+ },
+ "hotel-liao-ting-lu-guan-zhu-qian-dai-wu-dao-bie-di-g2": {
+  "file": "luxury-ryokan-kyushu-hotel-liao-ting-lu-guan-zhu-qian-dai-wu-dao-bie-di-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/588245454.jpg?k=8a1b5a67310983f7b9b1528520661f69ed107122c4610966d5080994c2684dd8",
+  "alt": "Takechiyo Kirishima Bettei (2)",
+  "credit": "Photo: Takechiyo Kirishima Bettei",
+  "hotel": true
+ },
+ "hotel-liao-ting-lu-guan-zhu-qian-dai-wu-dao-bie-di-g3": {
+  "file": "luxury-ryokan-kyushu-hotel-liao-ting-lu-guan-zhu-qian-dai-wu-dao-bie-di-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/586125101.jpg?k=d1f28fed5b2edb8e667652d3dede211b97e99a16f0c8286cdf72b1a498883109",
+  "alt": "Takechiyo Kirishima Bettei (3)",
+  "credit": "Photo: Takechiyo Kirishima Bettei",
+  "hotel": true
+ },
+ "hotel-ryotei-tanokura": {
+  "file": "luxury-ryokan-kyushu-hotel-ryotei-tanokura.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/20213979.jpg?k=67d73be0e3a186f5f48e76be5d9a7321eee467e2d56c3298336a8dcaae14aaf7",
+  "alt": "A private wooden open-air bath under a roof at Ryotei Tanokura in Yufuin",
+  "credit": "Photo: Ryotei Tanokura",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-ryotei-tanokura-g1": {
+  "file": "luxury-ryokan-kyushu-hotel-ryotei-tanokura-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/73157145.jpg?k=3cef81f651b009ae1d61adbc307302c709653487c0ca72043e4e4b3fc33cf4a6",
+  "alt": "Ryotei Tanokura (1)",
+  "credit": "Photo: Ryotei Tanokura",
+  "hotel": true
+ },
+ "hotel-ryotei-tanokura-g2": {
+  "file": "luxury-ryokan-kyushu-hotel-ryotei-tanokura-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/20213399.jpg?k=008f0de73f59d6b7d2a609fb81f049d75ebfdb08d262cb003e98d8c90da944e1",
+  "alt": "Ryotei Tanokura (2)",
+  "credit": "Photo: Ryotei Tanokura",
+  "hotel": true
+ },
+ "hotel-ryotei-tanokura-g3": {
+  "file": "luxury-ryokan-kyushu-hotel-ryotei-tanokura-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/20213274.jpg?k=0a02b7e65493320a9778b8b9507b592bac4b0df961b37104d48ac4ca119fc003",
+  "alt": "Ryotei Tanokura (3)",
+  "credit": "Photo: Ryotei Tanokura",
+  "hotel": true
+ },
+ "hotel-gahama-terrace": {
+  "file": "luxury-ryokan-kyushu-hotel-gahama-terrace.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/70469957.jpg?k=47a3e1174e45a35ce3a1a7030d98a3c95d28fb3a0b995c1cc8db6def5aacebc0",
+  "alt": "A living room in warm colors with a sea view at AMANE Resort Gahama in Beppu",
+  "credit": "Photo: AMANE Resort Gahama",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-gahama-terrace-g1": {
+  "file": "luxury-ryokan-kyushu-hotel-gahama-terrace-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/70975785.jpg?k=0cc313acf966731846fb598f036bfa909137cde3e5e8fea17fdba1f985db6809",
+  "alt": "AMANE Resort Gahama (1)",
+  "credit": "Photo: AMANE Resort Gahama",
+  "hotel": true
+ },
+ "hotel-gahama-terrace-g2": {
+  "file": "luxury-ryokan-kyushu-hotel-gahama-terrace-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/77323793.jpg?k=c51c581c95f0ca946270982350238bc272012ffb2a64751cfb0c99a538fae895",
+  "alt": "AMANE Resort Gahama (2)",
+  "credit": "Photo: AMANE Resort Gahama",
+  "hotel": true
+ },
+ "hotel-gahama-terrace-g3": {
+  "file": "luxury-ryokan-kyushu-hotel-gahama-terrace-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/77323679.jpg?k=d199befadb19dc4302a4d91784996b39ebb87f3d306f8f5da1495816867f1660",
+  "alt": "AMANE Resort Gahama (3)",
+  "credit": "Photo: AMANE Resort Gahama",
+  "hotel": true
+ },
+ "hotel-ryokan-shinsen": {
+  "file": "luxury-ryokan-kyushu-hotel-ryokan-shinsen.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/31432751.jpg?k=c2ec26b9a9bec76c41f968ea8f276f9ddfb8677a8fd47b0948e257c2d7a26afd",
+  "alt": "A private open-air bath in a garden at Ryokan Shinsen in Takachiho",
+  "credit": "Photo: Ryokan Shinsen",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-ryokan-shinsen-g1": {
+  "file": "luxury-ryokan-kyushu-hotel-ryokan-shinsen-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/31432740.jpg?k=41aaad5380521b2199b5e89f0ac50c64ef2d01e09b21f80e3922e472a41ad1d5",
+  "alt": "Ryokan Shinsen (1)",
+  "credit": "Photo: Ryokan Shinsen",
+  "hotel": true
+ },
+ "hotel-ryokan-shinsen-g2": {
+  "file": "luxury-ryokan-kyushu-hotel-ryokan-shinsen-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/31432741.jpg?k=62e88bd549dfa4bad6877ebbac4ae9383ffc9d55c8e5dc80d12d84513c42b3a3",
+  "alt": "Ryokan Shinsen (2)",
+  "credit": "Photo: Ryokan Shinsen",
+  "hotel": true
+ },
+ "hotel-ryokan-shinsen-g3": {
+  "file": "luxury-ryokan-kyushu-hotel-ryokan-shinsen-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/31432737.jpg?k=f0afc75c4b951630526fab6aaa0d15c942703db1d5e7facc44951165be6a6308",
+  "alt": "Ryokan Shinsen (3)",
+  "credit": "Photo: Ryokan Shinsen",
+  "hotel": true
+ },
+ "hotel-unzen-miyazaki-ryokan": {
+  "file": "luxury-ryokan-kyushu-hotel-unzen-miyazaki-ryokan.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/448748921.jpg?k=b42d11581da291e799a7b9917f5fd29cd7b5b0e4a4c90b6f9b5a4f2fb029b24f",
+  "alt": "Two chairs on a terrace in front of an autumn mountain at Unzen Miyazaki Ryokan",
+  "credit": "Photo: Unzen Miyazaki Ryokan",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-unzen-miyazaki-ryokan-g1": {
+  "file": "luxury-ryokan-kyushu-hotel-unzen-miyazaki-ryokan-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/406266193.jpg?k=018fae65c790309805aeb312e1b1a42b0ada9c253e1d7800be7fed76d1f7be15",
+  "alt": "Unzen Miyazaki Ryokan (1)",
+  "credit": "Photo: Unzen Miyazaki Ryokan",
+  "hotel": true
+ },
+ "hotel-unzen-miyazaki-ryokan-g2": {
+  "file": "luxury-ryokan-kyushu-hotel-unzen-miyazaki-ryokan-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/448748153.jpg?k=12f74cff5cb503724f6c79aa135db33dfe86cf0afaccaaebf9ecb48c4a124c06",
+  "alt": "Unzen Miyazaki Ryokan (2)",
+  "credit": "Photo: Unzen Miyazaki Ryokan",
+  "hotel": true
+ },
+ "hotel-unzen-miyazaki-ryokan-g3": {
+  "file": "luxury-ryokan-kyushu-hotel-unzen-miyazaki-ryokan-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/448746414.jpg?k=ff8a10155c99b2784842f47153704b9d00039c11c3d32564b8b5c54b12b7f8f9",
+  "alt": "Unzen Miyazaki Ryokan (3)",
+  "credit": "Photo: Unzen Miyazaki Ryokan",
+  "hotel": true
+ },
+ "hotel-hakusuikan": {
+  "file": "luxury-ryokan-kyushu-hotel-hakusuikan.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/18885419.jpg?k=c98a553ba312ccd2d4c3e902a8668213c9be1bd2ee5230b697b7beee3747d1b6",
+  "alt": "A chair by a curved window with a sea view at Ibusuki Hakusuikan",
+  "credit": "Photo: Ibusuki Hakusuikan",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-hakusuikan-g1": {
+  "file": "luxury-ryokan-kyushu-hotel-hakusuikan-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/14458120.jpg?k=05698a5ff461f17b75f24c6971ed102205e4a4db56080afa5001437e1af24dac",
+  "alt": "Ibusuki Hakusuikan (1)",
+  "credit": "Photo: Ibusuki Hakusuikan",
+  "hotel": true
+ },
+ "hotel-hakusuikan-g2": {
+  "file": "luxury-ryokan-kyushu-hotel-hakusuikan-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/17965018.jpg?k=cc15337ce136ec21d498fb02a94b7e0130d46b76192b195091bb2d361dfbd8a7",
+  "alt": "Ibusuki Hakusuikan (2)",
+  "credit": "Photo: Ibusuki Hakusuikan",
+  "hotel": true
+ },
+ "hotel-hakusuikan-g3": {
+  "file": "luxury-ryokan-kyushu-hotel-hakusuikan-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/15294622.jpg?k=9bfde055d4616d16d46f0921605750378a9d2ca8df5ea2c6cc7b05f69b10746e",
+  "alt": "Ibusuki Hakusuikan (3)",
+  "credit": "Photo: Ibusuki Hakusuikan",
+  "hotel": true
+ },
+ "featured": {
+  "file": "luxury-ryokan-kyushu-featured-594953409.webp",
+  "query": "",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/594953409.jpg?k=b6a21ec5a1e4c659773c4e902c8e6455dd4cb0111d493a9deb0c1b42b9cbdc04",
+  "alt": "A private open-air bath in the garden of a room at Takechiyo Kirishima Bettei",
+  "credit": "Photo: Takechiyo Kirishima Bettei",
+  "source": "chosen",
+  "title": "A private open-air bath in the garden of a room at Takechiyo Kirishima Bettei",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

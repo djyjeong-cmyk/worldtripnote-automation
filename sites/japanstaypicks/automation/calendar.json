@@ -413,14 +413,18 @@
    "category": "stay",
    "angle": "Yufuin, Kurokawa, Beppu, Kirishima; links the Beppu and Kurokawa posts",
    "tier": "money",
-   "status": "queued",
-   "needs": "chrome (Booking facts)",
+   "status": "published",
    "priority": "luxury-2026-12-25",
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown. Phrases: luxury ryokan kyushu, luxury onsen kyushu, best luxury ryokan in kyushu",
     "serp": "2 blogs, Reddit, japan.travel; Tripadvisor 1",
     "checked": "2026-12-25"
-   }
+   },
+   "date": "2027-01-03",
+   "post_ids": [
+    962,
+    963
+   ]
   },
   {
    "keyword": "where to stay in nikko without a car",

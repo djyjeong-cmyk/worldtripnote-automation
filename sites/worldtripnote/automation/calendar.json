@@ -656,10 +656,15 @@
    "angle": "Insadong/Jongno hotels + hanok stays near palaces",
    "volume": 2160,
    "kd": "0",
-   "status": "queued",
-   "needs": "chrome (Booking/GYG/Klook facts)",
+   "status": "published",
    "tier": "money",
-   "priority": "serp-2026-12-20"
+   "priority": "serp-2026-12-20",
+   "date": "2026-12-29",
+   "post_ids": [
+    1421,
+    1422,
+    1423
+   ]
   },
   {
    "keyword": "boutique hotels in seoul",

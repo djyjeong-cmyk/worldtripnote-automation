@@ -1,0 +1,603 @@
+{
+ "slug": "hotels-in-insadong-zh-tw",
+ "title": "仁寺洞飯店推薦7間：US$106起，走路到景福宮【2027】",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "seoul",
+ "keyword": "仁寺洞 飯店 推薦",
+ "checked": "2026-12-25",
+ "excerpt": "仁寺洞住宿推薦：比較7間飯店的平日與週六房價、走到景福宮和昌德宮的時間，以及哪間有大浴場、廚房或頂樓露台。",
+ "summary": [
+  "最適合多數人：The Prima Hotel Jongno Insadong（評分9.0），兩人US$138起。",
+  "CP值首選：Hotel Jak Insadong（評分9.1），US$106起，免費洗衣和泡麵。情侶首選：The Magpie Seoul（評分9.8），US$204起。",
+  "7間走到仁寺洞主街都在10分鐘內，走到景福宮要12到21分鐘。"
+ ],
+ "cta": {
+  "label": "比較仁寺洞的飯店",
+  "search": "Insadong, Seoul",
+  "button": "查看仁寺洞的飯店",
+  "note": "週六和櫻花季最先客滿。"
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/448685033.jpg?k=500e2145280b374ed27e71095414ab64c112249e4427f9d745d704cc6bf78413",
+  "alt": "日落後的首爾仁寺洞Moxy飯店頂樓",
+  "credit": "Photo: Moxy Seoul Insadong"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>仁寺洞飯店最適合多數人的是The Prima Hotel Jongno Insadong（評分9.0）：房間新又乾淨，兩人US$138起，走路幾分鐘就到主街和地鐵站。</strong>想省錢，選Hotel Jak Insadong（評分9.1，US$106起），洗衣和泡麵都免費。想住得特別一點，選The Magpie Seoul（評分9.8，US$204起）。"
+  },
+  {
+   "t": "p",
+   "text": "住仁寺洞，走路就能到兩座宮殿，晚上可以在韓屋巷弄吃飯，去明洞也只要20分鐘左右。不過這裡的飯店差別很大：有一間不接待小孩，有一間在我們查的兩個週六都客滿，還有一間的泳池一天大部分時間都不開放。這些細節我們都先幫你查好了。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "我們怎麼選",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "沒時間看完？仁寺洞飯店推薦",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "最適合多數人",
+     "hotel": "The Prima Hotel Jongno Insadong"
+    },
+    {
+     "icon": "💰",
+     "label": "CP值首選",
+     "hotel": "Hotel Jak Insadong"
+    },
+    {
+     "icon": "♨️",
+     "label": "有大浴場",
+     "hotel": "Dormy Inn EXPRESS 首爾仁寺洞"
+    },
+    {
+     "icon": "💑",
+     "label": "情侶首選",
+     "hotel": "The Magpie Seoul"
+    },
+    {
+     "icon": "🏯",
+     "label": "韓屋風格首選",
+     "hotel": "韓屋飯店DAAM（Hanok Hotel DAAM）"
+    },
+    {
+     "icon": "👨‍👩‍👧",
+     "label": "家庭首選",
+     "hotel": "Orakai 仁寺洞公寓飯店（Orakai Insadong Suites）"
+    },
+    {
+     "icon": "🍸",
+     "label": "頂樓露台首選",
+     "hotel": "首爾仁寺洞Moxy飯店（Moxy Seoul Insadong）"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "還是不知道選哪間？",
+   "text": "平日兩個人：The Prima。週六兩個人：Hotel Jak，因為漲價最少。三個人：DAAM。四個人以上：Orakai。"
+  },
+  {
+   "t": "h2",
+   "text": "仁寺洞7間飯店一覽"
+  },
+  {
+   "t": "p",
+   "text": "7間走路到主街仁寺洞街都在10分鐘內。點名稱可以查看你的日期的即時房價。"
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "仁寺洞",
+   "hotels": "all",
+   "lat": 37.5735,
+   "lng": 126.9865,
+   "zoom": "15",
+   "height": "480",
+   "lead": "地圖左邊是景福宮，右上方是昌德宮，Moxy旁邊就是益善洞："
+  },
+  {
+   "t": "h2",
+   "text": "仁寺洞飯店一晚多少錢？"
+  },
+  {
+   "t": "p",
+   "text": "3月平日兩人US$106到204，週六US$159到263，櫻花季更貴。下表是2026年12月25日在Booking.com查到的兩位成人、獨立房間、含稅最低價。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>飯店</th><th>3月9日（二）</th><th>3月13日（六）</th><th>4月3日（六）</th><th>房間大小</th></tr></thead><tbody><tr><td>The Prima</td><td>US$138</td><td>US$210</td><td>US$291</td><td>18平方公尺</td></tr><tr><td>Hotel Jak</td><td>US$106</td><td>US$159</td><td>US$177</td><td>17平方公尺</td></tr><tr><td>Dormy Inn</td><td>US$111</td><td>客滿</td><td>客滿</td><td>17平方公尺</td></tr><tr><td>The Magpie</td><td>US$204</td><td>US$263</td><td>客滿</td><td>15平方公尺起</td></tr><tr><td>DAAM</td><td>US$208（含早餐）</td><td>US$251（含早餐）</td><td>US$286（含早餐）</td><td>24平方公尺</td></tr><tr><td>Orakai</td><td>US$172</td><td>US$220</td><td>US$275</td><td>52平方公尺</td></tr><tr><td>Moxy</td><td>US$155</td><td>US$260</td><td>US$404</td><td>20平方公尺</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "請看最後一個日期。櫻花季的週六，Moxy要US$404，Orakai一整間公寓卻只要US$275，Hotel Jak也只要US$177。平日價格合理的飯店，週六不一定划算。"
+  },
+  {
+   "t": "p",
+   "text": "「客滿」是指那一晚在Booking.com上查不到空房。Dormy Inn兩個週六都沒房，而且都是兩個多月以後的日期。想住這間，就選平日，或非常早訂。"
+  },
+  {
+   "t": "h2",
+   "text": "哪間飯店離宮殿最近？"
+  },
+  {
+   "t": "p",
+   "text": "去景福宮，住The Prima或Hotel Jak；去昌德宮，住DAAM。下表是我們依地圖距離估算的步行時間（分鐘）："
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>飯店</th><th>景福宮（正門）</th><th>昌德宮</th><th>益善洞</th><th>明洞</th><th>最近的地鐵站</th></tr></thead><tbody><tr><td>The Prima</td><td>12</td><td>17</td><td>10</td><td>19</td><td>鐘閣站 6</td></tr><tr><td>Hotel Jak</td><td>13</td><td>13</td><td>8</td><td>22</td><td>安國站 4</td></tr><tr><td>Dormy Inn</td><td>18</td><td>15</td><td>5</td><td>18</td><td>鐘路3街站 4</td></tr><tr><td>The Magpie</td><td>17</td><td>19</td><td>10</td><td>13</td><td>鐘閣站 4</td></tr><tr><td>DAAM</td><td>20</td><td>6</td><td>5</td><td>26</td><td>安國站 7</td></tr><tr><td>Orakai</td><td>18</td><td>14</td><td>5</td><td>18</td><td>鐘路3街站 3</td></tr><tr><td>Moxy</td><td>21</td><td>13</td><td>4</td><td>19</td><td>鐘路3街站 3</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "這一帶很平坦，帶小孩走也不累。如果你的行程購物比宮殿多，請先看<a href=\"/zh-tw/myeongdong-or-insadong/\">明洞還是仁寺洞</a>的比較。"
+  },
+  {
+   "t": "img",
+   "query": "Ssamziegil|쌈지길",
+   "alt": "仁寺洞有中庭的購物大樓森吉街"
+  },
+  {
+   "t": "h2",
+   "text": "最適合多數人"
+  },
+  {
+   "t": "hotel",
+   "badge": "最適合多數人",
+   "name": "The Prima Hotel Jongno Insadong",
+   "booking": "the-prima-jongno",
+   "hcid": 11420195,
+   "lat": 37.573095,
+   "lng": 126.983296,
+   "price": "$$",
+   "rating": "9.0",
+   "highlight": "2,055則評論；位置9.6、服務9.4",
+   "area": "仁寺洞西側，走路約6分鐘到鐘閣站",
+   "reasons": [
+    "乾淨的新式房間，US$138起",
+    "健身房、自助洗衣、早餐吧",
+    "往仁川機場的巴士就停在飯店附近"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/532283298.jpg?k=3ad70fd5bfb9c28737c1305e6eb0a6b3da4635b38f4dd2b90fe413a6735457fc",
+   "photo_alt": "傍晚的The Prima Hotel Jongno Insadong",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/532286695.jpg?k=e87c18d2126274a34db88858b1ef3b17dd5207119abad37c7f2cd7bc42301bfb",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/532286465.jpg?k=3e00e5eee21c2d37bd2241ce92864fc057093200a2c14db32d0ac784dbf6db31",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/532284490.jpg?k=fd84087d467980d8b22336fcdfe85fdd9191f2ed1b9f6011ce7b2a8e880c69d3"
+   ],
+   "agoda": "https://www.agoda.com/hotel-aventree-jongno_10/hotel/seoul-kr.html",
+   "name_en": "The Prima Hotel Jongno Insadong"
+  },
+  {
+   "t": "p",
+   "text": "這間飯店沒有特別的噱頭，而這正是它的優點：安靜的深藍色房間、大床、掛著現代藝術的白色大廳，還有幾乎每則評論都稱讚的親切員工。走幾分鐘就到曹溪寺和仁寺洞主街。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>清潔和舒適度都是9.3。客人喜歡有韓式和西式選擇的早餐，還有洗衣機。房間只有18平方公尺。電梯各自運作，有時要等一下。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Standard Double」和「Standard Twin」都是US$138。多付US$8，免費取消期限就從2週前延長到3天前。兩人早餐US$26。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>記住它的舊名很有用：</strong>這棟以前是「Hotel Aventree」。機場巴士的仁寺洞站現在仍然叫這個名字，往仁川機場的6005號巴士就停在這裡。"
+  },
+  {
+   "t": "take",
+   "text": "適合想住得安心、不想踩雷的人。"
+  },
+  {
+   "t": "h2",
+   "text": "CP值首選"
+  },
+  {
+   "t": "hotel",
+   "badge": "CP值首選",
+   "name": "Hotel Jak Insadong",
+   "booking": "jag-insadong-by-aneug",
+   "hcid": 15583212,
+   "lat": 37.574943,
+   "lng": 126.98465,
+   "price": "$",
+   "rating": "9.1",
+   "highlight": "218則評論；位置9.8、清潔9.4",
+   "area": "仁寺洞街旁的小巷，走路約4分鐘到安國站",
+   "reasons": [
+    "兩人US$106起，櫻花季週六也只要US$177",
+    "免費洗衣機、烘衣機、泡麵和咖啡",
+    "安靜巷子裡的韓屋風木造門面"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/803974663.jpg?k=162c7fc5cbfdb5a8f1e649e619c8ddff8f9acc0eb4dd1941bccaded40d92b3b4",
+   "photo_alt": "Hotel Jak Insadong安靜的深色雙床房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/803969617.jpg?k=b31f0c1c855e33a32e262bbd92b61f5450e50c8809df47cf1b1ba04125c8fdbd",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/803974665.jpg?k=81a58fa81f285b0b3d5d9f7b93ec42edba99f7f87786984ea9e7c9aad52ce3aa",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/803940006.jpg?k=c1f27ec95d1e789b074c02665f8d65f03a3f35c47ed2395fc4e67f4834a82d50"
+   ],
+   "agoda": "https://www.agoda.com/hotel-jak-insadong-by-anook/hotel/seoul-kr.html",
+   "name_en": "Hotel Jak Insadong by Anook"
+  },
+  {
+   "t": "p",
+   "text": "Hotel Jak的位置非常適合觀光，價格卻是7間裡最低的。入口像韓屋，房間是沉穩的深色，半夜還可以在共用廚房煮免費的泡麵。這雖然是小事，評論裡卻一直有人提到。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>CP值評分9.2，高於The Prima（8.8）和Dormy Inn（8.9）。房間真的很小。有人住3樓，搬大行李很辛苦，所以行李多的話，請要求低樓層。計程車司機可能找不到這條巷子，記得先存韓文地址。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>先看清楚床型。US$106的房間是<strong>上下鋪</strong>；有一般雙人床的「Deluxe Room」，平日只貴US$4。朋友同行可以選32平方公尺、兩張雙人床的「Signature Twin」，3月的週六是US$246。"
+  },
+  {
+   "t": "take",
+   "text": "適合週六入住，或想把錢花在美食上的人。"
+  },
+  {
+   "t": "h2",
+   "text": "有大浴場的飯店"
+  },
+  {
+   "t": "hotel",
+   "badge": "有大浴場",
+   "name": "Dormy Inn EXPRESS 首爾仁寺洞",
+   "booking": "dormyinnexpressseoulinsadong",
+   "hcid": 2975174,
+   "lat": 37.57241,
+   "lng": 126.987132,
+   "price": "$",
+   "rating": "8.9",
+   "highlight": "1,345則評論；服務9.4、清潔9.2",
+   "area": "在仁寺洞和益善洞之間，走路約4分鐘到鐘路3街站",
+   "reasons": [
+    "大浴場和桑拿",
+    "免費宵夜拉麵和迎賓飲料",
+    "平日兩人US$111起"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/630981552.jpg?k=a9bb6ee1ff91a189382828213363de645c39b21db7c73c7096c8db3f6bd22193",
+   "photo_alt": "Dormy Inn EXPRESS 首爾仁寺洞的雙人房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/630981574.jpg?k=0456b283885bf2f233d778dae86424b958ed67b0d0dc82e1feae1cba6b44adb3",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/630981520.jpg?k=02981439febd877850d4d023e469e0b8df2cdff3658f393379c3618eec1394f7",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/630981570.jpg?k=d34af7e5a971350efd642d267d02b37c49ab1c0f19595f53ac1f2916ab28e6d1"
+   ],
+   "agoda": "https://www.agoda.com/hotel-kuretakeso-insadong_3/hotel/seoul-kr.html",
+   "name_en": "Dormy Inn EXPRESS SEOUL Insadong"
+  },
+  {
+   "t": "p",
+   "text": "在日本住過Dormy Inn的人一定很熟悉：簡單的房間、大浴場，睡前再來一碗拉麵。走了兩萬步之後，這比什麼景觀都值得。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>客人最喜歡大浴場、宵夜拉麵和洗衣房。房間很擠，行李箱不太好打開，也有人覺得床太硬。和日本的分館相比，備品比較少，有人因此有點失望。牙刷要另外付費。浴場男女分開，不穿泳衣入浴。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>只接待成人：</strong>小孩不能入住，至少要滿19歲。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>17平方公尺的「Standard Double」US$111。「Superior Twin」有兩張比較寬的床，US$131。兩種都可以在3天前免費取消。"
+  },
+  {
+   "t": "take",
+   "text": "適合平日兩人同行。週六很早就沒房，看到就要快訂。"
+  },
+  {
+   "t": "h2",
+   "text": "情侶首選"
+  },
+  {
+   "t": "hotel",
+   "badge": "情侶首選",
+   "name": "The Magpie Seoul",
+   "booking": "the-magpie-seoul",
+   "hcid": 17052765,
+   "lat": 37.57045,
+   "lng": 126.985225,
+   "price": "$$$",
+   "rating": "9.8",
+   "highlight": "104則評論；服務10、位置9.9",
+   "area": "鐘路大街上，走路約4分鐘到鐘閣站",
+   "reasons": [
+    "老建築8樓的小型設計飯店",
+    "服務拿到滿分10",
+    "2樓有貝果咖啡廳"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/922144515.jpg?k=b469f522a0e86a9e04d9c71d5ac8718162256d48d527f3f3dbaae8a082ab4dea",
+   "photo_alt": "The Magpie Seoul復古風格的交誼廳",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/924931841.jpg?k=f18de20b63f9124842a729b2777c87605a05fe413c04dccee78a7b504da12191",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/934433065.jpg?k=3503db91d9fcbc182c552ac45308b1f21423fcc47c090175d913471010a7717d",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/934621852.jpg?k=4a47177902d45a19704e89d5acc70f34fe8b56e2dc4da173e11e0df12bdc71b7"
+   ],
+   "agoda": "https://www.agoda.com/the-magpie-seoul/hotel/seoul-kr.html",
+   "name_en": "The Magpie Seoul"
+  },
+  {
+   "t": "p",
+   "text": "The Magpie藏在老YMCA大樓的8樓。電梯門一開，就是溫暖的木造交誼廳，放著1970年代的音樂。客人在評論裡稱讚入住時的熱茶、插花，還有員工整理的附近美食地圖。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>9.8是這篇文章裡的最高分。不過訂房前要知道：晚上10點到早上5點，大樓正門會關，要走後門。入住時間只到23:00，不適合深夜抵達的航班。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>不要為了泳池訂這間。</strong>客人可以使用YMCA的泳池，但時間很少：週一到週五只有三個短時段，週六只有8:10到8:50。飯店沒有列出週日的時間。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>有大行李箱就不要選「Standard Double」，有客人說行李箱打不開。22平方公尺的「Deluxe Double」是US$224，只貴US$20。"
+  },
+  {
+   "t": "take",
+   "text": "適合慶祝紀念日，或喜歡住特色飯店的人。"
+  },
+  {
+   "t": "h2",
+   "text": "韓屋風格首選"
+  },
+  {
+   "t": "hotel",
+   "badge": "韓屋風格首選",
+   "name": "韓屋飯店DAAM（Hanok Hotel DAAM）",
+   "booking": "dam",
+   "hcid": 11714858,
+   "lat": 37.57642,
+   "lng": 126.989599,
+   "price": "$$$",
+   "rating": "9.0",
+   "highlight": "2,357則評論；位置9.6、服務9.5",
+   "area": "昌德宮對面，走路約7分鐘到安國站",
+   "reasons": [
+    "木造天花板和庭院，而且有床、有電梯",
+    "獨立房間可住3人，含早餐",
+    "女性專用共用房，兩人US$88起"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/569653602.jpg?k=d0b392c066982d345c69c2e936e9f4a5018e4760baf12674b578678bf79ef56f",
+   "photo_alt": "韓屋飯店DAAM的庭院和花牆",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/569745309.jpg?k=85dfe8bfbaaba3e1d9f72c4ba329e2e6f35a74bf05de59a05d9e3d06d0be0adb",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/569656701.jpg?k=c0066e69f5a024c8759e861e11d3f6dce7be5a05afd825c5262229c5795832f4",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/569740445.jpg?k=bf1bf8b3f1c63f8cfe6707cb5fd6c95ae13a7699f96182ce02369a21e5750700"
+   ],
+   "agoda": "https://www.agoda.com/jongno-aubeson-h10577062/hotel/seoul-kr.html",
+   "name_en": "Hanok Hotel DAAM Seoul"
+  },
+  {
+   "t": "p",
+   "text": "喜歡韓屋的樣子，但不想睡地鋪、不想用很小的浴室？DAAM是一棟現代建築，裡面是韓屋風格的房間：木樑、格子窗、厚床墊，還有好用的淋浴間。昌德宮就在馬路對面。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>新穎、舒服又安全，很多獨自旅行的人喜歡。早餐也不錯。共用房夏天冷氣不夠強。它是7間裡離明洞最遠的，走路要26分鐘。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>獨立房間都是一張雙人床加一張單人床，三個人住最划算。24平方公尺的「Standard Triple」含早餐US$208。請注意搜尋結果裡的US$88，那是<strong>女性專用共用房</strong>的床位。"
+  },
+  {
+   "t": "take",
+   "text": "適合三個朋友，或帶一個小孩的爸媽。想住真正的老韓屋，請看<a href=\"/zh-tw/hanok-stays-in-seoul/\">首爾韓屋住宿推薦</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "家庭首選"
+  },
+  {
+   "t": "hotel",
+   "badge": "家庭首選",
+   "name": "Orakai 仁寺洞公寓飯店（Orakai Insadong Suites）",
+   "booking": "orakai-insadong-suites",
+   "hcid": 242715,
+   "lat": 37.572784,
+   "lng": 126.987311,
+   "price": "$$",
+   "rating": "9.0",
+   "highlight": "4,056則評論；位置9.7",
+   "area": "仁寺洞南端，走路約3分鐘到鐘路3街站",
+   "reasons": [
+    "52平方公尺的公寓，US$172起",
+    "有廚房和獨立客廳",
+    "室內泳池、桑拿、健身房",
+    "4,000多則評論，評分9.0"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/88576380.jpg?k=103157917eeebaa5bdb1efbf56f765da6f3ad4a4f38828cc4d5ceb762b0bca68",
+   "photo_alt": "Orakai仁寺洞有大窗戶的客廳",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/86499976.jpg?k=0ad2737442547a5ccdd304738d62b9120cf13ea6fee07334765695768bc85884",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/88576368.jpg?k=61e3d8e3b5325dea3528df2f402006b516dcd28daeb3acb8b2dfe14635ad0149",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/86500036.jpg?k=9e7fbc9ee5ab5b9a6321a398b183257ccd7c9414eb716defa7a193366c7bfc53"
+   ],
+   "agoda": "https://www.agoda.com/orakai-insadong-suites/hotel/seoul-kr.html",
+   "name_en": "Orakai Insadong Suites"
+  },
+  {
+   "t": "p",
+   "text": "用一般飯店房間的價格，就能住到有廚房、有沙發的公寓。臥室有門，小孩睡了，大人還可以在客廳休息。面積差不多是The Prima的3倍。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>4,000多人住過，評分9.0。家具有點舊，部分低樓層的一房公寓比較暗。飯店提醒，隔壁正在施工，到2029年8月為止，每天7:00到19:00會有噪音。6歲以上的小孩以成人計價。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>2到3人選「One-Bedroom Apartment」（US$172）。4人選74平方公尺的「Two-Bedroom Deluxe Apartment」（US$227起）。記得要求離工地遠一點的高樓層。"
+  },
+  {
+   "t": "take",
+   "text": "適合家庭旅行，或住一個星期左右的人。"
+  },
+  {
+   "t": "h2",
+   "text": "頂樓露台首選"
+  },
+  {
+   "t": "hotel",
+   "badge": "頂樓露台首選",
+   "name": "首爾仁寺洞Moxy飯店（Moxy Seoul Insadong）",
+   "booking": "moxy-seoul-insadong",
+   "hcid": 311537,
+   "lat": 37.572412,
+   "lng": 126.989312,
+   "price": "$$",
+   "rating": "8.9",
+   "highlight": "1,324則評論；位置9.5、服務9.3",
+   "area": "益善洞對面，走路約3分鐘到鐘路3街站",
+   "reasons": [
+    "可以看市景的頂樓露台",
+    "過馬路就是益善洞的韓屋咖啡廳和酒吧",
+    "12:00才退房"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/448685033.jpg?k=500e2145280b374ed27e71095414ab64c112249e4427f9d745d704cc6bf78413",
+   "photo_alt": "日落後的首爾仁寺洞Moxy飯店頂樓",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/512245019.jpg?k=0083b2d25eaf4920c4f8b6223392f68f849bf925783a02943eaa16f2be68900a",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/490723633.jpg?k=9d7e877218008e49a731ee9ee1d964008992b2285fb47285a8e943c23323026e",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/448685039.jpg?k=1ba37f2c8b532869366e74a5181edaccf471c9a419426376882ed9dda9f14f87"
+   ],
+   "agoda": "https://www.agoda.com/moxy-seoul-insadong/hotel/seoul-kr.html",
+   "name_en": "Moxy Seoul Insadong"
+  },
+  {
+   "t": "p",
+   "text": "粉紅色霓虹燈、櫃台旁的酒吧、頂樓露台，這是7間裡最年輕、最熱鬧的一間。益善洞就在馬路對面，吃飯喝酒之後，5分鐘就能回到房間。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>後側的房間很安靜，收納設計得不錯，但空間小。有人拿到窗外就是牆壁的房間，後來飯店幫忙換房。也有人隔了3年再來住，覺得飯店變舊了一點。Booking.com顯示的價格不含10%稅金。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Standard Twin」含稅US$155，不能退款；多付US$16就能免費取消。建議要求後側的高樓層。"
+  },
+  {
+   "t": "take",
+   "text": "適合平日和朋友一起住。4月的週六要US$404，以這樣的房間來說太貴了。"
+  },
+  {
+   "t": "h2",
+   "text": "從仁川機場怎麼到仁寺洞？"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>搭巴士：</strong>搭6011號到安國站，大人17,000韓元、小孩12,000韓元。最適合住Hotel Jak和DAAM的人。",
+    "<strong>不要搭6005號：</strong>根據巴士公司的資料，6005號只有在<em>往</em>機場的方向才會停仁寺洞。從機場出發的話，終點是首爾市廳。",
+    "<strong>搭地鐵：</strong>搭機場鐵路到首爾站，轉1號線。The Prima和The Magpie在鐘閣站下車；Dormy Inn、Orakai和Moxy在鐘路3街站下車。",
+    "<strong>回機場：</strong>在The Prima附近的「Aventree Hotel」站搭6005號，或在安國站搭6011號。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "仁寺洞晚上熱鬧嗎？"
+  },
+  {
+   "t": "img",
+   "query": "Ikseon-dong|익선동",
+   "alt": "從高處看益善洞的韓屋屋頂"
+  },
+  {
+   "t": "p",
+   "text": "主街很早就安靜下來，因為很多工藝品店晚上8點左右就關門。熱鬧的地方在往東走幾分鐘的益善洞，可以在小韓屋裡吃飯；鐘路3街站附近，大家坐在戶外吃烤肉、喝啤酒。週五晚上人非常多，建議18:00以前就去。"
+  },
+  {
+   "t": "p",
+   "text": "如果你想逛街、吃路邊攤到很晚，請看<a href=\"/zh-tw/hotels-in-myeongdong/\">明洞飯店推薦</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "訂房前先確認這些規定"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>飯店</th><th>入住</th><th>退房</th><th>小孩</th></tr></thead><tbody><tr><td>The Prima</td><td>15:00起</td><td>12:00</td><td>不限年齡</td></tr><tr><td>Hotel Jak</td><td>16:00到24:00</td><td>12:00</td><td>不限年齡</td></tr><tr><td>Dormy Inn</td><td>15:00到24:00</td><td>11:00</td><td>不接待，須滿19歲</td></tr><tr><td>The Magpie</td><td>15:00到23:00</td><td>11:00</td><td>不限年齡</td></tr><tr><td>DAAM</td><td>15:00到24:00</td><td>11:00</td><td>不限年齡</td></tr><tr><td>Orakai</td><td>16:00起</td><td>11:00</td><td>6歲起以成人計價</td></tr><tr><td>Moxy</td><td>15:00起</td><td>12:00</td><td>不限年齡</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "faq",
+   "title": "仁寺洞飯店：常見問題",
+   "items": [
+    {
+     "q": "仁寺洞最推薦哪間飯店？",
+     "a": "The Prima Hotel Jongno Insadong，2,055則評論，評分9.0，US$138起。The Magpie Seoul分數更高（9.8），但要US$204以上。"
+    },
+    {
+     "q": "仁寺洞有便宜又好的飯店嗎？",
+     "a": "有，Hotel Jak Insadong。上下鋪房US$106起，一般雙人床的房間US$110起，洗衣、泡麵和咖啡都免費。"
+    },
+    {
+     "q": "第一次去首爾，適合住仁寺洞嗎？",
+     "a": "喜歡宮殿、韓屋街和美食的人很適合。走到景福宮要12到21分鐘，附近有3條地鐵線。想逛街到很晚，就住明洞。"
+    },
+    {
+     "q": "帶小孩住哪間好？",
+     "a": "4個人選有廚房和泳池的Orakai；3個人選DAAM。Dormy Inn不接待小孩。"
+    },
+    {
+     "q": "仁寺洞可以住真正的韓屋嗎？",
+     "a": "韓屋民宿大多在北邊一點的北村和西村。在仁寺洞，可以選有韓屋風格房間的DAAM。"
+    },
+    {
+     "q": "要提前多久訂房？",
+     "a": "週六請提前2到3個月。3月下旬到4月，機票一買好就訂。"
+    },
+    {
+     "q": "一個人旅行，尤其是女生，住哪間好？",
+     "a": "想省錢，選DAAM的女性專用共用房。想住獨立房間，The Prima有24小時櫃台，Dormy Inn有大浴場，兩間都很適合。"
+    },
+    {
+     "q": "飯店可以洗衣服嗎？",
+     "a": "Hotel Jak的洗衣機和烘衣機免費使用。The Prima和Dormy Inn也有洗衣設備，長途旅行可以少帶一點衣服。"
+    },
+    {
+     "q": "從仁寺洞去明洞方便嗎？",
+     "a": "很方便。從The Magpie走路約13分鐘，從The Prima約19分鐘，中途會經過清溪川。下雨或提很多東西時，搭計程車也很近。"
+    },
+    {
+     "q": "想穿韓服逛宮殿，住仁寺洞方便嗎？",
+     "a": "方便。韓服出租店多半在景福宮和安國站附近。早上先走路去租韓服，再去景福宮，下午逛北村，最後走回飯店休息，整天都不用搭車。"
+    },
+    {
+     "q": "仁寺洞的飯店房間都很小嗎？",
+     "a": "一般雙人房大約17到20平方公尺。需要空間的話，選24平方公尺的DAAM，或52平方公尺的Orakai。帶大行李箱的人，入住前可以先請飯店安排低樓層或大一點的房型。"
+    },
+    {
+     "q": "飯店早餐值得加嗎？",
+     "a": "DAAM的獨立房間，我們查到的價格都已經含早餐。The Prima和Dormy Inn兩人大約要多付US$26，附近有很多粥店、湯飯店和咖啡廳，在外面吃通常比較便宜。冬天很冷，或早上要很早出門時，在飯店吃比較方便。"
+    },
+    {
+     "q": "半夜才到首爾，可以入住嗎？",
+     "a": "The Prima有24小時櫃台，最安心。The Magpie只到23:00，Hotel Jak、Dormy Inn和DAAM到24:00。如果可能趕不上，訂房前先把抵達時間告訴飯店，也要查好機場巴士的末班車時間。"
+    },
+    {
+     "q": "仁寺洞和北村、西村有什麼不同？",
+     "a": "仁寺洞是商店、茶館和飯店比較多的平地，離地鐵近，拖行李也方便。北村和西村是安靜的住宅區，韓屋民宿多，但有些路有坡，晚上餐廳也比較少。第一次去首爾，或行李比較多，住仁寺洞比較輕鬆。"
+    },
+    {
+     "q": "可以分兩間飯店住嗎？",
+     "a": "可以。例如平日住Dormy Inn泡大浴場，週六換到漲價少的Hotel Jak，兩間走路只要幾分鐘。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "zh-tw",
+ "translation_of": "hotels-in-insadong",
+ "year": 2026
+}

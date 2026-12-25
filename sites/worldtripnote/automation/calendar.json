@@ -719,9 +719,14 @@
    "angle": "GSC demand with no page; Japan/Taiwan flights land at Gimpo; ja-first",
    "volume": 0,
    "kd": "0",
-   "status": "queued",
-   "needs": "chrome (Booking/GYG/Klook facts)",
-   "tier": "money"
+   "status": "published",
+   "tier": "money",
+   "date": "2027-01-03",
+   "post_ids": [
+    1597,
+    1599,
+    1598
+   ]
   },
   {
    "keyword": "south korea tour package",

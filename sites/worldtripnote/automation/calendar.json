@@ -589,7 +589,13 @@
    "angle": "Seoul night markets: Gwangjang, Myeongdong street food, Dongdaemun, Bamdokkaebi season; hours from official sites",
    "volume": 720,
    "kd": "0",
-   "status": "queued"
+   "status": "published",
+   "post_ids": [
+    1624,
+    1625,
+    1626
+   ],
+   "date": "2026-12-26"
   },
   {
    "keyword": "things to do in incheon",

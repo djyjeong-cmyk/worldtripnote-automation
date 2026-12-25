@@ -1,0 +1,601 @@
+{
+ "slug": "seoul-hotels-with-washing-machine-zh-tw",
+ "title": "首爾房內有洗衣機的飯店推薦7間：US$88起，明洞、弘大都有【2027】",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "seoul",
+ "keyword": "首爾 飯店 洗衣機",
+ "checked": "2026-12-25",
+ "excerpt": "首爾房內有洗衣機的飯店推薦：逐一確認每種房型，整理7間的房價、哪些飯店只有部分房型才有洗衣機，還有韓文洗衣機按鍵對照表。",
+ "summary": [
+  "最適合多數人：首爾中央輝盛坊（Fraser Place Central Seoul）（評分8.8），有室內泳池，US$158起。",
+  "CP值首選：Urbanstay 益善精品公寓（評分8.6），US$88起。靠近明洞：Oriens 明洞飯店公寓（評分8.5），US$121起。",
+  "很多飯店只有某一種房型有洗衣機，要看房型，不要只看飯店。"
+ ],
+ "cta": {
+  "label": "比較首爾有洗衣機的飯店",
+  "search": "Seoul",
+  "button": "查看首爾的飯店",
+  "note": "點開房型名稱，確認設備裡有「洗衣機」。"
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/135364453.jpg?k=273bbca692e2461c30220affd95dbf8443c658e8be6499fd52a4f0b57c77be03",
+  "alt": "中央輝盛坊廚房裡有洗衣機的房間",
+  "credit": "Photo: Fraser Place Central Seoul"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>首爾房內有洗衣機的飯店，最適合多數人的是首爾中央輝盛坊（Fraser Place Central Seoul）（評分8.8）：我們查到的每種房型都有洗衣機，還有室內泳池，兩人US$158起。</strong>最便宜的好選擇是Urbanstay 益善精品公寓（評分8.6），US$88起。想住明洞附近，選Oriens 明洞飯店公寓（評分8.5），US$121起。"
+  },
+  {
+   "t": "p",
+   "text": "房間裡有洗衣機，行李就能少一半。但是有個陷阱：在訂房網站用「洗衣機」篩選，也會出現只有昂貴套房才有洗衣機的飯店。你訂了一般房型，到了才發現沒有。所以我們把每種房型的設備一間一間點開來確認。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "我們怎麼選",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "沒時間看完？房內有洗衣機的首爾飯店",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "最適合多數人",
+     "hotel": "首爾中央輝盛坊（Fraser Place Central Seoul）"
+    },
+    {
+     "icon": "💰",
+     "label": "CP值首選",
+     "hotel": "Urbanstay 益善精品公寓"
+    },
+    {
+     "icon": "🛍️",
+     "label": "靠近明洞",
+     "hotel": "Oriens 明洞飯店公寓"
+    },
+    {
+     "icon": "🏯",
+     "label": "靠近宮殿",
+     "hotel": "首爾盛捷服務公寓（Somerset Palace Seoul）"
+    },
+    {
+     "icon": "👨‍👩‍👧",
+     "label": "家庭首選",
+     "hotel": "Orakai 仁寺洞公寓飯店（Orakai Insadong Suites）"
+    },
+    {
+     "icon": "🌃",
+     "label": "江南一帶首選",
+     "hotel": "UH FLAT The SEOCHO"
+    },
+    {
+     "icon": "🎸",
+     "label": "弘大首選",
+     "hotel": "SeogyoHueStay"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "還是不知道選哪間？",
+   "text": "住3晚以內：Urbanstay。住4晚以上：中央輝盛坊，有泳池，客人也提到有免費洗衣精。帶小孩：Orakai。"
+  },
+  {
+   "t": "h2",
+   "text": "首爾7間有洗衣機的飯店一覽"
+  },
+  {
+   "t": "p",
+   "text": "以下價格都是房間裡有洗衣機的房型，不是共用洗衣房。點名稱可以查看你的日期的即時房價。"
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "首爾",
+   "hotels": "all",
+   "lat": 37.54,
+   "lng": 126.98,
+   "zoom": "12",
+   "height": "480",
+   "lead": "7間裡有5間在市中心。SeogyoHueStay在西邊，UH FLAT在漢江南邊："
+  },
+  {
+   "t": "h2",
+   "text": "哪些飯店只有部分房型有洗衣機？"
+  },
+  {
+   "t": "p",
+   "text": "這些都是不錯的飯店，但要注意房型名稱，一般房間沒有洗衣機。價格是2027年3月9日（二）的含稅價。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>飯店</th><th>有洗衣機的房型</th><th>價格</th><th>沒有洗衣機的最便宜房型</th></tr></thead><tbody><tr><td>樂天世界飯店</td><td>Residential Deluxe</td><td>US$258</td><td>US$258</td></tr><tr><td>南大門輝盛坊</td><td>Premier Double / Twin</td><td>US$233</td><td>US$172</td></tr><tr><td>GLAD汝矣島</td><td>Glad House</td><td>US$176</td><td>US$119</td></tr><tr><td>東大門諾富特飯店</td><td>King Studio Residence</td><td>US$251</td><td>US$244</td></tr><tr><td>Aiden清潭</td><td>Residence Suite</td><td>US$228</td><td>US$101</td></tr><tr><td>龍山Nine Tree Premier ROKAUS</td><td>Residence Suite</td><td>US$292</td><td>US$156</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "最值得記住的是樂天世界飯店：「Residential Deluxe」有洗衣機，一般的「Deluxe」沒有，但兩種房型價格一樣，大小也都是29平方公尺。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>自己怎麼查？</strong>在Booking.com點開房型名稱，看設備清單裡有沒有「洗衣機」。如果只有飯店設施寫「洗衣服務」，那是共用洗衣房或付費服務。"
+  },
+  {
+   "t": "h2",
+   "text": "有洗衣機的房間貴多少？"
+  },
+  {
+   "t": "p",
+   "text": "平日兩人US$88就住得到。下表是2026年12月25日在Booking.com查到的，兩位大人入住有洗衣機房型的含稅最低價。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>飯店</th><th>3月9日（二）</th><th>3月13日（六）</th><th>4月3日（六）</th><th>房間大小</th></tr></thead><tbody><tr><td>中央輝盛坊</td><td>US$158</td><td>US$206</td><td>US$344</td><td>24或34平方公尺</td></tr><tr><td>Urbanstay</td><td>US$88</td><td>US$136</td><td>客滿</td><td>19平方公尺</td></tr><tr><td>Oriens</td><td>US$121</td><td>US$310</td><td>US$188</td><td>32平方公尺</td></tr><tr><td>盛捷</td><td>US$157（含早餐）</td><td>沒有空房</td><td>沒有空房</td><td>36平方公尺</td></tr><tr><td>Orakai</td><td>US$172</td><td>US$220</td><td>US$275</td><td>52平方公尺</td></tr><tr><td>UH FLAT</td><td>US$113</td><td>US$206</td><td>US$231</td><td>24平方公尺</td></tr><tr><td>SeogyoHueStay</td><td>US$130</td><td>有洗衣機的房型已滿</td><td>有洗衣機的房型已滿</td><td>30平方公尺</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "Oriens在3月13日只剩兩房的套房，所以特別貴。盛捷只住週六一晚查不到空房。這類服務公寓通常優先給住比較久的客人，請試試看搜尋兩晚以上。"
+  },
+  {
+   "t": "h2",
+   "text": "最適合多數人"
+  },
+  {
+   "t": "hotel",
+   "badge": "最適合多數人",
+   "name": "首爾中央輝盛坊（Fraser Place Central Seoul）",
+   "booking": "fraser-place-central-seoul",
+   "hcid": 99252,
+   "lat": 37.562548,
+   "lng": 126.969592,
+   "price": "$$",
+   "rating": "8.8",
+   "highlight": "3,644則評論；清潔9.2、服務9.2",
+   "area": "在首爾站和景福宮之間，走路約8分鐘到西大門站",
+   "reasons": [
+    "查到的每種房型都有洗衣機",
+    "室內泳池、桑拿、健身房",
+    "有大冰箱的小廚房",
+    "免費市區接駁車"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/135364453.jpg?k=273bbca692e2461c30220affd95dbf8443c658e8be6499fd52a4f0b57c77be03",
+   "photo_alt": "中央輝盛坊廚房裡有洗衣機的房間",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/65586872.jpg?k=ed8f5b4c19852ad687dd59aeaf3904d8059bdb2e21d13e7d383f3010bb6420c9",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/135361060.jpg?k=bf2b9fb105759937ae02cd197128119f2741a108c8fe3255f26abf96693809fb",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/65586878.jpg?k=82ee7fc1bec9e5d2b6da799733b95bf02ec2fcc6320ab0dfd55ad39fe6e8f70e"
+   ],
+   "agoda": "https://www.agoda.com/fraser-place-central-seoul-residence/hotel/seoul-kr.html",
+   "name_en": "Fraser Place Central Seoul"
+  },
+  {
+   "t": "p",
+   "text": "這是有飯店櫃台的服務公寓，兩種優點都有：有人幫忙，也有自己的小廚房。你吃早餐的時候，牛仔褲就在旁邊洗。有位美國客人看到房間裡有洗脫烘，非常驚喜。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>客人稱讚房間大、員工親切，還有免費洗衣精。位置在市中心，但不在商圈裡，走到明洞要26分鐘左右。桑拿、健身房和按摩池每月第一個週三休息。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>34平方公尺的「Double Studio」和24平方公尺的「Studio Twin」都是US$158。多付US$34，就能住68平方公尺的一房公寓。"
+  },
+  {
+   "t": "take",
+   "text": "適合住4晚以上的人。"
+  },
+  {
+   "t": "h2",
+   "text": "CP值首選"
+  },
+  {
+   "t": "hotel",
+   "badge": "CP值首選",
+   "name": "Urbanstay 益善精品公寓",
+   "booking": "eobanseutei-butikeu-igseon",
+   "hcid": 9927387,
+   "lat": 37.57498,
+   "lng": 126.989456,
+   "price": "$",
+   "rating": "8.6",
+   "highlight": "626則評論；位置9.5、舒適8.8",
+   "area": "益善洞韓屋巷弄旁，走路約7分鐘到安國站",
+   "reasons": [
+    "每間都有洗衣機和小廚房",
+    "兩人US$88起",
+    "走2分鐘就到益善洞的餐廳"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/466930575.jpg?k=4363f6713b133c597a1af31623c690a455ce1bcde0d826443d9664b85fdd2e5b",
+   "photo_alt": "Urbanstay益善精品公寓明亮的白色房間",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/464547376.jpg?k=6e1b5fff6853f9cbb8203dba92917dc194aabcc7c6b20a24a5b483476e5ea77d",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/464547369.jpg?k=54056698ea87d58e547a4035ec9b52f092649fa9182e9ce71c3488acd12bf8de",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/464549607.jpg?k=8dd6cc8ee92b39f7a31e0f01b2389042d413861fad1c3be8e00261a18a43143d"
+   ],
+   "agoda": "https://www.agoda.com/urbanstay-boutique-ikseon/hotel/seoul-kr.html",
+   "name_en": "Urbanstay Boutique Ikseon"
+  },
+  {
+   "t": "p",
+   "text": "白牆、木地板、圓鏡，洗衣機就在水槽旁邊，像住在有品味的朋友家。走出門就是益善洞，到處都是小韓屋咖啡廳和餃子店。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>有客人說房間裡能洗又能烘非常方便，也有人說附近意外地安靜。也有人覺得床墊太熱，或Wi-Fi連不上。服務評分8.4，不要期待像大飯店一樣的櫃台服務。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Studio City」US$88，「Studio Twin」US$90。所有價格都不能退款，日期確定再訂。4歲起以成人計價。"
+  },
+  {
+   "t": "take",
+   "text": "適合行李少的短程旅行。"
+  },
+  {
+   "t": "h2",
+   "text": "靠近明洞"
+  },
+  {
+   "t": "hotel",
+   "badge": "靠近明洞",
+   "name": "Oriens 明洞飯店公寓",
+   "booking": "han-suites-residence",
+   "hcid": 1296885,
+   "lat": 37.559897,
+   "lng": 126.990994,
+   "price": "$$",
+   "rating": "8.5",
+   "highlight": "587則評論；服務9.3、位置9.1",
+   "area": "在明洞和忠武路之間，走路約6分鐘到忠武路站",
+   "reasons": [
+    "32平方公尺，US$121起",
+    "房內有洗衣機、水槽和微波爐",
+    "走路約10分鐘到明洞商圈"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/274256402.jpg?k=afa16121b0414c5d26bcbfa67a74548fe77da40c1c03fa94cf9788a81de848e4",
+   "photo_alt": "Oriens明洞飯店公寓有沙發的房間",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/274256401.jpg?k=af11d2f3bbdbe2c75feac704d772b9215d8b4d33aeca48cc6964ff5fb937ec3b",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/274256161.jpg?k=1d9115a9735c1ed2f8dbf770f7d1fba4cc191548a8a03685a8db5f0da13ccc2e",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/274255409.jpg?k=fe0626952d5ceaf956967124f5c8e03cfafb818b8be057ad3e225f6775133832"
+   ],
+   "agoda": "https://www.agoda.com/oriens-hotel-residences-myeongdong/hotel/seoul-kr.html",
+   "name_en": "Oriens Hotel & Residences Myeongdong"
+  },
+  {
+   "t": "p",
+   "text": "用明洞一間小房間的價格，就有沙發、桌子和洗衣機。晚上很安靜，離商店也近，可以先把戰利品拿回房間，再出門繼續逛。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>客人喜歡空間大、收納多、員工親切。裝潢偏暗，有點舊，沒有泳池也沒有早餐。有人覺得飯店藏在小路裡，不太好找。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Executive Double Room」US$121，但名稱寫明沒有景觀（No View）。「One Bedroom Deluxe Suite」US$161。三個人住51平方公尺的「Premier Triple Room」只要US$141，非常划算。"
+  },
+  {
+   "t": "take",
+   "text": "適合來首爾購物的人。更多選擇請看<a href=\"/zh-tw/hotels-in-myeongdong/\">明洞飯店推薦</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "靠近宮殿"
+  },
+  {
+   "t": "hotel",
+   "badge": "靠近宮殿",
+   "name": "首爾盛捷服務公寓（Somerset Palace Seoul）",
+   "booking": "somerset-palace-seoul",
+   "hcid": 98536,
+   "lat": 37.575123,
+   "lng": 126.981153,
+   "price": "$$",
+   "rating": "8.8",
+   "highlight": "746則評論；位置9.6、舒適9.1",
+   "area": "在景福宮和仁寺洞之間，走路約8分鐘到安國站",
+   "reasons": [
+    "兩人US$157，含早餐",
+    "房內有洗衣機和烘衣機",
+    "走路約7分鐘到景福宮正門"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/780751444.jpg?k=e3dea98036245ee00fd51c501e8832b30340614167b6ba072053efac33e441be",
+   "photo_alt": "首爾盛捷服務公寓的一房公寓",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/780751846.jpg?k=d3d613ef1d32608492067c987346ad7ebb5a04fb0ee242abf0ce9760c2a9f7e8",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/780756414.jpg?k=97d9cd56cfc6204f2d8f0ad59d86de1d31dc91aac9426d284e6305b4a40edba2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/780754313.jpg?k=ae768079fc22e4ac79f4143eccfed72200d92c019502bb0482eb3d490337a835"
+   ],
+   "agoda": "https://www.agoda.com/somerset-palace-seoul/hotel/seoul-kr.html",
+   "name_en": "Somerset Palace Seoul"
+  },
+  {
+   "t": "p",
+   "text": "這是7間裡離景福宮最近的一間。有臥室、客廳和好吃的自助早餐，晚上從仁寺洞散步就能回來。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>客人喜歡寬敞的房間和早餐，電梯有時要等。<strong>2027年初入住請注意：</strong>飯店公告1月到4月有整修工程，9:00到18:00可能有噪音。白天都在外面玩的話影響不大；帶著要午睡的寶寶，就選別間。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>36平方公尺的「Deluxe One-Bedroom」US$157。朋友同行可以選兩張加大雙人床的房型，US$189。"
+  },
+  {
+   "t": "take",
+   "text": "適合平日來逛宮殿的人。"
+  },
+  {
+   "t": "h2",
+   "text": "家庭首選"
+  },
+  {
+   "t": "hotel",
+   "badge": "家庭首選",
+   "name": "Orakai 仁寺洞公寓飯店（Orakai Insadong Suites）",
+   "booking": "orakai-insadong-suites",
+   "hcid": 242715,
+   "lat": 37.572784,
+   "lng": 126.987311,
+   "price": "$$",
+   "rating": "9.0",
+   "highlight": "4,056則評論；位置9.7、舒適9.3",
+   "area": "仁寺洞南端，走路約3分鐘到鐘路3街站",
+   "reasons": [
+    "市中心飯店裡的最高分9.0",
+    "每間都有洗脫烘和完整廚房",
+    "室內泳池，52平方公尺US$172起"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/88576380.jpg?k=103157917eeebaa5bdb1efbf56f765da6f3ad4a4f38828cc4d5ceb762b0bca68",
+   "photo_alt": "Orakai仁寺洞有大窗戶的客廳",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/86499976.jpg?k=0ad2737442547a5ccdd304738d62b9120cf13ea6fee07334765695768bc85884",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/88576368.jpg?k=61e3d8e3b5325dea3528df2f402006b516dcd28daeb3acb8b2dfe14635ad0149",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/86500036.jpg?k=9e7fbc9ee5ab5b9a6321a398b183257ccd7c9414eb716defa7a193366c7bfc53"
+   ],
+   "agoda": "https://www.agoda.com/orakai-insadong-suites/hotel/seoul-kr.html",
+   "name_en": "Orakai Insadong Suites"
+  },
+  {
+   "t": "p",
+   "text": "帶小孩出門，洗衣機不是奢侈品，而是必需品。這裡還有廚房，臥室和客廳之間有門，小孩也可以去泳池玩。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>客人最喜歡空間和位置。家具看得出年紀，部分低樓層的一房公寓比較暗。附近正在施工，到2029年8月為止，每天7:00到19:00會有噪音。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「One-Bedroom Apartment」US$172。四個人可以選「Two-Bedroom Deluxe」，US$227。人更多請看<a href=\"/zh-tw/seoul-hotels-for-family-of-5/\">首爾五人房推薦</a>。"
+  },
+  {
+   "t": "take",
+   "text": "適合帶小孩，或住一星期以上的人。"
+  },
+  {
+   "t": "h2",
+   "text": "江南一帶首選"
+  },
+  {
+   "t": "hotel",
+   "badge": "江南一帶首選",
+   "name": "UH FLAT The SEOCHO",
+   "booking": "uh-flat-the-seocho",
+   "hcid": 10414258,
+   "lat": 37.487051,
+   "lng": 127.013223,
+   "price": "$$",
+   "rating": "8.6",
+   "highlight": "486則評論；服務8.9、舒適8.9",
+   "area": "江南附近的瑞草，走路約7分鐘到南部客運站",
+   "reasons": [
+    "新穎的設計公寓，US$113起",
+    "洗衣機、大冰箱、沙發",
+    "24小時櫃台",
+    "主樓43平方公尺的房型US$139起"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/918471428.jpg?k=64a370d1522f4cab4a08fa53807169654257de2609f18e0e51b5513159f0942a",
+   "photo_alt": "UH FLAT The SEOCHO陽光充足的臥室",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/918472277.jpg?k=4df430964d293a8791644af704b76d26e0af1c28415419c610bb7b77dd9910e3",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/918469488.jpg?k=4d66b85e5ee091d8a9bd20250095097b0438f44d313d6e066579d31090db86c5",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/887775709.jpg?k=5ecb60469e8adfd3f8638bbe62ba867c5d8b370cd63d52d8507b79a761074f95"
+   ],
+   "agoda": "https://www.agoda.com/uh-flat-the-seocho/hotel/seoul-kr.html",
+   "name_en": "UH FLAT The SEOCHO"
+  },
+  {
+   "t": "p",
+   "text": "有客人說，住在這裡像走進韓劇。大理石風格的牆面、大窗戶、柔軟的沙發和完整廚房。瑞草是安靜的辦公區，搭地鐵到江南站兩站，要換一次車。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>房間很乾淨、很新。住比較久的客人希望毛巾和廚具再多一點。Booking.com的說明寫到，床單和毛毯每件要另收20,000韓元，請在入住前先問清楚房價包含什麼。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>新館的「Studio Double」US$113，主樓43平方公尺的房型US$139。"
+  },
+  {
+   "t": "take",
+   "text": "適合去江南、診所，或到南邊看演唱會的人。也可以和<a href=\"/zh-tw/hotels-in-gangnam/\">江南飯店推薦</a>比較。"
+  },
+  {
+   "t": "h2",
+   "text": "弘大首選"
+  },
+  {
+   "t": "hotel",
+   "badge": "弘大首選",
+   "name": "SeogyoHueStay",
+   "booking": "seogyohuestay",
+   "hcid": 12815965,
+   "lat": 37.555547,
+   "lng": 126.92944,
+   "price": "$",
+   "rating": "9.3",
+   "highlight": "290則評論；舒適9.5、位置9.6",
+   "area": "弘大一帶，走路約10分鐘到弘大入口站",
+   "reasons": [
+    "評分9.3，這篇文章的最高分",
+    "廚房、陽台和洗衣機",
+    "機場鐵路直達弘大入口站",
+    "30平方公尺，全部含稅US$130"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/602818057.jpg?k=0d696ea213a900a5e773d6f2cfd25b2c4328c721c229dd95ef378cd163db8c91",
+   "photo_alt": "SeogyoHueStay明亮的臥室",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/602818041.jpg?k=6a1816cddf8d431ab9ebe346b8159ba0db3b7ab9a43c16774f27b728cd6d42be",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/602818048.jpg?k=40025a3f917a0552d5fba4ba4dce1ae85053f61ac38a316a5fca38d8a84e8ba3",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/602818035.jpg?k=5f5bcc2dfb806dbf17690d6d9b7d3ce2873bdf34e28a694316c08b90ceed7ab8"
+   ],
+   "agoda": "https://www.agoda.com/seogyohuestay/hotel/seoul-kr.html",
+   "name_en": "SeogyoHueStay"
+  },
+  {
+   "t": "p",
+   "text": "弘大小路裡明亮的小公寓。客人說洗衣機和烘衣機都很好用，主人回訊息很快，房間乾淨又有香味。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>9.3分非常高。不過建築物有樓梯，帶大行李箱很辛苦，也沒有衣櫃。一開始看到的價格不含大約US$37的稅金和費用。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>30平方公尺的「Vacation Home」全部加起來US$130。不是每間公寓都有洗衣機：我們查的兩個週六，剩下的都是沒有洗衣機的房型。付款前先看設備清單。"
+  },
+  {
+   "t": "take",
+   "text": "適合喜歡音樂、咖啡廳，又想搭機場鐵路的人。想住有櫃台的飯店，請看<a href=\"/zh-tw/hotels-in-hongdae/\">弘大飯店推薦</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "韓國洗衣機怎麼用？"
+  },
+  {
+   "t": "p",
+   "text": "很多洗衣機只有韓文按鍵。出發前先把這張表截圖："
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>按鍵</th><th>唸法</th><th>意思</th></tr></thead><tbody><tr><td>전원</td><td>jeonwon</td><td>電源</td></tr><tr><td>동작 / 일시정지</td><td>dongjak / ilsi jeongji</td><td>開始／暫停</td></tr><tr><td>표준</td><td>pyojun</td><td>標準行程</td></tr><tr><td>쾌속</td><td>kwaesok</td><td>快洗</td></tr><tr><td>세탁</td><td>setak</td><td>洗衣</td></tr><tr><td>헹굼</td><td>haenggum</td><td>沖洗</td></tr><tr><td>탈수</td><td>talsu</td><td>脫水</td></tr><tr><td>건조</td><td>geonjo</td><td>烘乾</td></tr><tr><td>세제</td><td>seje</td><td>洗衣精</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>最簡單的方法：</strong>按전원，選표준，再按동작。洗衣、沖洗、脫水會自動完成。",
+    "<strong>烘乾很花時間：</strong>洗脫烘一體的機器烘得慢。衣服只放一半，傍晚就開始洗，不要想著一小時後就能打包。",
+    "<strong>沒有건조按鍵？</strong>那就只能洗。把衣服攤開晾在架子上，房間保持溫暖。",
+    "<strong>洗衣精：</strong>有些飯店會提供。沒有的話，便利商店有賣小包裝。",
+    "<strong>晚上：</strong>22:00以後不要洗。例如Urbanstay規定22:00到7:00要保持安靜。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "特地選有洗衣機的房間，值得嗎？"
+  },
+  {
+   "t": "p",
+   "text": "住4晚以上，值得。只住2晚，通常不需要。付錢之前，先想這三件事："
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>行李想少帶嗎？</strong>中間洗一次，5天的衣服就能穿10天。只帶一個行李箱，搭地鐵走樓梯也輕鬆。",
+    "<strong>什麼時候去？</strong>7、8月又熱又潮濕，還常下雨，一天可能要換兩次衣服。冬天毛衣可以多穿幾天，但厚衣服乾得慢。",
+    "<strong>和誰去？</strong>帶小孩、爬山或跑步的人，比週末來購物的情侶更需要洗衣機。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "如果要去好幾個城市，把有洗衣機的住宿排在中間。例如先在首爾把衣服洗好，再帶著乾淨衣服去釜山或慶州，最後一晚住機場附近的一般飯店。"
+  },
+  {
+   "t": "h2",
+   "text": "飯店沒有洗衣機怎麼辦？"
+  },
+  {
+   "t": "img",
+   "query": "Ikseon-dong|익선동",
+   "alt": "首爾市中心益善洞的韓屋屋頂"
+  },
+  {
+   "t": "p",
+   "text": "大部分的旅行，共用洗衣房就夠了。有些飯店還免費，例如<a href=\"/zh-tw/hotels-in-insadong/\">仁寺洞飯店推薦</a>裡的Hotel Jak，洗衣和泡麵都不用錢。街上也有自助洗衣店，在NAVER地圖搜尋「코인세탁」就找得到。"
+  },
+  {
+   "t": "faq",
+   "title": "首爾有洗衣機的飯店：常見問題",
+   "items": [
+    {
+     "q": "首爾哪些飯店房間裡有洗衣機？",
+     "a": "中央輝盛坊、Orakai仁寺洞、盛捷、Oriens明洞、Urbanstay益善和UH FLAT The SEOCHO，我們查到的房型全部都有。"
+    },
+    {
+     "q": "最便宜的是哪間？",
+     "a": "Urbanstay益善精品公寓，3月平日兩人US$88起。"
+    },
+    {
+     "q": "也可以烘乾嗎？",
+     "a": "很多可以，但洗脫烘是同一台機器，所以比較慢。找找看有沒有「건조」按鍵，沒有就用晾衣架。"
+    },
+    {
+     "q": "明洞有房內有洗衣機的飯店嗎？",
+     "a": "Oriens走路約10分鐘到明洞商圈，US$121起。明洞站附近的民宿318 Stay也有洗衣機。"
+    },
+    {
+     "q": "樂天世界飯店有洗衣機嗎？",
+     "a": "只有部分房型有。請選「Residential Deluxe」，我們查的那天和一般Deluxe同價。"
+    },
+    {
+     "q": "住民宿會不會比較好？",
+     "a": "很多民宿也有洗衣機。但服務公寓有櫃台、可以寄放行李，很多方案還能免費取消，第一次去首爾比較安心。"
+    },
+    {
+     "q": "要自己帶洗衣精嗎？",
+     "a": "皮膚敏感的人可以帶一次份的小包裝或洗衣紙。其他人在便利商店或超市買就好，也可以先問飯店有沒有提供。"
+    },
+    {
+     "q": "住一星期以上選哪間？",
+     "a": "廚房最好用的是Orakai，有泳池和健身房的是中央輝盛坊。住得越久，每晚的價格有時越低，請用實際的天數搜尋。"
+    },
+    {
+     "q": "洗好的衣服沒乾，但要退房了怎麼辦？",
+     "a": "最後一次洗衣最好排在退房前兩天。還是沒乾的話，用乾毛巾把衣服捲起來壓一壓，再用吹風機吹，會快很多。真的來不及，就拿去自助洗衣店用大型烘衣機。"
+    },
+    {
+     "q": "洗衣機不會動怎麼辦？",
+     "a": "先檢查門有沒有關緊、水龍頭有沒有打開。按了開始還是沒反應，可能是兒童安全鎖開著。還是不行的話，拍一張面板的照片傳給櫃台或房東，語言不通也能很快處理。"
+    },
+    {
+     "q": "洗衣機的聲音會不會吵到睡覺？",
+     "a": "單人套房的洗衣機通常離床很近，最好在出門前或吃晚餐時洗。想要臥室和廚房中間有門，就選盛捷或Orakai的一房公寓，洗衣服時也能在隔壁安心休息。"
+    },
+    {
+     "q": "帶小小孩選哪間最好？",
+     "a": "Orakai仁寺洞。有室內泳池，臥室有門，孩子睡了大人還能在客廳聊天。6歲起以成人計價，搜尋時請輸入正確年齡。中央輝盛坊也有泳池，一房公寓有68平方公尺，空間很充足。"
+    },
+    {
+     "q": "一次可以洗多少衣服？",
+     "a": "服務公寓的洗衣機大多是放在流理台下的小型滾筒式，容量不大。兩個人大約每2到3天洗一次剛剛好。塞太滿會皺，也會烘得更久。深色和淺色衣服記得分開洗。"
+    },
+    {
+     "q": "房間裡也有廚房嗎？",
+     "a": "7間都有廚房或小廚房。買一些水果和麵包放在冰箱，就能省下早餐錢。鍋具和餐具的數量每間不同，想自己煮的話，訂房時先問清楚。味道太重的料理盡量不要在房間煮。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "zh-tw",
+ "translation_of": "seoul-hotels-with-washing-machine",
+ "year": 2026
+}

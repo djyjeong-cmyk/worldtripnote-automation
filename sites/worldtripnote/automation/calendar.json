@@ -452,14 +452,19 @@
    "category": "stay",
    "angle": "Washer in the room vs shared coin laundry; dryer or not; kitchen",
    "tier": "money",
-   "status": "queued",
-   "needs": "chrome (Booking facts)",
+   "status": "published",
    "priority": "longtail-2026-12-24",
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown. Phrases: seoul hotel with washing machine (in room), myeongdong hotel with washing machine, with kitchenette",
     "serp": "2 blogs (alovelettertoasia, longweekendhaus), Reddit, Facebook, Lemon8; OTAs 2",
     "checked": "2026-12-24"
-   }
+   },
+   "date": "2026-12-31",
+   "post_ids": [
+    1494,
+    1495,
+    1496
+   ]
   },
   {
    "keyword": "seoul hotel with namsan tower view",

@@ -1,0 +1,267 @@
+{
+ "hotel-fraser-place-central-seoul": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-hotel-fraser-place-central-seoul.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/135364453.jpg?k=273bbca692e2461c30220affd95dbf8443c658e8be6499fd52a4f0b57c77be03",
+  "alt": "中央輝盛坊廚房裡有洗衣機的房間",
+  "credit": "Photo: 首爾中央輝盛坊（Fraser Place Central Seoul）",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-fraser-place-central-seoul-g1": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-hotel-fraser-place-central-seoul-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/65586872.jpg?k=ed8f5b4c19852ad687dd59aeaf3904d8059bdb2e21d13e7d383f3010bb6420c9",
+  "alt": "首爾中央輝盛坊（Fraser Place Central Seoul） (1)",
+  "credit": "Photo: Fraser Place Central Seoul",
+  "hotel": true
+ },
+ "hotel-fraser-place-central-seoul-g2": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-hotel-fraser-place-central-seoul-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/135361060.jpg?k=bf2b9fb105759937ae02cd197128119f2741a108c8fe3255f26abf96693809fb",
+  "alt": "首爾中央輝盛坊（Fraser Place Central Seoul） (2)",
+  "credit": "Photo: Fraser Place Central Seoul",
+  "hotel": true
+ },
+ "hotel-fraser-place-central-seoul-g3": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-hotel-fraser-place-central-seoul-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/65586878.jpg?k=82ee7fc1bec9e5d2b6da799733b95bf02ec2fcc6320ab0dfd55ad39fe6e8f70e",
+  "alt": "首爾中央輝盛坊（Fraser Place Central Seoul） (3)",
+  "credit": "Photo: Fraser Place Central Seoul",
+  "hotel": true
+ },
+ "hotel-eobanseutei-butikeu-igseon": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-hotel-eobanseutei-butikeu-igseon.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/466930575.jpg?k=4363f6713b133c597a1af31623c690a455ce1bcde0d826443d9664b85fdd2e5b",
+  "alt": "Urbanstay益善精品公寓明亮的白色房間",
+  "credit": "Photo: Urbanstay 益善精品公寓",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-eobanseutei-butikeu-igseon-g1": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-hotel-eobanseutei-butikeu-igseon-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/464547376.jpg?k=6e1b5fff6853f9cbb8203dba92917dc194aabcc7c6b20a24a5b483476e5ea77d",
+  "alt": "Urbanstay 益善精品公寓 (1)",
+  "credit": "Photo: Urbanstay Boutique Ikseon",
+  "hotel": true
+ },
+ "hotel-eobanseutei-butikeu-igseon-g2": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-hotel-eobanseutei-butikeu-igseon-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/464547369.jpg?k=54056698ea87d58e547a4035ec9b52f092649fa9182e9ce71c3488acd12bf8de",
+  "alt": "Urbanstay 益善精品公寓 (2)",
+  "credit": "Photo: Urbanstay Boutique Ikseon",
+  "hotel": true
+ },
+ "hotel-eobanseutei-butikeu-igseon-g3": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-hotel-eobanseutei-butikeu-igseon-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/464549607.jpg?k=8dd6cc8ee92b39f7a31e0f01b2389042d413861fad1c3be8e00261a18a43143d",
+  "alt": "Urbanstay 益善精品公寓 (3)",
+  "credit": "Photo: Urbanstay Boutique Ikseon",
+  "hotel": true
+ },
+ "hotel-han-suites-residence": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-hotel-han-suites-residence.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/274256402.jpg?k=afa16121b0414c5d26bcbfa67a74548fe77da40c1c03fa94cf9788a81de848e4",
+  "alt": "Oriens明洞飯店公寓有沙發的房間",
+  "credit": "Photo: Oriens 明洞飯店公寓",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-han-suites-residence-g1": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-hotel-han-suites-residence-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/274256401.jpg?k=af11d2f3bbdbe2c75feac704d772b9215d8b4d33aeca48cc6964ff5fb937ec3b",
+  "alt": "Oriens 明洞飯店公寓 (1)",
+  "credit": "Photo: Oriens Hotel & Residences Myeongdong",
+  "hotel": true
+ },
+ "hotel-han-suites-residence-g2": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-hotel-han-suites-residence-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/274256161.jpg?k=1d9115a9735c1ed2f8dbf770f7d1fba4cc191548a8a03685a8db5f0da13ccc2e",
+  "alt": "Oriens 明洞飯店公寓 (2)",
+  "credit": "Photo: Oriens Hotel & Residences Myeongdong",
+  "hotel": true
+ },
+ "hotel-han-suites-residence-g3": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-hotel-han-suites-residence-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/274255409.jpg?k=fe0626952d5ceaf956967124f5c8e03cfafb818b8be057ad3e225f6775133832",
+  "alt": "Oriens 明洞飯店公寓 (3)",
+  "credit": "Photo: Oriens Hotel & Residences Myeongdong",
+  "hotel": true
+ },
+ "hotel-somerset-palace-seoul": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-hotel-somerset-palace-seoul.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/780751444.jpg?k=e3dea98036245ee00fd51c501e8832b30340614167b6ba072053efac33e441be",
+  "alt": "首爾盛捷服務公寓的一房公寓",
+  "credit": "Photo: 首爾盛捷服務公寓（Somerset Palace Seoul）",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-somerset-palace-seoul-g1": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-hotel-somerset-palace-seoul-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/780751846.jpg?k=d3d613ef1d32608492067c987346ad7ebb5a04fb0ee242abf0ce9760c2a9f7e8",
+  "alt": "首爾盛捷服務公寓（Somerset Palace Seoul） (1)",
+  "credit": "Photo: Somerset Palace Seoul",
+  "hotel": true
+ },
+ "hotel-somerset-palace-seoul-g2": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-hotel-somerset-palace-seoul-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/780756414.jpg?k=97d9cd56cfc6204f2d8f0ad59d86de1d31dc91aac9426d284e6305b4a40edba2",
+  "alt": "首爾盛捷服務公寓（Somerset Palace Seoul） (2)",
+  "credit": "Photo: Somerset Palace Seoul",
+  "hotel": true
+ },
+ "hotel-somerset-palace-seoul-g3": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-hotel-somerset-palace-seoul-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/780754313.jpg?k=ae768079fc22e4ac79f4143eccfed72200d92c019502bb0482eb3d490337a835",
+  "alt": "首爾盛捷服務公寓（Somerset Palace Seoul） (3)",
+  "credit": "Photo: Somerset Palace Seoul",
+  "hotel": true
+ },
+ "hotel-orakai-insadong-suites": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-hotel-orakai-insadong-suites.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/88576380.jpg?k=103157917eeebaa5bdb1efbf56f765da6f3ad4a4f38828cc4d5ceb762b0bca68",
+  "alt": "Orakai仁寺洞有大窗戶的客廳",
+  "credit": "Photo: Orakai 仁寺洞公寓飯店（Orakai Insadong Suites）",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-orakai-insadong-suites-g1": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-hotel-orakai-insadong-suites-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/86499976.jpg?k=0ad2737442547a5ccdd304738d62b9120cf13ea6fee07334765695768bc85884",
+  "alt": "Orakai 仁寺洞公寓飯店（Orakai Insadong Suites） (1)",
+  "credit": "Photo: Orakai Insadong Suites",
+  "hotel": true
+ },
+ "hotel-orakai-insadong-suites-g2": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-hotel-orakai-insadong-suites-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/88576368.jpg?k=61e3d8e3b5325dea3528df2f402006b516dcd28daeb3acb8b2dfe14635ad0149",
+  "alt": "Orakai 仁寺洞公寓飯店（Orakai Insadong Suites） (2)",
+  "credit": "Photo: Orakai Insadong Suites",
+  "hotel": true
+ },
+ "hotel-orakai-insadong-suites-g3": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-hotel-orakai-insadong-suites-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/86500036.jpg?k=9e7fbc9ee5ab5b9a6321a398b183257ccd7c9414eb716defa7a193366c7bfc53",
+  "alt": "Orakai 仁寺洞公寓飯店（Orakai Insadong Suites） (3)",
+  "credit": "Photo: Orakai Insadong Suites",
+  "hotel": true
+ },
+ "hotel-uh-flat-the-seocho": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-hotel-uh-flat-the-seocho.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/918471428.jpg?k=64a370d1522f4cab4a08fa53807169654257de2609f18e0e51b5513159f0942a",
+  "alt": "UH FLAT The SEOCHO陽光充足的臥室",
+  "credit": "Photo: UH FLAT The SEOCHO",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-uh-flat-the-seocho-g1": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-hotel-uh-flat-the-seocho-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/918472277.jpg?k=4df430964d293a8791644af704b76d26e0af1c28415419c610bb7b77dd9910e3",
+  "alt": "UH FLAT The SEOCHO (1)",
+  "credit": "Photo: UH FLAT The SEOCHO",
+  "hotel": true
+ },
+ "hotel-uh-flat-the-seocho-g2": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-hotel-uh-flat-the-seocho-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/918469488.jpg?k=4d66b85e5ee091d8a9bd20250095097b0438f44d313d6e066579d31090db86c5",
+  "alt": "UH FLAT The SEOCHO (2)",
+  "credit": "Photo: UH FLAT The SEOCHO",
+  "hotel": true
+ },
+ "hotel-uh-flat-the-seocho-g3": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-hotel-uh-flat-the-seocho-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/887775709.jpg?k=5ecb60469e8adfd3f8638bbe62ba867c5d8b370cd63d52d8507b79a761074f95",
+  "alt": "UH FLAT The SEOCHO (3)",
+  "credit": "Photo: UH FLAT The SEOCHO",
+  "hotel": true
+ },
+ "hotel-seogyohuestay": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-hotel-seogyohuestay.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/602818057.jpg?k=0d696ea213a900a5e773d6f2cfd25b2c4328c721c229dd95ef378cd163db8c91",
+  "alt": "SeogyoHueStay明亮的臥室",
+  "credit": "Photo: SeogyoHueStay",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-seogyohuestay-g1": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-hotel-seogyohuestay-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/602818041.jpg?k=6a1816cddf8d431ab9ebe346b8159ba0db3b7ab9a43c16774f27b728cd6d42be",
+  "alt": "SeogyoHueStay (1)",
+  "credit": "Photo: SeogyoHueStay",
+  "hotel": true
+ },
+ "hotel-seogyohuestay-g2": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-hotel-seogyohuestay-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/602818048.jpg?k=40025a3f917a0552d5fba4ba4dce1ae85053f61ac38a316a5fca38d8a84e8ba3",
+  "alt": "SeogyoHueStay (2)",
+  "credit": "Photo: SeogyoHueStay",
+  "hotel": true
+ },
+ "hotel-seogyohuestay-g3": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-hotel-seogyohuestay-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/602818035.jpg?k=5f5bcc2dfb806dbf17690d6d9b7d3ce2873bdf34e28a694316c08b90ceed7ab8",
+  "alt": "SeogyoHueStay (3)",
+  "credit": "Photo: SeogyoHueStay",
+  "hotel": true
+ },
+ "featured": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-featured-135364453.webp",
+  "query": "",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/135364453.jpg?k=273bbca692e2461c30220affd95dbf8443c658e8be6499fd52a4f0b57c77be03",
+  "alt": "中央輝盛坊廚房裡有洗衣機的房間",
+  "credit": "Photo: Fraser Place Central Seoul",
+  "source": "chosen",
+  "title": "中央輝盛坊廚房裡有洗衣機的房間",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-ikseon-dong": {
+  "file": "seoul-hotels-with-washing-machine-zh-tw-img-ikseon-dong.webp",
+  "query": "Ikseon-dong|익선동",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/36/3364936.jpg",
+  "alt": "首爾市中心益善洞的韓屋屋頂",
+  "credit": "Photo: Korea Tourism Organization / 정규진",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "익선동 한옥거리"
+ }
+}

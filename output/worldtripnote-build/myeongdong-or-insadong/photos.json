@@ -1,0 +1,238 @@
+{
+ "hotel-nine-tree-premier-insadong": {
+  "file": "myeongdong-or-insadong-hotel-nine-tree-premier-insadong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/344214420.jpg?k=8bd45d40514f2577380a8828b1540a571fe973595ec226544ef8dfb009b44f73",
+  "alt": "A bright room with a city view at Nine Tree by Parnas Seoul Insadong",
+  "credit": "Photo: Nine Tree by Parnas Seoul Insadong",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-nine-tree-premier-insadong-g1": {
+  "file": "myeongdong-or-insadong-hotel-nine-tree-premier-insadong-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/344214241.jpg?k=6e487ebf4b515ae1d4a4256cf1573f1377fb2bfcb56c3d58a93d5378f2e3d098",
+  "alt": "Nine Tree by Parnas Seoul Insadong (1)",
+  "credit": "Photo: Nine Tree by Parnas Seoul Insadong",
+  "hotel": true
+ },
+ "hotel-nine-tree-premier-insadong-g2": {
+  "file": "myeongdong-or-insadong-hotel-nine-tree-premier-insadong-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/344215013.jpg?k=37743a12d7ae49b84fe66a5bcb951c8b816fe95957f65d0bd2634bc5dbca1fb3",
+  "alt": "Nine Tree by Parnas Seoul Insadong (2)",
+  "credit": "Photo: Nine Tree by Parnas Seoul Insadong",
+  "hotel": true
+ },
+ "hotel-nine-tree-premier-insadong-g3": {
+  "file": "myeongdong-or-insadong-hotel-nine-tree-premier-insadong-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/237208237.jpg?k=ce4d1520257eb15df26a9898223ed33a499b1ad681cf205429738eae24c718e1",
+  "alt": "Nine Tree by Parnas Seoul Insadong (3)",
+  "credit": "Photo: Nine Tree by Parnas Seoul Insadong",
+  "hotel": true
+ },
+ "hotel-orakai-insadong-suites": {
+  "file": "myeongdong-or-insadong-hotel-orakai-insadong-suites.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/88576380.jpg?k=103157917eeebaa5bdb1efbf56f765da6f3ad4a4f38828cc4d5ceb762b0bca68",
+  "alt": "A living room with large windows at Orakai Insadong Suites",
+  "credit": "Photo: Orakai Insadong Suites",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-orakai-insadong-suites-g1": {
+  "file": "myeongdong-or-insadong-hotel-orakai-insadong-suites-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/86499976.jpg?k=0ad2737442547a5ccdd304738d62b9120cf13ea6fee07334765695768bc85884",
+  "alt": "Orakai Insadong Suites (1)",
+  "credit": "Photo: Orakai Insadong Suites",
+  "hotel": true
+ },
+ "hotel-orakai-insadong-suites-g2": {
+  "file": "myeongdong-or-insadong-hotel-orakai-insadong-suites-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/88576368.jpg?k=61e3d8e3b5325dea3528df2f402006b516dcd28daeb3acb8b2dfe14635ad0149",
+  "alt": "Orakai Insadong Suites (2)",
+  "credit": "Photo: Orakai Insadong Suites",
+  "hotel": true
+ },
+ "hotel-orakai-insadong-suites-g3": {
+  "file": "myeongdong-or-insadong-hotel-orakai-insadong-suites-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/86500036.jpg?k=9e7fbc9ee5ab5b9a6321a398b183257ccd7c9414eb716defa7a193366c7bfc53",
+  "alt": "Orakai Insadong Suites (3)",
+  "credit": "Photo: Orakai Insadong Suites",
+  "hotel": true
+ },
+ "hotel-ibis-ambassador-insadong": {
+  "file": "myeongdong-or-insadong-hotel-ibis-ambassador-insadong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/949849243.jpg?k=bc46ed3f2b62bef671a1dd3c8097fe78e5ca14011a4c02683e267d35537b620a",
+  "alt": "A twin room with white bedding at ibis Ambassador Seoul Insadong",
+  "credit": "Photo: ibis Ambassador Seoul Insadong",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-ibis-ambassador-insadong-g1": {
+  "file": "myeongdong-or-insadong-hotel-ibis-ambassador-insadong-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/949849132.jpg?k=6ed9946f68dedacc022388910030c7f9b2cd0a86dab2ab013082107cab3e1405",
+  "alt": "ibis Ambassador Seoul Insadong (1)",
+  "credit": "Photo: ibis Ambassador Seoul Insadong",
+  "hotel": true
+ },
+ "hotel-ibis-ambassador-insadong-g2": {
+  "file": "myeongdong-or-insadong-hotel-ibis-ambassador-insadong-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/949849205.jpg?k=1fe69b5ecaa27bd5255a14368f33b4d55bbf92e82e2f2d220214b99ed7d9d82c",
+  "alt": "ibis Ambassador Seoul Insadong (2)",
+  "credit": "Photo: ibis Ambassador Seoul Insadong",
+  "hotel": true
+ },
+ "hotel-ibis-ambassador-insadong-g3": {
+  "file": "myeongdong-or-insadong-hotel-ibis-ambassador-insadong-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/916585631.jpg?k=5b61dc85bcb8ea2824a7963f6ba88eeaa5930bf40764875d8e5b8250aada59c0",
+  "alt": "ibis Ambassador Seoul Insadong (3)",
+  "credit": "Photo: ibis Ambassador Seoul Insadong",
+  "hotel": true
+ },
+ "hotel-l7-myeongdong-by-lotte": {
+  "file": "myeongdong-or-insadong-hotel-l7-myeongdong-by-lotte.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/537971601.jpg?k=1a36f49fc4c7392977ed12064aacb00a3c105ce9e253942430cef0067ad6d409",
+  "alt": "A double room at L7 Myeongdong by Lotte",
+  "credit": "Photo: L7 Myeongdong by Lotte",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-l7-myeongdong-by-lotte-g1": {
+  "file": "myeongdong-or-insadong-hotel-l7-myeongdong-by-lotte-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/391030109.jpg?k=85b1f168948fb175c1abfc4ada616085282d1d3c5b5f8d6786057f0b297f87f2",
+  "alt": "L7 Myeongdong by Lotte (1)",
+  "credit": "Photo: L7 Myeongdong by Lotte",
+  "hotel": true
+ },
+ "hotel-l7-myeongdong-by-lotte-g2": {
+  "file": "myeongdong-or-insadong-hotel-l7-myeongdong-by-lotte-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/756009212.jpg?k=8ccab417ed20ddd0b4d8ddec1bfecaa066b0bbda1326d150b7f42c58bdfa8afc",
+  "alt": "L7 Myeongdong by Lotte (2)",
+  "credit": "Photo: L7 Myeongdong by Lotte",
+  "hotel": true
+ },
+ "hotel-l7-myeongdong-by-lotte-g3": {
+  "file": "myeongdong-or-insadong-hotel-l7-myeongdong-by-lotte-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/607064907.jpg?k=fbdad8e7f12278ee08e2a1ea0544bc283d43fbb77432ad79ea83e5ee8acac89a",
+  "alt": "L7 Myeongdong by Lotte (3)",
+  "credit": "Photo: L7 Myeongdong by Lotte",
+  "hotel": true
+ },
+ "hotel-hotel28-myeongdong": {
+  "file": "myeongdong-or-insadong-hotel-hotel28-myeongdong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/249464497.jpg?k=61dfcaaa93b624096cd77d551fe917362739a02e413877da588d29939687ef94",
+  "alt": "A suite with a sitting area at Hotel28 Myeongdong",
+  "credit": "Photo: Hotel28 Myeongdong",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-hotel28-myeongdong-g1": {
+  "file": "myeongdong-or-insadong-hotel-hotel28-myeongdong-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/72734450.jpg?k=4de203de04e423cd4bb04f230ba93f4da6b8ac3189a9cd31db3ab1d7cd6fe78c",
+  "alt": "Hotel28 Myeongdong (1)",
+  "credit": "Photo: Hotel28 Myeongdong",
+  "hotel": true
+ },
+ "hotel-hotel28-myeongdong-g2": {
+  "file": "myeongdong-or-insadong-hotel-hotel28-myeongdong-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/72734463.jpg?k=02042ef7a3387bd5ea633ecb14919008dffdb9ea573c37a7c9f44688bbaeed43",
+  "alt": "Hotel28 Myeongdong (2)",
+  "credit": "Photo: Hotel28 Myeongdong",
+  "hotel": true
+ },
+ "hotel-nine-tree": {
+  "file": "myeongdong-or-insadong-hotel-nine-tree.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/617159953.jpg?k=7aef749f6d3d8428988e4beb17d2cdeebf17ecf2d1deaed8e5a41ff126d52be3",
+  "alt": "A twin room at Nine Tree by Parnas Seoul Myeongdong 1",
+  "credit": "Photo: Nine Tree by Parnas Seoul Myeongdong 1",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-nine-tree-g1": {
+  "file": "myeongdong-or-insadong-hotel-nine-tree-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/809534497.jpg?k=97011d71f1cc0a1ea7568d6ecce5ef38d1d7fc239718a1df89c7a40295262e10",
+  "alt": "Nine Tree by Parnas Seoul Myeongdong 1 (1)",
+  "credit": "Photo: Nine Tree by Parnas Seoul Myeongdong 1",
+  "hotel": true
+ },
+ "hotel-nine-tree-g2": {
+  "file": "myeongdong-or-insadong-hotel-nine-tree-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/344867960.jpg?k=643c6eb2c823592d5c33b4f7c8f7cdab7cbce5f711b2c268368db079a9616d63",
+  "alt": "Nine Tree by Parnas Seoul Myeongdong 1 (2)",
+  "credit": "Photo: Nine Tree by Parnas Seoul Myeongdong 1",
+  "hotel": true
+ },
+ "hotel-nine-tree-g3": {
+  "file": "myeongdong-or-insadong-hotel-nine-tree-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/617155987.jpg?k=eed00ca03db72f06cce423ef65648d4eb101fce4171eb3956c42ed37f0334eed",
+  "alt": "Nine Tree by Parnas Seoul Myeongdong 1 (3)",
+  "credit": "Photo: Nine Tree by Parnas Seoul Myeongdong 1",
+  "hotel": true
+ },
+ "featured": {
+  "file": "myeongdong-or-insadong-featured-344214420.webp",
+  "query": "",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/344214420.jpg?k=8bd45d40514f2577380a8828b1540a571fe973595ec226544ef8dfb009b44f73",
+  "alt": "A bright room with a city view at Nine Tree by Parnas Seoul Insadong",
+  "credit": "Photo: Nine Tree by Parnas Seoul Insadong",
+  "source": "chosen",
+  "title": "A bright room with a city view at Nine Tree by Parnas Seoul Insadong",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-insadong": {
+  "file": "myeongdong-or-insadong-img-insadong.webp",
+  "query": "Insadong|인사동",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/04/3412104_image2_1.JPG",
+  "alt": "Traditional shops on Insadong-gil in Seoul",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type3)",
+  "link": "",
+  "license": "KOGL Type3",
+  "modifiable": false,
+  "source": "kto-tour",
+  "title": "인사동"
+ },
+ "img-myeongdong": {
+  "file": "myeongdong-or-insadong-img-myeongdong.webp",
+  "query": "Myeongdong|명동거리",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/51/4135051.jpg",
+  "alt": "Small fruit desserts at a street stall in Myeongdong",
+  "credit": "Photo: Korea Tourism Organization / 김형민",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "명동거리"
+ }
+}

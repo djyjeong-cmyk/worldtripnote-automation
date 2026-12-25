@@ -1,0 +1,603 @@
+{
+ "slug": "myeongdong-or-insadong-zh-tw",
+ "title": "明洞還是仁寺洞？首爾住宿怎麼選：房價、走路時間與6間飯店比較【2027】",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "seoul",
+ "keyword": "明洞 仁寺洞 住宿",
+ "checked": "2026-12-25",
+ "excerpt": "首爾住明洞還是仁寺洞？比較同品牌飯店的房價、走到古宮的時間、機場巴士怎麼搭，兩區各推薦3間飯店。",
+ "summary": [
+  "想逛古宮、晚上要安靜，住仁寺洞。首爾仁寺洞九樹酒店（評分8.7）3月兩人US$148起。",
+  "想購物、吃小吃，住明洞。地鐵站旁的明洞樂天L7酒店（評分8.8）US$214起。",
+  "兩區房價差不多，走路大約25分鐘就能到另一區。"
+ ],
+ "cta": {
+  "label": "比較兩區的飯店",
+  "search": "Insadong, Seoul",
+  "button": "查看仁寺洞的飯店",
+  "note": "週六和櫻花季最先客滿。"
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/344214420.jpg?k=8bd45d40514f2577380a8828b1540a571fe973595ec226544ef8dfb009b44f73",
+  "alt": "首爾仁寺洞九樹酒店看得到市景的明亮客房",
+  "credit": "Photo: Nine Tree by Parnas Seoul Insadong"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>來首爾主要想看古宮、韓屋街道，晚上想要安靜，就住仁寺洞。想購物、吃小吃，又希望機場巴士就在附近，就住明洞。</strong>仁寺洞推薦主街旁的首爾仁寺洞九樹酒店（評分8.7，3月US$148起），明洞推薦明洞站旁的明洞樂天L7酒店（評分8.8，US$214起）。"
+  },
+  {
+   "t": "p",
+   "text": "其實選哪一區都不會錯。兩區只離約1.5公里，走路大約25分鐘。價格也不是決定的關鍵：同一個品牌「九樹酒店」（Nine Tree）在兩區都有，我們比了三天的房價，差距最多只有US$14。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "我們怎麼選",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "沒時間看完？兩區飯店推薦",
+   "items": [
+    {
+     "icon": "🏯",
+     "label": "仁寺洞首選",
+     "hotel": "首爾仁寺洞九樹酒店"
+    },
+    {
+     "icon": "👨‍👩‍👧",
+     "label": "家庭首選",
+     "hotel": "Orakai仁寺洞套房酒店"
+    },
+    {
+     "icon": "💰",
+     "label": "6間中最便宜",
+     "hotel": "首爾仁寺洞宜必思大使飯店"
+    },
+    {
+     "icon": "🛍️",
+     "label": "明洞首選",
+     "hotel": "明洞樂天L7酒店"
+    },
+    {
+     "icon": "💑",
+     "label": "情侶首選",
+     "hotel": "Hotel28明洞"
+    },
+    {
+     "icon": "🌃",
+     "label": "明洞3間中最便宜",
+     "hotel": "首爾明洞九樹酒店1號店"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "還是不知道選哪區？",
+   "text": "寫下你最想去的三個地方。有兩個以上是古宮、北村或益善洞，就住仁寺洞；有兩個以上是購物、N首爾塔或小吃，就住明洞。"
+  },
+  {
+   "t": "h2",
+   "text": "明洞還是仁寺洞，住哪區比較好？"
+  },
+  {
+   "t": "p",
+   "text": "想感受老首爾選仁寺洞，想感受現代首爾選明洞。重點整理如下："
+  },
+  {
+   "t": "compare",
+   "title": "明洞和仁寺洞比較",
+   "items": [
+    {
+     "name": "仁寺洞",
+     "label": "逛古宮最方便",
+     "specs": {
+      "氣氛": "傳統茶館、藝廊、小巷",
+      "同品牌九樹酒店週二房價": "US$148",
+      "適合": "情侶、帶爸媽、喜歡文化的人"
+     },
+     "pros": [
+      "走路就能到古宮和北村",
+      "同樣的價格，房間大一點",
+      "靠近地鐵1、3、5號線"
+     ],
+     "cons": [
+      "商店比較早關門",
+      "飯店選擇比較少",
+      "從機場來的巴士停安國站，不停仁寺洞"
+     ],
+     "button": "查看仁寺洞的飯店",
+     "search": "Insadong, Seoul",
+     "best": true
+    },
+    {
+     "name": "明洞",
+     "label": "購物最方便",
+     "specs": {
+      "氣氛": "明亮的招牌、商店、人潮",
+      "同品牌九樹酒店週二房價": "US$155",
+      "適合": "購物、第一次來、晚點吃晚餐"
+     },
+     "pros": [
+      "出門就是美妝店和百貨公司",
+      "每天晚上都有小吃攤",
+      "飯店選擇多很多"
+     ],
+     "cons": [
+      "人很多，週末更擠",
+      "走到景福宮約30分鐘",
+      "以價格來說房間偏小"
+     ],
+     "button": "查看明洞的飯店",
+     "search": "Myeongdong, Seoul"
+    }
+   ]
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>第一次來，住2～3天：</strong>兩區都可以。喜歡走路逛景點就選仁寺洞。",
+    "<strong>帶爸媽：</strong>仁寺洞。路很平、環境安靜，Orakai仁寺洞套房酒店還有真正的客廳。",
+    "<strong>帶青少年：</strong>明洞。商店和小吃他們都會喜歡。",
+    "<strong>情侶：</strong>喜歡晚上散步選仁寺洞，想住有特色的飯店選明洞的Hotel28明洞（評分9.4）。",
+    "<strong>想穿韓服逛古宮：</strong>仁寺洞。租韓服的店和古宮都在附近。",
+    "<strong>要買很多美妝：</strong>明洞。買完先放回房間，再出門繼續逛。",
+    "<strong>第二次來首爾：</strong>上次住明洞的話，這次可以住仁寺洞。"
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Insadong|인사동",
+   "alt": "首爾仁寺洞街上的傳統商店"
+  },
+  {
+   "t": "h2",
+   "text": "仁寺洞住宿比明洞便宜嗎？"
+  },
+  {
+   "t": "p",
+   "text": "只便宜一點點。下表是2026年12月25日在Booking.com查到的兩位成人一間房最低價，已含稅。4月3日是櫻花季的週六："
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>飯店</th><th>3月9日（二）</th><th>3月13日（六）</th><th>4月3日（六）</th><th>最小房型</th></tr></thead><tbody><tr><td><strong>仁寺洞：</strong>九樹酒店</td><td>US$148</td><td>US$235</td><td>US$327</td><td>24平方公尺</td></tr><tr><td><strong>明洞：</strong>九樹酒店1號店</td><td>US$155</td><td>US$249</td><td>US$321</td><td>21平方公尺</td></tr><tr><td><strong>仁寺洞：</strong>Orakai</td><td>US$172</td><td>US$220</td><td>US$275</td><td>52平方公尺</td></tr><tr><td><strong>明洞：</strong>L7</td><td>US$214</td><td>US$321</td><td>US$387</td><td>25平方公尺</td></tr><tr><td><strong>仁寺洞：</strong>宜必思</td><td>US$128</td><td>US$149</td><td>US$178</td><td>19平方公尺</td></tr><tr><td><strong>明洞：</strong>Hotel28</td><td>US$293含早餐</td><td>US$325</td><td>US$432</td><td>22平方公尺</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "最公平的比較是兩間九樹酒店，因為品牌、服務和規定都一樣。3月仁寺洞便宜US$7和US$14，4月反而貴US$6。不過最後一欄也很重要：仁寺洞的房間多了3平方公尺。"
+  },
+  {
+   "t": "p",
+   "text": "真正划算的是櫻花季的週六。宜必思只要US$178，不到同一晚L7的一半。這個價格不能取消，機票確定後再訂。"
+  },
+  {
+   "t": "h2",
+   "text": "6間飯店一覽"
+  },
+  {
+   "t": "p",
+   "text": "點飯店名稱，就能查看你日期的即時價格。"
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "仁寺洞和明洞",
+   "hotels": "all",
+   "lat": 37.5685,
+   "lng": 126.9865,
+   "zoom": "14",
+   "height": "480",
+   "lead": "6間都在這張地圖上。上面是仁寺洞，下面是明洞："
+  },
+  {
+   "t": "h2",
+   "text": "仁寺洞飯店推薦"
+  },
+  {
+   "t": "hotel",
+   "badge": "仁寺洞首選",
+   "booking": "nine-tree-premier-insadong",
+   "price": "$$",
+   "rating": "8.7",
+   "highlight": "2,887則評論；地點9.6",
+   "area": "仁寺洞街和曹溪寺旁",
+   "reasons": [
+    "搭電梯下樓就是仁寺洞主街",
+    "走路約11分鐘到光化門",
+    "3月平日兩人US$148起"
+   ],
+   "name": "首爾仁寺洞九樹酒店",
+   "hcid": 5466845,
+   "lat": 37.574521,
+   "lng": 126.983851,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/344214420.jpg?k=8bd45d40514f2577380a8828b1540a571fe973595ec226544ef8dfb009b44f73",
+   "photo_alt": "首爾仁寺洞九樹酒店看得到市景的明亮客房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/344214241.jpg?k=6e487ebf4b515ae1d4a4256cf1573f1377fb2bfcb56c3d58a93d5378f2e3d098",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/344215013.jpg?k=37743a12d7ae49b84fe66a5bcb951c8b816fe95957f65d0bd2634bc5dbca1fb3",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/237208237.jpg?k=ce4d1520257eb15df26a9898223ed33a499b1ad681cf205429738eae24c718e1"
+   ],
+   "name_en": "Nine Tree by Parnas Seoul Insadong"
+  },
+  {
+   "t": "p",
+   "text": "想逛老首爾，住這裡最方便。飯店所在的大樓裡有商店和餐廳，樓下就是仁寺洞主街的起點。掛滿燈籠的曹溪寺就在旁邊，早上也能比旅行團更早到古宮。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>地點9.6、舒適度9.2、清潔度9.1。住客也喜歡自助寄物櫃，退房後還能放行李。走廊的地毯比較舊，房間裡放的是紙杯，不是玻璃杯。飯店會用信用卡收10萬韓元押金，退房後退還。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>24平方公尺的「Standard Double」。US$148的方案，入住兩週前都能免費取消；多付US$6，就能延到3天前。雙床房要多US$16。"
+  },
+  {
+   "t": "take",
+   "text": "第一次來首爾，最想逛古宮的人，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "家庭首選",
+   "booking": "orakai-insadong-suites",
+   "price": "$$",
+   "rating": "9.0",
+   "highlight": "4,056則評論；地點9.7",
+   "area": "仁寺洞南端，走路3分鐘到鍾路3街站",
+   "reasons": [
+    "兩人US$172起，52平方公尺的公寓",
+    "有完整廚房和獨立客廳",
+    "室內泳池、桑拿和健身房"
+   ],
+   "name": "Orakai仁寺洞套房酒店",
+   "hcid": 242715,
+   "lat": 37.572784,
+   "lng": 126.987311,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/88576380.jpg?k=103157917eeebaa5bdb1efbf56f765da6f3ad4a4f38828cc4d5ceb762b0bca68",
+   "photo_alt": "Orakai仁寺洞套房酒店有大窗戶的客廳",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/86499976.jpg?k=0ad2737442547a5ccdd304738d62b9120cf13ea6fee07334765695768bc85884",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/88576368.jpg?k=61e3d8e3b5325dea3528df2f402006b516dcd28daeb3acb8b2dfe14635ad0149",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/86500036.jpg?k=9e7fbc9ee5ab5b9a6321a398b183257ccd7c9414eb716defa7a193366c7bfc53"
+   ],
+   "name_en": "Orakai Insadong Suites"
+  },
+  {
+   "t": "p",
+   "text": "比L7的小房間還便宜，就能住一整間公寓。一房公寓有客廳和廚房，部分較大的公寓還有洗衣機和烘衣機。玩了一整天，孩子先睡了，大人還能在客廳看電視。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>評分是仁寺洞3間中最高。家具有點舊，一房公寓在比較低的樓層，有些採光不好。飯店公告隔壁正在施工，到2029年8月為止，每天7:00～19:00可能會有噪音。6歲以上算成人價。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「One-Bedroom Apartment」，週二US$172。3～4個人就選74平方公尺的「Two-Bedroom Deluxe Apartment」，US$227起。記得要求離工地遠一點的房間。"
+  },
+  {
+   "t": "take",
+   "text": "全家一起來，或要住一週以上，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "6間中最便宜",
+   "booking": "ibis-ambassador-insadong",
+   "price": "$",
+   "rating": "8.6",
+   "highlight": "1,251則評論；地點9.5、員工9.3",
+   "area": "益善洞對面，走路4分鐘到鍾路3街站",
+   "reasons": [
+    "三天的房價都是6間中最低",
+    "2025年重新裝修",
+    "過馬路就是益善洞韓屋巷弄"
+   ],
+   "name": "首爾仁寺洞宜必思大使飯店",
+   "hcid": 469843,
+   "lat": 37.5743,
+   "lng": 126.98939,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/949849243.jpg?k=bc46ed3f2b62bef671a1dd3c8097fe78e5ca14011a4c02683e267d35537b620a",
+   "photo_alt": "首爾仁寺洞宜必思大使飯店的白色雙床房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/949849132.jpg?k=6ed9946f68dedacc022388910030c7f9b2cd0a86dab2ab013082107cab3e1405",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/949849205.jpg?k=1fe69b5ecaa27bd5255a14368f33b4d55bbf92e82e2f2d220214b99ed7d9d82c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/916585631.jpg?k=5b61dc85bcb8ea2824a7963f6ba88eeaa5930bf40764875d8e5b8250aada59c0"
+   ],
+   "name_en": "ibis Ambassador Seoul Insadong"
+  },
+  {
+   "t": "p",
+   "text": "地點很好的簡單連鎖飯店。對面就是益善洞，小小的韓屋街區裡有很多咖啡廳和餐廳，完全不用擔心晚餐。飯店2025年重新裝修過，住客也喜歡屋頂露台和洗衣間。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>用合理的價格，就能住乾淨又新的房間。缺點是只有19平方公尺，淋浴間也小，兩個行李箱勉強能打開。早餐不一定合每個人的口味。14:00就能入住，比大部分飯店早一小時。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Superior Double」或「Superior Twin」。US$128的方案不能取消。入住前一天都能免費取消的方案是US$148。"
+  },
+  {
+   "t": "take",
+   "text": "只要地點好、床好睡就夠了的人，就訂這間。"
+  },
+  {
+   "t": "p",
+   "text": "想住傳統韓屋的話，北邊幾分鐘就是北村，請看<a href=\"/zh-tw/hanok-stays-in-seoul/\">首爾韓屋住宿推薦</a>。"
+  },
+  {
+   "t": "img",
+   "query": "Myeongdong|명동거리",
+   "alt": "明洞小吃攤上的小巧水果甜點"
+  },
+  {
+   "t": "h2",
+   "text": "明洞飯店推薦"
+  },
+  {
+   "t": "hotel",
+   "badge": "明洞首選",
+   "booking": "l7-myeongdong-by-lotte",
+   "price": "$$",
+   "rating": "8.8",
+   "highlight": "3,279則評論；地點9.7",
+   "area": "明洞站9號出口旁",
+   "reasons": [
+    "地鐵入口幾乎就在門口",
+    "機場巴士6015停明洞站",
+    "入住3天前可免費取消"
+   ],
+   "name": "明洞樂天L7酒店",
+   "hcid": 1446347,
+   "lat": 37.56129,
+   "lng": 126.98696,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/537971601.jpg?k=1a36f49fc4c7392977ed12064aacb00a3c105ce9e253942430cef0067ad6d409",
+   "photo_alt": "明洞樂天L7酒店的客房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/391030109.jpg?k=85b1f168948fb175c1abfc4ada616085282d1d3c5b5f8d6786057f0b297f87f2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/756009212.jpg?k=8ccab417ed20ddd0b4d8ddec1bfecaa066b0bbda1326d150b7f42c58bdfa8afc",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/607064907.jpg?k=fbdad8e7f12278ee08e2a1ea0544bc283d43fbb77432ad79ea83e5ee8acac89a"
+   ],
+   "name_en": "L7 Myeongdong by Lotte"
+  },
+  {
+   "t": "p",
+   "text": "L7最省事，出了地鐵站就到了。過馬路就是購物街，晚上可以去頂樓酒吧，住比較多天也有投幣洗衣機。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客很喜歡地點（9.7）和親切的員工（9.2）。分數最低的是CP值，8.2分。牙刷要另外買。Booking.com上顯示的價格不含10%稅金，比價時要記得加上去。我們的表格已經加好了。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Standard Double」或「Standard Twin」，都是25平方公尺，含稅US$214。市景房大約多US$16。"
+  },
+  {
+   "t": "take",
+   "text": "主要想購物，或不想拖著行李走路，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "情侶首選",
+   "booking": "hotel28-myeongdong",
+   "price": "$$$",
+   "rating": "9.4",
+   "highlight": "2,501則評論；員工9.8",
+   "area": "明洞北側，靠近乙支路入口站",
+   "reasons": [
+    "評分9.4，6間中最高",
+    "在兩區中間，走路約20分鐘到仁寺洞",
+    "12:00退房"
+   ],
+   "name": "Hotel28明洞",
+   "hcid": 1850621,
+   "lat": 37.56434,
+   "lng": 126.98392,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/249464497.jpg?k=61dfcaaa93b624096cd77d551fe917362739a02e413877da588d29939687ef94",
+   "photo_alt": "Hotel28明洞的客房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/72734450.jpg?k=4de203de04e423cd4bb04f230ba93f4da6b8ac3189a9cd31db3ab1d7cd6fe78c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/72734463.jpg?k=02042ef7a3387bd5ea633ecb14919008dffdb9ea573c37a7c9f44688bbaeed43"
+   ],
+   "name_en": "Hotel28 Myeongdong"
+  },
+  {
+   "t": "p",
+   "text": "以電影為主題的小飯店，還有屋頂花園。位置在明洞北側，是明洞3間裡離仁寺洞最近的。真的無法決定住哪一區，選這間剛剛好。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>員工評分9.8，是這篇裡最高的。飯店在餐廳很多的街上，有住客說耳塞是必需品。計程車不一定能開到門口。7歲以上算成人價。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>有空房的話，選22平方公尺的「Standard Queen」。我們查的週二已經訂完，最便宜的是比較大的「Deluxe Double」，含早餐US$293。這間要早點訂。"
+  },
+  {
+   "t": "take",
+   "text": "慶祝紀念日，或兩個人的旅行，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "明洞3間中最便宜",
+   "booking": "nine-tree",
+   "price": "$$",
+   "rating": "8.6",
+   "highlight": "2,269則評論；地點9.5",
+   "area": "明洞中心，走路2分鐘到地鐵站",
+   "reasons": [
+    "3月平日兩人US$155起",
+    "就在購物街中間",
+    "11樓休息區有免費的茶和咖啡"
+   ],
+   "name": "首爾明洞九樹酒店1號店",
+   "hcid": 452390,
+   "lat": 37.5616,
+   "lng": 126.98593,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/617159953.jpg?k=7aef749f6d3d8428988e4beb17d2cdeebf17ecf2d1deaed8e5a41ff126d52be3",
+   "photo_alt": "首爾明洞九樹酒店1號店的客房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/809534497.jpg?k=97011d71f1cc0a1ea7568d6ecce5ef38d1d7fc239718a1df89c7a40295262e10",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/344867960.jpg?k=643c6eb2c823592d5c33b4f7c8f7cdab7cbce5f711b2c268368db079a9616d63",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/617155987.jpg?k=eed00ca03db72f06cce423ef65648d4eb101fce4171eb3956c42ed37f0334eed"
+   ],
+   "name_en": "Nine Tree by Parnas Seoul Myeongdong 1"
+  },
+  {
+   "t": "p",
+   "text": "跟仁寺洞首選是同一個品牌，規定一樣，價格也差不多。不同的是走出門的風景：這裡是霓虹燈和小吃的香味，不是茶館街。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>購物地點很完美，員工也有9.0分。房間和浴室偏小，個子比較小的住客覺得浴缸邊緣太高，不好跨進去。這裡也會用信用卡收10萬韓元押金。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Double」和「Standard Twin」都是21平方公尺，也都是US$155。雙床房不用加價，朋友同行比住仁寺洞那間省US$9。"
+  },
+  {
+   "t": "take",
+   "text": "想用合理的價格住明洞，就訂這間。"
+  },
+  {
+   "t": "p",
+   "text": "想看更多選擇，請看<a href=\"/zh-tw/hotels-in-myeongdong/\">明洞飯店推薦</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "到主要景點要多久？"
+  },
+  {
+   "t": "p",
+   "text": "兩區最大的差別就在這裡。以下是從兩間九樹酒店出發，我們按地圖估算的走路時間："
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>景點</th><th>從仁寺洞</th><th>從明洞</th></tr></thead><tbody><tr><td>景福宮</td><td>走路11分鐘</td><td>走路30分鐘，或搭地鐵</td></tr><tr><td>北村韓屋村</td><td>走路14分鐘</td><td>走路將近40分鐘，或搭地鐵</td></tr><tr><td>益善洞咖啡廳</td><td>走路9分鐘</td><td>走路25分鐘</td></tr><tr><td>昌德宮</td><td>走路14分鐘</td><td>走路35分鐘，或搭公車</td></tr><tr><td>明洞購物街</td><td>走路約25分鐘</td><td>就在門口</td></tr><tr><td>N首爾塔纜車</td><td>計程車或公車</td><td>上坡走路10～15分鐘</td></tr><tr><td>弘大</td><td>地鐵約25分鐘</td><td>2號線約15分鐘</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "想想你的早上和晚上怎麼過。古宮早上就開門，住附近最方便。小吃攤傍晚才開始，順路回飯店最好。不管住哪一區，另一區都可以安排半天慢慢逛。"
+  },
+  {
+   "t": "h2",
+   "text": "從仁川機場去哪一區比較方便？"
+  },
+  {
+   "t": "p",
+   "text": "明洞稍微方便一點。去仁寺洞有一個容易搞錯的地方：從仁寺洞去機場的巴士，跟從機場來的巴士不是同一條路線。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>交通方式</th><th>仁寺洞</th><th>明洞</th></tr></thead><tbody><tr><td>機場到市區的巴士</td><td><strong>搭6011到安國站</strong>，再走約5分鐘</td><td>搭6015到明洞站</td></tr><tr><td>市區到機場的巴士</td><td><strong>在仁寺洞（Aventree飯店）搭6005</strong>，或在安國站搭6011</td><td>在明洞站搭6015</td></tr><tr><td>巴士票價</td><td>成人17,000韓元，兒童12,000韓元</td><td>成人17,000韓元，兒童12,000韓元</td></tr><tr><td>機場鐵路</td><td>到首爾站轉1號線，2站到鐘閣站</td><td>到首爾站轉4號線，2站到明洞站</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>從機場去仁寺洞，不要搭6005。</strong>根據巴士公司官網，往市區方向的終點是首爾市廳，只有往機場的車才停仁寺洞。",
+    "<strong>住Orakai或宜必思，</strong>搭地鐵比較方便：1號線再多坐一站，到鍾路3街站。",
+    "<strong>先查末班車。</strong>21:00以後才降落的話，先到巴士公司官網（airportlimousine.co.kr）查時刻，或準備搭計程車。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "晚上可以做什麼？"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>仁寺洞：</strong>很多工藝品店20:00左右就關門，主街會安靜下來。走5～10分鐘就到益善洞，可以在韓屋裡吃晚餐；或去鍾路3街站旁的布帳馬車，吃烤肉配啤酒。",
+    "<strong>明洞：</strong>小吃攤傍晚開始營業，商店也開得比較晚。又亮又熱鬧，小朋友很喜歡。",
+    "<strong>兩區都適合：</strong>中間的清溪川，晚上散步很漂亮。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "這兩區都沒有什麼夜店。想玩到天亮，請看<a href=\"/zh-tw/myeongdong-or-hongdae/\">明洞還是弘大</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "訂房前要確認的飯店規定"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>飯店</th><th>入住</th><th>退房</th><th>幾歲起算成人價</th><th>押金</th></tr></thead><tbody><tr><td>仁寺洞九樹酒店</td><td>15:00</td><td>12:00</td><td>未註明</td><td>10萬韓元</td></tr><tr><td>Orakai</td><td>16:00</td><td>11:00</td><td>6歲</td><td>未註明</td></tr><tr><td>宜必思</td><td>14:00</td><td>12:00</td><td>13歲</td><td>未註明</td></tr><tr><td>明洞L7</td><td>15:00</td><td>11:00</td><td>未註明</td><td>未註明</td></tr><tr><td>Hotel28</td><td>15:00</td><td>12:00</td><td>7歲</td><td>未註明</td></tr><tr><td>明洞九樹酒店1號店</td><td>15:00</td><td>12:00</td><td>未註明</td><td>10萬韓元</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "faq",
+   "title": "明洞、仁寺洞住宿：常見問題",
+   "items": [
+    {
+     "q": "住明洞好，還是住仁寺洞好？",
+     "a": "喜歡古宮、韓屋街道和安靜的晚上，選仁寺洞。喜歡購物、小吃，想要機場巴士方便，選明洞。兩區房價差不多。"
+    },
+    {
+     "q": "明洞可以走路到仁寺洞嗎？",
+     "a": "可以，約1.5公里，走路大約25分鐘，路很平，中間會經過清溪川。"
+    },
+    {
+     "q": "第一次去首爾，適合住仁寺洞嗎？",
+     "a": "適合。走路就能到景福宮、昌德宮、北村和益善洞，附近還有三條地鐵線。"
+    },
+    {
+     "q": "仁寺洞晚上會很無聊嗎？",
+     "a": "主街20:00以後比較安靜，但走5～10分鐘就到益善洞和鍾路3街，那裡有很多餐廳和酒吧。"
+    },
+    {
+     "q": "去仁寺洞要搭哪一班機場巴士？",
+     "a": "從機場搭6011到安國站。回機場可以在仁寺洞的Aventree飯店站搭6005。成人17,000韓元。"
+    },
+    {
+     "q": "帶小孩住哪間比較好？",
+     "a": "Orakai仁寺洞套房酒店，公寓裡有廚房。那裡6歲以上算成人，搜尋時記得輸入小孩的年齡。"
+    },
+    {
+     "q": "三天兩夜怎麼安排？",
+     "a": "以住仁寺洞為例：第一天搭6011到安國站，寄放行李後逛仁寺洞街和曹溪寺，晚餐去益善洞。第二天一早去景福宮，接著走到北村，傍晚再去明洞購物、吃小吃。第三天逛昌德宮或清溪川，再搭6005或6011去機場。住明洞的話，把前兩天的晚上對調就可以。"
+    },
+    {
+     "q": "什麼時候房價最貴？",
+     "a": "我們查的三天裡，最貴的是櫻花季的週六。明洞L7在3月的週二是US$214，4月3日週六是US$387。仁寺洞九樹酒店也從US$148漲到US$327。4月要去的話，選週日到週四，並提早訂可以取消的方案。"
+    },
+    {
+     "q": "跟朋友兩個人住雙床房，哪間最划算？",
+     "a": "最便宜的是仁寺洞宜必思的「Superior Twin」，3月9日是US$128，不能取消。想住明洞，九樹酒店1號店的雙床房不加價，也是US$155。仁寺洞九樹酒店的雙床房要多US$16。行李箱大的話也要看房間大小：宜必思19平方公尺，明洞九樹21平方公尺，仁寺洞九樹24平方公尺。"
+    },
+    {
+     "q": "需要明洞和仁寺洞各住幾晚嗎？",
+     "a": "不太需要。兩區走路只要25分鐘左右，換飯店反而浪費時間。真的想住兩區，另一區可以選弘大或江南這種離得比較遠的地方。"
+    },
+    {
+     "q": "住仁寺洞，安國站和鍾路3街站哪個方便？",
+     "a": "看你的行程。安國站是3號線，機場巴士6011會停，離北村和古宮也近，住九樹酒店用這一站最方便。鍾路3街站有1、3、5號線，適合每天搭地鐵到處跑的人，從Orakai和宜必思走路3～4分鐘就到。"
+    },
+    {
+     "q": "退房後可以寄放行李嗎？",
+     "a": "仁寺洞九樹酒店有自助寄物櫃，有住客退房後使用過。其他飯店請在訂房前或入住時先問櫃台。4間是12:00退房，Orakai和L7是11:00。"
+    },
+    {
+     "q": "押金10萬韓元會退還嗎？",
+     "a": "會。兩間九樹酒店都是入住時用信用卡收取，房間沒有問題的話，退房後全額退還。退款到信用卡可能要等幾天，記得帶額度夠的卡。"
+    },
+    {
+     "q": "想穿韓服逛古宮，要注意什麼？",
+     "a": "早上去人比較少，也比較好拍照。另外要注意公休日：景福宮週二休息，昌德宮週一休息。"
+    },
+    {
+     "q": "一家四口可以住同一間嗎？",
+     "a": "Orakai的「Two-Bedroom Deluxe Apartment」有兩間臥室，3月9日以兩位成人搜尋是US$227。人數增加，價格可能不同，搜尋時請輸入全部人數和小孩的年齡。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "zh-tw",
+ "translation_of": "myeongdong-or-insadong",
+ "year": 2026
+}

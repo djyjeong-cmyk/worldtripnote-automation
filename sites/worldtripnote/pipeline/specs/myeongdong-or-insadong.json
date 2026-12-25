@@ -1,0 +1,558 @@
+{
+ "slug": "myeongdong-or-insadong",
+ "title": "Myeongdong or Insadong? Where to Stay in Seoul, with 6 Hotels (2027)",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "seoul",
+ "keyword": "myeongdong or insadong",
+ "checked": "2026-12-25",
+ "excerpt": "Myeongdong or Insadong? The same hotel brand compared in both areas, walking times to the palaces, the right airport bus, and three hotels in each.",
+ "summary": [
+  "Insadong is best for palaces and quiet evenings. Nine Tree by Parnas Seoul Insadong (8.7) starts at $148 for two in March.",
+  "Myeongdong is best for shopping and street food. L7 Myeongdong by Lotte (8.8), at the subway station, starts at $214.",
+  "Prices are almost the same, and the two areas are only about 25 minutes apart on foot."
+ ],
+ "cta": {
+  "label": "Compare hotels in both areas",
+  "search": "Insadong, Seoul",
+  "button": "See hotels in Insadong",
+  "note": "Saturdays and cherry blossom weeks sell out first."
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/344214420.jpg?k=8bd45d40514f2577380a8828b1540a571fe973595ec226544ef8dfb009b44f73",
+  "alt": "A bright room with a city view at Nine Tree by Parnas Seoul Insadong",
+  "credit": "Photo: Nine Tree by Parnas Seoul Insadong"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>Stay in Insadong if you come to Seoul for palaces, hanok streets and quiet evenings. Stay in Myeongdong if you come for shopping and street food and want the airport bus close by.</strong> Our picks are Nine Tree by Parnas Seoul Insadong (8.7), right by the main Insadong street, from $148 in March, and L7 Myeongdong by Lotte (8.8), at Myeongdong Station, from $214."
+  },
+  {
+   "t": "p",
+   "text": "The good news is that you cannot go very wrong. The two areas are only about 1.5 kilometers apart, or around 25 minutes on foot. And the price is not a reason to choose: the same hotel brand, Nine Tree, has a hotel in both areas, and on our three dates the difference was never more than $14."
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "How we chose",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "Short on time? Our picks in each area",
+   "items": [
+    {
+     "icon": "🏯",
+     "label": "Best in Insadong",
+     "hotel": "Nine Tree by Parnas Seoul Insadong"
+    },
+    {
+     "icon": "👨‍👩‍👧",
+     "label": "Best for families",
+     "hotel": "Orakai Insadong Suites"
+    },
+    {
+     "icon": "💰",
+     "label": "Cheapest of the six",
+     "hotel": "ibis Ambassador Seoul Insadong"
+    },
+    {
+     "icon": "🛍️",
+     "label": "Best in Myeongdong",
+     "hotel": "L7 Myeongdong by Lotte"
+    },
+    {
+     "icon": "💑",
+     "label": "Best for couples",
+     "hotel": "Hotel28 Myeongdong"
+    },
+    {
+     "icon": "🌃",
+     "label": "Cheapest in Myeongdong",
+     "hotel": "Nine Tree by Parnas Seoul Myeongdong 1"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "Still not sure? Do this",
+   "text": "Write down the three places that you want to see most. If two of them are palaces, Bukchon or Ikseon-dong, stay in Insadong. If two of them are shops, N Seoul Tower or street food, stay in Myeongdong."
+  },
+  {
+   "t": "h2",
+   "text": "Myeongdong or Insadong: which area is better to stay in?"
+  },
+  {
+   "t": "p",
+   "text": "Insadong is better for old Seoul, and Myeongdong is better for modern Seoul. Here is the short version:"
+  },
+  {
+   "t": "compare",
+   "title": "Myeongdong or Insadong at a glance",
+   "items": [
+    {
+     "name": "Insadong",
+     "label": "Best for palaces",
+     "best": true,
+     "search": "Insadong, Seoul",
+     "specs": {
+      "Feels like": "Tea houses, galleries, small lanes",
+      "Same hotel brand (Nine Tree), Tuesday": "$148",
+      "Best for": "Couples, parents, culture trips"
+     },
+     "pros": [
+      "Palaces and Bukchon on foot",
+      "Slightly larger rooms for the same money",
+      "Subway Lines 1, 3 and 5 nearby"
+     ],
+     "cons": [
+      "Shops close early in the evening",
+      "Fewer hotels to choose from",
+      "Bus from the airport stops at Anguk, not in Insadong"
+     ],
+     "button": "See hotels in Insadong"
+    },
+    {
+     "name": "Myeongdong",
+     "label": "Best for shopping",
+     "search": "Myeongdong, Seoul",
+     "specs": {
+      "Feels like": "Bright signs, shops, crowds",
+      "Same hotel brand (Nine Tree), Tuesday": "$155",
+      "Best for": "Shopping, first trips, late dinners"
+     },
+     "pros": [
+      "Cosmetics shops and department stores outside the door",
+      "Street food every evening",
+      "Many more hotels"
+     ],
+     "cons": [
+      "Crowded, above all on weekends",
+      "About 30 minutes on foot to Gyeongbokgung",
+      "Small rooms for the price"
+     ],
+     "button": "See hotels in Myeongdong"
+    }
+   ]
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>First time in Seoul, two or three days:</strong> both work. Choose Insadong if you like to walk to the sights.",
+    "<strong>With your parents:</strong> Insadong. It is flat and calm, and Orakai Insadong Suites has a real living room.",
+    "<strong>With teenagers:</strong> Myeongdong. They will want the shops and the snacks.",
+    "<strong>Couples:</strong> Insadong for evening walks, or Hotel28 Myeongdong (9.4) in Myeongdong for a special hotel.",
+    "<strong>You want to wear a hanbok at the palace:</strong> Insadong. The rental shops and the palaces are close together.",
+    "<strong>You buy a lot of cosmetics:</strong> Myeongdong. You can bring the bags to your room and go out again.",
+    "<strong>Second visit to Seoul:</strong> Insadong, if you stayed in Myeongdong the first time."
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Insadong|인사동",
+   "alt": "Traditional shops on Insadong-gil in Seoul"
+  },
+  {
+   "t": "h2",
+   "text": "Is Insadong cheaper than Myeongdong?"
+  },
+  {
+   "t": "p",
+   "text": "Only a little. These are the lowest Booking.com prices for two adults in one room, taxes included, checked on December 25, 2026. April 3 is a Saturday in cherry blossom season:"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Hotel</th><th>Tue, Mar 9</th><th>Sat, Mar 13</th><th>Sat, Apr 3</th><th>Smallest room</th></tr></thead><tbody><tr><td><strong>Insadong:</strong> Nine Tree</td><td>$148</td><td>$235</td><td>$327</td><td>24 square meters</td></tr><tr><td><strong>Myeongdong:</strong> Nine Tree 1</td><td>$155</td><td>$249</td><td>$321</td><td>21 square meters</td></tr><tr><td><strong>Insadong:</strong> Orakai</td><td>$172</td><td>$220</td><td>$275</td><td>52 square meters</td></tr><tr><td><strong>Myeongdong:</strong> L7</td><td>$214</td><td>$321</td><td>$387</td><td>25 square meters</td></tr><tr><td><strong>Insadong:</strong> ibis</td><td>$128</td><td>$149</td><td>$178</td><td>19 square meters</td></tr><tr><td><strong>Myeongdong:</strong> Hotel28</td><td>$293 with breakfast</td><td>$325</td><td>$432</td><td>22 square meters</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "The two Nine Tree hotels are the fair test, because brand, service and rules are the same. Insadong was $7 and $14 cheaper in March, and $6 more expensive in April. But look at the last column: for that money you also get three more square meters."
+  },
+  {
+   "t": "p",
+   "text": "The real bargain is on a Saturday in cherry blossom season. At ibis you pay $178, less than half of the price at L7 on the same night. That rate cannot be canceled, so book it only when your flights are fixed."
+  },
+  {
+   "t": "h2",
+   "text": "All six hotels at a glance"
+  },
+  {
+   "t": "p",
+   "text": "Tap a name to check the live price for your dates."
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "Insadong and Myeongdong",
+   "hotels": "all",
+   "lat": 37.5685,
+   "lng": 126.9865,
+   "zoom": "14",
+   "height": "480",
+   "lead": "All six on one map. Insadong is at the top, Myeongdong at the bottom:"
+  },
+  {
+   "t": "h2",
+   "text": "Best hotels in Insadong"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best in Insadong",
+   "booking": "nine-tree-premier-insadong",
+   "price": "$$",
+   "rating": "8.7",
+   "highlight": "2,887 reviews; location 9.6",
+   "area": "Beside Insadong-gil and Jogyesa Temple",
+   "reasons": [
+    "An elevator takes you down to the main Insadong street",
+    "About 11 min walk to Gwanghwamun Gate",
+    "From $148 for two on a weekday in March"
+   ],
+   "name": "Nine Tree by Parnas Seoul Insadong",
+   "hcid": 5466845,
+   "lat": 37.574521,
+   "lng": 126.983851,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/344214420.jpg?k=8bd45d40514f2577380a8828b1540a571fe973595ec226544ef8dfb009b44f73",
+   "photo_alt": "A bright room with a city view at Nine Tree by Parnas Seoul Insadong",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/344214241.jpg?k=6e487ebf4b515ae1d4a4256cf1573f1377fb2bfcb56c3d58a93d5378f2e3d098",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/344215013.jpg?k=37743a12d7ae49b84fe66a5bcb951c8b816fe95957f65d0bd2634bc5dbca1fb3",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/237208237.jpg?k=ce4d1520257eb15df26a9898223ed33a499b1ad681cf205429738eae24c718e1"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "This is the best base for old Seoul. The hotel is part of a building with shops and restaurants, right where the main street of Insadong begins. Jogyesa, a large temple with paper lanterns, is around the corner, and you can be at the palace before the first tour groups."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Location gets 9.6, comfort 9.2 and cleanliness 9.1. Guests also like the self-service lockers, because they can leave their bags there after checkout. The carpets in the hallways look old, and there are paper cups instead of glasses. The hotel holds a deposit of 100,000 won on your card until checkout."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Standard Double\", 24 square meters. The $148 rate is free to cancel until two weeks before. For $6 more, you can cancel until three days before. Twins cost $16 more."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for a first visit with palaces at the top of the list."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best for families",
+   "booking": "orakai-insadong-suites",
+   "price": "$$",
+   "rating": "9.0",
+   "highlight": "4,056 reviews; location 9.7",
+   "area": "South end of Insadong, 3 min walk to Jongno 3-ga Station",
+   "reasons": [
+    "A 52 square meter apartment for two, from $172",
+    "Full kitchen and a separate living room",
+    "Indoor pool, sauna and gym"
+   ],
+   "name": "Orakai Insadong Suites",
+   "hcid": 242715,
+   "lat": 37.572784,
+   "lng": 126.987311,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/88576380.jpg?k=103157917eeebaa5bdb1efbf56f765da6f3ad4a4f38828cc4d5ceb762b0bca68",
+   "photo_alt": "A living room with large windows at Orakai Insadong Suites",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/86499976.jpg?k=0ad2737442547a5ccdd304738d62b9120cf13ea6fee07334765695768bc85884",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/88576368.jpg?k=61e3d8e3b5325dea3528df2f402006b516dcd28daeb3acb8b2dfe14635ad0149",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/86500036.jpg?k=9e7fbc9ee5ab5b9a6321a398b183257ccd7c9414eb716defa7a193366c7bfc53"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Orakai gives you a whole apartment for less than a small room at L7. The one-bedroom has a living room and a kitchen, and some of the larger apartments have a washer and dryer. After a long day, half of the family can sleep while the other half watches TV."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> It has the best score of our three in Insadong. The furniture is a bit old, and one-bedroom apartments are on the lower floors, where some get little daylight. The hotel warns about a construction site next door, with noise from 7:00 to 19:00 until August 2029. Children aged 6 and over pay as adults."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"One-Bedroom Apartment\", $172 on our Tuesday. For three or four people, take the \"Two-Bedroom Deluxe Apartment\", 74 square meters, from $227. Ask for a room away from the construction site."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for a family, or for a week or more."
+  },
+  {
+   "t": "hotel",
+   "badge": "Cheapest of the six",
+   "booking": "ibis-ambassador-insadong",
+   "price": "$",
+   "rating": "8.6",
+   "highlight": "1,251 reviews; location 9.5, staff 9.3",
+   "area": "Across from Ikseon-dong, 4 min walk to Jongno 3-ga Station",
+   "reasons": [
+    "The lowest price of the six on all three dates",
+    "Renovated in 2025",
+    "Hanok lanes of Ikseon-dong across the street"
+   ],
+   "name": "ibis Ambassador Seoul Insadong",
+   "hcid": 469843,
+   "lat": 37.5743,
+   "lng": 126.98939,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/949849243.jpg?k=bc46ed3f2b62bef671a1dd3c8097fe78e5ca14011a4c02683e267d35537b620a",
+   "photo_alt": "A twin room with white bedding at ibis Ambassador Seoul Insadong",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/949849132.jpg?k=6ed9946f68dedacc022388910030c7f9b2cd0a86dab2ab013082107cab3e1405",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/949849205.jpg?k=1fe69b5ecaa27bd5255a14368f33b4d55bbf92e82e2f2d220214b99ed7d9d82c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/916585631.jpg?k=5b61dc85bcb8ea2824a7963f6ba88eeaa5930bf40764875d8e5b8250aada59c0"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "A simple chain hotel in a very good place. Ikseon-dong, the small hanok quarter full of cafes and restaurants, starts on the other side of the street, so dinner is never a problem. The hotel was renovated in 2025, and guests like the roof terrace and the laundry room."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> You get a clean, modern room for a fair price. It is small, with 19 square meters, and so is the shower. Two open suitcases just fit. Breakfast is not for everyone. Check-in starts at 14:00, one hour earlier than at most of the others."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Superior Double\" or \"Superior Twin\". The $128 rate cannot be canceled. The flexible rate is $148 and free to cancel until the day before."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you only need a good bed in the right place."
+  },
+  {
+   "t": "p",
+   "text": "If you would like to sleep in a traditional house instead, Bukchon is a few minutes to the north. See our <a href=\"/hanok-stays-in-seoul/\">hanok stays in Seoul</a>."
+  },
+  {
+   "t": "img",
+   "query": "Myeongdong|명동거리",
+   "alt": "Small fruit desserts at a street stall in Myeongdong"
+  },
+  {
+   "t": "h2",
+   "text": "Best hotels in Myeongdong"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best in Myeongdong",
+   "booking": "l7-myeongdong-by-lotte",
+   "price": "$$",
+   "rating": "8.8",
+   "highlight": "3,279 reviews; location 9.7",
+   "area": "By Myeongdong Station Exit 9",
+   "reasons": [
+    "Subway entrance almost at the door",
+    "Airport bus 6015 stops at Myeongdong Station",
+    "Free cancellation until 3 days before arrival"
+   ],
+   "name": "L7 Myeongdong by Lotte",
+   "hcid": 1446347,
+   "lat": 37.56129,
+   "lng": 126.98696,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/537971601.jpg?k=1a36f49fc4c7392977ed12064aacb00a3c105ce9e253942430cef0067ad6d409",
+   "photo_alt": "A double room at L7 Myeongdong by Lotte",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/391030109.jpg?k=85b1f168948fb175c1abfc4ada616085282d1d3c5b5f8d6786057f0b297f87f2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/756009212.jpg?k=8ccab417ed20ddd0b4d8ddec1bfecaa066b0bbda1326d150b7f42c58bdfa8afc",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/607064907.jpg?k=fbdad8e7f12278ee08e2a1ea0544bc283d43fbb77432ad79ea83e5ee8acac89a"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "L7 is the easy choice. You come out of the subway, and you are there. The shopping streets start across the road, there is a rooftop bar for the evening, and a coin laundry helps on longer trips."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests love the location (9.7) and the friendly staff (9.2). The value score is the lowest here, 8.2. Toothbrushes are not free. Booking.com shows the price without the 10 percent tax, so add it when you compare. We have already added it in our table."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Standard Double\" or \"Standard Twin\", both 25 square meters, $214 with tax. The city view costs about $16 more."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for shopping, and for people who do not like to walk with luggage."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best for couples",
+   "booking": "hotel28-myeongdong",
+   "price": "$$$",
+   "rating": "9.4",
+   "highlight": "2,501 reviews; staff 9.8",
+   "area": "North Myeongdong, near Euljiro 1-ga Station",
+   "reasons": [
+    "Rated 9.4, the highest of our six hotels",
+    "Between the two areas: about 20 min walk to Insadong",
+    "Checkout at 12:00"
+   ],
+   "name": "Hotel28 Myeongdong",
+   "hcid": 1850621,
+   "lat": 37.56434,
+   "lng": 126.98392,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/249464497.jpg?k=61dfcaaa93b624096cd77d551fe917362739a02e413877da588d29939687ef94",
+   "photo_alt": "A suite with a sitting area at Hotel28 Myeongdong",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/72734450.jpg?k=4de203de04e423cd4bb04f230ba93f4da6b8ac3189a9cd31db3ab1d7cd6fe78c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/72734463.jpg?k=02042ef7a3387bd5ea633ecb14919008dffdb9ea573c37a7c9f44688bbaeed43"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Hotel28 is a small hotel with a film theme and a rooftop garden. It is on the north side of Myeongdong, so it is also the closest of the three to Insadong. That makes it a good answer if you still cannot decide."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> The staff score of 9.8 is the best on this page. The hotel is on a street with many restaurants, and one guest called the earplugs essential. Taxis cannot always stop at the door. Children aged 7 and over pay as adults."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Standard Queen\" with 22 square meters, if you can get it. It was already gone on our Tuesday, when the cheapest room was a larger \"Deluxe Double\" for $293 with breakfast. Book early here."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for an anniversary or a trip for two."
+  },
+  {
+   "t": "hotel",
+   "badge": "Cheapest in Myeongdong",
+   "booking": "nine-tree",
+   "price": "$$",
+   "rating": "8.6",
+   "highlight": "2,269 reviews; location 9.5",
+   "area": "Central Myeongdong, 2 min walk to the station",
+   "reasons": [
+    "From $155 for two on a weekday in March",
+    "In the middle of the shopping streets",
+    "Free tea and coffee in the lounge on the 11th floor"
+   ],
+   "name": "Nine Tree by Parnas Seoul Myeongdong 1",
+   "hcid": 452390,
+   "lat": 37.5616,
+   "lng": 126.98593,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/617159953.jpg?k=7aef749f6d3d8428988e4beb17d2cdeebf17ecf2d1deaed8e5a41ff126d52be3",
+   "photo_alt": "A twin room at Nine Tree by Parnas Seoul Myeongdong 1",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/809534497.jpg?k=97011d71f1cc0a1ea7568d6ecce5ef38d1d7fc239718a1df89c7a40295262e10",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/344867960.jpg?k=643c6eb2c823592d5c33b4f7c8f7cdab7cbce5f711b2c268368db079a9616d63",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/617155987.jpg?k=eed00ca03db72f06cce423ef65648d4eb101fce4171eb3956c42ed37f0334eed"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "This is the sister of our first pick in Insadong, with the same rules and almost the same price. Here you step out into the neon lights and the smell of grilled food, not into a street with tea houses."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> The place is perfect for shopping, and the staff get 9.0. The rooms and bathrooms are tight, and shorter guests found the side of the bathtub hard to climb over. It also takes a deposit of 100,000 won on your card."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Double\" or the \"Standard Twin\", both 21 square meters and both $155. Here the twin costs nothing extra, so friends can save $9 compared with the Insadong hotel."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you want Myeongdong for a fair price."
+  },
+  {
+   "t": "p",
+   "text": "For more choice, see our guide to the <a href=\"/hotels-in-myeongdong/\">best hotels in Myeongdong</a>."
+  },
+  {
+   "t": "h2",
+   "text": "How far is it to the main sights?"
+  },
+  {
+   "t": "p",
+   "text": "This is where the two areas really differ. The walking times start at the two Nine Tree hotels and are our estimates from the map:"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Sight</th><th>From Insadong</th><th>From Myeongdong</th></tr></thead><tbody><tr><td>Gyeongbokgung Palace</td><td>11 min on foot</td><td>30 min on foot, or subway</td></tr><tr><td>Bukchon Hanok Village</td><td>14 min on foot</td><td>Almost 40 min on foot, or subway</td></tr><tr><td>Ikseon-dong cafes</td><td>9 min on foot</td><td>25 min on foot</td></tr><tr><td>Changdeokgung Palace</td><td>14 min on foot</td><td>35 min on foot, or bus</td></tr><tr><td>Myeongdong shopping streets</td><td>About 25 min on foot</td><td>At the door</td></tr><tr><td>N Seoul Tower cable car</td><td>Taxi or bus</td><td>10 to 15 min on foot, uphill</td></tr><tr><td>Hongdae</td><td>About 25 min by subway</td><td>About 15 min on Line 2</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "Think about your mornings and evenings. The palaces open in the morning, so it is nice to sleep near them. Street food starts in the late afternoon, so it is nice to have it on the way home. Whichever area you choose, the other one makes a good half day."
+  },
+  {
+   "t": "h2",
+   "text": "Which is easier from Incheon Airport?"
+  },
+  {
+   "t": "p",
+   "text": "Myeongdong is a little easier. For Insadong there is one trap: the bus that goes to the airport from Insadong is not the bus that brings you there."
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Route</th><th>Insadong</th><th>Myeongdong</th></tr></thead><tbody><tr><td>Airport bus into the city</td><td><strong>6011 to Anguk Station</strong>, then about 5 min on foot</td><td>6015 to Myeongdong Station</td></tr><tr><td>Airport bus back</td><td><strong>6005 from Insadong</strong> (Aventree Hotel stop), or 6011 from Anguk Station</td><td>6015 from Myeongdong Station</td></tr><tr><td>Bus fare</td><td>17,000 won, children 12,000 won</td><td>17,000 won, children 12,000 won</td></tr><tr><td>Airport train</td><td>To Seoul Station, then Line 1 for two stops to Jonggak</td><td>To Seoul Station, then Line 4 for two stops</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Do not take 6005 from the airport to Insadong.</strong> According to the bus company, its last stop in the city is Seoul City Hall. It only stops in Insadong on the way to the airport.",
+    "<strong>For Orakai and ibis,</strong> the train is better: stay on Line 1 for one more stop, to Jongno 3-ga.",
+    "<strong>Check the last bus.</strong> If you land after about 21:00, look at the timetable on airportlimousine.co.kr or plan for a taxi."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "What will you do in the evening?"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>In Insadong:</strong> many craft shops close at about 20:00, and the main street gets quiet. Walk five to ten minutes to Ikseon-dong for dinner in a hanok, or to the tent bars near Jongno 3-ga Station for grilled meat and beer.",
+    "<strong>In Myeongdong:</strong> the food stalls open from late afternoon, and the shops stay open longer. It is loud and bright, and children love it.",
+    "<strong>From both:</strong> Cheonggyecheon, the stream in the middle, is a pretty walk after dark. It is halfway between the two areas."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Neither area is for clubs. If you want to go out until morning, read <a href=\"/myeongdong-or-hongdae/\">Myeongdong or Hongdae</a>."
+  },
+  {
+   "t": "h2",
+   "text": "Hotel rules to check before you book"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Hotel</th><th>Check-in</th><th>Checkout</th><th>Children pay as adults from</th><th>Deposit</th></tr></thead><tbody><tr><td>Nine Tree Insadong</td><td>15:00</td><td>12:00</td><td>Not stated</td><td>100,000 won</td></tr><tr><td>Orakai</td><td>16:00</td><td>11:00</td><td>Age 6</td><td>None listed</td></tr><tr><td>ibis</td><td>14:00</td><td>12:00</td><td>Age 13</td><td>None listed</td></tr><tr><td>L7 Myeongdong</td><td>15:00</td><td>11:00</td><td>Not stated</td><td>None listed</td></tr><tr><td>Hotel28</td><td>15:00</td><td>12:00</td><td>Age 7</td><td>None listed</td></tr><tr><td>Nine Tree Myeongdong 1</td><td>15:00</td><td>12:00</td><td>Not stated</td><td>100,000 won</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "faq",
+   "title": "Myeongdong or Insadong: FAQ",
+   "items": [
+    {
+     "q": "Is it better to stay in Myeongdong or Insadong?",
+     "a": "Insadong is better for palaces, hanok streets and quiet nights. Myeongdong is better for shopping, street food and the airport bus. Prices are almost the same."
+    },
+    {
+     "q": "Can you walk from Myeongdong to Insadong?",
+     "a": "Yes. It is about 1.5 kilometers, or around 25 minutes, and flat. You cross the Cheonggyecheon stream on the way."
+    },
+    {
+     "q": "Is Insadong a good place to stay for the first time?",
+     "a": "Yes. You can walk to Gyeongbokgung, Changdeokgung, Bukchon and Ikseon-dong, and three subway lines are close."
+    },
+    {
+     "q": "Is Insadong boring at night?",
+     "a": "The main street is quiet after about 20:00. But Ikseon-dong and Jongno 3-ga, five to ten minutes away, are full of restaurants and bars."
+    },
+    {
+     "q": "Which airport bus goes to Insadong?",
+     "a": "From the airport, take 6011 to Anguk Station. To the airport, you can take 6005 from the Insadong stop at the Aventree Hotel. An adult pays 17,000 won."
+    },
+    {
+     "q": "Where should families stay?",
+     "a": "At Orakai Insadong Suites, in an apartment with a kitchen. Children aged 6 and over count as adults there, so enter their ages when you search."
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

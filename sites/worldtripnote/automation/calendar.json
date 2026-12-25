@@ -385,14 +385,19 @@
    "category": "stay",
    "angle": "Same pattern as myeongdong-or-hongdae: same-date prices, walk times, airport bus",
    "tier": "money",
-   "status": "queued",
-   "needs": "chrome (Booking facts)",
+   "status": "published",
    "priority": "longtail-2026-12-24",
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown. Phrases: myeongdong or insadong, insadong or myeongdong which is better",
     "serp": "6 blogs, Reddit, Facebook; Tripadvisor forum only",
     "checked": "2026-12-24"
-   }
+   },
+   "date": "2026-12-27",
+   "post_ids": [
+    1344,
+    1345,
+    1346
+   ]
   },
   {
    "keyword": "where to stay in jeonju hanok village",

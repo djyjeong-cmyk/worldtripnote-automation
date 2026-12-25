@@ -6,9 +6,10 @@
  "destination": "incheon",
  "agoda_city": "incheon-kr",
  "keyword": "仁川空港 ホテル",
- "checked": "2026-12-22",
+ "checked": "2026-12-25",
  "excerpt": "仁川空港近くのおすすめホテル14軒。無料シャトルの始発・最終時刻と乗り場、乗り継ぎ用トランジットホテル、雲西駅周辺の格安宿を地図つきで紹介。",
  "summary": [
+  "無料シャトルつきなら、平日大人2名で100ドル前後、シャトル予約も不要のネストホテル仁川かイビス スタイルズ。",
   "入国しない乗り継ぎなら、第1・第2ターミナル内のトランジットホテルが便利です。",
   "夜遅く着くなら、無料シャトルの最終が一番遅いハイアット リージェンシー（第1発23:10、第2発23:30）が安心です。",
   "予算重視なら、空港鉄道で一駅の雲西駅周辺のゴールデンチューリップやゲストハウスがおすすめです。"
@@ -28,6 +29,11 @@
  "blocks": [
   {
    "t": "p",
+   "text": "<strong>無料シャトルがある仁川空港近くのホテルなら、多くの人に合うのはネストホテル仁川かイビス スタイルズ アンバサダー 仁川エアポートです。</strong>どちらも平日は大人2名で100ドル前後、シャトルの予約もいりません。第1ターミナル発のバスが規則的なのはネストホテル（45分おき、最終22:45）、第2ターミナルから5分と近いのがイビス スタイルズです。夜遅く着くなら、最終が一番遅いハイアット リージェンシー 仁川 パラダイスシティ（198ドルから、第1発23:10・第2発23:30）を。一番安いのはゴールデンチューリップの65ドルですが、シャトルは前日までの予約が必要です。",
+   "_price": 1
+  },
+  {
+   "t": "p",
    "text": "<strong>仁川空港近くのホテル選びは、「入国するかどうか」で決まります。</strong>飛行機を乗り継ぐだけなら、ターミナル内のトランジットホテルで韓国に入国せずに眠れます。深夜に着く、または早朝に出発するなら、無料の空港シャトルがあるホテルに泊まれば、夜中にソウルまで往復する必要がありません。"
   },
   {
@@ -38,7 +44,7 @@
    "t": "tip",
    "type": "info",
    "title": "ホテルの選び方",
-   "text": "ターミナルとのつながり（空港内・無料シャトル・鉄道）、主要予約サイトでの口コミ評価、価格帯をもとに選びました。掲載料をいただいているホテルはありません。料金は毎日変わるため固定の金額は書かず、地図で最新料金を確認できるようにしています。シャトルの時刻は変わることがあるので、予約前にホテルへ確認してください。"
+   "text": "ターミナルとのつながり（空港内・無料シャトル・鉄道）、主要予約サイトでの口コミ評価、価格帯をもとに選びました。掲載料をいただいているホテルはありません。料金は毎日変わるため調べた日付を書き、地図で最新料金を確認できるようにしています。シャトルの時刻は変わることがあるので、予約前にホテルへ確認してください。"
   },
   {
    "t": "picks",
@@ -83,6 +89,39 @@
   },
   {
    "t": "h2",
+   "text": "無料シャトルがある仁川空港近くのホテル：始発と最終の時刻",
+   "_shuttle": 1
+  },
+  {
+   "t": "p",
+   "text": "この記事のホテルのうち9軒が無料シャトルを運行しています。始発と最終の時刻は2026年12月22日に各ホテルの公式サイトで確認しました。乗り場は、特に書いていないものは1階（到着階）です。料金はBooking.comで2026年12月25日に調べた、2027年3月9日（火）と13日（土）の大人2名1泊の最安の部屋（米ドル）です。日程によって変わるので、ホテル名をタップして確認してください。",
+   "_shuttle": 1
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>ホテル</th><th>大人2名・火曜／土曜</th><th>第1ターミナル発</th><th>第2ターミナル発</th><th>空港行きの始発</th><th>予約</th></tr></thead><tbody><tr><td><a href=\"https://www.booking.com/hotel/kr/hyatt-regency-incheon.ja.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">グランド ハイアット 仁川</a></td><td><strong>$166</strong> / $215</td><td><strong>05:35〜22:05</strong><br>30分おき・3C乗り場</td><td><strong>06:10〜22:40</strong><br>30分おき・4A乗り場</td><td>T1 05:30<br>T2 05:40</td><td>不要</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/hyatt-regency-incheon-paradise-city.ja.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">ハイアット リージェンシー 仁川 パラダイスシティ</a></td><td><strong>$198</strong> / $280</td><td><strong>05:10〜23:10</strong><br>20分おき・3C乗り場</td><td><strong>05:30〜23:30</strong><br>60分おき・4A乗り場</td><td>T1 05:05<br>T2 05:10</td><td>不要</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/paradise-city.ja.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">パラダイスシティ</a></td><td><strong>$238</strong> / $428</td><td><strong>05:10〜23:10</strong><br>20分おき・3C乗り場</td><td>第2発はなし（第1へ移動）</td><td>T1 05:00</td><td>不要</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/best-western-premier-incheon-airport.ja.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">ベストウェスタン プレミア 仁川エアポートホテル</a></td><td><strong>$121</strong> / $188</td><td><strong>06:10〜22:10</strong><br>60分おき・14C乗り場</td><td><strong>06:00〜22:30</strong><br>60-90分おき・8A乗り場</td><td>T1 06:00<br>T2 05:30</td><td>不要</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/inseupaieo-enteoteinmeonteu-rijoteu.ja.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">インスパイア エンターテインメント リゾート</a></td><td><strong>$247</strong> / $412</td><td><strong>08:30〜22:35</strong><br>30分おき・2C / 14C乗り場</td><td><strong>05:20〜23:20</strong><br>30分おき・8A乗り場</td><td>T1 08:15<br>T2 05:00</td><td>不要</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/nest-incheon.ja.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">ネストホテル仁川</a></td><td><strong>$103</strong> / $174</td><td><strong>06:15〜22:45</strong><br>45分おき・14C乗り場</td><td><strong>06:30〜22:30</strong><br>60分おき・8A乗り場</td><td>T1 06:00<br>T2 06:05</td><td>不要</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/ibis-styles-ambassador-incheon-airport.ja.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">イビス スタイルズ アンバサダー 仁川エアポート</a></td><td><strong>$98</strong> / $147</td><td><strong>05:40〜20:20</strong><br>間隔は不規則・3C乗り場</td><td><strong>05:10〜22:10</strong><br>間隔は不規則・4A乗り場</td><td>T1 05:20<br>T2 05:00</td><td>不要</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/ora-incheon.ja.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">ホテルORA仁川</a></td><td><strong>$103</strong> / $181</td><td><strong>15:00〜21:00</strong><br>120分おき・3階5番出口の向かい</td><td><strong>16:00〜20:00</strong><br>120分おき・3階5番出口の向かい</td><td>T1 06:00<br>T2 05:30</td><td>前日までに必要</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/golden-tulip-incheon-airport.ja.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">ゴールデンチューリップ 仁川エアポートホテル</a></td><td><strong>$65</strong> / 満室</td><td><strong>05:35〜22:35</strong><br>60分おき・14C乗り場</td><td><strong>05:15〜22:15</strong><br>60分おき・8A乗り場</td><td>T1 05:00<br>T2 05:00</td><td>前日までに必要</td></tr></tbody></table></figure>",
+   "_shuttle": 1
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>夜遅く着くなら：</strong>9軒で最終が一番遅いのはハイアット リージェンシー 仁川 パラダイスシティで、第1ターミナル発23:10、第2ターミナル発23:30です。入国審査と荷物の受け取りに1時間以上みて、夜10時以降に着くならタクシーも考えておきましょう。",
+    "<strong>朝早い便なら：</strong>ネストホテル（6:00始発）以外は、少なくとも片方のターミナル行きが5:30までに出ます。自分のターミナルの欄を確認してください。インスパイアの第1ターミナル行きは8:15が始発です。",
+    "<strong>直前の予約なら：</strong>ホテルORAとゴールデンチューリップのシャトルは前日までの予約制なので、当日の利用はできません。",
+    "<strong>運行しない時間帯：</strong>ゴールデンチューリップは12時台と18時台のホテル発がなく、イビス スタイルズの第1ターミナル発は9:20〜12:30と12:30〜18:20の間にバスがありません。",
+    "<strong>できれば平日に：</strong>調べた土曜日は、同じホテルでも火曜日より3〜8割ほど高く、ゴールデンチューリップは満室でした。"
+   ],
+   "_shuttle": 1
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "迷ったらここ",
+   "text": "乗り遅れにくさで選ぶなら、ハイアット リージェンシー 仁川 パラダイスシティ。第1ターミナルから20分おき、第2ターミナルから1時間おきで、予約もいりません。費用を抑えるなら、第2ターミナルから5分のイビス スタイルズを。",
+   "_shuttle": 1
+  },
+  {
+   "t": "h2",
    "text": "仁川空港近くのホテル一覧"
   },
   {
@@ -100,38 +139,6 @@
    "zoom": 12,
    "height": 560,
    "lead": "この記事のホテルをすべて地図に表示（写真・評価・最新料金つき）："
-  },
-  {
-   "t": "h2",
-   "text": "無料シャトルがある仁川空港近くのホテル：始発と最終の時刻",
-   "_shuttle": 1
-  },
-  {
-   "t": "p",
-   "text": "この記事のホテルのうち9軒が無料シャトルを運行しています。空港発の始発と最終の時刻を、2026年12月22日に各ホテルの公式サイトで確認しました。乗り場は、特に書いていないものは1階（到着階）です。",
-   "_shuttle": 1
-  },
-  {
-   "t": "html",
-   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>ホテル</th><th>第1ターミナル発</th><th>第2ターミナル発</th><th>空港行きの始発</th><th>予約</th></tr></thead><tbody><tr><td><a href=\"https://www.booking.com/hotel/kr/hyatt-regency-incheon.ja.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">グランド ハイアット 仁川</a></td><td><strong>05:35〜22:05</strong><br>30分おき・3C乗り場</td><td><strong>06:10〜22:40</strong><br>30分おき・4A乗り場</td><td>T1 05:30<br>T2 05:40</td><td>不要</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/hyatt-regency-incheon-paradise-city.ja.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">ハイアット リージェンシー 仁川 パラダイスシティ</a></td><td><strong>05:10〜23:10</strong><br>20分おき・3C乗り場</td><td><strong>05:30〜23:30</strong><br>60分おき・4A乗り場</td><td>T1 05:05<br>T2 05:10</td><td>不要</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/paradise-city.ja.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">パラダイスシティ</a></td><td><strong>05:10〜23:10</strong><br>20分おき・3C乗り場</td><td>第2発はなし（第1へ移動）</td><td>T1 05:00</td><td>不要</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/best-western-premier-incheon-airport.ja.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">ベストウェスタン プレミア 仁川エアポートホテル</a></td><td><strong>06:10〜22:10</strong><br>60分おき・14C乗り場</td><td><strong>06:00〜22:30</strong><br>60-90分おき・8A乗り場</td><td>T1 06:00<br>T2 05:30</td><td>不要</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/inseupaieo-enteoteinmeonteu-rijoteu.ja.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">インスパイア エンターテインメント リゾート</a></td><td><strong>08:30〜22:35</strong><br>30分おき・2C / 14C乗り場</td><td><strong>05:20〜23:20</strong><br>30分おき・8A乗り場</td><td>T1 08:15<br>T2 05:00</td><td>不要</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/nest-incheon.ja.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">ネストホテル仁川</a></td><td><strong>06:15〜22:45</strong><br>45分おき・14C乗り場</td><td><strong>06:30〜22:30</strong><br>60分おき・8A乗り場</td><td>T1 06:00<br>T2 06:05</td><td>不要</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/ibis-styles-ambassador-incheon-airport.ja.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">イビス スタイルズ アンバサダー 仁川エアポート</a></td><td><strong>05:40〜20:20</strong><br>間隔は不規則・3C乗り場</td><td><strong>05:10〜22:10</strong><br>間隔は不規則・4A乗り場</td><td>T1 05:20<br>T2 05:00</td><td>不要</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/ora-incheon.ja.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">ホテルORA仁川</a></td><td><strong>15:00〜21:00</strong><br>120分おき・3階5番出口の向かい</td><td><strong>16:00〜20:00</strong><br>120分おき・3階5番出口の向かい</td><td>T1 06:00<br>T2 05:30</td><td>前日までに必要</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/golden-tulip-incheon-airport.ja.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">ゴールデンチューリップ 仁川エアポートホテル</a></td><td><strong>05:35〜22:35</strong><br>60分おき・14C乗り場</td><td><strong>05:15〜22:15</strong><br>60分おき・8A乗り場</td><td>T1 05:00<br>T2 05:00</td><td>前日までに必要</td></tr></tbody></table></figure>",
-   "_shuttle": 1
-  },
-  {
-   "t": "ul",
-   "items": [
-    "<strong>夜遅く着くなら：</strong>9軒で最終が一番遅いのはハイアット リージェンシー 仁川 パラダイスシティで、第1ターミナル発23:10、第2ターミナル発23:30です。入国審査と荷物の受け取りに1時間以上みて、夜10時以降に着くならタクシーも考えておきましょう。",
-    "<strong>朝早い便なら：</strong>ネストホテル（6:00始発）以外は、少なくとも片方のターミナル行きが5:30までに出ます。自分のターミナルの欄を確認してください。インスパイアの第1ターミナル行きは8:15が始発です。",
-    "<strong>直前の予約なら：</strong>ホテルORAとゴールデンチューリップのシャトルは前日までの予約制なので、当日の利用はできません。",
-    "<strong>運行しない時間帯：</strong>ゴールデンチューリップは12時台と18時台のホテル発がなく、イビス スタイルズの第1ターミナル発は9:20〜12:30と12:30〜18:20の間にバスがありません。"
-   ],
-   "_shuttle": 1
-  },
-  {
-   "t": "tip",
-   "type": "tip",
-   "title": "迷ったらここ",
-   "text": "乗り遅れにくさで選ぶなら、ハイアット リージェンシー 仁川 パラダイスシティ。第1ターミナルから20分おき、第2ターミナルから1時間おきで、予約もいりません。費用を抑えるなら、第2ターミナルから5分のイビス スタイルズを。",
-   "_shuttle": 1
   },
   {
    "t": "h2",
@@ -722,7 +729,7 @@
    "booking": "golden-tulip-incheon-airport",
    "lat": 37.49271,
    "lng": 126.49221,
-   "price": "$$",
+   "price": "$",
    "rating": "8.2",
    "highlight": "雲西駅すぐ、シャトルあり",
    "hcid": 2026258,
@@ -901,6 +908,10 @@
     {
      "q": "無料シャトルがある仁川空港近くのホテルは？",
      "a": "グランド ハイアット 仁川、ハイアット リージェンシー 仁川 パラダイスシティ、パラダイスシティ、ベストウェスタン プレミア 仁川エアポートホテル、インスパイア エンターテインメント リゾート、ネストホテル仁川、イビス スタイルズ アンバサダー 仁川エアポート、ホテルORA仁川、ゴールデンチューリップ 仁川エアポートホテルが無料空港シャトルを掲載しています。ゴールデンチューリップとホテルORAは前日までの予約が必要です。第1ターミナル発の最終は、20:20（イビス スタイルズ）から23:10（ハイアット リージェンシーとパラダイスシティ）までホテルによって違います。"
+    },
+    {
+     "q": "無料シャトルがある仁川空港近くのホテルはいくらくらいですか？",
+     "a": "2027年3月の火曜日・大人2名で調べたところ、ゴールデンチューリップが65ドル、イビス スタイルズが98ドル、ネストホテルとホテルORAが103ドル、ベストウェスタン プレミアが121ドル、グランド ハイアットが166ドル、ハイアット リージェンシー 仁川 パラダイスシティが198ドルからでした。土曜日は、空室があったホテルはすべて高くなり、イビス スタイルズは147ドル、グランド ハイアットは215ドルでした（2026年12月25日にBooking.comで確認）。"
     },
     {
      "q": "空港近くとソウル市内、泊まるならどっち？",

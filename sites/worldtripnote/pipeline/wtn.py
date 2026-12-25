@@ -638,13 +638,27 @@ def render_pc(body, ctx):
 
 
 METHOD_NOTE = {
-    'en': {'stay': 'Every place in this guide is rated 8 or higher by guests, with plenty of reviews, and we read what guests love and complain about before picking it. No place can pay to be listed, and prices change daily, so we link to live rates instead of quoting a fixed price.',
+    'en': {'stay': 'Every place in this guide is rated 8 or higher by guests, with plenty of reviews, and we read what guests love and complain about before picking it. No place can pay to be listed, and prices change daily, so check the live rate for your dates.',
            'tour': 'Every tour in this guide is well rated by hundreds of travelers, and we compared what each one includes, how long it takes and what reviewers complain about. No operator can pay to be listed, and prices change, so we link to live availability.'},
-    'ja': {'stay': 'この記事の宿はすべて口コミ評価8以上・口コミ数の多いところだけで、宿泊者が評価する点と不満な点を読んだうえで選んでいます。掲載料は受け取っていません。料金は毎日変わるため、固定の金額ではなく最新料金へのリンクをつけています。',
+    'ja': {'stay': 'この記事の宿はすべて口コミ評価8以上・口コミ数の多いところだけで、宿泊者が評価する点と不満な点を読んだうえで選んでいます。掲載料は受け取っていません。料金は毎日変わるので、日程を入れて最新料金を確認してください。',
            'tour': 'この記事のツアーはどれも多くの旅行者から高く評価されていて、含まれる内容、所要時間、口コミでの不満点を比べて選んでいます。掲載料は受け取っていません。料金は変わるため、最新の空き状況へのリンクをつけています。'},
-    'zh-tw': {'stay': '這篇的住宿全部是住客評分8以上、評論數多的地方，我們看過住客稱讚和抱怨的內容才挑選。住宿無法付費上榜；房價每天變動，所以附上即時房價連結，不寫固定價格。',
+    'zh-tw': {'stay': '這篇的住宿全部是住客評分8以上、評論數多的地方，我們看過住客稱讚和抱怨的內容才挑選。住宿無法付費上榜；房價每天變動，請用你的日期查即時房價。',
               'tour': '這篇的行程都獲得大量旅客好評，我們比較了包含的內容、所需時間和評論中的抱怨才挑選。業者無法付費上榜；價格會變動，所以附上即時可預訂日期的連結。'},
 }
+
+
+# used when a listed hotel is rated under 8, so the note never claims "all 8 or higher"
+METHOD_NOTE_LOW = {
+    'en': ('Every place in this guide is rated 8 or higher by guests, with plenty of reviews, and we read', 'We read'),
+    'ja': ('この記事の宿はすべて口コミ評価8以上・口コミ数の多いところだけで、宿泊者が', 'この記事の宿は、宿泊者が'),
+    'zh-tw': ('這篇的住宿全部是住客評分8以上、評論數多的地方，我們', '這篇的住宿，我們'),
+}
+
+
+def method_note(spec, kind):
+    note = METHOD_NOTE[LANG][kind]
+    low = any(re.match(r'[0-7](\.\d)?$', str(b.get('rating') or '')) for b in spec.get('blocks', []) if b.get('t') == 'hotel')
+    return note.replace(*METHOD_NOTE_LOW[LANG]) if low and kind == 'stay' else note
 
 
 def render_block(b, ctx):
@@ -668,7 +682,7 @@ def render_block(b, ctx):
         # method note: one quiet sentence, no box, no booking-site name up front (the table caption cites the ratings source)
         kind = 'tour' if 'tour' in ctx['spec'].get('type', '') else 'stay'
         return (f'<!-- wp:paragraph {{"className":"wtn-method"}} -->\n<p class="wtn-method" style="font-size:0.9em;color:#666">'
-                f'{METHOD_NOTE[LANG][kind]}</p>\n<!-- /wp:paragraph -->')
+                f'{method_note(ctx["spec"], kind)}</p>\n<!-- /wp:paragraph -->')
     if t == 'tip':
         return block('shortcode', f'[wtn_tip type="{b.get("type","tip")}" title="{sc_attr(b.get("title",""))}"]{b["text"]}[/wtn_tip]')
     if t == 'picks':

@@ -6,9 +6,10 @@
  "destination": "incheon",
  "agoda_city": "incheon-kr",
  "keyword": "仁川機場 飯店",
- "checked": "2026-12-22",
+ "checked": "2026-12-25",
  "excerpt": "仁川機場附近飯店推薦14間：免費接駁車首末班時間與站牌位置、轉機酒店、雲西站平價住宿，附即時房價地圖。",
  "summary": [
+  "想要免費接駁車？仁川Nest酒店和宜必思尚品平日2位成人約100美元，接駁車不用預約。",
   "只轉機不入境？住第一或第二航廈管制區內的轉機酒店最方便。",
   "深夜抵達選仁川百樂達斯城凱悅酒店：免費接駁末班車最晚（第一航廈23:10、第二航廈23:30）。",
   "預算有限的話，機場鐵路一站就到的雲西站周邊，有金郁金香酒店和高評價民宿。"
@@ -28,6 +29,11 @@
  "blocks": [
   {
    "t": "p",
+   "text": "<strong>想住有免費接駁車的仁川機場附近飯店，多數人選仁川Nest酒店或仁川機場宜必思尚品大使酒店就對了。</strong>兩間平日2位成人都在100美元上下，接駁車也不用預約。Nest酒店從第一航廈發車比較規律（每45分鐘一班，末班22:45），宜必思尚品離第二航廈只要5分鐘。深夜抵達就選末班車最晚的仁川百樂達斯城凱悅酒店（198美元起，第一航廈23:10、第二航廈23:30）。最便宜的是金郁金香酒店，65美元，但接駁車要在前一天預約。",
+   "_price": 1
+  },
+  {
+   "t": "p",
    "text": "<strong>仁川機場附近該住哪裡，取決於一個問題：你要不要入境？</strong>如果只是轉機，航廈管制區內的轉機酒店讓你不用入境就能好好睡一覺。如果是深夜抵達或清晨出發，住有免費機場接駁車的飯店，就不必半夜往返首爾。"
   },
   {
@@ -38,7 +44,7 @@
    "t": "tip",
    "type": "info",
    "title": "我們怎麼選",
-   "text": "我們參考了每間飯店與航廈的交通方式（機場內、免費接駁或鐵路）、各大訂房網站的住客評價和價位。飯店無法付費上榜。房價每天變動，所以不寫固定金額，下方地圖可查即時房價。接駁車時刻可能調整，訂房前請向飯店確認。"
+   "text": "我們參考了每間飯店與航廈的交通方式（機場內、免費接駁或鐵路）、各大訂房網站的住客評價和價位。飯店無法付費上榜。房價每天變動，所以我們註明查詢日期，下方地圖可查即時房價。接駁車時刻可能調整，訂房前請向飯店確認。"
   },
   {
    "t": "picks",
@@ -83,6 +89,39 @@
   },
   {
    "t": "h2",
+   "text": "有免費接駁車的仁川機場附近飯店：首班車與末班車時間",
+   "_shuttle": 1
+  },
+  {
+   "t": "p",
+   "text": "本文有9間飯店提供免費接駁車。首末班車時間於2026年12月22日查自各飯店官網，沒有特別註明的話，站牌都在1樓（入境樓層）。房價是2026年12月25日在Booking.com查到的2位成人一晚最低價（美元），日期為2027年3月9日（週二）和3月13日（週六）。房價會隨日期變動，點飯店名稱就能查你的日期。",
+   "_shuttle": 1
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>飯店</th><th>2位成人・週二／週六</th><th>第一航廈出發</th><th>第二航廈出發</th><th>往機場首班車</th><th>需要預約？</th></tr></thead><tbody><tr><td><a href=\"https://www.booking.com/hotel/kr/hyatt-regency-incheon.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">仁川君悅酒店</a></td><td><strong>$166</strong> / $215</td><td><strong>05:35〜22:05</strong><br>每30分鐘・3C站牌</td><td><strong>06:10〜22:40</strong><br>每30分鐘・4A站牌</td><td>T1 05:30<br>T2 05:40</td><td>不用</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/hyatt-regency-incheon-paradise-city.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">仁川百樂達斯城凱悅酒店</a></td><td><strong>$198</strong> / $280</td><td><strong>05:10〜23:10</strong><br>每20分鐘・3C站牌</td><td><strong>05:30〜23:30</strong><br>每60分鐘・4A站牌</td><td>T1 05:05<br>T2 05:10</td><td>不用</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/paradise-city.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">百樂達斯城</a></td><td><strong>$238</strong> / $428</td><td><strong>05:10〜23:10</strong><br>每20分鐘・3C站牌</td><td>沒有第二航廈班次，需先到第一航廈</td><td>T1 05:00</td><td>不用</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/best-western-premier-incheon-airport.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">仁川機場貝斯特韋斯特尊貴酒店</a></td><td><strong>$121</strong> / $188</td><td><strong>06:10〜22:10</strong><br>每60分鐘・14C站牌</td><td><strong>06:00〜22:30</strong><br>每60-90分鐘・8A站牌</td><td>T1 06:00<br>T2 05:30</td><td>不用</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/inseupaieo-enteoteinmeonteu-rijoteu.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">INSPIRE娛樂度假村</a></td><td><strong>$247</strong> / $412</td><td><strong>08:30〜22:35</strong><br>每30分鐘・2C / 14C站牌</td><td><strong>05:20〜23:20</strong><br>每30分鐘・8A站牌</td><td>T1 08:15<br>T2 05:00</td><td>不用</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/nest-incheon.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">仁川Nest酒店</a></td><td><strong>$103</strong> / $174</td><td><strong>06:15〜22:45</strong><br>每45分鐘・14C站牌</td><td><strong>06:30〜22:30</strong><br>每60分鐘・8A站牌</td><td>T1 06:00<br>T2 06:05</td><td>不用</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/ibis-styles-ambassador-incheon-airport.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">仁川機場宜必思尚品大使酒店</a></td><td><strong>$98</strong> / $147</td><td><strong>05:40〜20:20</strong><br>班距不固定・3C站牌</td><td><strong>05:10〜22:10</strong><br>班距不固定・4A站牌</td><td>T1 05:20<br>T2 05:00</td><td>不用</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/ora-incheon.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">仁川ORA酒店</a></td><td><strong>$103</strong> / $181</td><td><strong>15:00〜21:00</strong><br>每120分鐘・3樓5號出口對面</td><td><strong>16:00〜20:00</strong><br>每120分鐘・3樓5號出口對面</td><td>T1 06:00<br>T2 05:30</td><td>需在前一天預約</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/golden-tulip-incheon-airport.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">仁川機場金郁金香酒店</a></td><td><strong>$65</strong> / 客滿</td><td><strong>05:35〜22:35</strong><br>每60分鐘・14C站牌</td><td><strong>05:15〜22:15</strong><br>每60分鐘・8A站牌</td><td>T1 05:00<br>T2 05:00</td><td>需在前一天預約</td></tr></tbody></table></figure>",
+   "_shuttle": 1
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>深夜落地：</strong>9間裡末班車最晚的是仁川百樂達斯城凱悅酒店：第一航廈23:10、第二航廈23:30。入境審查和領行李請預留一小時以上，晚上10點後落地的話，最好把計程車當備案。",
+    "<strong>清晨班機：</strong>除了Nest酒店（6:00首班），其他飯店在5:30以前（含）都至少有一班車開往其中一個航廈。請看你要去的航廈那一欄：INSPIRE往第一航廈的首班車是8:15。",
+    "<strong>臨時訂房：</strong>ORA酒店和金郁金香的接駁車都要在前一天預約，當天無法使用。",
+    "<strong>沒有班次的時段：</strong>金郁金香12點和18點沒有從飯店發車；宜必思尚品從第一航廈出發的車，在9:20到12:30、12:30到18:20之間沒有班次。",
+    "<strong>能選平日就選平日：</strong>我們查的週六，同一間飯店比週二貴了大約三到八成，金郁金香還客滿。"
+   ],
+   "_shuttle": 1
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "拿不定主意就選這間",
+   "text": "想要最不容易錯過的免費接駁，選仁川百樂達斯城凱悅酒店：第一航廈每20分鐘一班，第二航廈每小時一班，不用預約。想省錢就選宜必思尚品，離第二航廈只要5分鐘。",
+   "_shuttle": 1
+  },
+  {
+   "t": "h2",
    "text": "仁川機場附近飯店一覽"
   },
   {
@@ -100,38 +139,6 @@
    "zoom": 12,
    "height": 560,
    "lead": "本文所有飯店都在這張地圖上，附照片、評分與即時房價："
-  },
-  {
-   "t": "h2",
-   "text": "有免費接駁車的仁川機場附近飯店：首班車與末班車時間",
-   "_shuttle": 1
-  },
-  {
-   "t": "p",
-   "text": "本文有9間飯店提供免費接駁車。以下是從機場出發的首末班車時間，2026年12月22日查自各飯店官網。沒有特別註明的話，站牌都在1樓（入境樓層）。",
-   "_shuttle": 1
-  },
-  {
-   "t": "html",
-   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>飯店</th><th>第一航廈出發</th><th>第二航廈出發</th><th>往機場首班車</th><th>需要預約？</th></tr></thead><tbody><tr><td><a href=\"https://www.booking.com/hotel/kr/hyatt-regency-incheon.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">仁川君悅酒店</a></td><td><strong>05:35〜22:05</strong><br>每30分鐘・3C站牌</td><td><strong>06:10〜22:40</strong><br>每30分鐘・4A站牌</td><td>T1 05:30<br>T2 05:40</td><td>不用</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/hyatt-regency-incheon-paradise-city.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">仁川百樂達斯城凱悅酒店</a></td><td><strong>05:10〜23:10</strong><br>每20分鐘・3C站牌</td><td><strong>05:30〜23:30</strong><br>每60分鐘・4A站牌</td><td>T1 05:05<br>T2 05:10</td><td>不用</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/paradise-city.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">百樂達斯城</a></td><td><strong>05:10〜23:10</strong><br>每20分鐘・3C站牌</td><td>沒有第二航廈班次，需先到第一航廈</td><td>T1 05:00</td><td>不用</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/best-western-premier-incheon-airport.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">仁川機場貝斯特韋斯特尊貴酒店</a></td><td><strong>06:10〜22:10</strong><br>每60分鐘・14C站牌</td><td><strong>06:00〜22:30</strong><br>每60-90分鐘・8A站牌</td><td>T1 06:00<br>T2 05:30</td><td>不用</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/inseupaieo-enteoteinmeonteu-rijoteu.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">INSPIRE娛樂度假村</a></td><td><strong>08:30〜22:35</strong><br>每30分鐘・2C / 14C站牌</td><td><strong>05:20〜23:20</strong><br>每30分鐘・8A站牌</td><td>T1 08:15<br>T2 05:00</td><td>不用</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/nest-incheon.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">仁川Nest酒店</a></td><td><strong>06:15〜22:45</strong><br>每45分鐘・14C站牌</td><td><strong>06:30〜22:30</strong><br>每60分鐘・8A站牌</td><td>T1 06:00<br>T2 06:05</td><td>不用</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/ibis-styles-ambassador-incheon-airport.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">仁川機場宜必思尚品大使酒店</a></td><td><strong>05:40〜20:20</strong><br>班距不固定・3C站牌</td><td><strong>05:10〜22:10</strong><br>班距不固定・4A站牌</td><td>T1 05:20<br>T2 05:00</td><td>不用</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/ora-incheon.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">仁川ORA酒店</a></td><td><strong>15:00〜21:00</strong><br>每120分鐘・3樓5號出口對面</td><td><strong>16:00〜20:00</strong><br>每120分鐘・3樓5號出口對面</td><td>T1 06:00<br>T2 05:30</td><td>需在前一天預約</td></tr><tr><td><a href=\"https://www.booking.com/hotel/kr/golden-tulip-incheon-airport.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">仁川機場金郁金香酒店</a></td><td><strong>05:35〜22:35</strong><br>每60分鐘・14C站牌</td><td><strong>05:15〜22:15</strong><br>每60分鐘・8A站牌</td><td>T1 05:00<br>T2 05:00</td><td>需在前一天預約</td></tr></tbody></table></figure>",
-   "_shuttle": 1
-  },
-  {
-   "t": "ul",
-   "items": [
-    "<strong>深夜落地：</strong>9間裡末班車最晚的是仁川百樂達斯城凱悅酒店：第一航廈23:10、第二航廈23:30。入境審查和領行李請預留一小時以上，晚上10點後落地的話，最好把計程車當備案。",
-    "<strong>清晨班機：</strong>除了Nest酒店（6:00首班），其他飯店在5:30以前（含）都至少有一班車開往其中一個航廈。請看你要去的航廈那一欄：INSPIRE往第一航廈的首班車是8:15。",
-    "<strong>臨時訂房：</strong>ORA酒店和金郁金香的接駁車都要在前一天預約，當天無法使用。",
-    "<strong>沒有班次的時段：</strong>金郁金香12點和18點沒有從飯店發車；宜必思尚品從第一航廈出發的車，在9:20到12:30、12:30到18:20之間沒有班次。"
-   ],
-   "_shuttle": 1
-  },
-  {
-   "t": "tip",
-   "type": "tip",
-   "title": "拿不定主意就選這間",
-   "text": "想要最不容易錯過的免費接駁，選仁川百樂達斯城凱悅酒店：第一航廈每20分鐘一班，第二航廈每小時一班，不用預約。想省錢就選宜必思尚品，離第二航廈只要5分鐘。",
-   "_shuttle": 1
   },
   {
    "t": "h2",
@@ -722,7 +729,7 @@
    "booking": "golden-tulip-incheon-airport",
    "lat": 37.49271,
    "lng": 126.49221,
-   "price": "$$",
+   "price": "$",
    "rating": "8.2",
    "highlight": "緊鄰雲西站、有接駁",
    "hcid": 2026258,
@@ -901,6 +908,10 @@
     {
      "q": "仁川機場附近哪些飯店有免費接駁車？",
      "a": "仁川君悅酒店、仁川百樂達斯城凱悅酒店、百樂達斯城、仁川機場貝斯特韋斯特尊貴酒店、INSPIRE娛樂度假村、仁川Nest酒店、仁川機場宜必思尚品大使酒店、仁川ORA酒店和仁川機場金郁金香酒店都標示有免費機場接駁。金郁金香和ORA酒店需要在前一天預約。第一航廈的末班車依飯店不同，從20:20（宜必思尚品）到23:10（凱悅酒店和百樂達斯城）都有。"
+    },
+    {
+     "q": "仁川機場附近有免費接駁車的飯店，一晚多少錢？",
+     "a": "以2027年3月的週二、2位成人來查，金郁金香65美元、宜必思尚品98美元、Nest酒店和ORA酒店103美元、貝斯特韋斯特尊貴酒店121美元、仁川君悅酒店166美元、仁川百樂達斯城凱悅酒店198美元起。週六只要有空房的飯店都比較貴，例如宜必思尚品147美元、君悅215美元（2026年12月25日查自Booking.com）。"
     },
     {
      "q": "住機場附近還是住首爾比較好？",

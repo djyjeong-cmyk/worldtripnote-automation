@@ -1,0 +1,303 @@
+{
+ "hotel-samragheon-jeonju": {
+  "file": "where-to-stay-in-jeonju-hotel-samragheon-jeonju.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/425074092.jpg?k=60b6953cdd7e17e2deb1e13cc3653951d04194294315885d258b6b6b445da5fa",
+  "alt": "The courtyard of Samlockhon Hanokstay in Jeonju in the evening",
+  "credit": "Photo: Samlockhon Hanokstay",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-samragheon-jeonju-g1": {
+  "file": "where-to-stay-in-jeonju-hotel-samragheon-jeonju-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/425076253.jpg?k=703f2bdb0d1b849a5401ac68d4042f56891ff333b4320d4a90c2f30cd30e224e",
+  "alt": "Samlockhon Hanokstay (1)",
+  "credit": "Photo: Samlockhon Hanokstay",
+  "hotel": true
+ },
+ "hotel-samragheon-jeonju-g2": {
+  "file": "where-to-stay-in-jeonju-hotel-samragheon-jeonju-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/425076364.jpg?k=0a9a7da02f0aec8c87c3692ec90b94dde8e1e458a25c80dd2dc4e1cec53ae230",
+  "alt": "Samlockhon Hanokstay (2)",
+  "credit": "Photo: Samlockhon Hanokstay",
+  "hotel": true
+ },
+ "hotel-samragheon-jeonju-g3": {
+  "file": "where-to-stay-in-jeonju-hotel-samragheon-jeonju-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/425076333.jpg?k=2beb50c1d4b44b7feb8634f00b992f6fda7f4d6824f6a070133901ce4885986b",
+  "alt": "Samlockhon Hanokstay (3)",
+  "credit": "Photo: Samlockhon Hanokstay",
+  "hotel": true
+ },
+ "hotel-hanoghyeyum": {
+  "file": "where-to-stay-in-jeonju-hotel-hanoghyeyum.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/125242792.jpg?k=ce71c43fb6be34910efb093e35ea6e5a2d40978170fa75587e21f59b841f174f",
+  "alt": "The long lawn and tiled roof of Hanok Hyeyum in Jeonju",
+  "credit": "Photo: Hanok Hyeyum",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-hanoghyeyum-g1": {
+  "file": "where-to-stay-in-jeonju-hotel-hanoghyeyum-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/123674581.jpg?k=12914d4e66d13724c60e0824f50dbc880104be720dbdf7884523391139cd08ac",
+  "alt": "Hanok Hyeyum (1)",
+  "credit": "Photo: Hanok Hyeyum",
+  "hotel": true
+ },
+ "hotel-hanoghyeyum-g2": {
+  "file": "where-to-stay-in-jeonju-hotel-hanoghyeyum-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/123680719.jpg?k=b5c116570548d8c230d1954d7eb30640b9cb3f74be70744439187f191917ee8f",
+  "alt": "Hanok Hyeyum (2)",
+  "credit": "Photo: Hanok Hyeyum",
+  "hotel": true
+ },
+ "hotel-hanoghyeyum-g3": {
+  "file": "where-to-stay-in-jeonju-hotel-hanoghyeyum-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/124585322.jpg?k=dde1481c422d05d4c5a7a3513a1e690d0ba1316d398783d7534ce10c5a8086f6",
+  "alt": "Hanok Hyeyum (3)",
+  "credit": "Photo: Hanok Hyeyum",
+  "hotel": true
+ },
+ "hotel-jahayeon": {
+  "file": "where-to-stay-in-jeonju-hotel-jahayeon.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/467303300.jpg?k=58a690a2231cb8753a451dcc7603d71ae514d331b489aa3938f823171d5dfbcf",
+  "alt": "The flower garden and hanok of Jahayeon Hanokstay",
+  "credit": "Photo: Jahayeon Hanokstay",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-jahayeon-g1": {
+  "file": "where-to-stay-in-jeonju-hotel-jahayeon-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/462651094.jpg?k=f6ad5faf175ae9e4068320fabe6bf761546301d4732be1f88b36ca8d66d6a50b",
+  "alt": "Jahayeon Hanokstay (1)",
+  "credit": "Photo: Jahayeon Hanokstay",
+  "hotel": true
+ },
+ "hotel-jahayeon-g2": {
+  "file": "where-to-stay-in-jeonju-hotel-jahayeon-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/467318393.jpg?k=3bb59fcb1fdbd119fb3aab24c4a046060aea84be67a2d5c318cf723acfa5a3db",
+  "alt": "Jahayeon Hanokstay (2)",
+  "credit": "Photo: Jahayeon Hanokstay",
+  "hotel": true
+ },
+ "hotel-jahayeon-g3": {
+  "file": "where-to-stay-in-jeonju-hotel-jahayeon-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/467314965.jpg?k=ec4ec9a9d5d7afac4f7a86042da0298796d4a59f845ba40ff8665e0c3b0f2089",
+  "alt": "Jahayeon Hanokstay (3)",
+  "credit": "Photo: Jahayeon Hanokstay",
+  "hotel": true
+ },
+ "hotel-jeonju-hanogmaeul-dogcae-pulbilra-seonmulgateun-haru": {
+  "file": "where-to-stay-in-jeonju-hotel-jeonju-hanogmaeul-dogcae-pulbilra-seonmulgateun-haru.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/409607758.jpg?k=87ff38ff764fffcd4d7cd2e7c036bfdc5a5e50d2b3cccce9fcdbbb9502e276fc",
+  "alt": "The bedroom with paper-screen walls at Present Stay in Jeonju",
+  "credit": "Photo: Present Stay",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-jeonju-hanogmaeul-dogcae-pulbilra-seonmulgateun-haru-g1": {
+  "file": "where-to-stay-in-jeonju-hotel-jeonju-hanogmaeul-dogcae-pulbilra-seonmulgateun-haru-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/409607738.jpg?k=549e357f2ba33083f98a7fe874ee471424399a7c07da77351c870dffbd5377dd",
+  "alt": "Present Stay (1)",
+  "credit": "Photo: Present Stay",
+  "hotel": true
+ },
+ "hotel-jeonju-hanogmaeul-dogcae-pulbilra-seonmulgateun-haru-g2": {
+  "file": "where-to-stay-in-jeonju-hotel-jeonju-hanogmaeul-dogcae-pulbilra-seonmulgateun-haru-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/409607771.jpg?k=be71d802a43de55a12e2b792c1b5f98b8e2c441c91529d082f6cf78c91aa8662",
+  "alt": "Present Stay (2)",
+  "credit": "Photo: Present Stay",
+  "hotel": true
+ },
+ "hotel-jeonju-hanogmaeul-dogcae-pulbilra-seonmulgateun-haru-g3": {
+  "file": "where-to-stay-in-jeonju-hotel-jeonju-hanogmaeul-dogcae-pulbilra-seonmulgateun-haru-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/409607764.jpg?k=86a614a984482c9df5bb596d8cbdced2e734ea2516d17165d99b764e8dd2d4c0",
+  "alt": "Present Stay (3)",
+  "credit": "Photo: Present Stay",
+  "hotel": true
+ },
+ "hotel-jeonju-the-vincent": {
+  "file": "where-to-stay-in-jeonju-hotel-jeonju-the-vincent.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/515760995.jpg?k=6a2f315b60ce74253608f607f4f941b83fd5aac748dafa346d26becca9efc68d",
+  "alt": "The front of Jeonju Hotel The Vincent",
+  "credit": "Photo: Jeonju Hotel The Vincent",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-jeonju-the-vincent-g1": {
+  "file": "where-to-stay-in-jeonju-hotel-jeonju-the-vincent-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/482397033.jpg?k=f7e6388d77b63e8f976825e85e1f1d8ce00c50ebf6f79e8f8af52ab089b1d22b",
+  "alt": "Jeonju Hotel The Vincent (1)",
+  "credit": "Photo: Jeonju Hotel The Vincent",
+  "hotel": true
+ },
+ "hotel-jeonju-the-vincent-g2": {
+  "file": "where-to-stay-in-jeonju-hotel-jeonju-the-vincent-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/482397276.jpg?k=03396f817f103556312661d411beee7bc717e38ad1d1b226fdeeaa6b083eee3b",
+  "alt": "Jeonju Hotel The Vincent (2)",
+  "credit": "Photo: Jeonju Hotel The Vincent",
+  "hotel": true
+ },
+ "hotel-jeonju-the-vincent-g3": {
+  "file": "where-to-stay-in-jeonju-hotel-jeonju-the-vincent-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/534043270.jpg?k=1cbbbeb0bca22a212118f51d7802f7af3084cf87910b54ad1e636592a53cb467",
+  "alt": "Jeonju Hotel The Vincent (3)",
+  "credit": "Photo: Jeonju Hotel The Vincent",
+  "hotel": true
+ },
+ "hotel-le-win-jeonju": {
+  "file": "where-to-stay-in-jeonju-hotel-le-win-jeonju.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/103603594.jpg?k=da99b084dd6e9e936ee559db4544d93ef12e489096fae269f3564cacb6e12174",
+  "alt": "Hundreds of tiled roofs in Jeonju Hanok Village, next to Lahan Hotel",
+  "credit": "Photo: Lahan Hotel Jeonju",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-le-win-jeonju-g1": {
+  "file": "where-to-stay-in-jeonju-hotel-le-win-jeonju-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/262888225.jpg?k=a1109d1814a788dd3bc54abe2cfb66d3548c52523af90a79a87f90337ead3765",
+  "alt": "Lahan Hotel Jeonju (1)",
+  "credit": "Photo: Lahan Hotel Jeonju",
+  "hotel": true
+ },
+ "hotel-le-win-jeonju-g2": {
+  "file": "where-to-stay-in-jeonju-hotel-le-win-jeonju-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/262888673.jpg?k=38af84ac5cb2ef558f5696284c53c52738de1edcc6bf2532306864a695fca672",
+  "alt": "Lahan Hotel Jeonju (2)",
+  "credit": "Photo: Lahan Hotel Jeonju",
+  "hotel": true
+ },
+ "hotel-le-win-jeonju-g3": {
+  "file": "where-to-stay-in-jeonju-hotel-le-win-jeonju-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/262888525.jpg?k=5d73bd2b4a8c46d93382a8195e7569383fdba7ec549acd89296425ccde74cde9",
+  "alt": "Lahan Hotel Jeonju (3)",
+  "credit": "Photo: Lahan Hotel Jeonju",
+  "hotel": true
+ },
+ "hotel-sinraseutei-jeonju": {
+  "file": "where-to-stay-in-jeonju-hotel-sinraseutei-jeonju.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/647434568.jpg?k=b72cd242f87ed16d3ab343926746125d555562c4644021ba0fc9d34d256b285d",
+  "alt": "The building of Shilla Stay Jeonju Hanok Village",
+  "credit": "Photo: Shilla Stay Jeonju Hanok Village",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-sinraseutei-jeonju-g1": {
+  "file": "where-to-stay-in-jeonju-hotel-sinraseutei-jeonju-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/647434648.jpg?k=52dc7d2dbac26dcd91419ff796c6f2ad7bb59b2b7b8dbf7507fa253dc7221350",
+  "alt": "Shilla Stay Jeonju Hanok Village (1)",
+  "credit": "Photo: Shilla Stay Jeonju Hanok Village",
+  "hotel": true
+ },
+ "hotel-sinraseutei-jeonju-g2": {
+  "file": "where-to-stay-in-jeonju-hotel-sinraseutei-jeonju-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/719244412.jpg?k=e97aaa47ee555bc20562064bbdefc0265b9b55e038c2f40a83edea4d00638302",
+  "alt": "Shilla Stay Jeonju Hanok Village (2)",
+  "credit": "Photo: Shilla Stay Jeonju Hanok Village",
+  "hotel": true
+ },
+ "hotel-sinraseutei-jeonju-g3": {
+  "file": "where-to-stay-in-jeonju-hotel-sinraseutei-jeonju-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/719243995.jpg?k=f46184560d71fd922c90de7e573db423704731f3196ad6b27f74e4bbb1a4d02d",
+  "alt": "Shilla Stay Jeonju Hanok Village (3)",
+  "credit": "Photo: Shilla Stay Jeonju Hanok Village",
+  "hotel": true
+ },
+ "featured": {
+  "file": "where-to-stay-in-jeonju-featured-103603594.webp",
+  "query": "",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/103603594.jpg?k=da99b084dd6e9e936ee559db4544d93ef12e489096fae269f3564cacb6e12174",
+  "alt": "Hundreds of tiled roofs in Jeonju Hanok Village, next to Lahan Hotel",
+  "credit": "Photo: Lahan Hotel Jeonju",
+  "source": "chosen",
+  "title": "Hundreds of tiled roofs in Jeonju Hanok Village, next to Lahan Hotel",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-jeonju-hanok-village": {
+  "file": "where-to-stay-in-jeonju-img-jeonju-hanok-village.webp",
+  "query": "Jeonju Hanok Village|전주한옥마을",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/31/3583131_image2_1.jpg",
+  "alt": "Tiled roofs of Jeonju Hanok Village",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type3)",
+  "link": "",
+  "license": "KOGL Type3",
+  "modifiable": false,
+  "source": "kto-tour",
+  "title": "한복남 전주한옥마을점"
+ },
+ "img-gyeonggijeon": {
+  "file": "where-to-stay-in-jeonju-img-gyeonggijeon.webp",
+  "query": "Gyeonggijeon|경기전",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/47/2446847.jpg",
+  "alt": "Gyeonggijeon Shrine in Jeonju",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "경기전"
+ },
+ "img-jeondong-cathedral": {
+  "file": "where-to-stay-in-jeonju-img-jeondong-cathedral.webp",
+  "query": "Jeondong Cathedral|전동성당",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/60/4139560.JPG",
+  "alt": "The red-brick Jeondong Cathedral in Jeonju",
+  "credit": "Photo: Korea Tourism Organization / 김찬영",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "전주전동성당"
+ },
+ "img-omokdae": {
+  "file": "where-to-stay-in-jeonju-img-omokdae.webp",
+  "query": "Omokdae|오목대",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/48/3533048_image2_1.jpg",
+  "alt": "The Omokdae pavilion above Jeonju Hanok Village",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+  "link": "",
+  "license": "KOGL Type1",
+  "modifiable": true,
+  "source": "kto-tour",
+  "title": "오목대와 이목대"
+ }
+}

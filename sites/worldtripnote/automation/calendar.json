@@ -406,14 +406,19 @@
    "category": "stay",
    "angle": "Inside the hanok village vs Gaeksa; private bathroom, floor bed, noise",
    "tier": "money",
-   "status": "queued",
-   "needs": "chrome (Booking facts)",
+   "status": "published",
    "priority": "longtail-2026-12-24",
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown. Phrases: where to stay in jeonju (hanok village), jeonju hanok stay",
     "serp": "4 blogs, Reddit; Tripadvisor, Booking, Agoda, Expedia 1 each",
     "checked": "2026-12-24"
-   }
+   },
+   "date": "2026-12-28",
+   "post_ids": [
+    1383,
+    1384,
+    1385
+   ]
   },
   {
    "keyword": "seoul hotel for family of 5",

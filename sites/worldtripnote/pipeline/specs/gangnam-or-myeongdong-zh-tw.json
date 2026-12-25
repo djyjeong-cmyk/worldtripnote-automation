@@ -1,0 +1,634 @@
+{
+ "slug": "gangnam-or-myeongdong-zh-tw",
+ "title": "江南還是明洞？首爾住宿怎麼選：同品牌房價、交通與6間飯店比較【2027】",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "seoul",
+ "keyword": "江南 明洞 住宿",
+ "checked": "2026-12-25",
+ "excerpt": "首爾住江南還是明洞？比較3個同品牌飯店的房價、到景點的地鐵時間、機場巴士怎麼搭，兩區各推薦3間飯店。",
+ "summary": [
+  "第一次去首爾，住明洞。地鐵站旁的明洞樂天L7酒店（評分8.8）3月兩人US$214起。",
+  "看演唱會、做醫美或第二次去，住江南。Eliena Hotel 首爾江南（評分9.1）US$145起。",
+  "同品牌飯店在江南比較便宜，但搭地鐵到古宮要25到45分鐘。"
+ ],
+ "cta": {
+  "label": "比較兩區的飯店",
+  "search": "Myeongdong, Seoul",
+  "button": "查看明洞的飯店",
+  "note": "週六和櫻花季最先客滿。"
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/537971601.jpg?k=1a36f49fc4c7392977ed12064aacb00a3c105ce9e253942430cef0067ad6d409",
+  "alt": "明洞樂天L7酒店的客房",
+  "credit": "Photo: L7 Myeongdong by Lotte"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>第一次去首爾，住明洞：古宮、市場、N首爾塔都很近。要看演唱會、做醫美，或是第二次去首爾，住江南：同品牌的飯店比明洞便宜。</strong>明洞推薦明洞站旁的明洞樂天L7酒店（評分8.8），US$214起；江南推薦Eliena Hotel 首爾江南（評分9.1），US$145起。"
+  },
+  {
+   "t": "p",
+   "text": "真正把兩區分開的是漢江。從江南的飯店搭地鐵到舊市區要25到45分鐘，回來也一樣。聽起來不久，但是玩四天下來，等於少了一個下午。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "我們怎麼選",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "沒時間看完？兩區的推薦飯店",
+   "items": [
+    {
+     "icon": "🛍️",
+     "label": "明洞首選",
+     "hotel": "明洞樂天L7酒店"
+    },
+    {
+     "icon": "🗼",
+     "label": "明洞景觀最美",
+     "hotel": "voco 首爾明洞"
+    },
+    {
+     "icon": "💰",
+     "label": "明洞最便宜",
+     "hotel": "首爾明洞九樹酒店1號店"
+    },
+    {
+     "icon": "🌃",
+     "label": "江南CP值首選",
+     "hotel": "Eliena Hotel 首爾江南"
+    },
+    {
+     "icon": "☕",
+     "label": "咖啡廳和古宮都要",
+     "hotel": "voco 首爾江南"
+    },
+    {
+     "icon": "🚇",
+     "label": "COEX和演唱會",
+     "hotel": "江南樂天L7酒店"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "還是不知道選哪區？",
+   "text": "寫下最想去的五個地方，把在漢江南邊的圈起來。圈了三個以上就住江南，其他情況都住明洞。"
+  },
+  {
+   "t": "h2",
+   "text": "江南還是明洞，住哪一區比較好？"
+  },
+  {
+   "t": "p",
+   "text": "觀光住明洞，想體驗現代首爾就住江南。簡單整理如下："
+  },
+  {
+   "t": "compare",
+   "title": "江南和明洞比一比",
+   "items": [
+    {
+     "name": "明洞",
+     "label": "第一次去首爾",
+     "specs": {
+      "氣氛": "熱鬧的商店、小吃攤、人潮",
+      "同品牌L7的週二房價": "US$214",
+      "適合": "觀光、購物、短期旅行"
+     },
+     "pros": [
+      "離古宮、市場、南山都近",
+      "有6001和6015機場巴士",
+      "出門就有小吃"
+     ],
+     "cons": [
+      "同品牌飯店比較貴",
+      "傍晚開始人很多",
+      "離COEX和樂天世界遠"
+     ],
+     "button": "查看明洞的飯店",
+     "search": "Myeongdong, Seoul",
+     "best": true
+    },
+    {
+     "name": "江南",
+     "label": "第二次去首爾",
+     "specs": {
+      "氣氛": "大馬路、辦公大樓、咖啡廳、診所",
+      "同品牌L7的週二房價": "US$176",
+      "適合": "演唱會、醫美、夜生活、出差"
+     },
+     "pros": [
+      "同品牌飯店比較便宜",
+      "離COEX、林蔭道、狎鷗亭近",
+      "巷子裡晚上比較安靜"
+     ],
+     "cons": [
+      "到古宮要25到45分鐘",
+      "範圍很大，選對車站很重要",
+      "搭機場鐵路要轉車"
+     ],
+     "button": "查看江南的飯店",
+     "search": "Gangnam, Seoul"
+    }
+   ]
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>第一次去，玩2到4天：</strong>明洞。",
+    "<strong>去COEX、KSPO DOME或蠶室看演唱會：</strong>江南。散場後很快就能回飯店。",
+    "<strong>皮膚科或醫美：</strong>江南。做完療程可以馬上回房間休息。",
+    "<strong>帶小孩：</strong>想吃小吃、搭纜車就住明洞；主要去樂天世界就住江南。",
+    "<strong>大買美妝：</strong>明洞。店家一間接一間，很有效率。",
+    "<strong>咖啡廳、時尚、早午餐：</strong>江南，但是要住林蔭道旁的新沙，不是江南站。",
+    "<strong>一星期以上：</strong>兩區都住。先在明洞住4晚，再到江南住2到3晚。"
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Starfield Library|별마당",
+   "alt": "江南COEX商場裡星空圖書館的高大書架"
+  },
+  {
+   "t": "h2",
+   "text": "江南比明洞便宜嗎？"
+  },
+  {
+   "t": "p",
+   "text": "用同一個品牌比較的話，江南比較便宜。有三個品牌在兩區都有飯店，可以公平比較。以下是2026年12月25日在Booking.com查到的，兩位大人的含稅最低價："
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>品牌</th><th>地區</th><th>3月9日（二）</th><th>3月13日（六）</th><th>4月3日（六）</th></tr></thead><tbody><tr><td>L7</td><td><strong>江南</strong></td><td>US$176</td><td>US$229</td><td>US$329</td></tr><tr><td>L7</td><td>明洞</td><td>US$214</td><td>US$321</td><td>US$387</td></tr><tr><td>voco</td><td><strong>江南</strong></td><td>US$194</td><td>US$286</td><td>US$302</td></tr><tr><td>voco</td><td>明洞</td><td>US$202</td><td>US$311</td><td>US$336</td></tr><tr><td>ibis Styles</td><td><strong>江南</strong></td><td>US$97</td><td>US$118</td><td>US$125</td></tr><tr><td>ibis Styles</td><td>明洞</td><td>US$141</td><td>客滿</td><td>客滿</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "江南每次都贏。週二的voco只差US$8，但是週六的L7差了US$92。另外兩間就比較接近：江南的Eliena是US$145、275、329，明洞的九樹是US$154、249、320。"
+  },
+  {
+   "t": "p",
+   "text": "別忘了把交通時間算進去。如果每天都要到漢江北邊，車費不多，時間卻不少。第一次去的話，我們願意多付US$38住明洞。"
+  },
+  {
+   "t": "h2",
+   "text": "6間飯店一覽"
+  },
+  {
+   "t": "p",
+   "text": "點名稱可以查看你的日期的即時房價。"
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "明洞和江南",
+   "hotels": "all",
+   "lat": 37.533,
+   "lng": 127.015,
+   "zoom": "12",
+   "height": "480",
+   "lead": "中間隔著漢江。左上是明洞，右下是江南："
+  },
+  {
+   "t": "h2",
+   "text": "明洞飯店推薦"
+  },
+  {
+   "t": "hotel",
+   "badge": "明洞首選",
+   "booking": "l7-myeongdong-by-lotte",
+   "price": "$$",
+   "rating": "8.8",
+   "highlight": "3,279則評論；位置9.7",
+   "area": "明洞站9號出口旁",
+   "reasons": [
+    "位置9.7，是6間裡最高分",
+    "明洞站就有機場巴士站",
+    "入住前3天可免費取消"
+   ],
+   "name": "明洞樂天L7酒店",
+   "hcid": 1446347,
+   "lat": 37.56129,
+   "lng": 126.98696,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/537971601.jpg?k=1a36f49fc4c7392977ed12064aacb00a3c105ce9e253942430cef0067ad6d409",
+   "photo_alt": "明洞樂天L7酒店的客房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/391030109.jpg?k=85b1f168948fb175c1abfc4ada616085282d1d3c5b5f8d6786057f0b297f87f2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/756009212.jpg?k=8ccab417ed20ddd0b4d8ddec1bfecaa066b0bbda1326d150b7f42c58bdfa8afc",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/607064907.jpg?k=fbdad8e7f12278ee08e2a1ea0544bc283d43fbb77432ad79ea83e5ee8acac89a"
+   ],
+   "agoda": "https://www.agoda.com/l7-myeongdong-by-lotte/hotel/seoul-kr.html",
+   "name_en": "L7 Myeongdong by Lotte"
+  },
+  {
+   "t": "p",
+   "text": "走出地鐵站就到了。過馬路就是購物街，晚上還可以到頂樓酒吧坐下來休息。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>客人最喜歡位置和員工（9.2）。CP值8.2，因為地點好，價格也高。牙刷要付費。有人覺得一插房卡電視就自動打開很煩。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>25平方公尺的「Standard Double」或「Standard Twin」，含稅US$214。多付US$33可以住看得到南山的房間。"
+  },
+  {
+   "t": "take",
+   "text": "適合第一次去、不想走太多路的人。"
+  },
+  {
+   "t": "hotel",
+   "badge": "景觀最美",
+   "booking": "voco-seoul-myeongdong",
+   "price": "$$",
+   "rating": "8.7",
+   "highlight": "492則評論；位置9.3",
+   "area": "明洞和南大門市場之間，走路約1分鐘到會賢站",
+   "reasons": [
+    "有窗外就是N首爾塔的山景房",
+    "機場巴士停在飯店門口",
+    "室內泳池"
+   ],
+   "name": "voco 首爾明洞",
+   "hcid": 1745011,
+   "lat": 37.558545,
+   "lng": 126.97862,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/582934188.jpg?k=7b1cee67df54741ff92a71cd7240e3c6cb7102cace354353aff1a7959bfefcd7",
+   "photo_alt": "voco首爾明洞的客房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/614684138.jpg?k=7a44c2256d5291ed56e0e4f2594dd2d8b07487c4ed19560bf6a20d3c05fc81d8",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/615721568.jpg?k=e1b141d88c91f0e0b1ebab85c243b24b3197641228ab1db40dab2f07e051a1fb",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/624247957.jpg?k=05710b4b1366dd9b3a093e1e299e4736e0bd87ad639c73529a25394c98270809"
+   ],
+   "agoda": "https://www.agoda.com/tmark-grand-hotel-myeongdong_12/hotel/seoul-kr.html",
+   "name_en": "voco Seoul Myeongdong"
+  },
+  {
+   "t": "p",
+   "text": "飯店在南山腳下，離熱鬧的街道幾分鐘。早上先看山，再到南大門市場吃一碗熱湯麵。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>客人喜歡乾淨新穎的房間和門口的巴士站。也有人覺得價格偏高，或沒辦法自己調冷氣溫度。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Deluxe King Room with Mountain View」US$225，市景房US$202。更多選擇請看<a href=\"/zh-tw/seoul-hotels-with-namsan-tower-view/\">看得到南山塔的首爾飯店推薦</a>。"
+  },
+  {
+   "t": "take",
+   "text": "適合想看風景的情侶。"
+  },
+  {
+   "t": "hotel",
+   "badge": "明洞最便宜",
+   "booking": "nine-tree",
+   "price": "$$",
+   "rating": "8.6",
+   "highlight": "2,269則評論；位置9.5",
+   "area": "明洞中心，走路約2分鐘到明洞站",
+   "reasons": [
+    "3月平日US$154起",
+    "就在購物街正中間",
+    "11樓交誼廳有免費茶和咖啡"
+   ],
+   "name": "首爾明洞九樹酒店1號店",
+   "hcid": 452390,
+   "lat": 37.5616,
+   "lng": 126.98593,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/617159953.jpg?k=7aef749f6d3d8428988e4beb17d2cdeebf17ecf2d1deaed8e5a41ff126d52be3",
+   "photo_alt": "首爾明洞九樹酒店1號店的雙床房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/809534497.jpg?k=97011d71f1cc0a1ea7568d6ecce5ef38d1d7fc239718a1df89c7a40295262e10",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/344867960.jpg?k=643c6eb2c823592d5c33b4f7c8f7cdab7cbce5f711b2c268368db079a9616d63",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/617155987.jpg?k=eed00ca03db72f06cce423ef65648d4eb101fce4171eb3956c42ed37f0334eed"
+   ],
+   "agoda": "https://www.agoda.com/nine-tree-hotel-myeong-dong/hotel/seoul-kr.html",
+   "name_en": "Nine Tree by Parnas Seoul Myeongdong 1"
+  },
+  {
+   "t": "p",
+   "text": "一出門就聞到小吃的香味。買了東西先拿回房間放，馬上又可以出去逛。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>有客人搭夜班飛機抵達，飯店讓他們提早入住，員工評分9.0。房間偏小，有人說只能打開一個行李箱。浴缸邊也比較高。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Double」和「Standard Twin」都是21平方公尺，都是US$154，入住前兩週可免費取消。"
+  },
+  {
+   "t": "take",
+   "text": "適合整天都在外面玩的人。"
+  },
+  {
+   "t": "p",
+   "text": "想看更多選擇，請看<a href=\"/zh-tw/hotels-in-myeongdong/\">明洞飯店推薦</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "江南飯店推薦"
+  },
+  {
+   "t": "hotel",
+   "badge": "江南CP值",
+   "booking": "elriena",
+   "price": "$",
+   "rating": "9.1",
+   "highlight": "692則評論；服務9.6、CP值9.2",
+   "area": "論峴洞，走路約6分鐘到鶴洞站",
+   "reasons": [
+    "評分9.1，是6間裡最高分",
+    "29平方公尺只要US$145",
+    "服務評分9.6",
+    "入住前3天可免費取消"
+   ],
+   "name": "Eliena Hotel 首爾江南",
+   "hcid": 13254380,
+   "lat": 37.51122,
+   "lng": 127.0317,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/646378602.jpg?k=3048b993c5564d8fc7756251585092ac922afc124a93b66b4e370a68f0885bec",
+   "photo_alt": "Eliena Hotel首爾江南寬敞的客房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/625031747.jpg?k=8d8f93eebb97cf76d0799c934cbfbe639e547431fdbfeb218e0b8131c7c75192",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/642832605.jpg?k=60efef25ff89fa028d8acb3985bcc2c27708b7e3df343752de25b2e4f9691c97",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/635452255.jpg?k=110b407f499511da3311efddbc5cbf03dc8bd1d062ed98743eab55b44d37c78e"
+   ],
+   "agoda": "https://www.agoda.com/eliena-hotel-seoul-gangnam/hotel/seoul-kr.html",
+   "name_en": "Eliena Hotel Seoul Gangnam"
+  },
+  {
+   "t": "p",
+   "text": "巷子裡的優雅飯店，家具走古典風格。用6間裡最低的價格，就能住到最大的標準房。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>很多評論都稱讚員工親切。毛巾有點硬，多要一個枕頭要付費。鶴洞站是7號線，去景點通常要轉車。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>29平方公尺的「Queen Room」週二US$145。週六會漲到US$275，所以最好週日到週四入住。"
+  },
+  {
+   "t": "take",
+   "text": "適合想住得舒服、又不想花太多的人。"
+  },
+  {
+   "t": "hotel",
+   "badge": "咖啡廳和古宮",
+   "booking": "voco-seoul-gangnam-an-ihg",
+   "price": "$$",
+   "rating": "8.9",
+   "highlight": "485則評論；舒適9.4",
+   "area": "林蔭道附近，走路約8分鐘到新沙站",
+   "reasons": [
+    "從新沙站搭3號線直達古宮，不用轉車",
+    "走7分鐘到林蔭道的咖啡廳和商店",
+    "早餐有現做歐姆蛋，還有自助洗衣"
+   ],
+   "name": "voco 首爾江南",
+   "hcid": 8358797,
+   "lat": 37.51788,
+   "lng": 127.02465,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/350406114.jpg?k=ab131716b30e9341bac96510d6092e196d3b9f568fec268c38b08fbe42b74d93",
+   "photo_alt": "voco首爾江南的雙床房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/887283977.jpg?k=c588f765c8a635637d01cb48db7296be2671ebdf0b7e0c7933b663b566bb3d2f",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/498340342.jpg?k=34a600c4d1e7df855cf79ab70db94b7d5693a2a0598b3c445f11921e3e9e46e6",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/350410355.jpg?k=a935b78bc7722f28e4396bfa8be75de99812b69ce0227be7af7ecc43fbdb21da"
+   ],
+   "agoda": "https://www.agoda.com/voco-seoul-gangnam-by-ihg/hotel/seoul-kr.html",
+   "name_en": "voco Seoul Gangnam by IHG"
+  },
+  {
+   "t": "p",
+   "text": "江南和古宮都想要的人，答案就是這裡。新沙站的3號線可以直達北村所在的安國站，也直達景福宮站。晚上回到安靜的街區，附近有很多好餐廳。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>舒適評分9.4，早餐很受歡迎。最便宜的房型只有21平方公尺，沒有書桌。有人覺得水壓偏弱，掛衣服的地方也不多。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>整天在外面玩，選US$194的「Deluxe」。25平方公尺的「Deluxe Twin」是US$251。"
+  },
+  {
+   "t": "take",
+   "text": "適合住江南又想逛古宮的人。"
+  },
+  {
+   "t": "hotel",
+   "badge": "COEX和演唱會",
+   "booking": "l7-gangnam",
+   "price": "$$",
+   "rating": "8.6",
+   "highlight": "2,458則評論；清潔9.1",
+   "area": "德黑蘭路，走路約5分鐘到宣陵站",
+   "reasons": [
+    "2號線一站到COEX，兩站到江南站",
+    "客人說機場巴士就停在飯店前",
+    "足浴和自助洗衣機"
+   ],
+   "name": "江南樂天L7酒店",
+   "hcid": 2759154,
+   "lat": 37.50572,
+   "lng": 127.05174,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/125234283.jpg?k=0cd28739167c5aa2143cec7c6c3e06820acb2c74311fef1b4d5cfc68ea090d4c",
+   "photo_alt": "江南樂天L7酒店的雙床房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/437077468.jpg?k=e527257ef9fdcccbdf157fe187d669d82c8be8806015ad702f0ed693ce6a66ac",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/131256001.jpg?k=9643a1e59cbb5821a306edb531a829d6dc5b27540d3747d7805034aa9907b881",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/293223086.jpg?k=317ebdaa7a0497e3f732e906d8182afca2716e7bded74aeeba34b34935c7622d"
+   ],
+   "agoda": "https://www.agoda.com/l7-gangnam-by-lotte-hotels/hotel/seoul-kr.html",
+   "name_en": "L7 GANGNAM by LOTTE HOTELS"
+  },
+  {
+   "t": "p",
+   "text": "大窗戶外是辦公大樓，花園景的房間則看得到世界遺產宣靖陵的綠地。看完演唱會，回來泡個腳最舒服。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>客人喜歡乾淨的房間、健身房和方便的地鐵。這裡是辦公區，週末很安靜。大門不是自動門，帶著行李不太方便。13歲起以成人計價。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>25平方公尺的「Standard Double」US$176。多付US$8就能換成花園景。"
+  },
+  {
+   "t": "take",
+   "text": "適合去COEX或蠶室看活動的人。"
+  },
+  {
+   "t": "p",
+   "text": "各種預算的選擇，請看<a href=\"/zh-tw/hotels-in-gangnam/\">江南飯店推薦</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "到主要景點要多久？"
+  },
+  {
+   "t": "p",
+   "text": "以下是搭地鐵的估計時間，包含走路和轉車。出發前請用NAVER地圖再確認。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>景點</th><th>從明洞</th><th>從江南</th></tr></thead><tbody><tr><td>景福宮</td><td>20分鐘</td><td>新沙30分鐘，宣陵45分鐘</td></tr><tr><td>北村韓屋村</td><td>20分鐘</td><td>新沙30分鐘，宣陵45分鐘</td></tr><tr><td>南山纜車</td><td>走路10到15分鐘</td><td>40分鐘</td></tr><tr><td>弘大</td><td>25分鐘</td><td>35到45分鐘</td></tr><tr><td>COEX、星空圖書館</td><td>45分鐘</td><td>宣陵10分鐘</td></tr><tr><td>樂天世界</td><td>40分鐘</td><td>宣陵15分鐘</td></tr><tr><td>林蔭道</td><td>30分鐘</td><td>從voco走路就到</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "<strong>住江南最重要的一點：</strong>看地鐵路線，不要只看地名。3號線（新沙、狎鷗亭）到古宮，2號線（江南、驛三、宣陵、三成）到COEX、樂天世界和弘大。"
+  },
+  {
+   "t": "h2",
+   "text": "從仁川機場去哪一區比較方便？"
+  },
+  {
+   "t": "p",
+   "text": "明洞稍微方便一點。兩區都有直達的機場巴士，但是到江南的車程比較長，也更容易塞車。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>交通方式</th><th>明洞</th><th>江南</th></tr></thead><tbody><tr><td>機場巴士</td><td>6015或6001到明洞站</td><td>6009到新沙站和江南站，6703往COEX方向</td></tr><tr><td>票價</td><td>17,000韓元，兒童12,000韓元</td><td>17,000到18,000韓元</td></tr><tr><td>機場鐵路</td><td>到首爾站，轉4號線搭兩站</td><td>到金浦機場站，轉9號線急行</td></tr><tr><td>從金浦機場</td><td>搭機場鐵路到首爾站，轉4號線</td><td><strong>9號線急行直達，不用轉車</strong></td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "從台北松山飛到金浦機場的話，去江南就很方便。巴士路線和票價可能會變，買票前請看入境大廳的看板。"
+  },
+  {
+   "t": "h2",
+   "text": "住在不同區，一天有什麼差別？"
+  },
+  {
+   "t": "p",
+   "text": "想像一下典型的第一天：早上逛古宮，中午去北村和仁寺洞，下午購物，晚上吃大餐。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>從明洞出發：</strong>約20分鐘就到古宮。下午從仁寺洞一路逛回來，把東西放回飯店、換雙鞋，再出門吃晚餐。搭地鐵的時間加起來不到半小時。",
+    "<strong>從江南的宣陵出發：</strong>9點出門，大約9點45分到。為了放東西回飯店一趟不划算，只能提著逛到晚上。搭地鐵總共約一個半小時。",
+    "<strong>從江南的新沙出發：</strong>不用轉車，總共約一小時。這就是我們特別推薦新沙的原因。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "反過來說，如果那天要去COEX、宣靖陵、林蔭道，再到蠶室看演唱會，一直搭地鐵的就是住明洞的人。另外，平日早上7點半到9點的2號線非常擠，帶著大行李箱的話，晚一點再出門。"
+  },
+  {
+   "t": "h2",
+   "text": "晚上可以做什麼？"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>明洞：</strong>傍晚開始有小吃攤。吃吃喝喝、逛街，快到半夜就安靜下來。",
+    "<strong>江南：</strong>新論峴站附近吃烤肉，狎鷗亭喝調酒。明洞準備睡覺的時候，這裡的夜店才剛開門。",
+    "<strong>漢江：</strong>天氣暖和的季節，盤浦大橋有彩虹噴泉，從江南搭計程車很快就到。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "更喜歡現場音樂和大學街的氣氛？請看<a href=\"/zh-tw/myeongdong-or-hongdae/\">明洞還是弘大</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "訂房前要確認的飯店規定"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>飯店</th><th>入住</th><th>退房</th><th>注意事項</th></tr></thead><tbody><tr><td>L7明洞</td><td>15:00</td><td>11:00</td><td>不提供加床和嬰兒床</td></tr><tr><td>voco明洞</td><td>15:00</td><td>12:00</td><td>加床55,000韓元，嬰兒床免費</td></tr><tr><td>九樹明洞1號店</td><td>15:00</td><td>12:00</td><td>信用卡押金100,000韓元</td></tr><tr><td>Eliena</td><td>15:00</td><td>11:00</td><td>不提供加床和嬰兒床</td></tr><tr><td>voco江南</td><td>15:00</td><td>12:00</td><td>加床55,000韓元，嬰兒床免費</td></tr><tr><td>L7江南</td><td>15:00</td><td>11:00</td><td>13歲起以成人計價</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "帶寶寶的話，兩間voco最省事，嬰兒床可以免費借用。回程班機比較晚的話，選12:00退房的飯店，最後一天早上就不用趕。"
+  },
+  {
+   "t": "h2",
+   "text": "一趟旅行住兩區怎麼安排？"
+  },
+  {
+   "t": "p",
+   "text": "住6晚以上，就不用二選一。剛下飛機很累，先住離景點近的明洞。等到週日，房價下降、路上車也比較少，再搬到江南。帶著行李的話，搭計程車比地鐵輕鬆很多。最後在林蔭道吃早午餐，晚上到漢江邊看夜景，畫下完美的句點。"
+  },
+  {
+   "t": "faq",
+   "title": "江南還是明洞：常見問題",
+   "items": [
+    {
+     "q": "住江南好還是明洞好？",
+     "a": "第一次去、以觀光為主，住明洞。看演唱會、做醫美、夜生活，或第二次去，住江南。"
+    },
+    {
+     "q": "江南到明洞多遠？",
+     "a": "直線距離約8公里。搭地鐵30到40分鐘，要轉1到2次車。深夜搭計程車比較快，尖峰時間會塞車。"
+    },
+    {
+     "q": "江南很貴嗎？",
+     "a": "餐廳和酒吧可能比較貴，但飯店常常比明洞便宜。同樣是L7，週二便宜US$38，週六便宜US$92。"
+    },
+    {
+     "q": "住江南觀光會不方便嗎？",
+     "a": "住新沙站或狎鷗亭站附近就不會。3號線直達古宮，不用轉車。"
+    },
+    {
+     "q": "看演唱會要住哪裡？",
+     "a": "COEX、蠶室或KSPO DOME，住江南的2號線或9號線車站附近。高尺天空巨蛋離兩區都遠。"
+    },
+    {
+     "q": "想逛古宮，明洞和仁寺洞哪個近？",
+     "a": "仁寺洞比較近。請看<a href=\"/zh-tw/myeongdong-or-insadong/\">明洞還是仁寺洞</a>。"
+    },
+    {
+     "q": "直接住在江南站旁邊好嗎？",
+     "a": "喜歡吃宵夜、喝酒的人很方便。不過江南站周圍都是大馬路，人多車多，沒什麼觀光氣氛。想睡得安靜或逛咖啡廳，新沙和狎鷗亭更適合。常搭2號線的話，也可以考慮比較安靜的宣陵和驛三。"
+    },
+    {
+     "q": "做醫美要住哪一站附近？",
+     "a": "先確認診所在哪一站。江南的診所大多集中在新沙、狎鷗亭和江南站附近，雖然都叫江南，走路可能要很久。療程後臉可能會紅，選走路或短程計程車就能回去的飯店，比較輕鬆。"
+    },
+    {
+     "q": "江南和明洞之間搭計程車好嗎？",
+     "a": "看時間。晚上10點以後路上車少，通常比地鐵快。下午5點到8點過橋很容易塞車，搭地鐵比較準時。三個人以上一起分攤，車費也不會太貴。用叫車軟體就不用說韓文地址。"
+    },
+    {
+     "q": "女生一個人旅行選哪一區？",
+     "a": "兩區晚上都有人潮，一個人也很自在。第一次去建議住明洞，飯店離車站近，會說中文的店員也多。住江南的話，選離車站走路5到8分鐘以內、靠近大馬路的飯店，晚上回去比較安心。"
+    },
+    {
+     "q": "地鐵末班車是幾點？",
+     "a": "大約在半夜12點前後，每條路線和平日、週末都不一樣，週末通常比較早收班。過江還要轉車的話，最好23點以前就出發。打算在江南玩到很晚，直接住江南輕鬆得多。"
+    },
+    {
+     "q": "飯店早餐需要加購嗎？",
+     "a": "住明洞不一定需要，附近早上就有粥店、湯飯和咖啡廳。住江南的話，voco首爾江南的早餐評價很好，值得試一次。可以先訂不含早餐的方案，入住後再問能不能只加購一天。"
+    },
+    {
+     "q": "一家四口選哪一區？",
+     "a": "先看房間可以住幾個人。即使小孩很小，大部分雙人房也不能住四個人。江南的Eliena有家庭房，明洞的九樹1號店也有家庭雙床房。搜尋時輸入人數和小孩年齡，就只會看到住得下的房型。"
+    },
+    {
+     "q": "什麼時候訂最好？",
+     "a": "日期確定就訂。我們12月底查詢時，4月3日週六的明洞ibis Styles已經客滿。兩區都是週日到週四便宜，週五、週六貴。先訂可以免費取消的方案，出發前一個月再比一次價。"
+    },
+    {
+     "q": "去樂天世界那天改住江南，值得嗎？",
+     "a": "行程有4晚以上就值得。從宣陵搭2號線到蠶室不用轉車，大約15分鐘，玩到很晚也能很快回飯店。如果只住3晚以下，換飯店要重新收行李，不如一直住明洞，當天搭地鐵來回。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "zh-tw",
+ "translation_of": "gangnam-or-myeongdong",
+ "year": 2026
+}

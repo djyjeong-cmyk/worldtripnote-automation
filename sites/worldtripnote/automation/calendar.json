@@ -494,14 +494,19 @@
    "category": "stay",
    "angle": "Same pattern as the other A-or-B posts",
    "tier": "money",
-   "status": "queued",
-   "needs": "chrome (Booking facts)",
+   "status": "published",
    "priority": "longtail-2026-12-24",
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown. Phrases: gangnam or myeongdong (to stay), myeongdong or gangnam which is better",
     "serp": "mostly Reddit, Facebook, Tripadvisor forum; 2 blogs",
     "checked": "2026-12-24"
-   }
+   },
+   "date": "2027-01-02",
+   "post_ids": [
+    1562,
+    1563,
+    1564
+   ]
   },
   {
    "keyword": "seoul layover tour",

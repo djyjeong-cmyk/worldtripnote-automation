@@ -1,0 +1,589 @@
+{
+ "slug": "gangnam-or-myeongdong",
+ "title": "Gangnam or Myeongdong? Where to Stay in Seoul, with 6 Hotels (2027)",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "seoul",
+ "keyword": "gangnam or myeongdong to stay",
+ "checked": "2026-12-25",
+ "excerpt": "Gangnam or Myeongdong? Three hotel brands compared in both areas, subway times to the sights, the right airport bus, and three hotels in each.",
+ "summary": [
+  "Myeongdong is best for a first trip. L7 Myeongdong by Lotte (8.8), at the station, starts at $214 for two in March.",
+  "Gangnam is best for events, clinics and second trips. Eliena Hotel Seoul Gangnam (9.1) starts at $145.",
+  "The same hotel brands were cheaper in Gangnam on all our dates, but the palaces are 25 to 45 minutes away."
+ ],
+ "cta": {
+  "label": "Compare hotels in both areas",
+  "search": "Myeongdong, Seoul",
+  "button": "See hotels in Myeongdong",
+  "note": "Saturdays and cherry blossom weeks sell out first."
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/537971601.jpg?k=1a36f49fc4c7392977ed12064aacb00a3c105ce9e253942430cef0067ad6d409",
+  "alt": "A double room at L7 Myeongdong by Lotte",
+  "credit": "Photo: L7 Myeongdong by Lotte"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>Stay in Myeongdong for your first trip to Seoul: the palaces, markets and N Seoul Tower are close. Stay in Gangnam if you have a concert, a clinic visit or a second trip, because the same hotel brands are cheaper there.</strong> Our picks are L7 Myeongdong by Lotte (8.8), at Myeongdong Station, from $214, and Eliena Hotel Seoul Gangnam (9.1) in Gangnam, from $145."
+  },
+  {
+   "t": "p",
+   "text": "The Han River is the real border here. From most Gangnam hotels you need 25 to 45 minutes by subway to reach old Seoul, and the same time to go back. That sounds like little. After four days, it is a whole afternoon."
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "How we chose",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "Short on time? Our picks in each area",
+   "items": [
+    {
+     "icon": "🛍️",
+     "label": "Best in Myeongdong",
+     "hotel": "L7 Myeongdong by Lotte"
+    },
+    {
+     "icon": "🗼",
+     "label": "Best view in Myeongdong",
+     "hotel": "voco Seoul Myeongdong"
+    },
+    {
+     "icon": "💰",
+     "label": "Cheapest in Myeongdong",
+     "hotel": "Nine Tree by Parnas Seoul Myeongdong 1"
+    },
+    {
+     "icon": "🌃",
+     "label": "Best value in Gangnam",
+     "hotel": "Eliena Hotel Seoul Gangnam"
+    },
+    {
+     "icon": "☕",
+     "label": "Best for cafes and palaces",
+     "hotel": "voco Seoul Gangnam by IHG"
+    },
+    {
+     "icon": "🚇",
+     "label": "Best for COEX and events",
+     "hotel": "L7 GANGNAM by LOTTE HOTELS"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "Still not sure? Do this",
+   "text": "Write down the five places that you want to see most, and mark the ones south of the river. Three or more marks? Take Gangnam. If not, take Myeongdong."
+  },
+  {
+   "t": "h2",
+   "text": "Gangnam or Myeongdong: which area is better to stay in?"
+  },
+  {
+   "t": "p",
+   "text": "Myeongdong is better for sights, and Gangnam is better for modern city life. Here is the short version:"
+  },
+  {
+   "t": "compare",
+   "title": "Gangnam or Myeongdong at a glance",
+   "items": [
+    {
+     "name": "Myeongdong",
+     "label": "Best for a first trip",
+     "best": true,
+     "search": "Myeongdong, Seoul",
+     "specs": {
+      "Feels like": "Bright shops, street food, crowds",
+      "Same hotel brand (L7), Tuesday": "$214",
+      "Best for": "Sightseeing, shopping, short trips"
+     },
+     "pros": [
+      "Close to palaces, markets and Namsan",
+      "Airport buses 6001 and 6015",
+      "Street food at the door"
+     ],
+     "cons": [
+      "Same brands cost more",
+      "Crowded in the evening",
+      "Far from COEX and Lotte World"
+     ],
+     "button": "See hotels in Myeongdong"
+    },
+    {
+     "name": "Gangnam",
+     "label": "Best for a second trip",
+     "search": "Gangnam, Seoul",
+     "specs": {
+      "Feels like": "Wide roads, offices, cafes, clinics",
+      "Same hotel brand (L7), Tuesday": "$176",
+      "Best for": "Events, beauty clinics, nightlife, business"
+     },
+     "pros": [
+      "Same brands cost less",
+      "COEX, Garosu-gil and Apgujeong nearby",
+      "Quieter nights in the side streets"
+     ],
+     "cons": [
+      "25 to 45 minutes to the palaces",
+      "A very big area, so the station matters",
+      "No airport train without a change"
+     ],
+     "button": "See hotels in Gangnam"
+    }
+   ]
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>First time in Seoul, two to four days:</strong> Myeongdong.",
+    "<strong>K-pop event at COEX, KSPO Dome or Jamsil:</strong> Gangnam. After a concert you will be happy about a short way home.",
+    "<strong>Skin clinic or surgery:</strong> Gangnam. You can go back to your room and rest after the appointment.",
+    "<strong>With children:</strong> Myeongdong for street food and the cable car, or Gangnam if Lotte World is the big day.",
+    "<strong>Tax-free cosmetics shopping:</strong> Myeongdong. The shops stand next to each other.",
+    "<strong>Cafes, fashion and brunch:</strong> Gangnam, but in Sinsa near Garosu-gil, not at Gangnam Station.",
+    "<strong>A week or longer:</strong> split it. Take four nights in Myeongdong first, then two or three in Gangnam."
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Starfield Library|별마당",
+   "alt": "Tall bookshelves in the Starfield Library at COEX Mall in Gangnam"
+  },
+  {
+   "t": "h2",
+   "text": "Is Gangnam cheaper than Myeongdong?"
+  },
+  {
+   "t": "p",
+   "text": "Yes, if you compare the same brands. Three hotel brands have a hotel in both areas, so we could make a fair test. These are the lowest Booking.com prices for two adults with tax, checked on December 25, 2026:"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Brand</th><th>Area</th><th>Tue, Mar 9</th><th>Sat, Mar 13</th><th>Sat, Apr 3</th></tr></thead><tbody><tr><td>L7</td><td><strong>Gangnam</strong></td><td>$176</td><td>$229</td><td>$329</td></tr><tr><td>L7</td><td>Myeongdong</td><td>$214</td><td>$321</td><td>$387</td></tr><tr><td>voco</td><td><strong>Gangnam</strong></td><td>$194</td><td>$286</td><td>$302</td></tr><tr><td>voco</td><td>Myeongdong</td><td>$202</td><td>$311</td><td>$336</td></tr><tr><td>ibis Styles</td><td><strong>Gangnam</strong></td><td>$97</td><td>$118</td><td>$125</td></tr><tr><td>ibis Styles</td><td>Myeongdong</td><td>$141</td><td>Full</td><td>Full</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "Gangnam won every time. The difference was only $8 at voco on a Tuesday, but $92 at L7 on a Saturday. Our two other hotels are closer: Eliena in Gangnam costs $145, $275 and $329 on these dates, and Nine Tree in Myeongdong $154, $249 and $320."
+  },
+  {
+   "t": "p",
+   "text": "Do not forget the subway in your calculation. If you go north every day, the fares are small, but the time is not. For a first trip we would pay the extra $38."
+  },
+  {
+   "t": "h2",
+   "text": "All six hotels at a glance"
+  },
+  {
+   "t": "p",
+   "text": "Tap a name to check the live price for your dates."
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "Myeongdong and Gangnam",
+   "hotels": "all",
+   "lat": 37.533,
+   "lng": 127.015,
+   "zoom": "12",
+   "height": "480",
+   "lead": "The river runs between them. Myeongdong is at the top left, Gangnam at the bottom right:"
+  },
+  {
+   "t": "h2",
+   "text": "Best hotels in Myeongdong"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best in Myeongdong",
+   "booking": "l7-myeongdong-by-lotte",
+   "price": "$$",
+   "rating": "8.8",
+   "highlight": "3,279 reviews; location 9.7",
+   "area": "By Myeongdong Station Exit 9",
+   "reasons": [
+    "Location 9.7, the best of our six hotels",
+    "Airport bus stop at Myeongdong Station",
+    "Free cancellation until 3 days before arrival"
+   ],
+   "name": "L7 Myeongdong by Lotte",
+   "hcid": 1446347,
+   "lat": 37.56129,
+   "lng": 126.98696,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/537971601.jpg?k=1a36f49fc4c7392977ed12064aacb00a3c105ce9e253942430cef0067ad6d409",
+   "photo_alt": "A double room at L7 Myeongdong by Lotte",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/391030109.jpg?k=85b1f168948fb175c1abfc4ada616085282d1d3c5b5f8d6786057f0b297f87f2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/756009212.jpg?k=8ccab417ed20ddd0b4d8ddec1bfecaa066b0bbda1326d150b7f42c58bdfa8afc",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/607064907.jpg?k=fbdad8e7f12278ee08e2a1ea0544bc283d43fbb77432ad79ea83e5ee8acac89a"
+   ],
+   "agoda": "https://www.agoda.com/l7-myeongdong-by-lotte/hotel/seoul-kr.html"
+  },
+  {
+   "t": "p",
+   "text": "Come out of the subway, and you are there. The shopping streets begin across the road, and in the evening you can sit in the rooftop bar with your tired feet under the table."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests love the location and the staff (9.2). The value score is 8.2, because you pay for the address. Toothbrushes are not free. One guest was annoyed that the television starts by itself when you put in the key card."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Standard Double\" or \"Standard Twin\", 25 square meters, $214 with tax. A room with a view of Namsan is $33 more."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for a first trip without long walks."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best view",
+   "booking": "voco-seoul-myeongdong",
+   "price": "$$",
+   "rating": "8.7",
+   "highlight": "492 reviews; location 9.3",
+   "area": "Between Myeongdong and Namdaemun Market, 1 min walk to Hoehyeon Station",
+   "reasons": [
+    "Mountain rooms with N Seoul Tower in the window",
+    "Airport bus in front of the hotel",
+    "Indoor pool"
+   ],
+   "name": "voco Seoul Myeongdong",
+   "hcid": 1745011,
+   "lat": 37.558545,
+   "lng": 126.97862,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/582934188.jpg?k=7b1cee67df54741ff92a71cd7240e3c6cb7102cace354353aff1a7959bfefcd7",
+   "photo_alt": "A king room at voco Seoul Myeongdong",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/614684138.jpg?k=7a44c2256d5291ed56e0e4f2594dd2d8b07487c4ed19560bf6a20d3c05fc81d8",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/615721568.jpg?k=e1b141d88c91f0e0b1ebab85c243b24b3197641228ab1db40dab2f07e051a1fb",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/624247957.jpg?k=05710b4b1366dd9b3a093e1e299e4736e0bd87ad639c73529a25394c98270809"
+   ],
+   "agoda": "https://www.agoda.com/tmark-grand-hotel-myeongdong_12/hotel/seoul-kr.html"
+  },
+  {
+   "t": "p",
+   "text": "Here you sleep at the foot of Namsan, a few minutes away from the noise. In the morning you see the mountain, and at Namdaemun Market the first noodle soup of the day is already on the table."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests like the clean, new rooms and the bus stop at the door. They also call the hotel expensive. One guest could not change the temperature of the air conditioning."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Deluxe King Room with Mountain View\", $225. The city view costs $202. More rooms like this: <a href=\"/seoul-hotels-with-namsan-tower-view/\">Seoul hotels with a Namsan Tower view</a>."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for couples who want a view."
+  },
+  {
+   "t": "hotel",
+   "badge": "Cheapest in Myeongdong",
+   "booking": "nine-tree",
+   "price": "$$",
+   "rating": "8.6",
+   "highlight": "2,269 reviews; location 9.5",
+   "area": "Central Myeongdong, 2 min walk to the station",
+   "reasons": [
+    "From $154 on a weekday in March",
+    "In the middle of the shopping streets",
+    "Free tea and coffee on the 11th floor"
+   ],
+   "name": "Nine Tree by Parnas Seoul Myeongdong 1",
+   "hcid": 452390,
+   "lat": 37.5616,
+   "lng": 126.98593,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/617159953.jpg?k=7aef749f6d3d8428988e4beb17d2cdeebf17ecf2d1deaed8e5a41ff126d52be3",
+   "photo_alt": "A twin room at Nine Tree by Parnas Seoul Myeongdong 1",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/809534497.jpg?k=97011d71f1cc0a1ea7568d6ecce5ef38d1d7fc239718a1df89c7a40295262e10",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/344867960.jpg?k=643c6eb2c823592d5c33b4f7c8f7cdab7cbce5f711b2c268368db079a9616d63",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/617155987.jpg?k=eed00ca03db72f06cce423ef65648d4eb101fce4171eb3956c42ed37f0334eed"
+   ],
+   "agoda": "https://www.agoda.com/nine-tree-hotel-myeong-dong/hotel/seoul-kr.html"
+  },
+  {
+   "t": "p",
+   "text": "You step out of the door and smell grilled food. You can carry your shopping bags up to the room, and be back at the next stall before the queue has moved."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Early check-in worked for one guest after a night flight, and the staff get 9.0. The room is tight: one couple could open only one suitcase. The side of the bathtub is high."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Double\" or the \"Standard Twin\", both 21 square meters and both $154, free to cancel until two weeks before."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you are outside all day."
+  },
+  {
+   "t": "p",
+   "text": "Need more choice? See the <a href=\"/hotels-in-myeongdong/\">best hotels in Myeongdong</a>."
+  },
+  {
+   "t": "h2",
+   "text": "Best hotels in Gangnam"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best value in Gangnam",
+   "booking": "elriena",
+   "price": "$",
+   "rating": "9.1",
+   "highlight": "692 reviews; staff 9.6, value 9.2",
+   "area": "Nonhyeon-dong, 6 min walk to Hak-dong Station",
+   "reasons": [
+    "Highest score of our six hotels",
+    "29 square meters for $145",
+    "Staff 9.6 out of 10",
+    "Free cancellation until 3 days before arrival"
+   ],
+   "name": "Eliena Hotel Seoul Gangnam",
+   "hcid": 13254380,
+   "lat": 37.51122,
+   "lng": 127.0317,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/646378602.jpg?k=3048b993c5564d8fc7756251585092ac922afc124a93b66b4e370a68f0885bec",
+   "photo_alt": "A spacious king room with a view of greenery at Eliena Hotel Seoul Gangnam",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/625031747.jpg?k=8d8f93eebb97cf76d0799c934cbfbe639e547431fdbfeb218e0b8131c7c75192",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/642832605.jpg?k=60efef25ff89fa028d8acb3985bcc2c27708b7e3df343752de25b2e4f9691c97",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/635452255.jpg?k=110b407f499511da3311efddbc5cbf03dc8bd1d062ed98743eab55b44d37c78e"
+   ],
+   "agoda": "https://www.agoda.com/eliena-hotel-seoul-gangnam/hotel/seoul-kr.html"
+  },
+  {
+   "t": "p",
+   "text": "An elegant hotel in a side street, with classic furniture and very friendly people at the front desk. You get the largest standard room in this guide for the lowest price."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests use the word \"staff\" in almost every review. The towels are a bit stiff, and an extra pillow costs money. Hak-dong is on Line 7, so you usually have to change trains."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Queen Room\", 29 square meters, $145 on Tuesday. On Saturdays the price jumps to $275, so come here from Sunday to Thursday."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for comfort at a fair price."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best for cafes and palaces",
+   "booking": "voco-seoul-gangnam-an-ihg",
+   "price": "$$",
+   "rating": "8.9",
+   "highlight": "485 reviews; comfort 9.4",
+   "area": "Near Garosu-gil, 8 min walk to Sinsa Station",
+   "reasons": [
+    "Line 3 from Sinsa goes to the palaces without a change",
+    "Cafes and shops of Garosu-gil 7 minutes away",
+    "Breakfast with fresh omelets, and a guest laundry"
+   ],
+   "name": "voco Seoul Gangnam by IHG",
+   "hcid": 8358797,
+   "lat": 37.51788,
+   "lng": 127.02465,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/350406114.jpg?k=ab131716b30e9341bac96510d6092e196d3b9f568fec268c38b08fbe42b74d93",
+   "photo_alt": "A twin room with gold lighting and artwork at voco Seoul Gangnam",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/887283977.jpg?k=c588f765c8a635637d01cb48db7296be2671ebdf0b7e0c7933b663b566bb3d2f",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/498340342.jpg?k=34a600c4d1e7df855cf79ab70db94b7d5693a2a0598b3c445f11921e3e9e46e6",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/350410355.jpg?k=a935b78bc7722f28e4396bfa8be75de99812b69ce0227be7af7ecc43fbdb21da"
+   ],
+   "agoda": "https://www.agoda.com/voco-seoul-gangnam-by-ihg/hotel/seoul-kr.html"
+  },
+  {
+   "t": "p",
+   "text": "This is our answer for people who want both. Sinsa Station is on Line 3, and the same train runs to Anguk for Bukchon and to Gyeongbokgung. In the evening you come home to quiet streets with good restaurants."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Comfort gets 9.4, and guests love the breakfast. The cheapest room has 21 square meters and no desk. The shower could be stronger, and there is little space to hang clothes."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Deluxe\" for $194 if you are out all day, or the \"Deluxe Twin\" with 25 square meters for $251."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you want Gangnam and the palaces on the same trip."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best for COEX and events",
+   "booking": "l7-gangnam",
+   "price": "$$",
+   "rating": "8.6",
+   "highlight": "2,458 reviews; cleanliness 9.1",
+   "area": "Teheran-ro, 5 min walk to Seolleung Station",
+   "reasons": [
+    "Line 2: one stop to COEX, two stops to Gangnam Station",
+    "Airport bus stops at the hotel, guests say",
+    "Foot bath and laundry machines"
+   ],
+   "name": "L7 GANGNAM by LOTTE HOTELS",
+   "hcid": 2759154,
+   "lat": 37.50572,
+   "lng": 127.05174,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/125234283.jpg?k=0cd28739167c5aa2143cec7c6c3e06820acb2c74311fef1b4d5cfc68ea090d4c",
+   "photo_alt": "A twin room with a reading lamp at L7 Gangnam by Lotte Hotels",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/437077468.jpg?k=e527257ef9fdcccbdf157fe187d669d82c8be8806015ad702f0ed693ce6a66ac",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/131256001.jpg?k=9643a1e59cbb5821a306edb531a829d6dc5b27540d3747d7805034aa9907b881",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/293223086.jpg?k=317ebdaa7a0497e3f732e906d8182afca2716e7bded74aeeba34b34935c7622d"
+   ],
+   "agoda": "https://www.agoda.com/l7-gangnam-by-lotte-hotels/hotel/seoul-kr.html"
+  },
+  {
+   "t": "p",
+   "text": "The big windows look over the office towers, and the garden rooms look over the green royal tombs of Seonjeongneung. After a long concert, put your feet in the warm foot bath."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests like the clean rooms, the gym and the easy subway. The area is for offices, so it is quiet on weekends. The entrance doors do not open by themselves, which is annoying with luggage. Children from 13 pay as adults."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Standard Double\", 25 square meters, $176. The garden view costs only $8 more."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for an event at COEX or Jamsil."
+  },
+  {
+   "t": "p",
+   "text": "More hotels for every budget are in our guide to the <a href=\"/hotels-in-gangnam/\">best hotels in Gangnam</a>."
+  },
+  {
+   "t": "h2",
+   "text": "How far is it to the main sights?"
+  },
+  {
+   "t": "p",
+   "text": "Times are our estimates for the subway, with walking and changes. Check them in Naver Map before you go, because one missed train changes everything."
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Sight</th><th>From Myeongdong</th><th>From Gangnam</th></tr></thead><tbody><tr><td>Gyeongbokgung Palace</td><td>20 min</td><td>30 min from Sinsa, 45 min from Seolleung</td></tr><tr><td>Bukchon Hanok Village</td><td>20 min</td><td>30 min from Sinsa, 45 min from Seolleung</td></tr><tr><td>N Seoul Tower cable car</td><td>10 to 15 min on foot</td><td>40 min</td></tr><tr><td>Hongdae</td><td>25 min</td><td>35 to 45 min</td></tr><tr><td>COEX and Starfield Library</td><td>45 min</td><td>10 min from Seolleung</td></tr><tr><td>Lotte World</td><td>40 min</td><td>15 min from Seolleung</td></tr><tr><td>Garosu-gil</td><td>30 min</td><td>On foot from voco</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "<strong>The most important tip for Gangnam:</strong> choose the subway line, not the name of the area. Line 3 (Sinsa, Apgujeong) goes to the palaces. Line 2 (Gangnam, Yeoksam, Seolleung, Samseong) goes to COEX, Lotte World and Hongdae."
+  },
+  {
+   "t": "h2",
+   "text": "Which is easier from Incheon Airport?"
+  },
+  {
+   "t": "p",
+   "text": "Myeongdong, but only by a little. Both have a direct airport bus, and the ride to Gangnam is a bit longer and depends more on traffic."
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Route</th><th>Myeongdong</th><th>Gangnam</th></tr></thead><tbody><tr><td>Airport bus</td><td>6015 or 6001 to Myeongdong Station</td><td>6009 to Sinsa and Gangnam Station, 6703 toward COEX</td></tr><tr><td>Fare</td><td>17,000 won, children 12,000 won</td><td>17,000 to 18,000 won</td></tr><tr><td>Airport train</td><td>To Seoul Station, then Line 4 for two stops</td><td>To Gimpo Airport, then the Line 9 express</td></tr><tr><td>From Gimpo Airport</td><td>Airport train to Seoul Station, then Line 4</td><td><strong>Line 9 express, no change</strong></td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "Do you land at Gimpo, for example from Tokyo or Taipei? Then Gangnam is easy. Bus routes and fares can change, so look at the board in the arrivals hall before you buy a ticket."
+  },
+  {
+   "t": "h2",
+   "text": "What does a day look like from each area?"
+  },
+  {
+   "t": "p",
+   "text": "Imagine a normal first day: palace in the morning, Bukchon and Insadong at noon, shopping in the afternoon, a good dinner."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>From Myeongdong:</strong> you reach the palace in about 20 minutes. In the afternoon you walk back through Insadong, drop your bags at the hotel, change your shoes and go out again for dinner. Total time in the subway: less than half an hour.",
+    "<strong>From Gangnam, near Seolleung:</strong> you leave at 9:00 and arrive at about 9:45. Going back only to drop your bags makes no sense, so you carry them until the evening. Total time in the subway: about an hour and a half.",
+    "<strong>From Gangnam, near Sinsa:</strong> about an hour in total, without a change. This is why we like this corner of Gangnam so much."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Now turn it around. On a day with COEX, the royal tombs, Garosu-gil and a concert in Jamsil, the guest in Myeongdong is the one who sits in the subway. Also think about the morning rush, from about 7:30 to 9:00. Line 2 is very full then, and a big suitcase is no fun. Leave a little later, and you will probably get a seat."
+  },
+  {
+   "t": "h2",
+   "text": "What will you do in the evening?"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>In Myeongdong:</strong> the food stalls open from late afternoon. You eat, you shop, and before midnight it is quiet.",
+    "<strong>In Gangnam:</strong> grilled meat near Sinnonhyeon Station, cocktail bars in Apgujeong, and clubs that open when Myeongdong goes to bed.",
+    "<strong>At the river:</strong> Banpo Bridge has a rainbow fountain in the warm months. From Gangnam it is a short taxi ride."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "More interested in live music and student bars? Then compare <a href=\"/myeongdong-or-hongdae/\">Myeongdong or Hongdae</a>."
+  },
+  {
+   "t": "h2",
+   "text": "Hotel rules to check before you book"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Hotel</th><th>Check-in</th><th>Checkout</th><th>Good to know</th></tr></thead><tbody><tr><td>L7 Myeongdong</td><td>15:00</td><td>11:00</td><td>No extra beds or cribs</td></tr><tr><td>voco Myeongdong</td><td>15:00</td><td>12:00</td><td>Extra bed 55,000 won, crib free</td></tr><tr><td>Nine Tree Myeongdong 1</td><td>15:00</td><td>12:00</td><td>Deposit of 100,000 won on your card</td></tr><tr><td>Eliena</td><td>15:00</td><td>11:00</td><td>No extra beds or cribs</td></tr><tr><td>voco Gangnam</td><td>15:00</td><td>12:00</td><td>Extra bed 55,000 won, crib free</td></tr><tr><td>L7 Gangnam</td><td>15:00</td><td>11:00</td><td>Children from 13 pay as adults</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "With a baby, the two voco hotels are the easy answer, because a crib is free on request. If your flight leaves late, a checkout at 12:00 gives you one more hour in the shower and one less hour in a cafe with your suitcase."
+  },
+  {
+   "t": "h2",
+   "text": "Our advice for two areas in one trip"
+  },
+  {
+   "t": "p",
+   "text": "For six nights or more, you do not have to choose. Start in Myeongdong, because you are tired from the flight and the sights are close. Move to Gangnam on a Sunday, when hotel prices fall and the roads are emptier. A taxi with your suitcases is then much nicer than the subway. End your trip with a brunch near Garosu-gil and an evening at the river. Two hotels also mean two check-in days, so pack one small bag that you can open first."
+  },
+  {
+   "t": "faq",
+   "title": "Gangnam or Myeongdong: FAQ",
+   "items": [
+    {
+     "q": "Is it better to stay in Gangnam or Myeongdong?",
+     "a": "Myeongdong for a first trip and sightseeing. Gangnam for events, clinics, nightlife or a second trip."
+    },
+    {
+     "q": "How far is Gangnam from Myeongdong?",
+     "a": "About 8 kilometers. Plan 30 to 40 minutes by subway with one or two changes. A taxi can be faster late in the evening and slower at rush hour."
+    },
+    {
+     "q": "Is Gangnam expensive?",
+     "a": "Restaurants and bars can be. Hotels are often cheaper than in Myeongdong: L7 was $38 cheaper on our Tuesday and $92 on our Saturday."
+    },
+    {
+     "q": "Is Gangnam too far for tourists?",
+     "a": "Not if you stay near Sinsa or Apgujeong Station. Line 3 takes you to the palaces without a change."
+    },
+    {
+     "q": "Where should I stay for a concert?",
+     "a": "For COEX, Jamsil or KSPO Dome, stay in Gangnam near Line 2 or Line 9. For Gocheok Sky Dome, both areas are far away."
+    },
+    {
+     "q": "Is Myeongdong or Insadong better for palaces?",
+     "a": "Insadong is closer. Read <a href=\"/myeongdong-or-insadong/\">Myeongdong or Insadong</a>."
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

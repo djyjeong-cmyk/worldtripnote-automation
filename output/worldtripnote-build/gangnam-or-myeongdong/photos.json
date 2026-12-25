@@ -1,0 +1,233 @@
+{
+ "hotel-l7-myeongdong-by-lotte": {
+  "file": "gangnam-or-myeongdong-hotel-l7-myeongdong-by-lotte.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/537971601.jpg?k=1a36f49fc4c7392977ed12064aacb00a3c105ce9e253942430cef0067ad6d409",
+  "alt": "A double room at L7 Myeongdong by Lotte",
+  "credit": "Photo: L7 Myeongdong by Lotte",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-l7-myeongdong-by-lotte-g1": {
+  "file": "gangnam-or-myeongdong-hotel-l7-myeongdong-by-lotte-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/391030109.jpg?k=85b1f168948fb175c1abfc4ada616085282d1d3c5b5f8d6786057f0b297f87f2",
+  "alt": "L7 Myeongdong by Lotte (1)",
+  "credit": "Photo: L7 Myeongdong by Lotte",
+  "hotel": true
+ },
+ "hotel-l7-myeongdong-by-lotte-g2": {
+  "file": "gangnam-or-myeongdong-hotel-l7-myeongdong-by-lotte-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/756009212.jpg?k=8ccab417ed20ddd0b4d8ddec1bfecaa066b0bbda1326d150b7f42c58bdfa8afc",
+  "alt": "L7 Myeongdong by Lotte (2)",
+  "credit": "Photo: L7 Myeongdong by Lotte",
+  "hotel": true
+ },
+ "hotel-l7-myeongdong-by-lotte-g3": {
+  "file": "gangnam-or-myeongdong-hotel-l7-myeongdong-by-lotte-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/607064907.jpg?k=fbdad8e7f12278ee08e2a1ea0544bc283d43fbb77432ad79ea83e5ee8acac89a",
+  "alt": "L7 Myeongdong by Lotte (3)",
+  "credit": "Photo: L7 Myeongdong by Lotte",
+  "hotel": true
+ },
+ "hotel-voco-seoul-myeongdong": {
+  "file": "gangnam-or-myeongdong-hotel-voco-seoul-myeongdong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/582934188.jpg?k=7b1cee67df54741ff92a71cd7240e3c6cb7102cace354353aff1a7959bfefcd7",
+  "alt": "A king room at voco Seoul Myeongdong",
+  "credit": "Photo: voco Seoul Myeongdong",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-voco-seoul-myeongdong-g1": {
+  "file": "gangnam-or-myeongdong-hotel-voco-seoul-myeongdong-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/614684138.jpg?k=7a44c2256d5291ed56e0e4f2594dd2d8b07487c4ed19560bf6a20d3c05fc81d8",
+  "alt": "voco Seoul Myeongdong (1)",
+  "credit": "Photo: voco Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-voco-seoul-myeongdong-g2": {
+  "file": "gangnam-or-myeongdong-hotel-voco-seoul-myeongdong-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/615721568.jpg?k=e1b141d88c91f0e0b1ebab85c243b24b3197641228ab1db40dab2f07e051a1fb",
+  "alt": "voco Seoul Myeongdong (2)",
+  "credit": "Photo: voco Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-voco-seoul-myeongdong-g3": {
+  "file": "gangnam-or-myeongdong-hotel-voco-seoul-myeongdong-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/624247957.jpg?k=05710b4b1366dd9b3a093e1e299e4736e0bd87ad639c73529a25394c98270809",
+  "alt": "voco Seoul Myeongdong (3)",
+  "credit": "Photo: voco Seoul Myeongdong",
+  "hotel": true
+ },
+ "hotel-nine-tree": {
+  "file": "gangnam-or-myeongdong-hotel-nine-tree.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/617159953.jpg?k=7aef749f6d3d8428988e4beb17d2cdeebf17ecf2d1deaed8e5a41ff126d52be3",
+  "alt": "A twin room at Nine Tree by Parnas Seoul Myeongdong 1",
+  "credit": "Photo: Nine Tree by Parnas Seoul Myeongdong 1",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-nine-tree-g1": {
+  "file": "gangnam-or-myeongdong-hotel-nine-tree-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/809534497.jpg?k=97011d71f1cc0a1ea7568d6ecce5ef38d1d7fc239718a1df89c7a40295262e10",
+  "alt": "Nine Tree by Parnas Seoul Myeongdong 1 (1)",
+  "credit": "Photo: Nine Tree by Parnas Seoul Myeongdong 1",
+  "hotel": true
+ },
+ "hotel-nine-tree-g2": {
+  "file": "gangnam-or-myeongdong-hotel-nine-tree-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/344867960.jpg?k=643c6eb2c823592d5c33b4f7c8f7cdab7cbce5f711b2c268368db079a9616d63",
+  "alt": "Nine Tree by Parnas Seoul Myeongdong 1 (2)",
+  "credit": "Photo: Nine Tree by Parnas Seoul Myeongdong 1",
+  "hotel": true
+ },
+ "hotel-nine-tree-g3": {
+  "file": "gangnam-or-myeongdong-hotel-nine-tree-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/617155987.jpg?k=eed00ca03db72f06cce423ef65648d4eb101fce4171eb3956c42ed37f0334eed",
+  "alt": "Nine Tree by Parnas Seoul Myeongdong 1 (3)",
+  "credit": "Photo: Nine Tree by Parnas Seoul Myeongdong 1",
+  "hotel": true
+ },
+ "hotel-elriena": {
+  "file": "gangnam-or-myeongdong-hotel-elriena.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/646378602.jpg?k=3048b993c5564d8fc7756251585092ac922afc124a93b66b4e370a68f0885bec",
+  "alt": "A spacious king room with a view of greenery at Eliena Hotel Seoul Gangnam",
+  "credit": "Photo: Eliena Hotel Seoul Gangnam",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-elriena-g1": {
+  "file": "gangnam-or-myeongdong-hotel-elriena-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/625031747.jpg?k=8d8f93eebb97cf76d0799c934cbfbe639e547431fdbfeb218e0b8131c7c75192",
+  "alt": "Eliena Hotel Seoul Gangnam (1)",
+  "credit": "Photo: Eliena Hotel Seoul Gangnam",
+  "hotel": true
+ },
+ "hotel-elriena-g2": {
+  "file": "gangnam-or-myeongdong-hotel-elriena-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/642832605.jpg?k=60efef25ff89fa028d8acb3985bcc2c27708b7e3df343752de25b2e4f9691c97",
+  "alt": "Eliena Hotel Seoul Gangnam (2)",
+  "credit": "Photo: Eliena Hotel Seoul Gangnam",
+  "hotel": true
+ },
+ "hotel-elriena-g3": {
+  "file": "gangnam-or-myeongdong-hotel-elriena-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/635452255.jpg?k=110b407f499511da3311efddbc5cbf03dc8bd1d062ed98743eab55b44d37c78e",
+  "alt": "Eliena Hotel Seoul Gangnam (3)",
+  "credit": "Photo: Eliena Hotel Seoul Gangnam",
+  "hotel": true
+ },
+ "hotel-voco-seoul-gangnam-an-ihg": {
+  "file": "gangnam-or-myeongdong-hotel-voco-seoul-gangnam-an-ihg.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/350406114.jpg?k=ab131716b30e9341bac96510d6092e196d3b9f568fec268c38b08fbe42b74d93",
+  "alt": "A twin room with gold lighting and artwork at voco Seoul Gangnam",
+  "credit": "Photo: voco Seoul Gangnam by IHG",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-voco-seoul-gangnam-an-ihg-g1": {
+  "file": "gangnam-or-myeongdong-hotel-voco-seoul-gangnam-an-ihg-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/887283977.jpg?k=c588f765c8a635637d01cb48db7296be2671ebdf0b7e0c7933b663b566bb3d2f",
+  "alt": "voco Seoul Gangnam by IHG (1)",
+  "credit": "Photo: voco Seoul Gangnam by IHG",
+  "hotel": true
+ },
+ "hotel-voco-seoul-gangnam-an-ihg-g2": {
+  "file": "gangnam-or-myeongdong-hotel-voco-seoul-gangnam-an-ihg-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/498340342.jpg?k=34a600c4d1e7df855cf79ab70db94b7d5693a2a0598b3c445f11921e3e9e46e6",
+  "alt": "voco Seoul Gangnam by IHG (2)",
+  "credit": "Photo: voco Seoul Gangnam by IHG",
+  "hotel": true
+ },
+ "hotel-voco-seoul-gangnam-an-ihg-g3": {
+  "file": "gangnam-or-myeongdong-hotel-voco-seoul-gangnam-an-ihg-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/350410355.jpg?k=a935b78bc7722f28e4396bfa8be75de99812b69ce0227be7af7ecc43fbdb21da",
+  "alt": "voco Seoul Gangnam by IHG (3)",
+  "credit": "Photo: voco Seoul Gangnam by IHG",
+  "hotel": true
+ },
+ "hotel-l7-gangnam": {
+  "file": "gangnam-or-myeongdong-hotel-l7-gangnam.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/125234283.jpg?k=0cd28739167c5aa2143cec7c6c3e06820acb2c74311fef1b4d5cfc68ea090d4c",
+  "alt": "A twin room with a reading lamp at L7 Gangnam by Lotte Hotels",
+  "credit": "Photo: L7 GANGNAM by LOTTE HOTELS",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-l7-gangnam-g1": {
+  "file": "gangnam-or-myeongdong-hotel-l7-gangnam-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/437077468.jpg?k=e527257ef9fdcccbdf157fe187d669d82c8be8806015ad702f0ed693ce6a66ac",
+  "alt": "L7 GANGNAM by LOTTE HOTELS (1)",
+  "credit": "Photo: L7 GANGNAM by LOTTE HOTELS",
+  "hotel": true
+ },
+ "hotel-l7-gangnam-g2": {
+  "file": "gangnam-or-myeongdong-hotel-l7-gangnam-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/131256001.jpg?k=9643a1e59cbb5821a306edb531a829d6dc5b27540d3747d7805034aa9907b881",
+  "alt": "L7 GANGNAM by LOTTE HOTELS (2)",
+  "credit": "Photo: L7 GANGNAM by LOTTE HOTELS",
+  "hotel": true
+ },
+ "hotel-l7-gangnam-g3": {
+  "file": "gangnam-or-myeongdong-hotel-l7-gangnam-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/293223086.jpg?k=317ebdaa7a0497e3f732e906d8182afca2716e7bded74aeeba34b34935c7622d",
+  "alt": "L7 GANGNAM by LOTTE HOTELS (3)",
+  "credit": "Photo: L7 GANGNAM by LOTTE HOTELS",
+  "hotel": true
+ },
+ "featured": {
+  "file": "gangnam-or-myeongdong-featured-537971601.webp",
+  "query": "",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/537971601.jpg?k=1a36f49fc4c7392977ed12064aacb00a3c105ce9e253942430cef0067ad6d409",
+  "alt": "A double room at L7 Myeongdong by Lotte",
+  "credit": "Photo: L7 Myeongdong by Lotte",
+  "source": "chosen",
+  "title": "A double room at L7 Myeongdong by Lotte",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-starfield-library": {
+  "file": "gangnam-or-myeongdong-img-starfield-library.webp",
+  "query": "Starfield Library|별마당",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Starfield_Library_COEX_20240218.jpg/1920px-Starfield_Library_COEX_20240218.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Tall bookshelves in the Starfield Library at COEX Mall in Gangnam",
+  "credit": "Photo: Sean Young (@assanges) / CC BY 4.0 via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Starfield_Library_COEX_20240218.jpg",
+  "license": "CC BY 4.0",
+  "modifiable": true,
+  "source": "commons",
+  "title": "Starfield Library COEX 20240218.jpg"
+ }
+}

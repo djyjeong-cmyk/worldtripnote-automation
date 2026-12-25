@@ -1,0 +1,600 @@
+{
+ "slug": "seoul-hotels-for-family-of-5-zh-tw",
+ "title": "首爾五人房推薦：7間床位足夠的家庭飯店，US$138起【2027】",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "seoul",
+ "keyword": "首爾 五人房",
+ "checked": "2026-12-25",
+ "excerpt": "首爾五人房推薦：7間一家五口住得下的飯店，比較2大3小的實際房價、床位數和房間大小，也整理帶小孩最方便的住宿區域。",
+ "summary": [
+  "整體首選：國都飯店（Hotel Kukdo）（評分8.6），連通房有5張單人床，US$329起。",
+  "平日CP值首選：Acube 東大門飯店（Acube Hotel Dongdaemun）（評分8.7），US$138起。帶年紀小的孩子：首爾仁寺洞Nine Tree飯店（Nine Tree by Parnas）（評分8.7），上下鋪房US$212起。",
+  "很多可住5人的「家庭房」其實只有兩張雙人床，訂房前一定要看床型。"
+ ],
+ "cta": {
+  "label": "比較首爾家庭房",
+  "search": "Seoul",
+  "button": "查看首爾家庭房",
+  "note": "搜尋時輸入5個人和小孩的年齡，五人房最先賣完。"
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/344214586.jpg?k=c030e19dda5c3ea79e5f220ccb4e09f1a1c187538fe277362eae1a866a427fbe",
+  "alt": "首爾仁寺洞Nine Tree飯店有上下鋪的親子房",
+  "credit": "Photo: Nine Tree by Parnas Seoul Insadong"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>首爾五人房的首選是國都飯店（Hotel Kukdo）（評分8.6）：56平方公尺的連通房有5張單人床，US$329起，機場巴士就停在飯店門口。</strong>平日想省錢，Acube 東大門飯店（Acube Hotel Dongdaemun）（評分8.7）有3張床，只要US$138。小孩喜歡上下鋪，就訂首爾仁寺洞Nine Tree飯店（Nine Tree by Parnas）（評分8.7，US$212起）。"
+  },
+  {
+   "t": "p",
+   "text": "在首爾，一家五口要住同一間房並不容易。搜尋「2位大人、3位小孩」時，出現的房間很多只有兩張雙人床，因為飯店把其中一個小孩算成和爸媽同睡。所以我們不只看可以住幾個人，也把床一張一張數清楚。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "我們怎麼選",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "沒時間看完？首爾五人房推薦",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "整體首選：5張床",
+     "hotel": "國都飯店（Hotel Kukdo）"
+    },
+    {
+     "icon": "💰",
+     "label": "平日CP值首選",
+     "hotel": "Acube 東大門飯店（Acube Hotel Dongdaemun）"
+    },
+    {
+     "icon": "🛏️",
+     "label": "上下鋪房首選",
+     "hotel": "首爾仁寺洞Nine Tree飯店（Nine Tree by Parnas）"
+    },
+    {
+     "icon": "🛍️",
+     "label": "明洞公寓首選",
+     "hotel": "318 Stay"
+    },
+    {
+     "icon": "🏠",
+     "label": "空間最大",
+     "hotel": "The Classic 500"
+    },
+    {
+     "icon": "🎸",
+     "label": "弘大首選",
+     "hotel": "SeogyoHueStay"
+    },
+    {
+     "icon": "🏊",
+     "label": "有室內泳池",
+     "hotel": "ENA 南大門套房飯店（ENA Suite Hotel）"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "還是不知道選哪間？",
+   "text": "小孩不到10歲：Nine Tree。小孩是青少年：國都飯店，每個人都有床。住一星期以上：The Classic 500，有廚房和洗衣機。"
+  },
+  {
+   "t": "h2",
+   "text": "首爾7間五人房一覽"
+  },
+  {
+   "t": "p",
+   "text": "這7間在Booking.com上，都有一間房或一間公寓可以給2位大人和3位小孩住。點名稱可以查看你的日期的即時房價。"
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "首爾",
+   "hotels": "all",
+   "lat": 37.557,
+   "lng": 126.998,
+   "zoom": "12",
+   "height": "480",
+   "lead": "7間裡有5間在市中心。SeogyoHueStay在西邊的弘大，The Classic 500在東邊："
+  },
+  {
+   "t": "h2",
+   "text": "房間裡到底有幾張床？"
+  },
+  {
+   "t": "p",
+   "text": "訂房網站把床型寫得很小，我們整理成一張表。只有國都飯店讓每個人都有自己的床。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>飯店</th><th>床型</th><th>大小</th><th>適合誰</th></tr></thead><tbody><tr><td>國都飯店</td><td>5張單人床</td><td>56平方公尺</td><td>青少年、和祖父母同行</td></tr><tr><td>Acube</td><td>2張雙人床、1張單人床</td><td>36平方公尺</td><td>兩個小孩同睡</td></tr><tr><td>Nine Tree</td><td>1張加大雙人床、1張上下鋪</td><td>25平方公尺</td><td>年紀小，一個和爸媽睡</td></tr><tr><td>318 Stay</td><td>3張雙人床，2間臥室</td><td>56平方公尺</td><td>兩個小孩同睡</td></tr><tr><td>The Classic 500</td><td>2張雙人床、1張單人床、1張沙發床</td><td>126平方公尺</td><td>所有家庭</td></tr><tr><td>SeogyoHueStay</td><td>3張雙人床、1張沙發床</td><td>46平方公尺</td><td>所有家庭，但走道小</td></tr><tr><td>ENA Suite</td><td>1張加大雙人床、1張雙人床</td><td>47平方公尺</td><td>三個年紀小的孩子同睡</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "看到「Family Room」要小心。在明洞，很多飯店即使是5個人訂，也只有兩張雙人床。付款前，請先點開房型看床型那一行。"
+  },
+  {
+   "t": "h2",
+   "text": "首爾五人房一晚多少錢？"
+  },
+  {
+   "t": "p",
+   "text": "3月平日US$138到329，週六US$213到432。下表是2026年12月25日在Booking.com查到的，2位大人加3位小孩（10歲、7歲、4歲）住同一間房的含稅最低價。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>飯店</th><th>3月9日（二）</th><th>3月13日（六）</th><th>4月3日（六）</th></tr></thead><tbody><tr><td>國都飯店</td><td>US$329</td><td>US$432</td><td>US$470</td></tr><tr><td>Acube</td><td>US$138</td><td>US$282</td><td>US$705</td></tr><tr><td>Nine Tree</td><td>US$212</td><td>US$360</td><td>US$468</td></tr><tr><td>318 Stay</td><td>US$263（含早餐）</td><td>客滿</td><td>客滿</td></tr><tr><td>The Classic 500</td><td>US$303</td><td>US$383</td><td>客滿</td></tr><tr><td>SeogyoHueStay</td><td>US$167</td><td>US$213</td><td>US$213</td></tr><tr><td>ENA Suite</td><td>US$314</td><td>US$402</td><td>US$519</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "請看Acube：同一間房，3月的週二US$138，櫻花季的週六卻要US$705。所以全家出遊，選對日期比選對飯店更重要。可以的話，週日到、週五離開最划算。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>一間五人房比兩間房便宜嗎？</strong>通常是。同一個週二，我們在明洞的一般飯店查到兩間房大約要US$280到430。而且分兩間住，爸媽就得一人陪一邊。"
+  },
+  {
+   "t": "h2",
+   "text": "整體首選"
+  },
+  {
+   "t": "hotel",
+   "badge": "整體首選",
+   "name": "國都飯店（Hotel Kukdo）",
+   "booking": "best-western-premier-kukdo",
+   "hcid": 290164,
+   "lat": 37.566341,
+   "lng": 126.996264,
+   "price": "$$$",
+   "rating": "8.6",
+   "highlight": "1,242則評論；位置9.2、服務9.0",
+   "area": "在明洞和東大門之間，走路約3分鐘到乙支路4街站",
+   "reasons": [
+    "連通房裡有5張單人床",
+    "機場巴士6015號停在飯店門口",
+    "館內有便利商店，兒童早餐14,300韓元"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/387369717.jpg?k=50fb915ff08b11395150f8ae2f2c67135b04d7ebe140dfa4c5b9ff2e1df79e27",
+   "photo_alt": "國都飯店有大窗戶的雙床房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/387417717.jpg?k=d5a007f9d42e14f6314ed923f3bb2d6c59296c014a19806be5e661a4a31eb4bd",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/181088912.jpg?k=137f2435a7b581fe58f3a9b2127205a4c1e0c665d94ac41e0ec7d89e4c546c1b",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/181088411.jpg?k=9624c6e0fee37b094274c12e8d4146f7bb50d0b16fa93f702d144b2af22bc306"
+   ],
+   "agoda": "https://www.agoda.com/best-western-premier-hotel-kukdo_14/hotel/seoul-kr.html",
+   "name_en": "Hotel Kukdo"
+  },
+  {
+   "t": "p",
+   "text": "5個人、5張床，不用再吵誰睡哪裡。連通房是兩間一般客房，中間有一扇門相通。小孩睡了可以把門關上，有事又馬上能過去。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>客人說房間大又安靜，有些房間還有浴缸。住過連通房的團體也說，大家住起來都很舒服。裝潢是深色木頭，有點老派。走到明洞商圈大約20分鐘，也可以搭地鐵。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Connecting Room (5 adults)」US$329，3天前可以免費取消。我們查的那天只剩2間，請早點訂。"
+  },
+  {
+   "t": "take",
+   "text": "適合帶青少年、和祖父母同行，或搭長途飛機抵達的家庭。"
+  },
+  {
+   "t": "h2",
+   "text": "CP值首選"
+  },
+  {
+   "t": "hotel",
+   "badge": "CP值首選",
+   "name": "Acube 東大門飯店（Acube Hotel Dongdaemun）",
+   "booking": "acubhe-dongdaemun",
+   "hcid": 1555962,
+   "lat": 37.566136,
+   "lng": 127.001677,
+   "price": "$",
+   "rating": "8.7",
+   "highlight": "751則評論；服務9.5、清潔9.1",
+   "area": "東大門一帶，走路約6分鐘到乙支路4街站",
+   "reasons": [
+    "5個人有3張床，US$138起",
+    "5位大人入住也是同樣價格",
+    "館內有洗衣房"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/923868945.jpg?k=d039d2426a21815af44cf26488c9aa69ccabea56d39b9450b4e5149354c430ec",
+   "photo_alt": "Acube東大門飯店有大床的家庭房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/888843636.jpg?k=5275395b26e5c5c533c4ecd4c8b7fa13c8f0903b73747d32fda08cfe1554016d",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/888846945.jpg?k=f6677a367fa23ef95abc1b3da1548100cc730a051815d7474ffd11511a32bbf8",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/79976504.jpg?k=5d50026921e3cccb00bccf42e605da45d1eac5ac4776dd818531878ccf5ab34e"
+   ],
+   "agoda": "https://www.agoda.com/acube-hotel/hotel/seoul-kr.html",
+   "name_en": "Acube Hotel Dongdaemun"
+  },
+  {
+   "t": "p",
+   "text": "平日用一間普通雙人房的價格，就能住到乾淨、有3張床的家庭房，非常划算。走路9分鐘左右就到廣藏市場，綠豆煎餅和刀削麵都有，晚餐不用煩惱。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>有一家人說，多虧有3張床，9歲和11歲的孩子不再吵架。服務評分9.5。也有人覺得房間比想像中小。入住時間只到半夜12點，洗衣要付少許費用。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Family Triple Limited View」不可退款US$138，一週前可免費取消的方案US$153。景觀比較好、有加大雙人床的房型，只貴US$10。"
+  },
+  {
+   "t": "take",
+   "text": "適合週日到週四入住。4月的週六就別考慮了。"
+  },
+  {
+   "t": "h2",
+   "text": "上下鋪房首選"
+  },
+  {
+   "t": "hotel",
+   "badge": "上下鋪房首選",
+   "name": "首爾仁寺洞Nine Tree飯店（Nine Tree by Parnas）",
+   "booking": "nine-tree-premier-insadong",
+   "hcid": 5466845,
+   "lat": 37.574521,
+   "lng": 126.983851,
+   "price": "$$",
+   "rating": "8.7",
+   "highlight": "2,887則評論；位置9.6、清潔9.1",
+   "area": "仁寺洞中心，走路約5分鐘到安國站",
+   "reasons": [
+    "有木製上下鋪的親子房",
+    "走路約12分鐘到景福宮",
+    "有洗衣房和行李置物櫃"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/344214586.jpg?k=c030e19dda5c3ea79e5f220ccb4e09f1a1c187538fe277362eae1a866a427fbe",
+   "photo_alt": "首爾仁寺洞Nine Tree飯店有上下鋪的親子房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/344214572.jpg?k=7bb2aa8fe9431c37ce5776272f14bf9a4e65ae76ef52f66d993dd7b8872e3dc4",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/237207995.jpg?k=7acb855d6d6ff474d887c6433bc291e6c2bfcb9bef172a9868780b18beb34130",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/237208237.jpg?k=ce4d1520257eb15df26a9898223ed33a499b1ad681cf205429738eae24c718e1"
+   ],
+   "agoda": "https://www.agoda.com/nine-tree-premier-hotel-insadong/hotel/seoul-kr.html",
+   "name_en": "Nine Tree by Parnas Seoul Insadong"
+  },
+  {
+   "t": "p",
+   "text": "對小孩來說，上下鋪可能就是這趟旅行最開心的回憶。兩張床之間有小長椅和桌子。搭電梯下樓，就是仁寺洞的行人徒步街，沿路都是點心店。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>走路就能到宮殿、茶館和益善洞，帶小孩非常方便。但是要數一下床位：一張加大雙人床加上下鋪，只能睡4個人，最小的孩子要和爸媽睡。25平方公尺放5個行李箱會很擠。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Family Kids Room」US$212。大一倍、50平方公尺的「Family Kids Suite」US$323。兒童早餐另外收費，36個月以下免費。"
+  },
+  {
+   "t": "take",
+   "text": "適合有三個10歲以下孩子的家庭。同一區的其他選擇請看<a href=\"/zh-tw/hotels-in-insadong/\">仁寺洞飯店推薦</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "明洞公寓首選"
+  },
+  {
+   "t": "hotel",
+   "badge": "明洞公寓首選",
+   "name": "318 Stay",
+   "booking": "318-stay-seoulteugbyeolsi",
+   "hcid": 9548156,
+   "lat": 37.559054,
+   "lng": 126.986638,
+   "price": "$$",
+   "rating": "9.1",
+   "highlight": "2,075則評論；服務9.7、CP值9.3",
+   "area": "明洞靠南山的一側，走路約4分鐘到明洞站",
+   "reasons": [
+    "2間臥室、3張雙人床，56平方公尺",
+    "小廚房和洗衣機",
+    "含早餐",
+    "服務評分9.7"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/424552897.jpg?k=eca54251e1f300321735ff1b98447e07d4a2200947bc753e1eafcb38aa48ee85",
+   "photo_alt": "318 Stay有兩張雙人床的臥室",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/424552618.jpg?k=4f4d19d413708b8ce82ebe9d16744089ce1b5bca941a82e01dec92985176cd55",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/424550578.jpg?k=bad8888afffc7623d086693401ad6058a7191a5416e931b4ef6b82fe9866c088",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/462144420.jpg?k=f5a0e2c7a9d19b07ba1df6276f31740385379a30a1bad64e6af75879eb75a189"
+   ],
+   "agoda": "https://www.agoda.com/318-stay/hotel/seoul-kr.html",
+   "name_en": "318 Stay"
+  },
+  {
+   "t": "p",
+   "text": "離明洞站只要4分鐘的公寓，有洗衣機，還含早餐。很多評論都提到主人Amy，從抵達方式到隔壁好吃的餃子店，她都會熱心幫忙。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>安靜、很乾淨，價格也合理。這裡是民宿，不是飯店，所以沒有大廳。房間很簡單，椅子是摺疊椅。我們查的兩個週六都客滿。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Two-Bedroom Apartment with City View」含早餐US$263。第一間臥室有兩張雙人床，第二間有一張。大約6週前可以免費取消。"
+  },
+  {
+   "t": "take",
+   "text": "適合想逛街又想洗衣服的家庭。也可以和<a href=\"/zh-tw/hotels-in-myeongdong/\">明洞飯店推薦</a>比較看看。"
+  },
+  {
+   "t": "h2",
+   "text": "空間最大"
+  },
+  {
+   "t": "hotel",
+   "badge": "空間最大",
+   "name": "The Classic 500",
+   "booking": "the-classic-500",
+   "hcid": 416641,
+   "lat": 37.538401,
+   "lng": 127.070728,
+   "price": "$$$",
+   "rating": "8.9",
+   "highlight": "648則評論；清潔9.3、舒適9.2",
+   "area": "市中心東邊，走路約4分鐘到建大入口站",
+   "reasons": [
+    "5個人住126平方公尺，US$303起",
+    "完整廚房、洗衣機、電鍋",
+    "4分鐘到地鐵2號線和7號線"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/79819738.jpg?k=21a166c6e4a24d5345178dcdf79e4b44dc25e2781f6b21b9665f502bf24c459b",
+   "photo_alt": "The Classic 500寬敞的客廳",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/79748803.jpg?k=3ded3b2f80a0df63bda22b222b275ab15d27baeb0852f90bada6ccc6137ac580",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/684375343.jpg?k=bce9d66a1b96adad12164269072b28992377975adb56e7956dee08962be78ca9",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/27528912.jpg?k=1070333c7af5a680c55b717b5f41a8a554a9a2b6f6897fe19a4b82e6d3505709"
+   ],
+   "agoda": "https://www.agoda.com/the-classic-500-executive-residence-pentaz/hotel/seoul-kr.html",
+   "name_en": "The Classic 500 Pentaz Executive Residence"
+  },
+  {
+   "t": "p",
+   "text": "五個人擠一間普通飯店房，連行李都不知道放哪裡。這裡有126平方公尺，有大沙發、廚房和洗衣機，價格還比國都飯店的五床房便宜。小孩吃膩韓國菜時，也可以自己煮麵。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>客人都說非常寬敞、設備齊全。缺點是不在市中心，去明洞要花一點時間；不過咖啡廳很多的聖水只有一站。戶外泳池到2027年6月都不開放，而且要另外付費；三溫暖和健身房只限17歲以上。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Superior Suite (5 Adults)」US$303。含早餐的方案貴US$115，而且只含大人的份。既然有廚房，不加早餐就好。"
+  },
+  {
+   "t": "take",
+   "text": "適合住一星期，或已經看過宮殿、第二次來首爾的家庭。"
+  },
+  {
+   "t": "h2",
+   "text": "弘大首選"
+  },
+  {
+   "t": "hotel",
+   "badge": "弘大首選",
+   "name": "SeogyoHueStay",
+   "booking": "seogyohuestay",
+   "hcid": 12815965,
+   "lat": 37.555547,
+   "lng": 126.92944,
+   "price": "$",
+   "rating": "9.3",
+   "highlight": "290則評論；舒適9.5、位置9.6",
+   "area": "弘大一帶，走路約10分鐘到弘大入口站",
+   "reasons": [
+    "評分9.3，這篇文章的最高分",
+    "整間公寓住5人，US$167起",
+    "機場鐵路直達弘大入口站"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/602818057.jpg?k=0d696ea213a900a5e773d6f2cfd25b2c4328c721c229dd95ef378cd163db8c91",
+   "photo_alt": "SeogyoHueStay明亮的多床臥室",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/602818041.jpg?k=6a1816cddf8d431ab9ebe346b8159ba0db3b7ab9a43c16774f27b728cd6d42be",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/602818048.jpg?k=40025a3f917a0552d5fba4ba4dce1ae85053f61ac38a316a5fca38d8a84e8ba3",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/602818035.jpg?k=5f5bcc2dfb806dbf17690d6d9b7d3ce2873bdf34e28a694316c08b90ceed7ab8"
+   ],
+   "agoda": "https://www.agoda.com/seogyohuestay/hotel/seoul-kr.html",
+   "name_en": "SeogyoHueStay"
+  },
+  {
+   "t": "p",
+   "text": "街頭表演、拍貼、平價衣服、炸雞，青少年一定早就聽過弘大。這間公寓有廚房、陽台和洗衣機，從機場搭車不用轉車就能到附近。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>週六漲價很少，櫻花季也只要US$213。床幾乎佔滿臥室，大行李箱沒什麼地方打開。一開始看到的價格不含大約US$37的稅金和費用，本文的價格已經加上去了。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>有兩種房型可以住5人：46平方公尺的有3張雙人床加沙發床，54平方公尺的有3張雙人床。週二都是US$167，不能退款。"
+  },
+  {
+   "t": "take",
+   "text": "適合週六入住，或帶青少年的家庭。想住有櫃台的飯店，請看<a href=\"/zh-tw/hotels-in-hongdae/\">弘大飯店推薦</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "有室內泳池"
+  },
+  {
+   "t": "hotel",
+   "badge": "有室內泳池",
+   "name": "ENA 南大門套房飯店（ENA Suite Hotel）",
+   "booking": "ena-suite-namdaemun",
+   "hcid": 2890283,
+   "lat": 37.562277,
+   "lng": 126.973604,
+   "price": "$$$",
+   "rating": "8.9",
+   "highlight": "2,862則評論；服務9.5、清潔9.3",
+   "area": "南大門附近，走路約9分鐘到市廳站",
+   "reasons": [
+    "下雨或天冷也能玩的室內泳池",
+    "47平方公尺的大房間",
+    "早餐5到12歲12,000韓元，4歲以下免費"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/133179233.jpg?k=801572dcf7288331918302773aedc7cfe269c6e79d9b33b664e01289d9e93cd1",
+   "photo_alt": "ENA南大門套房飯店有兩張大床的房間",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/133179206.jpg?k=1c8e6444b8ed8f65ea1af1907d1c7edb3851602df300eb9041772974fe91b294",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/218866308.jpg?k=c62a63d2d032334096dc4722aaf83d819a63458f6d954942890a288d4f312aea",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/126971809.jpg?k=24f3a624e8ea73be4fae50ef433c6722128ee67665314edbff5f687a5db2943f"
+   ],
+   "agoda": "https://www.agoda.com/ena-suite-hotel-namdaemun/hotel/seoul-kr.html",
+   "name_en": "ENA Suite Hotel Namdaemun"
+  },
+  {
+   "t": "p",
+   "text": "逛完兩座宮殿和一間博物館，小孩只會問一件事：有沒有泳池？這裡有，而且在室內。房間寬敞，走路9分鐘左右就到南大門市場，有賣玩具和小吃的攤位。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>有一家五口說，下次還會選這裡。但是只有兩張床，三個小孩要睡同一張。年紀小沒問題，國中生就太擠了。泳池的開放時間和兒童規定，訂房前請先問飯店。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Family Studio」US$314。需要更多床的話，82平方公尺的「Two-Bedroom Suite」是US$516。"
+  },
+  {
+   "t": "take",
+   "text": "適合冬天或梅雨季，帶年紀小的孩子入住。"
+  },
+  {
+   "t": "h2",
+   "text": "帶小孩去首爾，住哪一區好？"
+  },
+  {
+   "t": "img",
+   "query": "Namsan Seoul Tower|남산서울타워",
+   "alt": "南山首爾塔的愛情鎖和城市景色"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>區域</th><th>適合誰</th><th>小孩會喜歡</th><th>本文的飯店</th></tr></thead><tbody><tr><td>明洞</td><td>第一次來、購物</td><td>路邊攤、南山纜車</td><td>318 Stay、ENA Suite</td></tr><tr><td>仁寺洞</td><td>逛宮殿、車比較少</td><td>韓服、工藝品店、上下鋪</td><td>Nine Tree</td></tr><tr><td>東大門</td><td>想省錢</td><td>廣藏市場、清溪川</td><td>國都飯店、Acube</td></tr><tr><td>弘大</td><td>青少年、機場鐵路</td><td>街頭表演、拍貼</td><td>SeogyoHueStay</td></tr><tr><td>建大入口</td><td>長住、要大空間</td><td>兒童大公園、聖水</td><td>The Classic 500</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "孩子還小的話，建議住仁寺洞或明洞，中午可以回房間午睡。更多細節請看<a href=\"/zh-tw/myeongdong-or-insadong/\">明洞還是仁寺洞</a>和<a href=\"/zh-tw/myeongdong-or-hongdae/\">明洞還是弘大</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "五個人在首爾怎麼移動？"
+  },
+  {
+   "t": "img",
+   "query": "Cheonggyecheon|청계천",
+   "alt": "流經首爾市中心的清溪川"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>計程車：</strong>一般計程車只能坐4位乘客。5個人可以在Kakao T App找大型計程車（Jumbo或Venti），或分成兩台車。",
+    "<strong>地鐵：</strong>用交通卡，大人1,550韓元，國高中生900韓元，6到12歲550韓元。要享兒童優惠，卡片必須先登記小孩的生日。",
+    "<strong>從機場出發：</strong>行李多就搭巴士。6015號停在國都飯店門口。去弘大搭機場鐵路最方便。",
+    "<strong>嬰兒車：</strong>不是每個地鐵出口都有電梯，出發前先查好出口。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "不知道買哪張交通卡？請看<a href=\"/zh-tw/wowpass-vs-t-money/\">WOWPASS和T-money比較</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "訂五人房要避開的錯誤"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>不要只用兩位大人搜尋。</strong>請輸入小孩人數和年齡。有些飯店6歲或12歲起就以成人計價，也有飯店不接受超過訂房人數的客人。",
+    "<strong>不要只看照片。</strong>飯店常常放最大的房間。請看床型那一行。",
+    "<strong>不要訂兩間房，然後期待它們相通。</strong>只有房型名稱寫「Connecting Room」才有保證。",
+    "<strong>不要等。</strong>這種房型每間飯店只有幾間。兩個多月後的週二，就有好幾間顯示「剩1間」或「剩2間」。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "全部客滿了嗎？<a href=\"/zh-tw/hotels-in-insadong/\">Orakai仁寺洞公寓飯店</a>有附廚房的四房公寓，週二US$519。價格比較高，但5個人能用4間臥室的地方很少見。"
+  },
+  {
+   "t": "faq",
+   "title": "首爾五人房：常見問題",
+   "items": [
+    {
+     "q": "首爾哪間飯店有五人房？",
+     "a": "國都飯店有5張單人床的連通房，US$329起。Acube東大門飯店有3張床的家庭房，平日US$138起。"
+    },
+    {
+     "q": "首爾最便宜的五人房是哪間？",
+     "a": "在我們查到的價格裡，週二是Acube東大門飯店的US$138，週六是SeogyoHueStay的US$213。"
+    },
+    {
+     "q": "四人房可以住五個人嗎？",
+     "a": "沒有先問飯店，通常不行。有些飯店讓一個年紀小的孩子免費和爸媽同睡。搜尋時輸入全部人數，就只會看到能接受你們的房間。"
+    },
+    {
+     "q": "帶小孩去首爾，住哪裡最方便？",
+     "a": "第一次帶年紀小的孩子，住仁寺洞或明洞；帶青少年住弘大；想住久一點、要廚房，就住建大入口。"
+    },
+    {
+     "q": "首爾有附廚房的家庭房嗎？",
+     "a": "有。The Classic 500有126平方公尺和完整廚房，US$303起。318 Stay和SeogyoHueStay有小廚房。"
+    },
+    {
+     "q": "五個人可以搭一台計程車嗎？",
+     "a": "一般計程車只能坐4位乘客。請用Kakao T App叫大型計程車，或分兩台搭。"
+    },
+    {
+     "q": "什麼是連通房？",
+     "a": "就是相鄰的兩間客房，中間有一扇門可以互通，不用走到走廊。只是相鄰、中間沒有門的房間不算。訂房時請確認名稱裡有「Connecting」。"
+    },
+    {
+     "q": "要提前多久訂？",
+     "a": "3月下旬到5月、10月和跨年期間，建議提前3到4個月。平日也最好提前2個月。先訂可以免費取消的方案，之後行程有變動也不怕。"
+    },
+    {
+     "q": "哪幾間可以洗衣服？",
+     "a": "318 Stay、The Classic 500和SeogyoHueStay房間裡就有洗衣機。Acube和Nine Tree有共用洗衣房。五個人的衣服很多，住4晚以上，有洗衣機可以少帶一個行李箱。"
+    },
+    {
+     "q": "和祖父母一起去，三代同堂住哪間？",
+     "a": "國都飯店。每個人都有自己的床，中間的門可以隔開兩邊，機場巴士又停在門口，不用提行李走樓梯。想要大客廳可以一起聊天，就選The Classic 500。"
+    },
+    {
+     "q": "六個人怎麼訂？",
+     "a": "六個人的選擇更少。我們查到SeogyoHueStay的54平方公尺公寓可以住6人。其他飯店建議直接訂兩間三人房，或國都飯店的連通房再加一間雙人房。"
+    },
+    {
+     "q": "可以加床或借嬰兒床嗎？",
+     "a": "這7間大多沒有加床服務。Acube、ENA Suite和The Classic 500的部分房型可以借嬰兒床，但數量有限，訂房時就要先提出。帶兩歲以下的寶寶，也可以問飯店有沒有床圍和嬰兒澡盆。"
+    },
+    {
+     "q": "五人房看起來很小，行李怎麼辦？",
+     "a": "五個人盡量只帶兩到三個大行李箱。Nine Tree有行李置物櫃，退房後也能寄放。房間有洗衣機的話，衣服帶一半就夠了。"
+    },
+    {
+     "q": "入住時要出示小孩的護照嗎？",
+     "a": "有些飯店會要求每位住客都出示證件，所以小孩的護照也請一起準備好。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "zh-tw",
+ "translation_of": "seoul-hotels-for-family-of-5",
+ "year": 2026
+}

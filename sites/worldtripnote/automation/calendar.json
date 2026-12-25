@@ -427,8 +427,7 @@
    "category": "stay",
    "angle": "Rooms that legally sleep 4 and 5: bed layout and total price for the real party",
    "tier": "money",
-   "status": "queued",
-   "needs": "chrome (Booking facts)",
+   "status": "published",
    "priority": "longtail-2026-12-24",
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown. Phrases: seoul hotel for family of 5, family of 4, family suite, for 4 people",
@@ -438,6 +437,12 @@
    "secondary": [
     "where to stay in seoul for families",
     "where to stay in seoul with kids"
+   ],
+   "date": "2026-12-30",
+   "post_ids": [
+    1458,
+    1459,
+    1460
    ]
   },
   {

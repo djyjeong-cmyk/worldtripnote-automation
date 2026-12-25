@@ -433,14 +433,18 @@
    "category": "stay",
    "angle": "Station area vs Chuzenji vs Kinugawa without a car; ryokan with onsen",
    "tier": "money",
-   "status": "queued",
-   "needs": "chrome (Booking facts)",
+   "status": "published",
    "priority": "longtail-2026-12-24",
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown. Phrases: where to stay in nikko (japan) without a car",
     "serp": "6 blogs, Reddit, Facebook; Tripadvisor 2 (forum, review)",
     "checked": "2026-12-24"
-   }
+   },
+   "date": "2027-01-05",
+   "post_ids": [
+    1026,
+    1027
+   ]
   },
   {
    "keyword": "namba or umeda to stay",

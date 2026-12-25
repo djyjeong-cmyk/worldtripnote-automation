@@ -1,0 +1,629 @@
+{
+ "site": "japanstaypicks",
+ "slug": "where-to-stay-in-nikko",
+ "title": "Where to Stay in Nikko Without a Car: 3 Areas, 7 Hotels (2027)",
+ "type": "hotel-list",
+ "category": "stay",
+ "keyword": "where to stay in nikko without a car",
+ "checked": "2026-12-25",
+ "agoda_city": "nikko-jp",
+ "excerpt": "Where to stay in Nikko without a car: the shrines, Lake Chuzenji or Kinugawa Onsen. 7 hotels with prices for two, bus fares and train times.",
+ "summary": [
+  "First visit: stay near the shrines. Nikko Senhime Monogatari has an onsen, two meals and a free shuttle, from $321.",
+  "Lake Chuzenji: Hatago Nagomi costs from $181 with two meals. The bus takes 45 to 50 minutes.",
+  "Kinugawa Onsen: Nanaeyae is about 8 minutes on foot from the station, from $321 with two meals."
+ ],
+ "cta": {
+  "label": "Compare hotels in Nikko",
+  "search": "Nikko",
+  "button": "See hotels in Nikko",
+  "note": "Autumn weekends sell out first."
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>Without a car, stay near the shrines in Nikko town. It is the easiest area for a first visit, and our pick there is Nikko Senhime Monogatari: hot spring baths, dinner and breakfast, a free shuttle from the station and a 10-minute walk to Toshogu.</strong> It costs from $321 for two with both meals. For nature, sleep at Lake Chuzenji: Hatago Nagomi has free-flowing hot spring water and lake views from $181 with two meals. If you mostly want a ryokan and a long bath, take the train to Kinugawa Onsen and book Nanaeyae."
+  },
+  {
+   "t": "p",
+   "text": "Nikko looks small on a map, but these three areas are not close together. The lake is about 45 to 50 minutes up the mountain by bus, and Kinugawa is a different train line. If you book the wrong one, you spend your holiday on buses. So choose the area first and the hotel second."
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "How we chose",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "Short on time? Our picks for Nikko without a car",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "Best for a first visit",
+     "hotel": "Nikko Senhime Monogatari"
+    },
+    {
+     "icon": "🏛️",
+     "label": "Best historic hotel",
+     "hotel": "Nikko Kanaya Hotel"
+    },
+    {
+     "icon": "💰",
+     "label": "Best on a budget",
+     "hotel": "Annex Turtle Hotori-An"
+    },
+    {
+     "icon": "♨️",
+     "label": "Best value at Lake Chuzenji",
+     "hotel": "Hatago Nagomi"
+    },
+    {
+     "icon": "💎",
+     "label": "Best luxury at the lake",
+     "hotel": "The Ritz-Carlton, Nikko"
+    },
+    {
+     "icon": "🍱",
+     "label": "Best ryokan near Kinugawa-Onsen Station",
+     "hotel": "Nanaeyae"
+    },
+    {
+     "icon": "🛁",
+     "label": "Best private onsen",
+     "hotel": "Kinugawa Keisui"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "Not sure? Do this",
+   "text": "One night: stay near the shrines. Two nights: one near the shrines, one at Lake Chuzenji. Kinugawa only if the ryokan itself is your plan."
+  },
+  {
+   "t": "h2",
+   "text": "Where to stay in Nikko without a car: 3 areas compared"
+  },
+  {
+   "t": "compare",
+   "title": "Shrines, lake or Kinugawa?",
+   "items": [
+    {
+     "name": "Nikko town and shrines",
+     "label": "Best for a first visit",
+     "search": "Nikko",
+     "best": true,
+     "specs": {
+      "From Tobu Nikko Station": "Bus to Shinkyo Bridge, 220 yen",
+      "Our picks cost": "$97 to $339 for two",
+      "Best for": "One night, Toshogu, budget"
+     },
+     "pros": [
+      "See Toshogu before the day trips arrive",
+      "Easy to reach with luggage"
+     ],
+     "cons": [
+      "Restaurants close early",
+      "Few hotels have hot spring baths"
+     ],
+     "button": "See hotels in Nikko"
+    },
+    {
+     "name": "Lake Chuzenji",
+     "label": "Best for nature",
+     "search": "Chuzenji Onsen, Nikko",
+     "specs": {
+      "From Tobu Nikko Station": "Bus, 45 to 50 min, 1,250 yen",
+      "Our picks cost": "$181 to $978 for two",
+      "Best for": "Lake views, Kegon Falls, hiking"
+     },
+     "pros": [
+      "Hot spring baths and mountain air",
+      "Quiet after the last day trip leaves"
+     ],
+     "cons": [
+      "Far from Toshogu",
+      "No boats from December to mid-April"
+     ],
+     "button": "See hotels at the lake"
+    },
+    {
+     "name": "Kinugawa Onsen",
+     "label": "Best for a ryokan night",
+     "search": "Kinugawa Onsen, Nikko",
+     "specs": {
+      "From Asakusa": "Direct limited express, about 2 hours",
+      "Our picks cost": "$321 to $836 for two",
+      "Best for": "Couples, long baths, big dinners"
+     },
+     "pros": [
+      "Ryokan with meals and river views",
+      "Direct train from Tokyo"
+     ],
+     "cons": [
+      "Another train ride to the shrines",
+      "Large old hotels along the river"
+     ],
+     "button": "See ryokan in Kinugawa"
+    }
+   ]
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>One night and you want to see Toshogu:</strong> Nikko town.",
+    "<strong>Autumn colors, waterfalls and walks:</strong> Lake Chuzenji.",
+    "<strong>A birthday, an anniversary or your first ryokan dinner:</strong> Kinugawa, or Senhime Monogatari if you also want the shrines on foot.",
+    "<strong>A late arrival from Tokyo:</strong> Nikko town. At the lake and in Kinugawa, dinner has a fixed time.",
+    "<strong>Traveling in winter:</strong> Nikko town or Kinugawa. The lake is beautiful in the snow, but colder and quieter."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "The 7 hotels at a glance"
+  },
+  {
+   "t": "p",
+   "text": "Tap a name to check the live price for your dates."
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "Nikko",
+   "hotels": "all",
+   "lat": 36.78,
+   "lng": 139.605,
+   "zoom": "11",
+   "height": "460",
+   "lead": "Three are in Nikko town, two at Lake Chuzenji on the left and two in Kinugawa at the top right:"
+  },
+  {
+   "t": "h2",
+   "text": "How much does one night in Nikko cost?"
+  },
+  {
+   "t": "p",
+   "text": "These are the lowest prices for two adults on Booking.com on December 25, 2026, with taxes. Look at the last column before you compare, because a room with two meals in Japan often replaces a $100 dinner:"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Hotel</th><th>Tue, Mar 9</th><th>Sat, Mar 13</th><th>Tue, Apr 13</th><th>Meals</th></tr></thead><tbody><tr><td>Annex Turtle Hotori-An</td><td>$97</td><td>$97</td><td>$102</td><td>None</td></tr><tr><td>Hatago Nagomi</td><td>$181</td><td>$232</td><td>$237</td><td>Dinner, breakfast</td></tr><tr><td>Nikko Kanaya Hotel</td><td>$226</td><td>$237</td><td>$197</td><td>Breakfast</td></tr><tr><td>Nikko Senhime Monogatari</td><td>$321</td><td>$339</td><td>$327</td><td>Dinner, breakfast</td></tr><tr><td>Nanaeyae</td><td>$321</td><td>Sold out</td><td>$334</td><td>Dinner, breakfast</td></tr><tr><td>Kinugawa Keisui</td><td>$742</td><td>$836</td><td>Sold out</td><td>Dinner, breakfast</td></tr><tr><td>The Ritz-Carlton, Nikko</td><td>$861</td><td>$978</td><td>$939</td><td>None</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "The surprise is Hatago Nagomi: a hot spring bath, a lake view, dinner and breakfast for less than a room with breakfast at the Kanaya. On Saturdays and in the autumn, book as early as you can. Both Kinugawa ryokan were already full on one of our three dates, months ahead."
+  },
+  {
+   "t": "h2",
+   "text": "Best hotels near the Nikko shrines"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best for a first visit",
+   "booking": "nikko-senhime-monogatari",
+   "price": "$$$",
+   "rating": "8.7",
+   "highlight": "866 reviews; hot spring baths",
+   "area": "10 min walk to Toshogu, free station shuttle",
+   "reasons": [
+    "Walk to Toshogu in about 10 minutes",
+    "Indoor and outdoor hot spring baths",
+    "Dinner and breakfast included from $321",
+    "Free shuttle from both stations if you reserve"
+   ],
+   "name": "Nikko Senhime Monogatari",
+   "hcid": 387777,
+   "lat": 36.75306,
+   "lng": 139.59743,
+   "photo_alt": "A tatami room with a low table at Nikko Senhime Monogatari",
+   "agoda": "nikko-senhime-monogatari",
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/950776591.jpg?k=30861d86d93ba1ec537eb9ab135412593e3dff0d145e0244fdf540fe66010475",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/30403592.jpg?k=ffb778337571a0b4b48ccf24863ebcb8907803bb61549742469aa327cf093c19",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/663267218.jpg?k=5fed952cab35a2f7b93ced1a3ffced23955160f1a05139b34dd79cc8c65425e1",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/30403067.jpg?k=80c2df3e222f0e738f6e5b3bcdfed21f32097121479acfc7aa8328cd196a251c"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "This is the simple answer for one night in Nikko. You leave your bags, walk to the shrines, come back to the hot spring bath, and dinner is ready. You do not need a taxi or a late bus, and you do not have to look for a restaurant in a town that goes to bed early."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> It is a real Japanese house with tatami rooms, set meals and hot spring water, and it is close to everything you came to see. It is also strict. Check-in ends at 18:00, checkout is at 10:00, and children from age 3 pay as adults. There is a rule about tattoos in the shared baths, so ask before you book if you have one."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> a Japanese-style room with dinner and breakfast, $321 on our Tuesday. The same night without meals was $183, but then you need a plan for dinner. Reserve the shuttle before you travel. It takes about five minutes from the station."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you have one night and want the shrines, an onsen and a Japanese dinner."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best historic hotel",
+   "booking": "nikko-kanaya-hotel",
+   "price": "$$$",
+   "rating": "8.6",
+   "highlight": "623 reviews; location 9.3, staff 9.4",
+   "area": "3 min walk to Shinkyo Bridge",
+   "reasons": [
+    "A historic hotel above the red bridge",
+    "Free shuttle to Tobu Nikko Station",
+    "Beds, a dining room and a bar",
+    "About 14 min walk to Toshogu"
+   ],
+   "name": "Nikko Kanaya Hotel",
+   "hcid": 354256,
+   "lat": 36.7521,
+   "lng": 139.60371,
+   "photo_alt": "A twin room with a garden view at Nikko Kanaya Hotel",
+   "agoda": "nikko-kanaya-hotel",
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/951382877.jpg?k=354457bbabc678f581246babe9808b5cdafcbe6456c5d3d95ff46e039617e982",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/951384457.jpg?k=cbed84a8346de18d5b85d23de9adc9419cb8d0756f36b317d401d9ba18f8a9ef",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/951384382.jpg?k=eec2cbe4692912408a1186b6506ac917e12155c78861b9c9d4752eb0cbb443d7",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/951384390.jpg?k=77a7ccbb159cfb2bb090fe3f28e9d1ae6c8463369cd4d4871e09323bec81023c"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "The Kanaya is the grand old hotel of Nikko, with a red staircase, carved wood and a garden. It is a Western hotel, not a ryokan, so you get a bed, a normal dinner menu and more freedom with your time. Shinkyo, the red bridge from the postcards, is about three minutes away on foot."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> The location gets 9.3 and the staff 9.4. You come here for the history, so do not expect a modern room. We found no hot spring bath in its description. If an onsen is important for you, take Senhime Monogatari. Children aged 6 and over pay as adults."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> a twin with breakfast, $197 to $237 on our three dates. The cheapest twin, $150 without meals in April, has only a shower. With dinner and breakfast it was $341. Check-in is possible until 23:00, which is rare in Nikko."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you like old hotels, want a real bed, or arrive late."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best on a budget",
+   "booking": "annex-turtle-hotori-an",
+   "price": "$",
+   "rating": "9.1",
+   "highlight": "934 reviews; staff 9.7, value 9.2",
+   "area": "By the Daiya River, 9 min walk to the Nishisando bus stop",
+   "reasons": [
+    "From $97 for two",
+    "Hot spring bath that you use privately",
+    "By the river, near the Jizo statues",
+    "Staff score of 9.7"
+   ],
+   "name": "Annex Turtle Hotori-An",
+   "hcid": 275672,
+   "lat": 36.75031,
+   "lng": 139.5923,
+   "photo_alt": "A tatami room with a double futon at Annex Turtle Hotori-An in Nikko",
+   "agoda": "annex-turtle-hotori-an-ryokan",
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/240595994.jpg?k=808c53c21b79396c062579956b516e8b44add21e20c2f84ce56a9a6e4c0cf5b2",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/240596044.jpg?k=71c37971636bf9512aa0a50e80580d3645c8f3e9f278035217f373823561e450",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/240596017.jpg?k=02224dd6b2ff844f018b5c69873c5b035551bf4fb118ffeb3866c3d01e4a55af",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/17667913.jpg?k=a84d9cee12d3e5ae92aacc1bd39f48e51a847359a23b774deca6807cecbb0cca"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "At under $100, most places in Nikko have no onsen. This small guesthouse does, and you lock the door and have the bath with its big window to the river for yourself. The rooms are simple, some with tatami and futons, some with beds. The row of stone Jizo statues at Kanmangafuchi is close, and early in the morning you may be alone there."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> The staff score of 9.7 is one of the best in town, and guests also love the quiet place by the river. It is about 20 minutes on foot to the shrines and about 45 minutes to the station, so take the bus with your luggage. There is no dinner, and restaurants close early."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> a tatami room, $97 on our Tuesday and also on Saturday. Check-in starts at 14:00 and checkout is at 10:00. Buy something for dinner before you go there, or eat early near the bridge."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you want to spend less than $110 and still have a hot spring bath."
+  },
+  {
+   "t": "h2",
+   "text": "Best hotels at Lake Chuzenji"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best value at the lake",
+   "booking": "lu-long-nagomi",
+   "price": "$$",
+   "rating": "8.9",
+   "highlight": "1,088 reviews; staff 9.7, location 9.4",
+   "area": "Lake Chuzenji, by the bus stop",
+   "reasons": [
+    "Lake-view rooms of 28 square meters",
+    "Free-flowing hot spring bath",
+    "Dinner and breakfast from $181 for two",
+    "Next to a bus stop"
+   ],
+   "name": "Hatago Nagomi",
+   "hcid": 2531579,
+   "lat": 36.7399,
+   "lng": 139.49362,
+   "photo_alt": "A bed by a window with a mountain view at Hatago Nagomi on Lake Chuzenji",
+   "agoda": "hatago-nagomi-hot-spring-hotel",
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/415863130.jpg?k=af62ec4cfe91ca0048dfe41e0fcb0cb8e4b4dfb785c8b325b1222be22b65aa23",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/415863017.jpg?k=86d87744de0397fb86dfdebfb1e03ed1edb5a394fd15e850c61f4525a30f1373",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/381212370.jpg?k=975a185fec139e765c1cefdddae852eb421de6941181b7d1e5ca6ebda6dbdd53",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/388522396.jpg?k=96ed7f4c9990a1330d119d3d4b333f3d9a97eb837a4dbde81e4ed737fec99f58"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "This is the best deal that we found in Nikko. You sleep in a modern room with a proper bed and a window to the lake, you have a bath in natural hot spring water, and the kitchen makes dinner and breakfast. The bus from Nikko stops next to the house."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> The staff get 9.7 and the location 9.4, from more than a thousand guests. The weak point is easy to miss: there is no elevator. With a large suitcase or bad knees, write to them first and ask for a low floor. Children aged 6 and over pay as adults."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> a lake-view room with dinner and breakfast, $181 on our Tuesday and $232 on Saturday. Without meals it was $133, but in the evening there is not much open around the lake, so we would take the dinner. Check in between 15:00 and 20:00."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you want nature and an onsen without a luxury price."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best luxury at the lake",
+   "booking": "the-ritz-carlton-nikko",
+   "price": "$$$$$",
+   "rating": "9.2",
+   "highlight": "105 reviews",
+   "area": "Lake Chuzenji, about 6 min walk from the bus stop",
+   "reasons": [
+    "Large rooms of 57 square meters",
+    "Views of the lake or Mount Nantai",
+    "Walk to Kegon Falls",
+    "Easy to reach by bus, even with no car"
+   ],
+   "name": "The Ritz-Carlton, Nikko",
+   "hcid": 6373173,
+   "lat": 36.73836,
+   "lng": 139.49758,
+   "photo_alt": "A living area with a large window at The Ritz-Carlton, Nikko",
+   "agoda": "the-ritz-carlton-nikko",
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/643512772.jpg?k=7ce2470eddff01b17a74ed9d74acb2ca1e9e732f3edc147ba8b2767ce79f7abf",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/748031173.jpg?k=eea1191d60e9ac571325d898557b62a876236277517b2a52de3a6fa10334c377",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/672052774.jpg?k=22ed97af5506b2721d8a4171bf35cf63b75ea2292efccd24c89d1688860743f4",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/672055427.jpg?k=ba79571bc9e403841e536d2ed47b08b19f72bb803ee7db0e82a92d1d496d1857"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "The Ritz-Carlton stands between the lake and Mount Nantai, and it is quieter than you expect from a big brand: low buildings, light wood, deep bathtubs and a lot of glass. In the late afternoon the day visitors go down the mountain, and you still have the lake in front of your window."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> The rooms are almost twice as large as in a normal hotel, and Kegon Falls is close enough to walk. The price is the problem. It starts at $861 without any meal, so with dinner and breakfast you pay far more than at Kinugawa Keisui, which includes both and has a private onsen."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the entry room with 57 square meters is big enough for two. Check the view in the room name, because the mountain and the lake are on different sides. Checkout is at 12:00, two hours later than at most places here."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you want a five-star hotel in nature and have points or a big budget."
+  },
+  {
+   "t": "h2",
+   "text": "Best ryokan in Kinugawa Onsen"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best ryokan near the station",
+   "booking": "nanaeyae",
+   "price": "$$$",
+   "rating": "9.2",
+   "highlight": "183 reviews; staff 9.5",
+   "area": "About 8 min walk from Kinugawa-Onsen Station",
+   "reasons": [
+    "Dinner in a private room",
+    "Open-air baths above the river",
+    "Two meals included from $321",
+    "You can walk from the station"
+   ],
+   "name": "Nanaeyae",
+   "hcid": 877331,
+   "lat": 36.82652,
+   "lng": 139.71705,
+   "photo_alt": "A low bed by a wide window at Nanaeyae in Kinugawa Onsen",
+   "agoda": "nanaeyae",
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/890388217.jpg?k=4d8b89d4179a0d622f7400ee7fdaaa63a7d70914650b3d2b43b45c8b2392570c",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/70397754.jpg?k=5e4b8b055f83f3ba8b3dba56faffbde1d8c916740c2d910c4f4d0076f533b9e0",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/26200783.jpg?k=a3e36e4bda1d9a2ef265fb6ee1d1947dec3d4291ed9e17702ccdd4a3a275fea4",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/26200811.jpg?k=e7049ace8967bd6965b27eb7fa39ce8036c766fe3136c138bca7eb15c40e93a5"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Kinugawa has many large hotels from another time. Nanaeyae is the other kind: calm, wooden and made for couples. The baths open to the trees and the river, and at dinner you sit in your own private room. From the train, you just walk about eight minutes."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests give 9.5 to the staff and 9.2 in total, a high score for this town. It was sold out on our Saturday, so weekends need planning. Check-in ends at 18:00, because dinner starts early, and checkout is at 10:00."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> a room with dinner and breakfast, $321 to $334 for two. That is the same price as Senhime Monogatari in Nikko. So choose by your plan: the shrines on foot, or a quiet evening above the river."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for a romantic ryokan night with an easy train from Tokyo."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best private onsen",
+   "booking": "kinugawa-keisui-ri-guang-shi1",
+   "price": "$$$$$",
+   "rating": "9.6",
+   "highlight": "88 reviews",
+   "area": "Kinugawa, near Tobu World Square Station, free shuttle",
+   "reasons": [
+    "Private hot spring bath on your terrace",
+    "Rooms of 57 square meters",
+    "Two meals included from $742",
+    "The highest score on this list"
+   ],
+   "name": "Kinugawa Keisui",
+   "hcid": 10249374,
+   "lat": 36.8078,
+   "lng": 139.70816,
+   "photo_alt": "A private hot spring bath on a terrace at Kinugawa Keisui",
+   "agoda": "kinugawa-keisui",
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/638801256.jpg?k=66bb1f341d91e2016e67056ee0322064c2beff77dc914068463d61b7f4260c80",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/469243474.jpg?k=0cd879cc573e8bc44b7222751c42689d80f352b2768ee2d1617c3f0653923143",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/638801285.jpg?k=a8f6030a84e13a60f6577088a5565b1763262f037124183753925177deba07e7",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/638801287.jpg?k=26b206650908282fbea0d54ff94127ed517bd64117a6dc00cff3fc470a5c30b3"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Here you never have to share a bath. Your room has a terrace with its own hot spring tub, and behind it there is only forest. The house is new and dark and elegant, with a lounge, a fireplace and a long open-air bath if you want to see more than your own water."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> It has the best score of our seven, 9.6. With dinner, breakfast and a private onsen it costs less than an empty room at The Ritz-Carlton. It is not in the center: the main Kinugawa-Onsen Station is about half an hour on foot, so use the shuttle or get off at Tobu World Square."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the entry room already has the terrace bath, $742 on our Tuesday and $836 on Saturday with two meals. In April it was full on our date. If you have a tattoo, this is the easy choice, because the bath is yours alone."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for a honeymoon or a big birthday."
+  },
+  {
+   "t": "p",
+   "text": "More ideas for couples are in our <a href=\"https://japanstaypicks.com/ryokan-for-honeymoon/\">ryokan for a honeymoon</a> guide."
+  },
+  {
+   "t": "h2",
+   "text": "How do you get to Nikko from Tokyo without a car?"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Tobu limited express from Asakusa:</strong> direct to Tobu Nikko in about 1 hour 50 minutes. You pay the fare, about 1,400 yen, and an express ticket of about 1,650 to 1,940 yen. Every seat must be reserved.",
+    "<strong>SPACIA X:</strong> the newest train on this line. The first one leaves Asakusa at 7:50 and arrives at 9:39. Seats sell out in the autumn.",
+    "<strong>To Kinugawa:</strong> direct trains from Asakusa take 1 hour 40 minutes to 2 hours. You do not go through Nikko.",
+    "<strong>With a JR Pass:</strong> Shinkansen to Utsunomiya, then the JR Nikko Line. It takes about 100 minutes and only makes sense with the pass."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "How do you get around Nikko by bus?"
+  },
+  {
+   "t": "p",
+   "text": "One bus line does almost everything. It starts at the two Nikko stations, stops at Shinkyo and near the shrines, climbs to Lake Chuzenji and ends at Yumoto Onsen."
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>From Tobu Nikko Station to</th><th>Fare</th><th>Good to know</th></tr></thead><tbody><tr><td>Shinkyo Bridge</td><td>220 yen</td><td>For the Kanaya Hotel</td></tr><tr><td>Nishisando</td><td>350 yen</td><td>The stop for Toshogu and the other shrines</td></tr><tr><td>Chuzenji Onsen</td><td>1,250 yen</td><td>45 to 50 minutes; for the lake and Kegon Falls</td></tr><tr><td>Yumoto Onsen</td><td>1,950 yen</td><td>The end of the line</td></tr><tr><td>Kinugawa-Onsen Station</td><td>600 yen</td><td>Only on Saturdays, Sundays and holidays; on other days take the train</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>The last bus down from the lake</strong> leaves Chuzenji Onsen at 20:02 in the winter timetable, which is valid until March 31, 2027. Check the time again for later dates.",
+    "<strong>The two-day Chuzenji pass</strong> costs 2,300 yen. One return trip to the lake is already 2,500 yen, so it always pays off if you go there.",
+    "<strong>NIKKO PASS All Area</strong> costs 8,000 yen for four days and includes the train from Asakusa and all Tobu buses in Nikko. The World Heritage Area pass costs 3,000 yen for two days, but it does not cover the bus to Lake Chuzenji. Express train tickets are extra with both.",
+    "<strong>Nikko to Kinugawa by train:</strong> change at Shimo-Imaichi. The two rides take about 30 minutes together, plus the wait."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Is one night in Nikko enough?"
+  },
+  {
+   "t": "p",
+   "text": "Yes, for the shrines. For the shrines and the lake, two nights are much better. This is how we would do it without a car:"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Day 1:</strong> morning train from Asakusa, bags to the hotel, then Toshogu and the shrines in the afternoon. In winter it closes at 16:00, so do not come late.",
+    "<strong>Day 2:</strong> early bus to Lake Chuzenji. See Kegon Falls first, then walk along the lake, and stay there for the night.",
+    "<strong>Day 3:</strong> breakfast with a lake view, bus down, and the train back to Tokyo."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Two things are closed at the moment. The Akechidaira Ropeway does not run until August 31, 2027, and the boats on Lake Chuzenji stop from December until the middle of April. The elevator at Kegon Falls is open all year and costs 600 yen."
+  },
+  {
+   "t": "p",
+   "text": "Do you only have time for one trip out of Tokyo? Hakone is easier for a ryokan with a private bath, and Kawaguchiko is the place for Mount Fuji. Compare them in <a href=\"https://japanstaypicks.com/hakone-vs-kawaguchiko/\">Hakone or Kawaguchiko</a>."
+  },
+  {
+   "t": "h2",
+   "text": "What to know before you book"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Hotel</th><th>Check-in</th><th>Checkout</th><th>Children who pay as adults</th></tr></thead><tbody><tr><td>Nikko Senhime Monogatari</td><td>15:00 to 18:00</td><td>10:00</td><td>From age 3</td></tr><tr><td>Nikko Kanaya Hotel</td><td>15:00 to 23:00</td><td>11:00</td><td>From age 6</td></tr><tr><td>Annex Turtle Hotori-An</td><td>From 14:00</td><td>10:00</td><td>Ask the hotel</td></tr><tr><td>Hatago Nagomi</td><td>15:00 to 20:00</td><td>10:00</td><td>From age 6</td></tr><tr><td>The Ritz-Carlton, Nikko</td><td>From 15:00</td><td>12:00</td><td>Ask the hotel</td></tr><tr><td>Nanaeyae</td><td>15:00 to 18:00</td><td>10:00</td><td>Ask the hotel</td></tr><tr><td>Kinugawa Keisui</td><td>Ask the hotel</td><td>Ask the hotel</td><td>Ask the hotel</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Eat early.</strong> One guest wrote that most restaurants in Nikko town close at about 17:00. Book a hotel with dinner, or have a late lunch.",
+    "<strong>Take a small bag.</strong> Leave the large suitcase in Tokyo if you can. Buses to the lake are full in the autumn.",
+    "<strong>Families:</strong> children pay as adults from age 3 or 6 at some of these hotels, so enter their real age when you search."
+   ]
+  },
+  {
+   "t": "faq",
+   "title": "Where to stay in Nikko: FAQ",
+   "items": [
+    {
+     "q": "What is the best area to stay in Nikko without a car?",
+     "a": "Nikko town, near the shrines. You can walk to Toshogu, and the bus and the hotel shuttles go to the station. Stay at Lake Chuzenji if you have two nights or come mainly for nature."
+    },
+    {
+     "q": "Is it better to stay in Nikko or Kinugawa Onsen?",
+     "a": "Nikko if you want to see the shrines, Kinugawa if you want a relaxing ryokan night. Between them you need about 30 minutes by train plus the wait at Shimo-Imaichi."
+    },
+    {
+     "q": "Can you stay at Lake Chuzenji without a car?",
+     "a": "Yes. The bus from Tobu Nikko Station takes 45 to 50 minutes and costs 1,250 yen. Hatago Nagomi is next to a bus stop, and The Ritz-Carlton is about 6 minutes on foot from the Chuzenji Onsen stop."
+    },
+    {
+     "q": "Which hotel in Nikko has a private onsen?",
+     "a": "Kinugawa Keisui has a hot spring bath on the terrace of the room, from $742 for two with two meals. On a budget, Annex Turtle Hotori-An has a hot spring bath that you use privately, from $97."
+    },
+    {
+     "q": "Is Nikko worth staying overnight?",
+     "a": "Yes. The train from Tokyo takes almost two hours each way, so a day trip only leaves time for the shrines. With one night you can see Toshogu in peace, and with two you can add the lake."
+    },
+    {
+     "q": "When is the best time to visit Nikko?",
+     "a": "October and early November for autumn colors, but then buses and hotels are full. May and June are green and calmer. Winter is cold, with lower crowds and shorter opening times."
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/415863130.jpg?k=af62ec4cfe91ca0048dfe41e0fcb0cb8e4b4dfb785c8b325b1222be22b65aa23",
+  "alt": "A bed by a window with a mountain view at Hatago Nagomi on Lake Chuzenji",
+  "credit": "Photo: Hatago Nagomi"
+ }
+}

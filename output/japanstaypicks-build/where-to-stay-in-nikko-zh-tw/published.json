@@ -1,0 +1,180 @@
+{
+ "media": {
+  "hotel-nikko-senhime-monogatari": {
+   "id": 997,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/where-to-stay-in-nikko-hotel-nikko-senhime-monogatari.webp",
+   "w": 1999,
+   "h": 1125
+  },
+  "hotel-nikko-senhime-monogatari-g1": {
+   "id": 998,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/where-to-stay-in-nikko-hotel-nikko-senhime-monogatari-g1.webp",
+   "w": 900,
+   "h": 598
+  },
+  "hotel-nikko-senhime-monogatari-g2": {
+   "id": 999,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/where-to-stay-in-nikko-hotel-nikko-senhime-monogatari-g2.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-nikko-senhime-monogatari-g3": {
+   "id": 1000,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/where-to-stay-in-nikko-hotel-nikko-senhime-monogatari-g3.webp",
+   "w": 900,
+   "h": 681
+  },
+  "hotel-nikko-kanaya-hotel": {
+   "id": 1001,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/where-to-stay-in-nikko-hotel-nikko-kanaya-hotel.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-nikko-kanaya-hotel-g1": {
+   "id": 1002,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/where-to-stay-in-nikko-hotel-nikko-kanaya-hotel-g1.webp",
+   "w": 512,
+   "h": 768
+  },
+  "hotel-nikko-kanaya-hotel-g2": {
+   "id": 1003,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/where-to-stay-in-nikko-hotel-nikko-kanaya-hotel-g2.webp",
+   "w": 512,
+   "h": 768
+  },
+  "hotel-nikko-kanaya-hotel-g3": {
+   "id": 1004,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/where-to-stay-in-nikko-hotel-nikko-kanaya-hotel-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-annex-turtle-hotori-an": {
+   "id": 1005,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/where-to-stay-in-nikko-hotel-annex-turtle-hotori-an.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-annex-turtle-hotori-an-g1": {
+   "id": 1006,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/where-to-stay-in-nikko-hotel-annex-turtle-hotori-an-g1.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-annex-turtle-hotori-an-g2": {
+   "id": 1007,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/where-to-stay-in-nikko-hotel-annex-turtle-hotori-an-g2.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-annex-turtle-hotori-an-g3": {
+   "id": 1008,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/where-to-stay-in-nikko-hotel-annex-turtle-hotori-an-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-lu-long-nagomi": {
+   "id": 1009,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/where-to-stay-in-nikko-hotel-lu-long-nagomi.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-lu-long-nagomi-g1": {
+   "id": 1010,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/where-to-stay-in-nikko-hotel-lu-long-nagomi-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-lu-long-nagomi-g2": {
+   "id": 1011,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/where-to-stay-in-nikko-hotel-lu-long-nagomi-g2.webp",
+   "w": 484,
+   "h": 768
+  },
+  "hotel-lu-long-nagomi-g3": {
+   "id": 1012,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/where-to-stay-in-nikko-hotel-lu-long-nagomi-g3.webp",
+   "w": 900,
+   "h": 596
+  },
+  "hotel-the-ritz-carlton-nikko": {
+   "id": 1013,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/where-to-stay-in-nikko-hotel-the-ritz-carlton-nikko.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-the-ritz-carlton-nikko-g1": {
+   "id": 1014,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/where-to-stay-in-nikko-hotel-the-ritz-carlton-nikko-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-the-ritz-carlton-nikko-g2": {
+   "id": 1015,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/where-to-stay-in-nikko-hotel-the-ritz-carlton-nikko-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-the-ritz-carlton-nikko-g3": {
+   "id": 1016,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/where-to-stay-in-nikko-hotel-the-ritz-carlton-nikko-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-nanaeyae": {
+   "id": 1017,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/where-to-stay-in-nikko-hotel-nanaeyae.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-nanaeyae-g1": {
+   "id": 1018,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/where-to-stay-in-nikko-hotel-nanaeyae-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-nanaeyae-g2": {
+   "id": 1019,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/where-to-stay-in-nikko-hotel-nanaeyae-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-nanaeyae-g3": {
+   "id": 1020,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/where-to-stay-in-nikko-hotel-nanaeyae-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-kinugawa-keisui-ri-guang-shi1": {
+   "id": 1021,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/where-to-stay-in-nikko-hotel-kinugawa-keisui-ri-guang-shi1.webp",
+   "w": 2048,
+   "h": 1367
+  },
+  "hotel-kinugawa-keisui-ri-guang-shi1-g1": {
+   "id": 1022,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/where-to-stay-in-nikko-hotel-kinugawa-keisui-ri-guang-shi1-g1.webp",
+   "w": 900,
+   "h": 506
+  },
+  "hotel-kinugawa-keisui-ri-guang-shi1-g2": {
+   "id": 1023,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/where-to-stay-in-nikko-hotel-kinugawa-keisui-ri-guang-shi1-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-kinugawa-keisui-ri-guang-shi1-g3": {
+   "id": 1024,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/where-to-stay-in-nikko-hotel-kinugawa-keisui-ri-guang-shi1-g3.webp",
+   "w": 893,
+   "h": 768
+  },
+  "featured": {
+   "id": 1025,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/where-to-stay-in-nikko-featured-415863130.webp",
+   "w": 2400,
+   "h": 1600
+  }
+ },
+ "translation_of_id": 1026,
+ "post_id": 1027
+}

@@ -1,0 +1,655 @@
+{
+ "site": "japanstaypicks",
+ "slug": "where-to-stay-in-nikko-zh-tw",
+ "title": "日光住宿推薦：不開車住哪裡？東照宮、中禪寺湖、鬼怒川溫泉7間比較【2027】",
+ "type": "hotel-list",
+ "category": "stay",
+ "keyword": "日光住宿推薦",
+ "checked": "2026-12-25",
+ "agoda_city": "nikko-jp",
+ "excerpt": "日光不開車住哪裡方便？比較東照宮附近、中禪寺湖和鬼怒川溫泉，推薦7間飯店和溫泉旅館，附兩人房價、巴士票價和電車時間。",
+ "summary": [
+  "第一次去日光，住東照宮附近。日光千姬物語（Nikko Senhime Monogatari）有溫泉、兩餐和免費接駁車，兩人US$321起。",
+  "想看湖景，住中禪寺湖。Hatago Nagomi含兩餐US$181起，從車站搭巴士45到50分鐘。",
+  "想好好享受溫泉旅館，住鬼怒川溫泉。七重八重離車站走路約8分鐘，含兩餐US$321起。"
+ ],
+ "cta": {
+  "label": "比較日光的飯店",
+  "search": "Nikko",
+  "button": "查看日光的飯店",
+  "note": "紅葉季的週末最先客滿。"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>不開車的話，住日光市區、東照宮附近最方便，第一次去尤其適合。我們首選日光千姬物語（Nikko Senhime Monogatari）：有溫泉，含晚餐和早餐，車站有免費接駁車，走路約10分鐘到東照宮。</strong>兩人含兩餐US$321起。喜歡大自然，就住中禪寺湖：旅籠なごみ（Hatago Nagomi）有源泉放流的溫泉和湖景房，含兩餐US$181起。如果主要是想住溫泉旅館、慢慢泡湯，就搭電車到鬼怒川溫泉，住七重八重（Nanaeyae）。"
+  },
+  {
+   "t": "p",
+   "text": "日光在地圖上看起來不大，但這三區其實離得很遠。中禪寺湖在山上，搭巴士要45到50分鐘；鬼怒川則在另一條電車路線上。選錯地方，時間都花在巴士上了。所以先選區域，再選飯店。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "我們怎麼選",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "沒時間看完？不開車的日光住宿推薦",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "第一次去日光首選",
+     "hotel": "日光千姬物語（Nikko Senhime Monogatari）"
+    },
+    {
+     "icon": "🏛️",
+     "label": "歷史飯店首選",
+     "hotel": "日光金谷飯店（Nikko Kanaya Hotel）"
+    },
+    {
+     "icon": "💰",
+     "label": "預算有限首選",
+     "hotel": "Annex Turtle Hotori-An（ほとり庵）"
+    },
+    {
+     "icon": "♨️",
+     "label": "中禪寺湖CP值首選",
+     "hotel": "旅籠なごみ（Hatago Nagomi）"
+    },
+    {
+     "icon": "💎",
+     "label": "中禪寺湖奢華首選",
+     "hotel": "日光麗思卡爾頓酒店（The Ritz-Carlton, Nikko）"
+    },
+    {
+     "icon": "🍱",
+     "label": "鬼怒川車站附近旅館首選",
+     "hotel": "七重八重（Nanaeyae）"
+    },
+    {
+     "icon": "🛁",
+     "label": "私人溫泉首選",
+     "hotel": "鬼怒川溪翠（Kinugawa Keisui）"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "還是不知道怎麼選？",
+   "text": "只有一晚：住東照宮附近。有兩晚：東照宮附近一晚，中禪寺湖一晚。如果旅館本身就是目的，再選鬼怒川。"
+  },
+  {
+   "t": "h2",
+   "text": "日光不開車住哪裡？3個區域比較"
+  },
+  {
+   "t": "compare",
+   "title": "東照宮、中禪寺湖還是鬼怒川？",
+   "items": [
+    {
+     "name": "日光市區（東照宮附近）",
+     "label": "第一次去首選",
+     "specs": {
+      "從東武日光站": "搭巴士到神橋，220日圓",
+      "推薦飯店房價": "兩人US$97到339",
+      "適合": "住一晚、逛東照宮、預算有限"
+     },
+     "pros": [
+      "可以趕在一日遊旅客之前逛東照宮",
+      "帶行李也容易到"
+     ],
+     "cons": [
+      "餐廳很早打烊",
+      "有溫泉的飯店不多"
+     ],
+     "button": "查看日光市區的飯店",
+     "search": "Nikko",
+     "best": true
+    },
+    {
+     "name": "中禪寺湖",
+     "label": "大自然首選",
+     "specs": {
+      "從東武日光站": "搭巴士45到50分鐘，1,250日圓",
+      "推薦飯店房價": "兩人US$181到978",
+      "適合": "湖景、華嚴瀑布、健行"
+     },
+     "pros": [
+      "有溫泉，空氣又好",
+      "一日遊旅客離開後很安靜"
+     ],
+     "cons": [
+      "離東照宮很遠",
+      "12月到4月中沒有遊覽船"
+     ],
+     "button": "查看中禪寺湖的飯店",
+     "search": "Chuzenji Onsen, Nikko"
+    },
+    {
+     "name": "鬼怒川溫泉",
+     "label": "享受旅館首選",
+     "specs": {
+      "從淺草": "直達特急約2小時",
+      "推薦飯店房價": "兩人US$321到836",
+      "適合": "情侶、泡湯、吃會席料理"
+     },
+     "pros": [
+      "旅館含兩餐，還有溪谷景色",
+      "從東京有直達電車"
+     ],
+     "cons": [
+      "去東照宮還要再搭電車",
+      "河邊有不少老舊的大型飯店"
+     ],
+     "button": "查看鬼怒川的旅館",
+     "search": "Kinugawa Onsen, Nikko"
+    }
+   ]
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>只有一晚，想看東照宮：</strong>日光市區。",
+    "<strong>想看紅葉、瀑布，想散步：</strong>中禪寺湖。",
+    "<strong>慶生、紀念日，或第一次體驗旅館晚餐：</strong>鬼怒川。想走路去東照宮，就選千姬物語。",
+    "<strong>從東京出發得比較晚：</strong>日光市區。中禪寺湖和鬼怒川的旅館，晚餐時間都是固定的。",
+    "<strong>冬天去：</strong>日光市區或鬼怒川。雪中的中禪寺湖很美，但更冷，也更冷清。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "7間飯店一覽"
+  },
+  {
+   "t": "p",
+   "text": "點飯店名稱，就能查看你日期的即時價格。"
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "日光",
+   "hotels": "all",
+   "lat": 36.78,
+   "lng": 139.605,
+   "zoom": "11",
+   "height": "460",
+   "lead": "3間在日光市區，2間在左邊的中禪寺湖，2間在右上方的鬼怒川："
+  },
+  {
+   "t": "h2",
+   "text": "日光住一晚多少錢？"
+  },
+  {
+   "t": "p",
+   "text": "下表是2026年12月25日在Booking.com查到的兩位成人最低價，都是兩個人的含稅總價。比較前請先看最後一欄，含兩餐的房價等於連晚餐錢都算進去了："
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>飯店</th><th>3月9日（二）</th><th>3月13日（六）</th><th>4月13日（二）</th><th>餐點</th></tr></thead><tbody><tr><td>Hotori-An</td><td>US$97</td><td>US$97</td><td>US$102</td><td>不含餐</td></tr><tr><td>Hatago Nagomi</td><td>US$181</td><td>US$232</td><td>US$237</td><td>晚餐、早餐</td></tr><tr><td>金谷飯店</td><td>US$226</td><td>US$237</td><td>US$197</td><td>早餐</td></tr><tr><td>千姬物語</td><td>US$321</td><td>US$339</td><td>US$327</td><td>晚餐、早餐</td></tr><tr><td>七重八重</td><td>US$321</td><td>客滿</td><td>US$334</td><td>晚餐、早餐</td></tr><tr><td>溪翠</td><td>US$742</td><td>US$836</td><td>客滿</td><td>晚餐、早餐</td></tr><tr><td>麗思卡爾頓</td><td>US$861</td><td>US$978</td><td>US$939</td><td>不含餐</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "最讓人意外的是Hatago Nagomi：有溫泉、湖景，又含晚餐和早餐，3月平日竟然比金谷飯店只含早餐還便宜。週六和紅葉季請盡早訂。鬼怒川這2間，在我們查的3天裡各有1天，好幾個月前就已經客滿。"
+  },
+  {
+   "t": "h2",
+   "text": "東照宮附近飯店推薦"
+  },
+  {
+   "t": "hotel",
+   "badge": "第一次去首選",
+   "booking": "nikko-senhime-monogatari",
+   "price": "$$$",
+   "rating": "8.7",
+   "highlight": "866則評論；有溫泉",
+   "area": "走路10分鐘到東照宮，車站免費接駁",
+   "reasons": [
+    "走路約10分鐘到東照宮",
+    "室內和露天溫泉",
+    "兩人含晚餐和早餐US$321起",
+    "預約就有車站免費接駁車"
+   ],
+   "name": "日光千姬物語（Nikko Senhime Monogatari）",
+   "hcid": 387777,
+   "lat": 36.75306,
+   "lng": 139.59743,
+   "photo_alt": "日光千姬物語的和室和矮桌",
+   "agoda": "nikko-senhime-monogatari",
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/950776591.jpg?k=30861d86d93ba1ec537eb9ab135412593e3dff0d145e0244fdf540fe66010475",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/30403592.jpg?k=ffb778337571a0b4b48ccf24863ebcb8907803bb61549742469aa327cf093c19",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/663267218.jpg?k=5fed952cab35a2f7b93ced1a3ffced23955160f1a05139b34dd79cc8c65425e1",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/30403067.jpg?k=80c2df3e222f0e738f6e5b3bcdfed21f32097121479acfc7aa8328cd196a251c"
+   ],
+   "name_en": "Nikko Senhime Monogatari"
+  },
+  {
+   "t": "p",
+   "text": "只在日光住一晚，選這間最省事。先放行李，走路去逛東照宮，回來泡溫泉，晚餐就準備好了。不用搭計程車，不用趕末班巴士，也不用在很早打烊的小鎮裡找餐廳。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>這裡有榻榻米和室、日式晚餐和溫泉，離想去的地方都很近。不過規定比較多：最晚18:00要入住，10:00退房，3歲以上的小孩算成人價。大浴場對刺青也有規定，有刺青的人請先詢問再訂。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>含晚餐和早餐的和室，我們查的平日US$321。同一天不含餐是US$183，但晚餐就要自己想辦法。接駁車請在出發前先預約，從車站過來約5分鐘。"
+  },
+  {
+   "t": "take",
+   "text": "適合只住一晚，東照宮、溫泉和日式晚餐都想要的人。"
+  },
+  {
+   "t": "hotel",
+   "badge": "歷史飯店首選",
+   "booking": "nikko-kanaya-hotel",
+   "price": "$$$",
+   "rating": "8.6",
+   "highlight": "623則評論；地點9.3、工作人員9.4",
+   "area": "走路3分鐘到神橋",
+   "reasons": [
+    "紅色神橋上方的歷史飯店",
+    "到東武日光站有免費接駁車",
+    "有床、有餐廳和酒吧",
+    "走路約14分鐘到東照宮"
+   ],
+   "name": "日光金谷飯店（Nikko Kanaya Hotel）",
+   "hcid": 354256,
+   "lat": 36.7521,
+   "lng": 139.60371,
+   "photo_alt": "日光金谷飯店看得到庭園的雙床房",
+   "agoda": "nikko-kanaya-hotel",
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/951382877.jpg?k=354457bbabc678f581246babe9808b5cdafcbe6456c5d3d95ff46e039617e982",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/951384457.jpg?k=cbed84a8346de18d5b85d23de9adc9419cb8d0756f36b317d401d9ba18f8a9ef",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/951384382.jpg?k=eec2cbe4692912408a1186b6506ac917e12155c78861b9c9d4752eb0cbb443d7",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/951384390.jpg?k=77a7ccbb159cfb2bb090fe3f28e9d1ae6c8463369cd4d4871e09323bec81023c"
+   ],
+   "name_en": "Nikko Kanaya Hotel"
+  },
+  {
+   "t": "p",
+   "text": "金谷飯店是日光的老牌經典飯店，有紅色樓梯、木雕和庭園。它是西式飯店，不是溫泉旅館，所以睡的是床，用餐和時間安排也比較自由。明信片上的紅色神橋，走路約3分鐘就到。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>地點9.3分，工作人員9.4分。來這裡是為了感受歷史，不要期待很新的房間。飯店介紹裡沒有看到溫泉，想泡溫泉就選千姬物語。6歲以上的小孩算成人價。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>含早餐的雙床房，我們查的3天是US$197到237。4月最便宜的雙床房不含餐US$150，但只有淋浴間。含晚餐和早餐是US$341。最晚23:00還能入住，在日光很少見。"
+  },
+  {
+   "t": "take",
+   "text": "適合喜歡老飯店、想睡床，或比較晚到的人。"
+  },
+  {
+   "t": "hotel",
+   "badge": "預算有限首選",
+   "booking": "annex-turtle-hotori-an",
+   "price": "$",
+   "rating": "9.1",
+   "highlight": "934則評論；工作人員9.7、CP值9.2",
+   "area": "大谷川旁，走路9分鐘到西參道巴士站",
+   "reasons": [
+    "兩人US$97起",
+    "溫泉可以包場使用",
+    "在河邊，靠近地藏石像",
+    "工作人員9.7分"
+   ],
+   "name": "Annex Turtle Hotori-An（ほとり庵）",
+   "hcid": 275672,
+   "lat": 36.75031,
+   "lng": 139.5923,
+   "photo_alt": "Annex Turtle Hotori-An的和室雙人床鋪",
+   "agoda": "annex-turtle-hotori-an-ryokan",
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/240595994.jpg?k=808c53c21b79396c062579956b516e8b44add21e20c2f84ce56a9a6e4c0cf5b2",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/240596044.jpg?k=71c37971636bf9512aa0a50e80580d3645c8f3e9f278035217f373823561e450",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/240596017.jpg?k=02224dd6b2ff844f018b5c69873c5b035551bf4fb118ffeb3866c3d01e4a55af",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/17667913.jpg?k=a84d9cee12d3e5ae92aacc1bd39f48e51a847359a23b774deca6807cecbb0cca"
+   ],
+   "name_en": "Annex Turtle Hotori-An"
+  },
+  {
+   "t": "p",
+   "text": "在日光，US$100以下的住宿大多沒有溫泉，這間小民宿卻有。把門鎖上，有大窗戶、看得到河邊的浴池就只有你們用。房間很簡單，有榻榻米和室，也有床的房型。憾滿之淵的一整排地藏石像就在附近，清晨去的話，可能只有你一個人。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>工作人員9.7分，在日光名列前茅，住客也喜歡河邊的安靜環境。走路到東照宮約20分鐘，到車站約45分鐘，所以帶行李時請搭巴士。這裡不提供晚餐，附近餐廳又很早打烊。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>榻榻米和室，我們查的平日和週六都是US$97。14:00起入住，10:00退房。建議先買好晚餐再過去，或在神橋附近早點吃。"
+  },
+  {
+   "t": "take",
+   "text": "適合預算在US$110以下，又想泡溫泉的人。"
+  },
+  {
+   "t": "h2",
+   "text": "中禪寺湖飯店推薦"
+  },
+  {
+   "t": "hotel",
+   "badge": "中禪寺湖CP值首選",
+   "booking": "lu-long-nagomi",
+   "price": "$$",
+   "rating": "8.9",
+   "highlight": "1,088則評論；工作人員9.7、地點9.4",
+   "area": "中禪寺湖，巴士站旁",
+   "reasons": [
+    "28平方公尺的湖景房",
+    "源泉放流的溫泉",
+    "兩人含晚餐和早餐US$181起",
+    "巴士站就在旁邊"
+   ],
+   "name": "旅籠なごみ（Hatago Nagomi）",
+   "hcid": 2531579,
+   "lat": 36.7399,
+   "lng": 139.49362,
+   "photo_alt": "中禪寺湖Hatago Nagomi窗邊的床和山景",
+   "agoda": "hatago-nagomi-hot-spring-hotel",
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/415863130.jpg?k=af62ec4cfe91ca0048dfe41e0fcb0cb8e4b4dfb785c8b325b1222be22b65aa23",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/415863017.jpg?k=86d87744de0397fb86dfdebfb1e03ed1edb5a394fd15e850c61f4525a30f1373",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/381212370.jpg?k=975a185fec139e765c1cefdddae852eb421de6941181b7d1e5ca6ebda6dbdd53",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/388522396.jpg?k=96ed7f4c9990a1330d119d3d4b333f3d9a97eb837a4dbde81e4ed737fec99f58"
+   ],
+   "name_en": "Hatago Nagomi"
+  },
+  {
+   "t": "p",
+   "text": "這是我們在日光找到最划算的一間。房間新穎，有舒服的床，窗外就是湖。有天然溫泉可以泡，晚餐和早餐也都準備好了。從日光過來的巴士，就停在旁邊。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>一千多則評論裡，工作人員拿到9.7分，地點9.4分。有個缺點很容易漏看：沒有電梯。帶大行李箱或膝蓋不好的話，請先寫信問能不能安排低樓層。6歲以上的小孩算成人價。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>含晚餐和早餐的湖景房，我們查的平日US$181，週六US$232。不含餐是US$133，但晚上湖邊沒什麼店開著，所以我們會選含晚餐的方案。入住時間是15:00到20:00。"
+  },
+  {
+   "t": "take",
+   "text": "適合想要大自然和溫泉，又不想花大錢的人。"
+  },
+  {
+   "t": "hotel",
+   "badge": "中禪寺湖奢華首選",
+   "booking": "the-ritz-carlton-nikko",
+   "price": "$$$$$",
+   "rating": "9.2",
+   "highlight": "105則評論",
+   "area": "中禪寺湖，離巴士站走路約6分鐘",
+   "reasons": [
+    "57平方公尺的寬敞客房",
+    "看得到中禪寺湖或男體山",
+    "走路就能到華嚴瀑布",
+    "不開車，搭巴士也很方便"
+   ],
+   "name": "日光麗思卡爾頓酒店（The Ritz-Carlton, Nikko）",
+   "hcid": 6373173,
+   "lat": 36.73836,
+   "lng": 139.49758,
+   "photo_alt": "日光麗思卡爾頓酒店有大片窗戶的起居空間",
+   "agoda": "the-ritz-carlton-nikko",
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/643512772.jpg?k=7ce2470eddff01b17a74ed9d74acb2ca1e9e732f3edc147ba8b2767ce79f7abf",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/748031173.jpg?k=eea1191d60e9ac571325d898557b62a876236277517b2a52de3a6fa10334c377",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/672052774.jpg?k=22ed97af5506b2721d8a4171bf35cf63b75ea2292efccd24c89d1688860743f4",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/672055427.jpg?k=ba79571bc9e403841e536d2ed47b08b19f72bb803ee7db0e82a92d1d496d1857"
+   ],
+   "name_en": "The Ritz-Carlton, Nikko"
+  },
+  {
+   "t": "p",
+   "text": "麗思卡爾頓就在中禪寺湖和男體山之間，比想像中低調：建築不高，用了很多淺色木頭和玻璃，還有很深的浴缸。傍晚一日遊的旅客都下山了，窗外的湖還在你面前。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>房間比一般飯店大了將近一倍，走路就能到華嚴瀑布。問題是價格。不含餐就要US$861起，加上晚餐和早餐，會比溪翠貴很多，而溪翠含兩餐，還有私人溫泉。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>最基本的房型就有57平方公尺，兩個人很夠住。訂之前要看清楚房型名稱，湖景和山景在不同方向。12:00才退房，比這裡大多數旅館晚2小時。"
+  },
+  {
+   "t": "take",
+   "text": "適合想在大自然裡住五星級飯店，手上有點數或預算很充足的人。"
+  },
+  {
+   "t": "h2",
+   "text": "鬼怒川溫泉旅館推薦"
+  },
+  {
+   "t": "hotel",
+   "badge": "車站附近旅館首選",
+   "booking": "nanaeyae",
+   "price": "$$$",
+   "rating": "9.2",
+   "highlight": "183則評論；工作人員9.5",
+   "area": "走路約8分鐘到鬼怒川溫泉站",
+   "reasons": [
+    "晚餐在獨立包廂享用",
+    "看得到溪谷的露天浴池",
+    "兩人含兩餐US$321起",
+    "從車站走路就能到"
+   ],
+   "name": "七重八重（Nanaeyae）",
+   "hcid": 877331,
+   "lat": 36.82652,
+   "lng": 139.71705,
+   "photo_alt": "鬼怒川溫泉七重八重大窗邊的低床",
+   "agoda": "nanaeyae",
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/890388217.jpg?k=4d8b89d4179a0d622f7400ee7fdaaa63a7d70914650b3d2b43b45c8b2392570c",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/70397754.jpg?k=5e4b8b055f83f3ba8b3dba56faffbde1d8c916740c2d910c4f4d0076f533b9e0",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/26200783.jpg?k=a3e36e4bda1d9a2ef265fb6ee1d1947dec3d4291ed9e17702ccdd4a3a275fea4",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/26200811.jpg?k=e7049ace8967bd6965b27eb7fa39ce8036c766fe3136c138bca7eb15c40e93a5"
+   ],
+   "name_en": "Nanaeyae"
+  },
+  {
+   "t": "p",
+   "text": "鬼怒川有很多早年蓋的大型飯店，七重八重不一樣：安靜、木造風格，很適合情侶。露天浴池面對樹林和溪谷，晚餐在自己的包廂裡吃。下了電車，走路約8分鐘就到。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客給工作人員9.5分，總分9.2分，在鬼怒川算很高。我們查的週六已經客滿，所以週末要早點計畫。因為晚餐開始得早，最晚18:00要入住，10:00退房。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>含晚餐和早餐的客房，兩人US$321到334，和日光市區的千姬物語差不多。所以看行程選就好：想走路去東照宮，還是想在溪谷邊安靜過一晚。"
+  },
+  {
+   "t": "take",
+   "text": "適合想從東京輕鬆搭電車，過一個浪漫旅館夜晚的人。"
+  },
+  {
+   "t": "hotel",
+   "badge": "私人溫泉首選",
+   "booking": "kinugawa-keisui-ri-guang-shi1",
+   "price": "$$$$$",
+   "rating": "9.6",
+   "highlight": "88則評論",
+   "area": "鬼怒川，靠近東武世界廣場站，免費接駁車",
+   "reasons": [
+    "露台就有私人溫泉",
+    "57平方公尺的客房",
+    "兩人含兩餐US$742起",
+    "這7間裡評分最高"
+   ],
+   "name": "鬼怒川溪翠（Kinugawa Keisui）",
+   "hcid": 10249374,
+   "lat": 36.8078,
+   "lng": 139.70816,
+   "photo_alt": "鬼怒川溪翠客房露台上的私人溫泉浴池",
+   "agoda": "kinugawa-keisui",
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/638801256.jpg?k=66bb1f341d91e2016e67056ee0322064c2beff77dc914068463d61b7f4260c80",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/469243474.jpg?k=0cd879cc573e8bc44b7222751c42689d80f352b2768ee2d1617c3f0653923143",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/638801285.jpg?k=a8f6030a84e13a60f6577088a5565b1763262f037124183753925177deba07e7",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/638801287.jpg?k=26b206650908282fbea0d54ff94127ed517bd64117a6dc00cff3fc470a5c30b3"
+   ],
+   "name_en": "Kinugawa Keisui"
+  },
+  {
+   "t": "p",
+   "text": "住這裡不用和別人一起泡湯。房間露台上就有自己的溫泉浴池，外面是一整片森林。建築很新，設計沉穩，有交誼廳和火爐，想換個景色，也有寬大的露天浴池。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>評分9.6，是這7間裡最高的。含晚餐、早餐和私人溫泉，還比麗思卡爾頓只有房間便宜。缺點是不在市中心，從鬼怒川溫泉站走路約要半小時，所以請搭接駁車，或在東武世界廣場站下車。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>最基本的房型露台就有溫泉，含兩餐平日US$742，週六US$836。我們查的4月那天已經客滿。有刺青的話選這間最輕鬆，因為浴池只有你們自己用。"
+  },
+  {
+   "t": "take",
+   "text": "適合蜜月或重要的生日。"
+  },
+  {
+   "t": "p",
+   "text": "更多適合情侶的旅館，請看<a href=\"https://japanstaypicks.com/zh-tw/ryokan-for-honeymoon/\">日本蜜月溫泉旅館推薦</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "從東京到日光，不開車怎麼去？"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>從淺草搭東武特急：</strong>直達東武日光站，約1小時50分鐘。車票約1,400日圓，另加特急券約1,650到1,940日圓，全車都是對號座。",
+    "<strong>SPACIA X：</strong>這條路線最新的列車。第一班7:50從淺草出發，9:39抵達。紅葉季座位很快就賣完。",
+    "<strong>到鬼怒川：</strong>從淺草有直達車，1小時40分鐘到2小時，不用先到日光。",
+    "<strong>有JR Pass：</strong>搭新幹線到宇都宮，再轉JR日光線，約100分鐘。沒有JR Pass的話就不划算。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "在日光怎麼搭巴士？"
+  },
+  {
+   "t": "p",
+   "text": "大部分地方，搭同一條巴士路線就能到。巴士從JR和東武兩個日光站出發，經過神橋和東照宮附近，再上山到中禪寺湖，終點是湯元溫泉。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>從東武日光站到</th><th>票價</th><th>小提醒</th></tr></thead><tbody><tr><td>神橋</td><td>220日圓</td><td>到金谷飯店</td></tr><tr><td>西參道入口</td><td>350日圓</td><td>離東照宮、二荒山神社最近的站</td></tr><tr><td>中禪寺溫泉</td><td>1,250日圓</td><td>45到50分鐘；到中禪寺湖和華嚴瀑布</td></tr><tr><td>湯元溫泉</td><td>1,950日圓</td><td>終點站</td></tr><tr><td>鬼怒川溫泉站</td><td>600日圓</td><td>只有週六、週日和假日行駛，其他日子請搭電車</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>從湖邊下山的末班車：</strong>冬季時刻表是20:02從中禪寺溫泉發車，適用到2027年3月31日。之後的日期請再確認一次。",
+    "<strong>中禪寺溫泉2日券</strong>2,300日圓。光是來回中禪寺湖就要2,500日圓，只要去湖邊就划算。",
+    "<strong>日光廣域周遊券（NIKKO PASS All Area）</strong>8,000日圓，可用4天，包含淺草來回電車和日光所有東武巴士。世界遺產區域券3,000日圓，可用2天，但不能搭到中禪寺湖。兩種都要另外付特急券。",
+    "<strong>從日光搭電車到鬼怒川：</strong>在下今市站轉車。兩段加起來約30分鐘，還要加上等車時間。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "日光住一晚夠嗎？"
+  },
+  {
+   "t": "p",
+   "text": "只看東照宮的話，一晚就夠。東照宮和中禪寺湖都想去，住兩晚會舒服很多。不開車的話，我們會這樣排："
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>第1天：</strong>早上從淺草搭車，先把行李放在飯店，下午逛東照宮和其他神社。冬天東照宮16:00就關門，不要太晚到。",
+    "<strong>第2天：</strong>一早搭巴士到中禪寺湖。先看華嚴瀑布，再沿著湖邊散步，晚上住湖邊。",
+    "<strong>第3天：</strong>看著湖吃早餐，搭巴士下山，再搭電車回東京。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "目前有兩個地方要注意：明智平纜車停駛到2027年8月31日，中禪寺湖遊覽船12月到4月中停開。華嚴瀑布的電梯全年開放，600日圓。"
+  },
+  {
+   "t": "p",
+   "text": "從東京只能去一個地方的話，想住附私人溫泉的旅館，箱根比較方便；想看富士山，就去河口湖。可以參考<a href=\"https://japanstaypicks.com/zh-tw/hakone-vs-kawaguchiko/\">箱根和河口湖怎麼選</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "訂房前要知道的事"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>飯店</th><th>入住</th><th>退房</th><th>幾歲起算成人價</th></tr></thead><tbody><tr><td>千姬物語</td><td>15:00到18:00</td><td>10:00</td><td>3歲</td></tr><tr><td>金谷飯店</td><td>15:00到23:00</td><td>11:00</td><td>6歲</td></tr><tr><td>Hotori-An</td><td>14:00起</td><td>10:00</td><td>請詢問飯店</td></tr><tr><td>Hatago Nagomi</td><td>15:00到20:00</td><td>10:00</td><td>6歲</td></tr><tr><td>麗思卡爾頓</td><td>15:00起</td><td>12:00</td><td>請詢問飯店</td></tr><tr><td>七重八重</td><td>15:00到18:00</td><td>10:00</td><td>請詢問飯店</td></tr><tr><td>溪翠</td><td>請詢問飯店</td><td>請詢問飯店</td><td>請詢問飯店</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>晚餐早點吃。</strong>有住客說，日光市區的餐廳大多17:00左右就打烊。訂含晚餐的飯店，或把午餐吃晚一點。",
+    "<strong>行李帶小一點。</strong>可以的話，把大行李箱寄放在東京。紅葉季往湖邊的巴士人很多。",
+    "<strong>帶小孩：</strong>有些旅館3歲或6歲起就算成人價，搜尋時請填實際年齡。"
+   ]
+  },
+  {
+   "t": "faq",
+   "title": "日光住宿：常見問題",
+   "items": [
+    {
+     "q": "不開車去日光，住哪一區最方便？",
+     "a": "住日光市區、東照宮附近。走路就能到東照宮，往車站有巴士，千姬物語和金谷飯店還有免費接駁車。如果有兩晚，或主要想看大自然，再安排中禪寺湖。"
+    },
+    {
+     "q": "日光市區和鬼怒川溫泉，住哪裡比較好？",
+     "a": "想逛東照宮就住日光市區，想好好享受溫泉旅館就住鬼怒川。兩地之間搭電車約30分鐘，另外要加上在下今市站等車的時間。"
+    },
+    {
+     "q": "不開車可以住中禪寺湖嗎？",
+     "a": "可以。從東武日光站搭巴士45到50分鐘，1,250日圓。Hatago Nagomi旁邊就有巴士站，麗思卡爾頓離中禪寺溫泉站走路約6分鐘。"
+    },
+    {
+     "q": "日光哪間飯店有私人溫泉？",
+     "a": "鬼怒川溪翠（Kinugawa Keisui）每間房的露台都有溫泉，含兩餐US$742起。預算有限的話，Hotori-An的溫泉可以包場使用，兩人US$97起。"
+    },
+    {
+     "q": "日光值得住一晚嗎？",
+     "a": "值得。從東京單程將近2小時，一日遊大概只來得及逛東照宮。住一晚可以避開人潮慢慢逛，住兩晚還能去中禪寺湖。"
+    },
+    {
+     "q": "什麼時候去日光最好？",
+     "a": "10月到11月初紅葉最美，但巴士和飯店也最擠。5月和6月一片新綠，人也比較少。冬天很冷，遊客較少，景點也會提早關門。"
+    },
+    {
+     "q": "日光周遊券要買哪一種？",
+     "a": "會去中禪寺湖就買4天的廣域券，8,000日圓，包含淺草來回和湖邊的巴士。只逛東照宮附近，買2天的世界遺產區域券，3,000日圓就夠。兩種都只賣給外國旅客，特急券要另外付費。"
+    },
+    {
+     "q": "住日光的飯店，晚餐怎麼解決？",
+     "a": "最簡單的是訂含晚餐的方案，例如千姬物語、Hatago Nagomi或七重八重。住Hotori-An的話，請先在車站或神橋附近買好，因為市區的餐廳很早打烊。"
+    },
+    {
+     "q": "帶大行李箱去日光方便嗎？",
+     "a": "不太方便，尤其是搭巴士上中禪寺湖。Hatago Nagomi也沒有電梯。建議把大行李寄放在東京的飯店，帶一兩晚的小包過去。住市區的千姬物語或金谷飯店，可以搭免費接駁車。"
+    },
+    {
+     "q": "有刺青可以泡日光的溫泉嗎？",
+     "a": "要看旅館。千姬物語的大浴場有刺青規定，請先詢問。最輕鬆的是選不用和別人一起泡的地方：溪翠客房有私人溫泉，Hotori-An的浴池可以包場。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/415863130.jpg?k=af62ec4cfe91ca0048dfe41e0fcb0cb8e4b4dfb785c8b325b1222be22b65aa23",
+  "alt": "中禪寺湖Hatago Nagomi窗邊的床和山景",
+  "credit": "Photo: Hatago Nagomi"
+ },
+ "lang": "zh-tw",
+ "translation_of": "where-to-stay-in-nikko",
+ "year": 2026
+}

@@ -1,0 +1,168 @@
+{
+ "media": {
+  "hotel-kawaguchiko-lakeside": {
+   "id": 966,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/things-to-do-in-kawaguchiko-hotel-kawaguchiko-lakeside.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-kawaguchiko-lakeside-g1": {
+   "id": 967,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/things-to-do-in-kawaguchiko-hotel-kawaguchiko-lakeside-g1.webp",
+   "w": 900,
+   "h": 575
+  },
+  "hotel-kawaguchiko-lakeside-g2": {
+   "id": 968,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/things-to-do-in-kawaguchiko-hotel-kawaguchiko-lakeside-g2.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-kawaguchiko-lakeside-g3": {
+   "id": 969,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/things-to-do-in-kawaguchiko-hotel-kawaguchiko-lakeside-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-villa-resort-yumefuji": {
+   "id": 970,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/things-to-do-in-kawaguchiko-hotel-villa-resort-yumefuji.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-villa-resort-yumefuji-g1": {
+   "id": 971,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/things-to-do-in-kawaguchiko-hotel-villa-resort-yumefuji-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-villa-resort-yumefuji-g2": {
+   "id": 972,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/things-to-do-in-kawaguchiko-hotel-villa-resort-yumefuji-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-villa-resort-yumefuji-g3": {
+   "id": 973,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/things-to-do-in-kawaguchiko-hotel-villa-resort-yumefuji-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-la-vista-fujikawaguchiko": {
+   "id": 974,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/things-to-do-in-kawaguchiko-hotel-la-vista-fujikawaguchiko.webp",
+   "w": 2048,
+   "h": 1367
+  },
+  "hotel-la-vista-fujikawaguchiko-g1": {
+   "id": 975,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/things-to-do-in-kawaguchiko-hotel-la-vista-fujikawaguchiko-g1.webp",
+   "w": 577,
+   "h": 768
+  },
+  "hotel-la-vista-fujikawaguchiko-g2": {
+   "id": 976,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/things-to-do-in-kawaguchiko-hotel-la-vista-fujikawaguchiko-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-la-vista-fujikawaguchiko-g3": {
+   "id": 977,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/things-to-do-in-kawaguchiko-hotel-la-vista-fujikawaguchiko-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-kaneyamaen": {
+   "id": 978,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/things-to-do-in-kawaguchiko-hotel-kaneyamaen.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-kaneyamaen-g1": {
+   "id": 979,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/things-to-do-in-kawaguchiko-hotel-kaneyamaen-g1.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-kaneyamaen-g2": {
+   "id": 980,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/things-to-do-in-kawaguchiko-hotel-kaneyamaen-g2.webp",
+   "w": 900,
+   "h": 554
+  },
+  "hotel-kaneyamaen-g3": {
+   "id": 981,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/things-to-do-in-kawaguchiko-hotel-kaneyamaen-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "featured": {
+   "id": 982,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/things-to-do-in-kawaguchiko-featured-1920px-kawag.webp",
+   "w": 1920,
+   "h": 1282
+  },
+  "img-kawaguchiko-lake": {
+   "id": 983,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/things-to-do-in-kawaguchiko-img-kawaguchiko-lake-1920px-fuji-.webp",
+   "w": 1920,
+   "h": 1440
+  },
+  "img-kawaguchiko-ropeway": {
+   "id": 984,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/things-to-do-in-kawaguchiko-img-kawaguchiko-ropeway-1920px-17050.webp",
+   "w": 1920,
+   "h": 1280
+  },
+  "img-kawaguchiko-chureito": {
+   "id": 985,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/things-to-do-in-kawaguchiko-img-kawaguchiko-chureito-1920px-flick.webp",
+   "w": 1920,
+   "h": 1279
+  },
+  "img-kawaguchiko-boat": {
+   "id": 986,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/things-to-do-in-kawaguchiko-img-kawaguchiko-boat-1920px-mt.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  "img-kawaguchiko-museum": {
+   "id": 987,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/things-to-do-in-kawaguchiko-img-kawaguchiko-museum-1920px-itchi.webp",
+   "w": 1920,
+   "h": 1281
+  },
+  "img-kawaguchiko-hoto": {
+   "id": 988,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/things-to-do-in-kawaguchiko-img-kawaguchiko-hoto-houtou.webp",
+   "w": 1600,
+   "h": 1269
+  },
+  "img-kawaguchiko-saiko": {
+   "id": 989,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/things-to-do-in-kawaguchiko-img-kawaguchiko-saiko-1920px-mt.webp",
+   "w": 1920,
+   "h": 1280
+  },
+  "img-kawaguchiko-ice": {
+   "id": 990,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/things-to-do-in-kawaguchiko-img-kawaguchiko-ice-1920px-icicl.webp",
+   "w": 1920,
+   "h": 1280
+  },
+  "img-kawaguchiko-fujiq": {
+   "id": 991,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/things-to-do-in-kawaguchiko-img-kawaguchiko-fujiq-1920px-2012-.webp",
+   "w": 1920,
+   "h": 1280
+  },
+  "img-kawaguchiko-shiba": {
+   "id": 992,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/things-to-do-in-kawaguchiko-img-kawaguchiko-shiba-1920px-mt.webp",
+   "w": 1920,
+   "h": 1280
+  }
+ },
+ "translation_of_id": 993,
+ "post_id": 994
+}

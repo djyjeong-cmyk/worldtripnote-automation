@@ -517,7 +517,12 @@
    "destination": "kawaguchiko",
    "angle": "Best Fuji viewpoints (Chureito Pagoda, Oishi Park, ropeway), lakes, seasonal events; where to stay",
    "tier": "support",
-   "status": "queued"
+   "status": "published",
+   "date": "2027-01-04",
+   "post_ids": [
+    993,
+    994
+   ]
   },
   {
    "keyword": "best time to see mount fuji",

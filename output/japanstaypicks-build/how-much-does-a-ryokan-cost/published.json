@@ -1,0 +1,167 @@
+{
+ "media": {
+  "hotel-sumiyoshi-ryokan": {
+   "id": 1064,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/how-much-does-a-ryokan-cost-hotel-sumiyoshi-ryokan.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-sumiyoshi-ryokan-g1": {
+   "id": 1065,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/how-much-does-a-ryokan-cost-hotel-sumiyoshi-ryokan-g1.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-sumiyoshi-ryokan-g2": {
+   "id": 1066,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/how-much-does-a-ryokan-cost-hotel-sumiyoshi-ryokan-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-sumiyoshi-ryokan-g3": {
+   "id": 1067,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/how-much-does-a-ryokan-cost-hotel-sumiyoshi-ryokan-g3.webp",
+   "w": 900,
+   "h": 606
+  },
+  "hotel-ryokan-ichinoi": {
+   "id": 1068,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/how-much-does-a-ryokan-cost-hotel-ryokan-ichinoi.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-ryokan-ichinoi-g1": {
+   "id": 1069,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/how-much-does-a-ryokan-cost-hotel-ryokan-ichinoi-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-ryokan-ichinoi-g2": {
+   "id": 1070,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/how-much-does-a-ryokan-cost-hotel-ryokan-ichinoi-g2.webp",
+   "w": 900,
+   "h": 506
+  },
+  "hotel-ryokan-ichinoi-g3": {
+   "id": 1071,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/how-much-does-a-ryokan-cost-hotel-ryokan-ichinoi-g3.webp",
+   "w": 512,
+   "h": 768
+  },
+  "hotel-ryokan-kono-yu": {
+   "id": 1072,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/how-much-does-a-ryokan-cost-hotel-ryokan-kono-yu.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-ryokan-kono-yu-g1": {
+   "id": 1073,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/how-much-does-a-ryokan-cost-hotel-ryokan-kono-yu-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-ryokan-kono-yu-g2": {
+   "id": 1074,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/how-much-does-a-ryokan-cost-hotel-ryokan-kono-yu-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-ryokan-kono-yu-g3": {
+   "id": 1075,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/how-much-does-a-ryokan-cost-hotel-ryokan-kono-yu-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-yoshimatsu": {
+   "id": 1076,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/how-much-does-a-ryokan-cost-hotel-yoshimatsu.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-yoshimatsu-g1": {
+   "id": 1077,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/how-much-does-a-ryokan-cost-hotel-yoshimatsu-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-yoshimatsu-g2": {
+   "id": 1078,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/how-much-does-a-ryokan-cost-hotel-yoshimatsu-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-yoshimatsu-g3": {
+   "id": 1079,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/how-much-does-a-ryokan-cost-hotel-yoshimatsu-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-kinnotake-tonosawa": {
+   "id": 1080,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/how-much-does-a-ryokan-cost-hotel-kinnotake-tonosawa.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-kinnotake-tonosawa-g1": {
+   "id": 1081,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/how-much-does-a-ryokan-cost-hotel-kinnotake-tonosawa-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-kinnotake-tonosawa-g2": {
+   "id": 1082,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/how-much-does-a-ryokan-cost-hotel-kinnotake-tonosawa-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-kinnotake-tonosawa-g3": {
+   "id": 1083,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/how-much-does-a-ryokan-cost-hotel-kinnotake-tonosawa-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "featured": {
+   "id": 1084,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/how-much-does-a-ryokan-cost-featured-1920px-dinne.webp",
+   "w": 1920,
+   "h": 1249
+  },
+  "img-ryokan-price-chart-en": {
+   "id": 1085,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/how-much-does-a-ryokan-cost-img-ryokan-price-chart-en-chart-en.webp",
+   "w": 1600,
+   "h": 1260
+  },
+  "img-ryokan-cost-dinner": {
+   "id": 1086,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/how-much-does-a-ryokan-cost-img-ryokan-cost-dinner-1920px-dinne.webp",
+   "w": 1920,
+   "h": 1280
+  },
+  "img-ryokan-cost-kinosaki": {
+   "id": 1087,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/how-much-does-a-ryokan-cost-img-ryokan-cost-kinosaki-1920px-16102.webp",
+   "w": 1920,
+   "h": 1280
+  },
+  "img-ryokan-cost-snow": {
+   "id": 1088,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/how-much-does-a-ryokan-cost-img-ryokan-cost-snow-1920px-kinos.webp",
+   "w": 1920,
+   "h": 1280
+  },
+  "img-ryokan-cost-futon": {
+   "id": 1089,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/how-much-does-a-ryokan-cost-img-ryokan-cost-futon-1920px-homei.webp",
+   "w": 1920,
+   "h": 1440
+  },
+  "img-ryokan-price-chart-zh": {
+   "id": 1090,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/how-much-does-a-ryokan-cost-img-ryokan-price-chart-zh.webp",
+   "w": 1600,
+   "h": 1260
+  }
+ },
+ "post_id": 1091
+}

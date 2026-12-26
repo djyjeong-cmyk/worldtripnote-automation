@@ -490,7 +490,12 @@
    "destination": "hakone",
    "angle": "Top 15 sights by area (Yumoto, Miyanoshita, Gora, Owakudani, Lake Ashi, Sengokuhara); link ryokan guide and Freepass",
    "tier": "support",
-   "status": "queued"
+   "status": "queued",
+   "evidence": {
+    "serp": "hakone-japan.com, japan-guide, Tripadvisor, hakonenavi: hard; our Hakone posts are at 60-75",
+    "checked": "2026-12-26",
+    "note": "wait"
+   }
   },
   {
    "keyword": "ryokan etiquette",
@@ -576,6 +581,26 @@
    "angle": "2 days in Takayama + Shirakawa-go day trip; buses (official Nohi bus source); where to stay",
    "tier": "support",
    "status": "queued"
+  },
+  {
+   "keyword": "how much does a ryokan cost",
+   "slug": "how-much-does-a-ryokan-cost",
+   "type": "how-to",
+   "category": "essentials",
+   "destination": "japan",
+   "angle": "Own price survey: 389 ryokan, 14 towns, weekday/Saturday/season/solo",
+   "tier": "support",
+   "status": "published",
+   "evidence": {
+    "demand": "Google autocomplete: ryokan cost per night, how much does a ryokan cost; volume unknown",
+    "serp": "Reddit #2, small sites japanryokanguide and ryokanfinder on page one",
+    "checked": "2026-12-26"
+   },
+   "date": "2027-01-07",
+   "post_ids": [
+    1091,
+    1092
+   ]
   }
  ],
  "_strategy_longtail": "2026-12-22 (user): win long-tail booking queries first. Gate for every money post: (1) demand signal, (2) page 1 has blogs/forums, not only OTAs, (3) leads to a booking; record it in \"evidence\". Winnable: \"A or B to stay\", \"ryokan with private onsen in <smaller town>\", \"without a car\". Skip: \"hotels near X\", \"hotels in terminal 2\", COEX (OTA-only page 1). Tattoo pages for Kusatsu/Beppu are held by specialist sites: cover tattoos inside the lists instead. Checked 2026-12-24 and skipped: Hakuba, Niseko (Booking + local lodge firms), Koyasan temple stay (official booking sites), Ginzan (demand and SERP good, but few inns bookable online: check Booking stock first), Noboribetsu (medium).",

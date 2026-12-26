@@ -1,0 +1,464 @@
+{
+ "site": "japanstaypicks",
+ "type": "how-to",
+ "category": "essentials",
+ "destination": "japan",
+ "checked": "2026-12-26",
+ "agoda_city": "hakone-jp",
+ "slug": "how-much-does-a-ryokan-cost-zh-tw",
+ "lang": "zh-tw",
+ "translation_of": "how-much-does-a-ryokan-cost",
+ "title": "日本溫泉旅館一晚多少錢？389間實際房價比較（2027）",
+ "keyword": "日本溫泉旅館 價格",
+ "excerpt": "我們查了日本14個地區、389間溫泉旅館同一晚的價格，兩人一泊二食的中位數是US$319。整理各地價格、週六、旺季和一個人住的差別。",
+ "summary": [
+  "兩人一晚含晚餐和早餐，中位數US$319。",
+  "比較便宜的地區：日光（US$216）、登別（US$230）、高山（US$232）。",
+  "週六約貴16%；黃金週有些地區漲到兩倍。"
+ ],
+ "cta": {
+  "label": "查你的日期要多少錢",
+  "search": "Hakone",
+  "button": "看箱根的溫泉旅館",
+  "note": "顯示的是整間房的總價，不是一個人的價格。"
+ },
+ "featured": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Dinner_-Wakura_Onsen.jpg/1920px-Dinner_-Wakura_Onsen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "credit": "Photo: 光幸 / CC BY-SA 3.0 via Wikimedia Commons",
+  "query": "ryokan cost featured",
+  "alt": "和倉溫泉旅館的晚餐，有螃蟹、生魚片和小火鍋"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>日本溫泉旅館一晚大約US$320，這是兩個人、含晚餐和早餐的價格。</strong>我們查了14個地區、389間旅館在2027年3月一個普通週二的房價，這是中位數。其中一半的旅館落在US$227到US$471之間。換算下來，一個人大約US$160，包含住宿、溫泉和兩餐。"
+  },
+  {
+   "t": "p",
+   "text": "我們不想用猜的，所以把Booking.com上同一晚、含兩餐還訂得到的旅館全部查了一遍。接著又查了週六、櫻花季、5月黃金週，還有一個人入住的價格。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "快速解答",
+   "text": "兩人一室、一泊二食：US$200以下是簡單的旅館，US$200～500是最常見的價位，大約US$450起可以住到房內有溫泉的房間。比較便宜的地區是日光、登別、高山和草津。週六大約貴16%。一個人住，價格常常和兩個人差不多。"
+  },
+  {
+   "t": "h2",
+   "text": "各地溫泉旅館的價格"
+  },
+  {
+   "t": "p",
+   "text": "住哪個地區，對價格的影響不輸給選哪間旅館。日光一晚的價格，大約只有城崎溫泉的一半。"
+  },
+  {
+   "t": "img",
+   "query": "ryokan price chart zh",
+   "alt": "日本14個地區溫泉旅館價格圖，兩人含兩餐，日光US$216最低，金澤US$504最高",
+   "url": "file:///Users/djyjeong/Desktop/CODEX/blog-automation/sites/japanstaypicks/pipeline/builders/ryokan-cost/chart-zh.png",
+   "credit": "製圖：Japan Stay Picks"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>地區</th><th>中位數</th><th>一半的旅館落在</th><th>同一間旅館的週六</th></tr></thead><tbody><tr><td><a href=\"https://japanstaypicks.com/zh-tw/where-to-stay-in-nikko/\">日光</a></td><td><strong>US$216</strong></td><td>US$156–298</td><td>+22%</td></tr><tr><td><a href=\"https://japanstaypicks.com/zh-tw/hokkaido-ryokan-with-private-onsen/\">登別</a></td><td><strong>US$230</strong></td><td>US$188–300</td><td>+12%</td></tr><tr><td><a href=\"https://japanstaypicks.com/zh-tw/takayama-ryokan/\">高山</a></td><td><strong>US$232</strong></td><td>US$178–359</td><td>+7%</td></tr><tr><td>草津溫泉</td><td><strong>US$241</strong></td><td>US$203–302</td><td>+28%</td></tr><tr><td>熱海</td><td><strong>US$292</strong></td><td>US$224–446</td><td>+34%</td></tr><tr><td><a href=\"https://japanstaypicks.com/zh-tw/beppu-ryokan-with-private-onsen/\">別府</a></td><td><strong>US$300</strong></td><td>US$224–416</td><td>+27%</td></tr><tr><td><a href=\"https://japanstaypicks.com/zh-tw/beppu-or-yufuin/\">由布院</a></td><td><strong>US$343</strong></td><td>US$270–416</td><td>+10%</td></tr><tr><td><a href=\"https://japanstaypicks.com/zh-tw/kurokawa-onsen-ryokan/\">黑川溫泉</a></td><td><strong>US$353</strong></td><td>US$290–428</td><td>+12%</td></tr><tr><td><a href=\"https://japanstaypicks.com/zh-tw/mt-fuji-view-hotels-with-private-onsen/\">河口湖（富士山）</a></td><td><strong>US$360</strong></td><td>US$244–453</td><td>+16%</td></tr><tr><td><a href=\"https://japanstaypicks.com/zh-tw/kyoto-ryokan-with-private-onsen/\">京都</a></td><td><strong>US$392</strong></td><td>US$235–575</td><td>+8%</td></tr><tr><td><a href=\"https://japanstaypicks.com/zh-tw/ryokan-with-private-onsen-hakone/\">箱根</a></td><td><strong>US$399</strong></td><td>US$266–625</td><td>+19%</td></tr><tr><td><a href=\"https://japanstaypicks.com/zh-tw/ryokan-with-private-onsen-near-osaka/\">有馬溫泉</a></td><td><strong>US$402</strong></td><td>US$267–544</td><td>+32%</td></tr><tr><td><a href=\"https://japanstaypicks.com/zh-tw/kinosaki-ryokan-with-private-onsen/\">城崎溫泉</a></td><td><strong>US$463</strong></td><td>US$378–598</td><td>+27%</td></tr><tr><td><a href=\"https://japanstaypicks.com/zh-tw/kanazawa-ryokan/\">金澤</a></td><td><strong>US$504</strong></td><td>US$451–616</td><td>+19%</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "價格都是2027年3月9日（週二）、一間房、兩位大人、一晚、含晚餐和早餐，每間旅館取最便宜的房型。金澤只有7間旅館的資料，參考就好。選擇最多的是箱根，有70間。"
+  },
+  {
+   "t": "p",
+   "text": "箱根看起來貴，但價差很大：最便宜的四分之一都在US$266以下。而且離東京近，可以省下不少交通費。"
+  },
+  {
+   "t": "h2",
+   "text": "不同價位可以住到什麼樣的旅館？"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>兩人一晚</th><th>佔全部旅館</th><th>大概是什麼樣子</th></tr></thead><tbody><tr><td><strong>US$200以下</strong></td><td>18%</td><td>簡單的房間，或是比較老的大型旅館。廁所和浴室常常共用，晚餐有時是自助餐</td></tr><tr><td><strong>US$200～299</strong></td><td>28%</td><td>晚餐不錯，有大浴場，有時還有可以鎖門的小浴池</td></tr><tr><td><strong>US$300～499</strong></td><td>32%</td><td>最典型的溫泉旅館。房間更好、晚餐更豐盛，有些地區還能住到房內有浴池的房間</td></tr><tr><td><strong>US$500～799</strong></td><td>16%</td><td>房內常有露天浴池，服務人員更多，晚餐在房間或包廂享用</td></tr><tr><td><strong>US$800以上</strong></td><td>7%</td><td>房間數少、空間大、有自己的溫泉，晚餐就是重頭戲</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "四間裡大約有三間，兩個人不到US$500。社群上常看到的一晚US$1,000確實存在，但只是少數。"
+  },
+  {
+   "t": "img",
+   "query": "ryokan cost dinner",
+   "alt": "溫泉旅館晚餐的前菜，擺在紅色漆器托盤上",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Dinner_at_Sumiyoshi_ryokan_%283810497184%29.jpg/1920px-Dinner_at_Sumiyoshi_ryokan_%283810497184%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Andrea Schaffer from Sydney, Australia / CC BY 2.0 via Wikimedia Commons"
+  },
+  {
+   "t": "h2",
+   "text": "價格是算一個人還是一間房？"
+  },
+  {
+   "t": "p",
+   "text": "<strong>日本的旅館，價格通常是算一個人的。</strong>在日文訂房網站或旅館官網看到20,000日圓，多半是每人20,000日圓，兩個人一間就是40,000日圓。Booking.com和Agoda則是顯示全部人的總價。比價時很容易搞錯，會以為其中一邊便宜一半。"
+  },
+  {
+   "t": "p",
+   "text": "價格通常包含當天晚餐、隔天早餐、大浴場和浴衣，消費稅和服務費一般也已經算在裡面。下面這些要另外付："
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>晚餐的飲料。</strong>啤酒、日本酒，很多時候連無酒精飲料也要另外算錢。",
+    "<strong>入湯稅。</strong>泡溫泉的小額稅金，按人數計算，常在櫃檯支付。我們看到的一間箱根旅館，Booking.com多加了US$2。",
+    "<strong>部分城市的住宿稅。</strong>京都從2026年3月調漲：每人住宿費20,000～49,999日圓，每人每晚1,000日圓；50,000日圓起是4,000日圓。",
+    "<strong>包場浴池。</strong>有些旅館免費，有些要收費。例如黑川溫泉的旅館 壹之井，45分鐘1,000日圓。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "不用給小費。旅館如果有收服務費，已經包含在房價裡了。"
+  },
+  {
+   "t": "h2",
+   "text": "週六會貴多少？"
+  },
+  {
+   "t": "p",
+   "text": "兩天都訂得到、可以比較的旅館有333間。中位數是週六比週二貴16%。不過不是每間都漲：有65間，大約五分之一，週六價格一樣，甚至更便宜。"
+  },
+  {
+   "t": "p",
+   "text": "漲最多的是大城市居民週末常去的地方。離東京不遠的熱海貴34%，離大阪和神戶近的有馬溫泉貴32%。高山只貴7%，京都貴8%。"
+  },
+  {
+   "t": "p",
+   "text": "所以行程裡如果有一個週六，就留給東京、京都或高山，溫泉旅館排在平日。"
+  },
+  {
+   "t": "img",
+   "query": "ryokan cost kinosaki",
+   "alt": "城崎溫泉夜晚的運河、柳樹和燈光",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/161029_Kinosaki_Onsen_Toyooka_Hyogo_pref_Japan01s.jpg/1920px-161029_Kinosaki_Onsen_Toyooka_Hyogo_pref_Japan01s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: 663highland / CC BY 2.5 via Wikimedia Commons"
+  },
+  {
+   "t": "h2",
+   "text": "什麼時候便宜，什麼時候貴？"
+  },
+  {
+   "t": "p",
+   "text": "我們在6個地區，用同樣的旅館比較了不同日期。下面是和3月普通週二相比的變化。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>地區</th><th>2月上旬</th><th>櫻花季（4月6日）</th><th>黃金週（5月2日）</th></tr></thead><tbody><tr><td>箱根</td><td>−5%</td><td>+8%</td><td>+38%</td></tr><tr><td>京都</td><td>−6%</td><td><strong>+36%</strong></td><td>+18%</td></tr><tr><td>高山</td><td>+2%</td><td>+21%</td><td><strong>+63%</strong></td></tr><tr><td>別府</td><td>一樣</td><td>一樣</td><td><strong>+63%</strong></td></tr><tr><td>城崎溫泉</td><td>一樣</td><td>−12%</td><td>+8%</td></tr><tr><td>日光</td><td>一樣</td><td>+2%</td><td><strong>+112%</strong></td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>最該避開的是黃金週。</strong>4月底到5月初是日本的連假，日光的房價漲到兩倍以上。",
+    "<strong>櫻花季主要是京都變貴。</strong>別府和日光的4月上旬，和3月差不多。",
+    "<strong>2月沒有比3月便宜多少。</strong>不過冬天泡溫泉最舒服，運氣好還能看到雪，而且不用多付錢。"
+   ]
+  },
+  {
+   "t": "img",
+   "query": "ryokan cost snow",
+   "alt": "下雪後冒著熱氣的城崎溫泉",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Kinosaki_Onsen_Motoyu_ac.jpg/1920px-Kinosaki_Onsen_Motoyu_ac.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Asturio Cantabrio / CC BY-SA 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "h2",
+   "text": "一個人住溫泉旅館要多少錢？"
+  },
+  {
+   "t": "p",
+   "text": "這點最多人沒想到：<strong>一個人住，常常要付兩個人的錢。</strong>我們用同一晚查了219間旅館的單人價格，其中134間和兩個人一樣，或幾乎一樣，雖然晚餐只吃一份。"
+  },
+  {
+   "t": "p",
+   "text": "也有旅館給單人比較合理的價格。日光41間裡有13間，一個人住至少便宜30%；京都38間裡有8間，高山28間裡有8間；箱根64間裡只有4間。另外，旺季時很多旅館不接受一個人入住。"
+  },
+  {
+   "t": "p",
+   "text": "一個人旅行，可以先找日光或高山。也可以訂不含晚餐的房間，或是有溫泉的一般飯店。"
+  },
+  {
+   "t": "h2",
+   "text": "不含晚餐會便宜多少？"
+  },
+  {
+   "t": "p",
+   "text": "便宜很多。有129間旅館，同時也賣不含兩餐的便宜房間，中位數是<strong>兩個人省US$105</strong>。也就是說，你可以想想看：這頓晚餐值不值得一個人大約US$50？"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>建議含晚餐：</strong>黑川溫泉這類小溫泉街。晚上營業的餐廳很少，而且晚餐本來就是住旅館的一大樂趣。",
+    "<strong>可以不含晚餐：</strong>京都、金澤和高山市區，走路就有很多好餐廳。京都如果把不含晚餐的房間也算進來，中位數會從US$392降到US$176。",
+    "<strong>連住兩晚：</strong>晚餐吃一次就好。連續兩天吃會席料理，份量真的很多。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "房內有私人溫泉的旅館多少錢？"
+  },
+  {
+   "t": "p",
+   "text": "兩個人含兩餐，<strong>大約US$450～650</strong>。我們寫其他文章時，查過15間有私人浴池的房間在3月上旬平日的價格：最便宜的是別府US$275，最貴的是箱根US$846，中位數US$517。"
+  },
+  {
+   "t": "p",
+   "text": "想省錢，可以選有包場浴池的旅館。鎖上門，45分鐘左右都是自己的，含兩餐的房間大約US$225起。可以參考<a href=\"https://japanstaypicks.com/zh-tw/ryokan-with-private-onsen-hakone/\">箱根私人溫泉旅館</a>和<a href=\"https://japanstaypicks.com/zh-tw/beppu-ryokan-with-private-onsen/\">別府私人溫泉旅館</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "5間推薦旅館，每個價位各一間"
+  },
+  {
+   "t": "p",
+   "text": "這5間都在我們的其他文章介紹過，3月那個週二也都還有含兩餐的房間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "US$200以下",
+   "booking": "sumiyoshi-ryokan",
+   "price": "$$",
+   "rating": "9.5",
+   "highlight": "796則評論；主人很親切",
+   "area": "宮川朝市旁",
+   "reasons": [
+    "兩人含晚餐和早餐US$178",
+    "晚餐是飛驒牛壽喜燒",
+    "兩個可以鎖門的浴室"
+   ],
+   "name": "Sumiyoshi Ryokan",
+   "hcid": 476927,
+   "lat": 36.14603,
+   "lng": 137.25698,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/326409920.jpg?k=4605508244f6784ab6633db038a149586f0e299a2605aa8a16f8931f4af58537",
+   "photo_alt": "高山Sumiyoshi Ryokan爬滿常春藤的入口",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/36673225.jpg?k=582d30185ed661e0583a60a362ce045a4010d1ed0191bff0d6dd528f841d9479",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/133180457.jpg?k=fde9beb79b46459a12be9e005f1fe0e850faf260f26308f5cbed05624bbfff25",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/13989486.jpg?k=8fb91265b720516cc23ac4286dd150c22236fc5519b23e75ebf91d6264638935"
+   ],
+   "name_en": "Sumiyoshi Ryokan"
+  },
+  {
+   "t": "p",
+   "text": "高山的<strong>Sumiyoshi Ryokan</strong>，證明便宜的旅館也可以很好。老屋由一家人經營，旁邊就是朝市，晚餐吃飛驒牛壽喜燒。缺點是浴室共用，冬天開暖氣之前房間很冷。"
+  },
+  {
+   "t": "hotel",
+   "badge": "US$200～299",
+   "booking": "ryokan-ichinoi",
+   "price": "$$",
+   "rating": "9.3",
+   "highlight": "610則評論；工作人員9.8",
+   "area": "山坡上，走路10分鐘到公車站",
+   "reasons": [
+    "兩人含晚餐和早餐US$291",
+    "帶有白色湯花的硫磺泉",
+    "週六只貴US$13"
+   ],
+   "name": "旅館 壹之井（Ryokan Ichinoi）",
+   "hcid": 417897,
+   "lat": 33.079487,
+   "lng": 131.144207,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/249304507.jpg?k=6941da3af4d58c3c9b85851155be0d6db33fa30a83eff95da6914017a135fb67",
+   "photo_alt": "壹之井淡藍色的露天浴池",
+   "agoda": "https://www.agoda.com/kurokawa-onsen-ryokan-ichinoi/hotel/kumamoto-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/249306112.jpg?k=11543dd0790f35ebf7e9940f89d3679ee946b8bae8a11878e4532b761e689ef4",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/146743042.jpg?k=afb531f60650f7ecc5f9ff1ac73bb3af6355f30ddd48ce84468b922b8d9dbbcd",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/146734770.jpg?k=4543512248f7c9030cb092bdab1d04df1fa596caa887b5680418a666fe43944c"
+   ],
+   "name_en": "Ryokan Ichinoi"
+  },
+  {
+   "t": "p",
+   "text": "<strong>旅館 壹之井</strong>在黑川溫泉，那是一個沿著溪流、都是小旅館的溫泉村。這裡有白色湯花的硫磺泉，工作人員評分9.8。包場浴池要另外付費，樓梯很多，而且只接受18歲以上的客人。"
+  },
+  {
+   "t": "hotel",
+   "badge": "US$300～499",
+   "booking": "ryokan-kono-yu",
+   "price": "$$$$",
+   "rating": "9.5",
+   "highlight": "135則評論；工作人員9.8",
+   "area": "溫泉街上方的安靜高台，公車站免費接送",
+   "reasons": [
+    "兩人含晚餐和早餐US$428",
+    "每間客房都有自己的溫泉浴池",
+    "還有深的立湯和森林裡的浴池"
+   ],
+   "name": "Kounoyu旅館（Ryokan Kono-Yu）",
+   "hcid": 628453,
+   "lat": 33.080634,
+   "lng": 131.137575,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/92379633.jpg?k=5da71e530f11f3a719122d375681518949ed63648a43d966cba519bd65ba4e40",
+   "photo_alt": "Kounoyu旅館客房旁木造露台上的私人溫泉",
+   "agoda": "https://www.agoda.com/ryokan-kounoyu/hotel/minamioguni-jp.html",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/62221476.jpg?k=1eb642ded753a7189e03726087a76fbc1762cc2f77f978a44075b07b2a000d82",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/104108758.jpg?k=e9df226fe4e0e4a366b8a04d36491b7b157b054676ff1c35fc0875f89ea61809",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/19560385.jpg?k=2b3039dc25148107c4736e08ece7e17f2fc06286e8fa5729403b4903272a59a1"
+   ],
+   "name_en": "Ryokan Kono-Yu"
+  },
+  {
+   "t": "p",
+   "text": "想要房內有溫泉，又不想付箱根的價格，可以看<strong>Kounoyu旅館</strong>。每間房都有浴池，而且是源泉放流。去黑川溫泉要搭巴士或開車，交通要留半天。"
+  },
+  {
+   "t": "hotel",
+   "badge": "US$500～799",
+   "booking": "yoshimatsu",
+   "price": "$$$$",
+   "rating": "9.7",
+   "highlight": "925則評論；工作人員和清潔9.9",
+   "area": "蘆之湖、箱根町附近",
+   "reasons": [
+    "兩人含晚餐和早餐US$504",
+    "京風會席料理送到房間",
+    "週六價格一樣"
+   ],
+   "name": "箱根 吉松",
+   "hcid": 345638,
+   "lat": 35.18975,
+   "lng": 139.02872,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/64124333.jpg?k=e8233818f86cb261cff80ee54886e981c0d1e1fac3bfa0eacb0be24d5e715437",
+   "photo_alt": "從箱根吉松的庭園遠望富士山",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/472333555.jpg?k=45c366adefafdb6c88923aea780a62507d5cf7ea01fffa85045e2adf53a402a5",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/581066047.jpg?k=7840e57c032f02a85112684cbd4d0fc2d51d8b8b5347a4d4b3e3c9a0b3ccea35",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/38704695.jpg?k=3455bdd60c4f8574dba295c17664ccea86e4869f1f575162a7de8b4ed95eef8e"
+   ],
+   "name_en": "Yoshimatsu"
+  },
+  {
+   "t": "p",
+   "text": "<strong>箱根 吉松</strong>在蘆之湖附近，住客評分9.7。晚餐送到房間，天氣好的話，從庭園看得到富士山。要注意的是17:00以前要辦理入住，也沒有素食料理。"
+  },
+  {
+   "t": "hotel",
+   "badge": "US$800以上",
+   "booking": "kinnotake-tonosawa",
+   "price": "$$$$",
+   "rating": "9.3",
+   "highlight": "257則評論；工作人員和舒適度9.6",
+   "area": "塔之澤，距離箱根湯本站約10分鐘",
+   "reasons": [
+    "兩人含晚餐和早餐US$1,001",
+    "每間房都有私人露天溫泉",
+    "限成人入住"
+   ],
+   "name": "金乃竹 塔之澤",
+   "hcid": 1048093,
+   "lat": 35.23384,
+   "lng": 139.08892,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/72490402.jpg?k=04fca4a34f385622f675e35ec149fa0e677857cc553e90eb77605bd2a30445dc",
+   "photo_alt": "金乃竹塔之澤面向竹林的私人露天浴池",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/494220347.jpg?k=f368b2f03fd1b560457cf0f6855b0b59ffaf8412f33db3817ad0933588d2c4c2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/494220352.jpg?k=e0c977af8e3d7ad09786f96e2e61d7c46895b9f38fcafb36cb26267e7b285e5d",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/48168892.jpg?k=82fde9d92825efc8bc522aba49e45e75499581aafb56c1651bd1a42356fe20d9"
+   ],
+   "name_en": "Kinnotake Tonosawa"
+  },
+  {
+   "t": "p",
+   "text": "<strong>金乃竹 塔之澤</strong>就是一晚US$1,000的樣子：竹林裡的寬敞客房，露台上有自己的露天溫泉，館內沒有小孩。適合整天待在旅館，不適合排滿景點的行程。"
+  },
+  {
+   "t": "map",
+   "name": "日本溫泉旅館",
+   "hotels": "all",
+   "lat": 34.6,
+   "lng": 135.5,
+   "zoom": "6",
+   "height": "480",
+   "lead": "5間旅館的位置。2間在東京附近的箱根，1間在高山，2間在九州的黑川溫泉："
+  },
+  {
+   "t": "h2",
+   "text": "怎麼訂比較省錢？"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>選平日。</strong>最簡單就能省下約16%。",
+    "<strong>先選地區。</strong>從東京出發，日光和草津比較便宜。日光有41間旅館，中位數只要US$216。",
+    "<strong>大部分行程住一晚就夠。</strong>15:00入住，泡兩次溫泉，隔天吃完早餐再出發。",
+    "<strong>訂最簡單的房型。</strong>晚餐和大浴場通常每位客人都一樣。",
+    "<strong>訂可以免費取消的方案。</strong>出發前幾週再查一次價格。"
+   ]
+  },
+  {
+   "t": "img",
+   "query": "ryokan cost futon",
+   "alt": "傳統旅館的榻榻米房間，鋪著兩床棉被",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Homeikan_Honkan_Ryokan_-_%E3%81%8B%E3%81%88%E3%81%A7%E5%B1%81.jpg/1920px-Homeikan_Honkan_Ryokan_-_%E3%81%8B%E3%81%88%E3%81%A7%E5%B1%81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Deborah Austin / CC BY 2.0 via Wikimedia Commons"
+  },
+  {
+   "t": "h2",
+   "text": "溫泉旅館值得這個價錢嗎？"
+  },
+  {
+   "t": "p",
+   "text": "把兩餐算進去就清楚了。假設兩個人住一般飯店US$120，吃一頓好的晚餐US$80，早餐US$30，加起來已經US$230。日光或高山的旅館差不多就是這個價錢，還可以泡溫泉。"
+  },
+  {
+   "t": "p",
+   "text": "我們認為，幾乎每個人都值得住一晚。但如果18:00以後才會到，可能吃不到已經付錢的晚餐；不喜歡吃魚或固定菜單的人，也不太划算。"
+  },
+  {
+   "t": "p",
+   "text": "還沒決定去哪裡？東京附近可以看<a href=\"https://japanstaypicks.com/zh-tw/luxury-ryokan-hakone/\">箱根高級旅館</a>，九州可以看<a href=\"https://japanstaypicks.com/zh-tw/beppu-or-yufuin/\">別府和由布院的比較</a>。慶祝特別的日子，可以看<a href=\"https://japanstaypicks.com/zh-tw/ryokan-for-honeymoon/\">蜜月旅館</a>。"
+  },
+  {
+   "t": "faq",
+   "title": "日本溫泉旅館價格常見問題",
+   "items": [
+    {
+     "q": "溫泉旅館一個人一晚多少錢？",
+     "a": "兩個人住一間，含晚餐和早餐，一個人大約US$160。我們查到的旅館，有一半落在一個人US$115～235之間。"
+    },
+    {
+     "q": "箱根的溫泉旅館多少錢？",
+     "a": "2027年3月的週二，70間旅館的中位數是兩人含兩餐US$399。最便宜US$83，最貴US$1,209。"
+    },
+    {
+     "q": "京都的旅館多少錢？",
+     "a": "兩人含兩餐的中位數是US$392。不含晚餐的話，很多不到US$200。4月上旬的櫻花季，京都貴了36%。"
+    },
+    {
+     "q": "最便宜的溫泉旅館大概多少？",
+     "a": "兩人含兩餐，最便宜的是日光和箱根的US$83。US$150以下，通常要共用廁所和浴室，或是住比較老的大型旅館。"
+    },
+    {
+     "q": "小孩要付全額嗎？",
+     "a": "每間旅館不一樣。很多旅館有兒童價，依年齡、餐點和是否需要棉被計算；有些沒有兒童價，也有些不接受小孩。搜尋時一定要輸入小孩的年齡。"
+    },
+    {
+     "q": "要多早訂？",
+     "a": "週六、櫻花季和黃金週，日期確定就先訂。以城崎溫泉為例，3月的週二有24間還有含兩餐的房間，5月2日只剩15間。"
+    },
+    {
+     "q": "從東京出發，哪裡的溫泉旅館比較便宜？",
+     "a": "日光最便宜，中位數US$216；草津溫泉US$241；熱海US$292；河口湖US$360；箱根US$399。箱根和熱海離東京近，交通時間短；日光和草津要坐比較久的車，但房價便宜很多。比較時記得把車資也算進去。"
+    },
+    {
+     "q": "含早餐、不含晚餐的方案好嗎？",
+     "a": "在京都、金澤這種餐廳多的城市很適合。你可以住傳統旅館、泡溫泉，晚上再出去吃自己想吃的。到了黑川溫泉這種小溫泉街，還是訂含晚餐的方案比較安心。"
+    },
+    {
+     "q": "這些價格會變嗎？",
+     "a": "會，每天都會變，匯率也有影響。我們的查詢日是2026年12月26日。這些數字適合用來比較地區和日期，訂房前請用自己的日期再查一次。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

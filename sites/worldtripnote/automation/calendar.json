@@ -9,6 +9,23 @@
  ],
  "queue": [
   {
+   "keyword": "cheap hotels in myeongdong",
+   "slug": "cheap-hotels-in-myeongdong",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "7 stays under about $100 with private bathroom, by walk to Myeongdong Station; research in builders/cheap-myeongdong/NOTES.md",
+   "volume": 0,
+   "kd": "0",
+   "status": "published",
+   "tier": "money",
+   "date": "2027-01-04",
+   "post_ids": [
+    1665,
+    1667,
+    1666
+   ]
+  },
+  {
    "keyword": "where to stay in busan",
    "slug": "where-to-stay-in-busan",
    "type": "hotel-list",

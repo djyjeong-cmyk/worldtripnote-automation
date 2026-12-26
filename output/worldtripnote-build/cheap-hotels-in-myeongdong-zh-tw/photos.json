@@ -1,0 +1,255 @@
+{
+ "hotel-soo-guest-house": {
+  "file": "cheap-hotels-in-myeongdong-zh-tw-hotel-soo-guest-house.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/511683782.jpg?k=630bb346075218cf58a8f50390a08c6cab3c45209b97bfc785e11252fd152e8b",
+  "alt": "Soo Guest House灰色寢具的雙人房",
+  "credit": "Photo: Soo Guest House",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-soo-guest-house-g1": {
+  "file": "cheap-hotels-in-myeongdong-zh-tw-hotel-soo-guest-house-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/511683781.jpg?k=0750a14fdd28c8423fbfa802aa68d98869535a5679d8703cd29a96e4d13993cc",
+  "alt": "Soo Guest House (1)",
+  "credit": "Photo: Soo Guest House",
+  "hotel": true
+ },
+ "hotel-soo-guest-house-g2": {
+  "file": "cheap-hotels-in-myeongdong-zh-tw-hotel-soo-guest-house-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/511683783.jpg?k=85b0c33d9ebde9284f4adfb373c6cd311ef65717bc51d7f24fade55c60559347",
+  "alt": "Soo Guest House (2)",
+  "credit": "Photo: Soo Guest House",
+  "hotel": true
+ },
+ "hotel-soo-guest-house-g3": {
+  "file": "cheap-hotels-in-myeongdong-zh-tw-hotel-soo-guest-house-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/511683803.jpg?k=e868520792d4bc2282f2ebc8692c977667d56623e5c4b0bb00fe23f06aef5067",
+  "alt": "Soo Guest House (3)",
+  "credit": "Photo: Soo Guest House",
+  "hotel": true
+ },
+ "hotel-dadu-house": {
+  "file": "cheap-hotels-in-myeongdong-zh-tw-hotel-dadu-house.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/632337620.jpg?k=96fe0f122303632755b0775eb42f3edeb827d21a4a77317714213ba7889503f6",
+  "alt": "DADU House深色木質床頭板的雙人房",
+  "credit": "Photo: DADU House",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-dadu-house-g1": {
+  "file": "cheap-hotels-in-myeongdong-zh-tw-hotel-dadu-house-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/632337738.jpg?k=dd6fc5bc5654603e4b5deab08c8e2e8725deacebc50eba06d8860f8cdcf8ed36",
+  "alt": "DADU House (1)",
+  "credit": "Photo: DADU House",
+  "hotel": true
+ },
+ "hotel-dadu-house-g2": {
+  "file": "cheap-hotels-in-myeongdong-zh-tw-hotel-dadu-house-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/632337749.jpg?k=46981ff33325f911e18aa29916d17926c27964c0cd03269d3f635ea891f4cff1",
+  "alt": "DADU House (2)",
+  "credit": "Photo: DADU House",
+  "hotel": true
+ },
+ "hotel-dadu-house-g3": {
+  "file": "cheap-hotels-in-myeongdong-zh-tw-hotel-dadu-house-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/632337675.jpg?k=d6edbf284125faa6276429320180bdaa0405d4807b99ee951c7eaec7dff644c1",
+  "alt": "DADU House (3)",
+  "credit": "Photo: DADU House",
+  "hotel": true
+ },
+ "hotel-daeyoung-seoul": {
+  "file": "cheap-hotels-in-myeongdong-zh-tw-hotel-daeyoung-seoul.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/453857046.jpg?k=023655c5543ee80bfef5532e435e7cb9d2bc4ceb6ba47f30f4deb905e6c0f16e",
+  "alt": "明洞大榮飯店木牆雙床房",
+  "credit": "Photo: 明洞大榮飯店（Daeyoung Hotel）",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-daeyoung-seoul-g1": {
+  "file": "cheap-hotels-in-myeongdong-zh-tw-hotel-daeyoung-seoul-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/453857045.jpg?k=240c283d97d16fab8ca877a1226f366e73f6d65fa3474b23f0e14dc9bc634a0a",
+  "alt": "明洞大榮飯店（Daeyoung Hotel） (1)",
+  "credit": "Photo: Daeyoung Hotel Myeongdong",
+  "hotel": true
+ },
+ "hotel-daeyoung-seoul-g2": {
+  "file": "cheap-hotels-in-myeongdong-zh-tw-hotel-daeyoung-seoul-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/454296826.jpg?k=ed7c24ec63bb7ccc34aeb1f080ca83f7e01c10e602174f83eb39ef4ce645781b",
+  "alt": "明洞大榮飯店（Daeyoung Hotel） (2)",
+  "credit": "Photo: Daeyoung Hotel Myeongdong",
+  "hotel": true
+ },
+ "hotel-daeyoung-seoul-g3": {
+  "file": "cheap-hotels-in-myeongdong-zh-tw-hotel-daeyoung-seoul-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/106313876.jpg?k=8fd9ee44918b775f8c631005366bcda9268d7e1e8a6e055eea9bdfd0b6c8402b",
+  "alt": "明洞大榮飯店（Daeyoung Hotel） (3)",
+  "credit": "Photo: Daeyoung Hotel Myeongdong",
+  "hotel": true
+ },
+ "hotel-mizo-seoulteugbyeolsi": {
+  "file": "cheap-hotels-in-myeongdong-zh-tw-hotel-mizo-seoulteugbyeolsi.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/516481288.jpg?k=65711b1a142aa5d218a288d76f2bb6abaa908ecafaa172126fac5458834285cf",
+  "alt": "Mizo Hotel掛著韓式畫作的雙人床",
+  "credit": "Photo: Mizo Hotel",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-mizo-seoulteugbyeolsi-g1": {
+  "file": "cheap-hotels-in-myeongdong-zh-tw-hotel-mizo-seoulteugbyeolsi-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/516482402.jpg?k=a6bd6fe7e4f9e9123c7ab2e9bac555e16c30238d185d442548da74dcc3e3bf8b",
+  "alt": "Mizo Hotel (1)",
+  "credit": "Photo: Mizo Hotel",
+  "hotel": true
+ },
+ "hotel-mizo-seoulteugbyeolsi-g2": {
+  "file": "cheap-hotels-in-myeongdong-zh-tw-hotel-mizo-seoulteugbyeolsi-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/516481425.jpg?k=0c201df6c3e22cbeeec508547ddd831c118370049475ec1f4466e50ad643ad96",
+  "alt": "Mizo Hotel (2)",
+  "credit": "Photo: Mizo Hotel",
+  "hotel": true
+ },
+ "hotel-mizo-seoulteugbyeolsi-g3": {
+  "file": "cheap-hotels-in-myeongdong-zh-tw-hotel-mizo-seoulteugbyeolsi-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/522841649.jpg?k=f4c201066531bf87551fd0a6ed1fba7f94c4aa047d65f87d56c0c00ecb731f09",
+  "alt": "Mizo Hotel (3)",
+  "credit": "Photo: Mizo Hotel",
+  "hotel": true
+ },
+ "hotel-slow-vibe-myeongdong": {
+  "file": "cheap-hotels-in-myeongdong-zh-tw-hotel-slow-vibe-myeongdong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/468224919.jpg?k=5d427cdf8661bb988577269c8f5e9d464185e731168d41ce60c649c32ede6e61",
+  "alt": "Slow Vibe明洞有黃色抱枕的明亮雙床房",
+  "credit": "Photo: Slow Vibe明洞",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-slow-vibe-myeongdong-g1": {
+  "file": "cheap-hotels-in-myeongdong-zh-tw-hotel-slow-vibe-myeongdong-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/468224882.jpg?k=aa4b9244c8065d7e38e40bcfdcbdea1424ca0c380d125638560d8445e35af529",
+  "alt": "Slow Vibe明洞 (1)",
+  "credit": "Photo: Slow Vibe Myeongdong",
+  "hotel": true
+ },
+ "hotel-slow-vibe-myeongdong-g2": {
+  "file": "cheap-hotels-in-myeongdong-zh-tw-hotel-slow-vibe-myeongdong-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/518084851.jpg?k=1c74a41b54e77dad726a5c044e9f551a725fb1ecc47d7160d360895c0abf5981",
+  "alt": "Slow Vibe明洞 (2)",
+  "credit": "Photo: Slow Vibe Myeongdong",
+  "hotel": true
+ },
+ "hotel-slow-vibe-myeongdong-g3": {
+  "file": "cheap-hotels-in-myeongdong-zh-tw-hotel-slow-vibe-myeongdong-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/468224909.jpg?k=2f4d76a22000b3242c3f40b4ae272c806af43fbdc7dddd514e63e3c8fc6c6b0f",
+  "alt": "Slow Vibe明洞 (3)",
+  "credit": "Photo: Slow Vibe Myeongdong",
+  "hotel": true
+ },
+ "hotel-seoul-tower": {
+  "file": "cheap-hotels-in-myeongdong-zh-tw-hotel-seoul-tower.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/487002884.jpg?k=9aaed147418ddd0c05d92d3fea324a5124be9c291e3f37b3058d5c9e8f2e7e68",
+  "alt": "Starria Hostel米色調的雙人房",
+  "credit": "Photo: Starria Hostel",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-seoul-tower-g1": {
+  "file": "cheap-hotels-in-myeongdong-zh-tw-hotel-seoul-tower-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/487001484.jpg?k=1416f6267ed7684be8cd61df2f38bf583d8fbac8dacc629c6206413ddbcde5f7",
+  "alt": "Starria Hostel (1)",
+  "credit": "Photo: Starria Hostel",
+  "hotel": true
+ },
+ "hotel-seoul-tower-g2": {
+  "file": "cheap-hotels-in-myeongdong-zh-tw-hotel-seoul-tower-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/486994242.jpg?k=e0653871a2c92754d53e4bf4b6f7bfeb6dc3bb59ac61a234230c69b1f87ca69e",
+  "alt": "Starria Hostel (2)",
+  "credit": "Photo: Starria Hostel",
+  "hotel": true
+ },
+ "hotel-seoul-tower-g3": {
+  "file": "cheap-hotels-in-myeongdong-zh-tw-hotel-seoul-tower-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/487000783.jpg?k=67c805c8cd556acc1bee411af2effdf8435d93af8bfd5a8a1e11c7b06ac5f29f",
+  "alt": "Starria Hostel (3)",
+  "credit": "Photo: Starria Hostel",
+  "hotel": true
+ },
+ "hotel-unit-m-hostel": {
+  "file": "cheap-hotels-in-myeongdong-zh-tw-hotel-unit-m-hostel.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/758883215.jpg?k=0869e09b73becf0448edf0fbeb56932ae8469067da6236ceff625fce5d60ad5f",
+  "alt": "Unit M Hostel有大窗戶的雙人房",
+  "credit": "Photo: Unit M Hostel",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-unit-m-hostel-g1": {
+  "file": "cheap-hotels-in-myeongdong-zh-tw-hotel-unit-m-hostel-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/769339436.jpg?k=3fa418a8cc3eeffd56b6e0f85aaf9b8469e3c2e6d43b099135ddd627462e2bfe",
+  "alt": "Unit M Hostel (1)",
+  "credit": "Photo: Unit M Hostel",
+  "hotel": true
+ },
+ "hotel-unit-m-hostel-g2": {
+  "file": "cheap-hotels-in-myeongdong-zh-tw-hotel-unit-m-hostel-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/939282185.jpg?k=f4e2d24a212f8ffd3faee646988a314248d7363a11389a29d53ae8376e1b0f24",
+  "alt": "Unit M Hostel (2)",
+  "credit": "Photo: Unit M Hostel",
+  "hotel": true
+ },
+ "hotel-unit-m-hostel-g3": {
+  "file": "cheap-hotels-in-myeongdong-zh-tw-hotel-unit-m-hostel-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/769336886.jpg?k=339d40718d5146dae241f6c27f91d8744a918216692aef44b51240eef3777646",
+  "alt": "Unit M Hostel (3)",
+  "credit": "Photo: Unit M Hostel",
+  "hotel": true
+ },
+ "featured": {
+  "file": "cheap-hotels-in-myeongdong-zh-tw-featured-468224919.webp",
+  "query": "",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/468224919.jpg?k=5d427cdf8661bb988577269c8f5e9d464185e731168d41ce60c649c32ede6e61",
+  "alt": "Slow Vibe明洞有黃色抱枕的明亮雙床房",
+  "credit": "Photo: Slow Vibe Myeongdong",
+  "source": "chosen",
+  "title": "Slow Vibe明洞有黃色抱枕的明亮雙床房",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

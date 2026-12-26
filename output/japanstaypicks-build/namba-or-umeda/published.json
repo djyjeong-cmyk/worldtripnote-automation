@@ -1,0 +1,155 @@
+{
+ "media": {
+  "hotel-cinqs": {
+   "id": 1033,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/namba-or-umeda-hotel-cinqs.webp",
+   "w": 2048,
+   "h": 1363
+  },
+  "hotel-cinqs-g1": {
+   "id": 1034,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/namba-or-umeda-hotel-cinqs-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-cinqs-g2": {
+   "id": 1035,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/namba-or-umeda-hotel-cinqs-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-cinqs-g3": {
+   "id": 1036,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/namba-or-umeda-hotel-cinqs-g3.webp",
+   "w": 900,
+   "h": 599
+  },
+  "hotel-centara-grand-osaka": {
+   "id": 1037,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/namba-or-umeda-hotel-centara-grand-osaka.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-centara-grand-osaka-g1": {
+   "id": 1038,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/namba-or-umeda-hotel-centara-grand-osaka-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-centara-grand-osaka-g2": {
+   "id": 1039,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/namba-or-umeda-hotel-centara-grand-osaka-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-centara-grand-osaka-g3": {
+   "id": 1040,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/namba-or-umeda-hotel-centara-grand-osaka-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-nisshin-namba-inn": {
+   "id": 1041,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/namba-or-umeda-hotel-nisshin-namba-inn.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-nisshin-namba-inn-g1": {
+   "id": 1042,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/namba-or-umeda-hotel-nisshin-namba-inn-g1.webp",
+   "w": 768,
+   "h": 768
+  },
+  "hotel-nisshin-namba-inn-g2": {
+   "id": 1043,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/namba-or-umeda-hotel-nisshin-namba-inn-g2.webp",
+   "w": 900,
+   "h": 674
+  },
+  "hotel-nisshin-namba-inn-g3": {
+   "id": 1044,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/namba-or-umeda-hotel-nisshin-namba-inn-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hankyu-respire-osaka": {
+   "id": 1045,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/namba-or-umeda-hotel-hankyu-respire-osaka.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-hankyu-respire-osaka-g1": {
+   "id": 1046,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/namba-or-umeda-hotel-hankyu-respire-osaka-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hankyu-respire-osaka-g2": {
+   "id": 1047,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/namba-or-umeda-hotel-hankyu-respire-osaka-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hankyu-respire-osaka-g3": {
+   "id": 1048,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/namba-or-umeda-hotel-hankyu-respire-osaka-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-hoteruban-ji-intanasiyonaru": {
+   "id": 1049,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/namba-or-umeda-hotel-hoteruban-ji-intanasiyonaru.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-hoteruban-ji-intanasiyonaru-g1": {
+   "id": 1050,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/namba-or-umeda-hotel-hoteruban-ji-intanasiyonaru-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hoteruban-ji-intanasiyonaru-g2": {
+   "id": 1051,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/namba-or-umeda-hotel-hoteruban-ji-intanasiyonaru-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hoteruban-ji-intanasiyonaru-g3": {
+   "id": 1052,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/namba-or-umeda-hotel-hoteruban-ji-intanasiyonaru-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-hotel-elcient-osaka": {
+   "id": 1053,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/namba-or-umeda-hotel-hotel-elcient-osaka.webp",
+   "w": 2000,
+   "h": 1500
+  },
+  "hotel-hotel-elcient-osaka-g1": {
+   "id": 1054,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/namba-or-umeda-hotel-hotel-elcient-osaka-g1.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-hotel-elcient-osaka-g2": {
+   "id": 1055,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/namba-or-umeda-hotel-hotel-elcient-osaka-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-hotel-elcient-osaka-g3": {
+   "id": 1056,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/namba-or-umeda-hotel-hotel-elcient-osaka-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "featured": {
+   "id": 1057,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/namba-or-umeda-featured-337222452.webp",
+   "w": 2400,
+   "h": 1600
+  }
+ },
+ "post_id": 1058
+}

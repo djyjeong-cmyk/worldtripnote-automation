@@ -1,0 +1,555 @@
+{
+ "site": "japanstaypicks",
+ "slug": "namba-or-umeda-zh-tw",
+ "title": "大阪住難波還是梅田？交通時間、同日房價比較與6間飯店推薦【2027】",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "osaka",
+ "keyword": "大阪 住 難波 梅田",
+ "checked": "2026-12-26",
+ "agoda_city": "osaka-jp",
+ "excerpt": "大阪住難波還是梅田？比較到機場、京都、環球影城的時間，以及同一天的實際房價，兩區各推薦3間飯店。",
+ "summary": [
+  "第一次來大阪，住難波：走路到道頓堀，機場電車直達。推薦CINQS Hotel（評分8.9），兩人US$102。",
+  "要去京都、神戶、姬路一日遊，住梅田。推薦阪急RESPIRE（評分8.6），兩人US$125。",
+  "兩區房價差不多，搭地鐵只要8分鐘。看你有幾天要去外地，就知道該住哪裡。"
+ ],
+ "cta": {
+  "label": "比較難波的飯店",
+  "search": "Namba, Osaka",
+  "button": "查看難波的飯店",
+  "note": "週六和4月初最貴，建議先訂可以取消的房間。"
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/337222452.jpg?k=56b0e1246649b14a006c4bd633af55aa473acbb9affbd732cdec424c2e151d58",
+  "alt": "從大阪阪急RESPIRE飯店房間看到的大阪夜景",
+  "credit": "Photo: Hotel Hankyu RESPIRE OSAKA"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>第一次來大阪，住難波：晚上走路就能到道頓堀，機場電車也直達。要去京都、神戶、姬路一日遊，住梅田比較方便。</strong>難波首選是CINQS Hotel（評分8.9），3月兩人US$102；梅田首選是大阪阪急RESPIRE飯店（Hotel Hankyu RESPIRE OSAKA）（評分8.6），US$125，機場巴士就停在大樓旁。"
+  },
+  {
+   "t": "p",
+   "text": "兩區搭地鐵只差8分鐘，所以選哪邊都不算選錯，房價也很接近。真正的差別在一天的最後：住難波，吃完晚餐走路就回飯店；住梅田，從京都回來一下車就快到了。下面整理了兩區各3間飯店的同日房價，還有決定住哪裡的關鍵：交通時間。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "我們怎麼選",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "沒時間看完？依預算推薦",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "難波：第一次來首選",
+     "hotel": "CINQS Hotel"
+    },
+    {
+     "icon": "💎",
+     "label": "難波：想住好一點",
+     "hotel": "大阪盛泰樂大飯店（Centara Grand Hotel Osaka）"
+    },
+    {
+     "icon": "💰",
+     "label": "難波：預算有限首選",
+     "hotel": "Nisshin Namba Inn（日新難波旅館）"
+    },
+    {
+     "icon": "🚄",
+     "label": "梅田：一日遊首選",
+     "hotel": "大阪阪急RESPIRE飯店（Hotel Hankyu RESPIRE OSAKA）"
+    },
+    {
+     "icon": "🛋️",
+     "label": "梅田：想住好一點",
+     "hotel": "阪急國際大飯店（Hotel Hankyu International）"
+    },
+    {
+     "icon": "♨️",
+     "label": "梅田：預算有限首選",
+     "hotel": "Hotel Elcient大阪梅田"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "還是不知道怎麼選？先算一日遊的天數",
+   "text": "沒有或只有一天：住難波。去京都、神戶、姬路兩天以上：住梅田。如果是去奈良，就住難波，因為電車從難波直達。"
+  },
+  {
+   "t": "h2",
+   "text": "大阪住難波還是梅田比較好？"
+  },
+  {
+   "t": "p",
+   "text": "美食、夜生活和第一次來，難波比較好。搭電車去外地、逛百貨公司、想要晚上安靜一點，梅田比較好。重點整理如下："
+  },
+  {
+   "t": "compare",
+   "title": "難波、梅田比一比",
+   "items": [
+    {
+     "name": "難波",
+     "label": "第一次來首選",
+     "specs": {
+      "氣氛": "霓虹招牌、街頭小吃，熱鬧到深夜",
+      "中價位飯店": "兩人約US$102",
+      "適合": "第一次來、美食、奈良、機場電車"
+     },
+     "pros": [
+      "走路到道頓堀和黑門市場",
+      "電車直達機場和奈良"
+     ],
+     "cons": [
+      "運河附近晚上又吵又擠",
+      "去京都要轉車"
+     ],
+     "button": "查看難波的飯店",
+     "search": "Namba, Osaka",
+     "best": true
+    },
+    {
+     "name": "梅田",
+     "label": "一日遊首選",
+     "specs": {
+      "氣氛": "辦公大樓、百貨公司、超大車站",
+      "中價位飯店": "兩人約US$125",
+      "適合": "京都、神戶、姬路、購物"
+     },
+     "pros": [
+      "搭JR到京都約29分鐘",
+      "離環球影城比較近"
+     ],
+     "cons": [
+      "車站很大，容易迷路",
+      "去道頓堀要搭地鐵"
+     ],
+     "button": "查看梅田的飯店",
+     "search": "Umeda, Osaka"
+    }
+   ]
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>第一次來大阪，住兩三晚：</strong>難波。想看的地方，出門就到。",
+    "<strong>把大阪當據點玩京都：</strong>梅田。每天早晚都少搭一段地鐵、少轉一次車。",
+    "<strong>帶小孩：</strong>要去環球影城就住梅田。需要兩張雙人床的房間，可以看難波的CINQS。",
+    "<strong>想玩到很晚：</strong>難波。地鐵末班車在午夜左右，搭計程車回梅田比地鐵貴很多。",
+    "<strong>搭很早的班機：</strong>難波，選靠近南海難波站的飯店。",
+    "<strong>隔天要搭新幹線：</strong>梅田，離新幹線停靠的新大阪站近很多。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "難波和梅田，哪裡的飯店比較便宜？"
+  },
+  {
+   "t": "p",
+   "text": "沒有哪一區一定比較便宜。3月的週二，三個價位都是難波便宜US$3到23；到了4月第一週，高價位反而是梅田便宜US$89。下表是2026年12月26日在Booking.com查到的兩位成人最低價，都是兩個人的總價："
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>飯店</th><th>3月9日（二）</th><th>3月13日（六）</th><th>4月6日（二）</th></tr></thead><tbody><tr><td><strong>平價，難波：</strong>Nisshin</td><td>US$49</td><td>客滿</td><td>US$49</td></tr><tr><td><strong>平價，梅田：</strong>Elcient</td><td>US$52</td><td>US$71</td><td>US$98</td></tr><tr><td><strong>中價位，難波：</strong>CINQS</td><td>US$102</td><td>US$144</td><td>US$160</td></tr><tr><td><strong>中價位，梅田：</strong>阪急RESPIRE</td><td>US$125</td><td>US$176</td><td>US$165</td></tr><tr><td><strong>高價位，難波：</strong>盛泰樂</td><td>US$168</td><td>US$232</td><td>US$279</td></tr><tr><td><strong>高價位，梅田：</strong>阪急國際大飯店</td><td>US$180</td><td>US$231</td><td>US$190</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "所以日期比地區更重要。週六大約貴三到四成，櫻花季還可能更貴。日期可以調整的話，把大阪排在平日，週末再去溫泉旅館或小城鎮，也可以反過來比較看看。"
+  },
+  {
+   "t": "p",
+   "text": "大阪還有住宿稅，每人每晚計算，通常在飯店付。每人房價5,000～14,999日圓收200日圓，15,000～19,999日圓收400日圓，20,000日圓以上收500日圓，不到5,000日圓不用付。"
+  },
+  {
+   "t": "h2",
+   "text": "6間飯店一覽"
+  },
+  {
+   "t": "p",
+   "text": "點飯店名稱，就能查看你日期的即時價格。"
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "難波和梅田",
+   "hotels": "all",
+   "lat": 34.684,
+   "lng": 135.4995,
+   "zoom": "13",
+   "height": "480",
+   "lead": "地圖上方是梅田，下方是難波，相距約4公里："
+  },
+  {
+   "t": "h2",
+   "text": "從機場、京都、環球影城過去要多久？"
+  },
+  {
+   "t": "p",
+   "text": "去機場和奈良，難波方便；去京都和環球影城，梅田方便。以下都是成人單程票價："
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>往返地點</th><th>難波</th><th>梅田（大阪站）</th></tr></thead><tbody><tr><td>關西機場，最便宜的電車</td><td>南海「空港急行」：約45～50分鐘，970日圓</td><td>JR「關空快速」：約65～70分鐘，1,210日圓</td></tr><tr><td>關西機場，最快的電車</td><td>南海「Rapi:t」：約40分鐘，1,490日圓</td><td>JR「Haruka」：約47分鐘，外國旅客單程優惠票1,900日圓</td></tr><tr><td>關西機場，搭巴士</td><td>有巴士到難波（OCAT）</td><td>約60分鐘，1,800日圓</td></tr><tr><td>京都</td><td>先搭地鐵到梅田，再轉電車</td><td>JR：約29分鐘，580日圓；阪急到京都河原町：約43分鐘，410日圓</td></tr><tr><td>奈良</td><td>近鐵：不到40分鐘，680日圓，不用轉車</td><td>搭JR，或到難波轉車</td></tr><tr><td>環球影城</td><td>400日圓，在西九條轉車</td><td>約14～18分鐘，200日圓</td></tr><tr><td>新大阪（新幹線）</td><td>約16分鐘，290日圓</td><td>同一條地鐵線，比難波近8分鐘</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "兩區之間搭紅色的御堂筋線，約8分鐘，240日圓。兩個方向的末班車都在剛過午夜的時候，如果要去另一區吃晚餐，先查好時間。"
+  },
+  {
+   "t": "p",
+   "text": "去京都時，可以看目的地選電車。JR停京都站，去伏見稻荷方便。阪急停京都河原町，走路就到祇園和錦市場，而且比較便宜。"
+  },
+  {
+   "t": "h2",
+   "text": "難波飯店推薦"
+  },
+  {
+   "t": "hotel",
+   "badge": "第一次來首選",
+   "booking": "cinqs",
+   "price": "$$",
+   "rating": "8.9",
+   "highlight": "942則評論；地點9.5、工作人員9.3",
+   "area": "走路約5分鐘到南海難波站",
+   "reasons": [
+    "走路約5分鐘就能搭機場電車",
+    "兩張雙人床的房間US$174起",
+    "自助早餐只要US$6",
+    "房間隔音，窗戶可以打開"
+   ],
+   "name": "CINQS Hotel",
+   "hcid": 13755508,
+   "lat": 34.66323,
+   "lng": 135.49933,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/669475617.jpg?k=fef36794513ff54960c0567d3ad56defe42de5b11708ceccf21eeadebd9885b5",
+   "photo_alt": "難波CINQS Hotel木質裝潢的明亮雙人房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/669475579.jpg?k=1d3eafc4fc3e461fb1414748322f4bd2a38c98e483bfc7e748501ec3a946e769",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/669475508.jpg?k=f068dfe024868bbe7eaff662bcd6f7b14eadb3aac62a9694dec8f33d8ea2cc73",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/669475547.jpg?k=d66ffbb1e92f130daf7531cc40aa257fd1b0e2c37ea9bbc83aaddea43ee35bd1"
+   ],
+   "name_en": "CINQS Hotel"
+  },
+  {
+   "t": "p",
+   "text": "CINQS Hotel的位置剛剛好：拖著行李離車站近，走路約10分鐘到道頓堀，又不在最吵的那幾條街上。建築很新，房間是白牆配深色木頭，浴室是獨立的淋浴間，不是常見的塑膠一體式衛浴。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客稱讚地點、床，還有以日本來說不算小的房間。早餐只要US$6，評價卻是「極佳」。標準雙人房的床是Full size，兩個人都高的話會有點窄。不提供嬰兒床和加床，4歲以上的小孩算成人價。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Standard Double」，19平方公尺，US$102。家庭或兩個朋友可以選「Superior Quadruple」，有兩張雙人床；US$174是兩位成人的價格，請輸入實際人數再看。3天前都能免費取消。"
+  },
+  {
+   "t": "take",
+   "text": "第一次來大阪，晚上想走路逛個夠，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "想住好一點首選",
+   "booking": "centara-grand-osaka",
+   "price": "$$$",
+   "rating": "9.1",
+   "highlight": "4,495則評論；舒適度9.6、清潔度9.5",
+   "area": "在難波Parks旁，走路約7分鐘到南海難波站",
+   "reasons": [
+    "房間較大，27平方公尺起",
+    "有市景、浴缸和獨立淋浴間",
+    "有Spa、健身房和露台",
+    "隔壁就是難波Parks購物中心"
+   ],
+   "name": "大阪盛泰樂大飯店（Centara Grand Hotel Osaka）",
+   "hcid": 9086692,
+   "lat": 34.65984,
+   "lng": 135.50177,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/858908926.jpg?k=7056109a82515ffc07c39cd7c02ab0caa94fc1c1ab5f3b050196b57dec42c8f2",
+   "photo_alt": "大阪盛泰樂大飯店床頭有松樹畫的雙床房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/546738352.jpg?k=2bf4954411a95a0c2ae5b36f0b2421ed99903f15411e378d2a98c9da63ac31b0",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/826890980.jpg?k=78ca6d49c97f662547cdb5ac79cc5036184e6f7ce14194589ed860b0cf478ff6",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/790575822.jpg?k=7c45236de24b7a1ead1b3f2f3669336a3ddbefc82b0994095e9bbdd4d19f18ab"
+   ],
+   "name_en": "Centara Grand Hotel Osaka"
+  },
+  {
+   "t": "p",
+   "text": "想在大阪南區住得舒服，就看盛泰樂。這是泰國集團經營的高樓飯店，旁邊就是屋頂有花園的購物中心「難波Parks」。離運河的人潮有一點距離，但走路去吃晚餐也不遠。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客說住起來比價格更像豪華飯店，很多人都提到景觀。早餐每人US$32，訂房前先和含早餐的方案比較一下。4月第一週漲到US$279，而且那個方案不能取消。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>標準樓層的「Deluxe Twin」或「Deluxe King」，我們查的平日都是US$168。「Corner King」有40平方公尺，US$207。晚上喜歡喝一杯的話，可以看俱樂部樓層，有住客說貴賓廳值得多付錢。"
+  },
+  {
+   "t": "take",
+   "text": "慶祝紀念日，或回國前最後一晚想住好一點，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "預算有限首選",
+   "booking": "nisshin-namba-inn",
+   "price": "$",
+   "rating": "8.8",
+   "highlight": "962則評論；工作人員9.6、CP值9.2",
+   "area": "走路5分鐘到大國町站，約15分鐘到難波",
+   "reasons": [
+    "兩人US$49，含簡單早餐",
+    "小廚房有微波爐和冰箱",
+    "館內有投幣式洗衣機",
+    "前一天都能免費取消"
+   ],
+   "name": "Nisshin Namba Inn（日新難波旅館）",
+   "hcid": 365194,
+   "lat": 34.65966,
+   "lng": 135.49708,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/70980810.jpg?k=72057383c6c8b35b8895808ea302f44b4abcf1eba1e1736bbb093b9ed5b136c7",
+   "photo_alt": "Nisshin Namba Inn暖色燈光的雙人房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/242268845.jpg?k=63146ffc9d58d3a1eb6fc60c792bbbaa283207ece00356283f6f58f172be4af9",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/242264378.jpg?k=bf7bb92102278ee2e4f136ff2efd8af9f3d43fb6acba36d443f54b8ea29fdede",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/242262074.jpg?k=590e4916e47f90e9aef2390d61b1a5ef49c8c5d3033300feee1a53b745892597"
+   ],
+   "agoda": "nissin-namba-inn",
+   "name_en": "Nisshin Namba Inn"
+  },
+  {
+   "t": "p",
+   "text": "Nisshin是一間比較舊、很簡單的飯店，靠的是人情味。工作人員評分9.6，是這6間裡最高的。早餐在大廳吃，有麵包、果汁和咖啡，已經包含在房價裡。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客說房間乾淨，以這個價格來說很大。代價是距離：走路到難波約15分鐘，到道頓堀20～25分鐘。最近的大國町站，搭同一條紅色地鐵線往北一站就是難波。家具和浴室看得出年紀，而且不接待小孩。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Double Room with Small Double Bed」，17平方公尺，US$49。我們查的3月週六已經沒有雙人房，請早點訂。"
+  },
+  {
+   "t": "take",
+   "text": "想把錢花在美食上，不是花在房間上，就訂這間。"
+  },
+  {
+   "t": "h2",
+   "text": "梅田飯店推薦"
+  },
+  {
+   "t": "hotel",
+   "badge": "一日遊首選",
+   "booking": "hankyu-respire-osaka",
+   "price": "$$",
+   "rating": "8.6",
+   "highlight": "9,088則評論；地點9.5、舒適度9.0",
+   "area": "Yodobashi Camera樓上，走路約5分鐘到大阪站",
+   "reasons": [
+    "機場巴士直接停在大樓",
+    "樓下就有商店和餐廳",
+    "很多房間有高樓市景",
+    "每層樓都有冰塊和飲水機"
+   ],
+   "name": "大阪阪急RESPIRE飯店（Hotel Hankyu RESPIRE OSAKA）",
+   "hcid": 4842491,
+   "lat": 34.70497,
+   "lng": 135.49635,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/699519037.jpg?k=defc88d66ffd8f42c899b66982faf01f6f80fca211adc104a75af9699e7cafb9",
+   "photo_alt": "梅田阪急RESPIRE飯店有大窗戶的雙人房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/337222452.jpg?k=56b0e1246649b14a006c4bd633af55aa473acbb9affbd732cdec424c2e151d58",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/337223837.jpg?k=4febafe3b80f90963caf77faa7ef7ada076d772f01163ee5b57259973beaa7bd",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/233450937.jpg?k=0a7caa59b6c4a9cccddd49ec9a20f764d6b152a9311170b757643fbcb076b989"
+   ],
+   "name_en": "Hotel Hankyu RESPIRE OSAKA"
+  },
+  {
+   "t": "p",
+   "text": "阪急RESPIRE在Yodobashi Camera大樓上面，對面就是大阪站北側。行程裡電車很多的話，很難找到更方便的位置。JR、阪急、地鐵都在幾分鐘內，下雨天樓下就能逛街吃飯。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>九千多則評論平均8.6分，大家最喜歡地點，也有人說飯店雖然很大，卻不覺得擠。CP值8.3，是各項裡最低的。機場巴士在這裡只能下車，回程要到附近的阪急三番街站牌搭。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>24～29樓的雙人房，US$125，有市景，而且我們查的那天比低樓層還便宜US$2。「Standard Twin」US$141，兩張床、25平方公尺，可以攤開兩個行李箱。前一天都能免費取消。"
+  },
+  {
+   "t": "take",
+   "text": "白天都要去京都、神戶或姬路，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "想住好一點首選",
+   "booking": "hoteruban-ji-intanasiyonaru",
+   "price": "$$$",
+   "rating": "9.1",
+   "highlight": "1,780則評論；工作人員9.5、舒適度9.5",
+   "area": "走路3分鐘到阪急大阪梅田站，約10分鐘到JR大阪站",
+   "reasons": [
+    "US$180就有40平方公尺以上",
+    "高樓層，市景開闊",
+    "大理石浴室，有浴缸",
+    "走路3分鐘搭往京都的阪急"
+   ],
+   "name": "阪急國際大飯店（Hotel Hankyu International）",
+   "hcid": 10482574,
+   "lat": 34.70851,
+   "lng": 135.4986,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/492695705.jpg?k=7a710c2278a61ddc98c269028fc75ca43d2877fce95ec2e72af3cc1aa0e3f3d9",
+   "photo_alt": "梅田阪急國際大飯店有扶手椅的寬敞房間",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/562706713.jpg?k=cbc0fba8cd0b8dc6b65d3fc47f042a27047b456622ff6547e4425f23e657f32a",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/492695891.jpg?k=34ff9971bb5323978689bbefbce0ebac0a7b8718755ec4b650f17bbe99d29602",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/479132192.jpg?k=4faf018d2fbf1eab370741a832e1e4ec38083170d4964d0cd52a56accade0aef"
+   ],
+   "name_en": "Hotel Hankyu International"
+  },
+  {
+   "t": "p",
+   "text": "受夠了日本的小房間，就看阪急國際大飯店。US$180就有約40平方公尺，是這篇文章裡多數房間的兩倍，窗邊有扶手椅，浴室是大理石。風格走古典路線，不是新潮的設計飯店。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客最先稱讚的是服務，還有人說這是整趟旅行最好的飯店。早餐US$26。走路到JR大阪站約10分鐘，拖著大行李會覺得更遠。想游泳的話請先問清楚：有訂房網站寫泳池屬於合作的健身俱樂部，要另外付費。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>有King size床的「Deluxe Double」，或有兩張雙人床、42平方公尺的「Superior Twin」，都是US$180。4月最便宜的房間只有26平方公尺，訂房時請確認大小。7歲以上的小孩算成人價。"
+  },
+  {
+   "t": "take",
+   "text": "重視空間和服務就訂這間，4月更是高價位裡最划算的。"
+  },
+  {
+   "t": "hotel",
+   "badge": "預算有限首選",
+   "booking": "hotel-elcient-osaka",
+   "price": "$",
+   "rating": "8.8",
+   "highlight": "5,303則評論；設施9.2、清潔度9.2",
+   "area": "走路約12分鐘到JR大阪站",
+   "reasons": [
+    "有大浴場和三溫暖",
+    "貴賓廳有免費飲料和點心",
+    "館內有投幣式洗衣機",
+    "兩人US$52起"
+   ],
+   "name": "Hotel Elcient大阪梅田",
+   "hcid": 6154799,
+   "lat": 34.69827,
+   "lng": 135.50286,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/642437529.jpg?k=f356d4940a74b35261363a1ebbe7059827fed8cecc97945fbb2fe891a21246f4",
+   "photo_alt": "Hotel Elcient大阪梅田有市景的雙人房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/262422819.jpg?k=ddde62ccd8b38dd5ad19cd62c26571f6c55c663680b1004db2da74780f5d6168",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/711512350.jpg?k=3661b446a37a4239a1b29c49040c9634f49bcaad2614133c86d17e04bbba5f70",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/642437552.jpg?k=0cb3a825c7a30eb565dd37d85458984935b250225e3987cf2c746406e46c32ed"
+   ],
+   "agoda": "hotel-elcient-osaka",
+   "name_en": "Hotel Elcient Osaka Umeda"
+  },
+  {
+   "t": "p",
+   "text": "Elcient用平價給你很多東西。從京都走了一天回來，可以先泡大浴場、進三溫暖，再到貴賓廳喝一杯、吃點心。飯店在大車站區的東南邊。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客沒想到會包含這麼多，還有人說比四星級更好。地點8.4分，是這裡最低的，因為走路到JR站約12分鐘。日本的大浴場不能穿泳衣，很多飯店也不接受刺青，有刺青的話請先問。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>建議選名稱有「with Lounge Access」的「Standard Double」，US$67。US$52的房間床一樣，但沒有每日清潔，名稱裡也沒寫含貴賓廳。需要兩張床，含貴賓廳的「Standard Twin」是US$81。"
+  },
+  {
+   "t": "take",
+   "text": "走了一天，想泡湯再喝杯免費飲料，就訂這間。"
+  },
+  {
+   "t": "h2",
+   "text": "難波和梅田，要不要各住幾晚？"
+  },
+  {
+   "t": "p",
+   "text": "住不到五晚的話，不用。兩區只差8分鐘，換飯店會用掉半天，卻省不了多少時間。比較好的做法是在大阪選一區住，把多的一晚留給不同的地方："
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>住一晚溫泉：</strong>我們比較了<a href=\"https://japanstaypicks.com/zh-tw/ryokan-with-private-onsen-near-osaka/\">大阪近郊附私人溫泉的旅館</a>，多數在有馬溫泉。",
+    "<strong>在市區，房間裡就有浴池：</strong>請看<a href=\"https://japanstaypicks.com/zh-tw/osaka-hotel-with-private-onsen/\">大阪私人溫泉飯店</a>，了解哪幾間是真正的溫泉。",
+    "<strong>住一晚京都：</strong>京都要玩兩天的話，建議住一晚。可以參考<a href=\"https://japanstaypicks.com/zh-tw/kyoto-ryokan-with-private-onsen/\">京都7間附私人浴池的旅館</a>。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "兩區都客滿的話，就看中間。心齋橋和本町在同一條紅色地鐵線上，到兩邊都只要幾分鐘，商務飯店的價格也常常比較划算。"
+  },
+  {
+   "t": "faq",
+   "title": "大阪住難波還是梅田：常見問題",
+   "items": [
+    {
+     "q": "大阪住難波好，還是梅田好？",
+     "a": "第一次來、想吃美食和逛夜晚的街，住難波。要去京都、神戶、姬路或環球影城，住梅田。兩區搭地鐵約8分鐘。"
+    },
+    {
+     "q": "難波和梅田，哪裡離道頓堀比較近？",
+     "a": "難波。從車站走路約5～10分鐘就到道頓堀。從梅田要先搭御堂筋線到難波，約8分鐘，再走過去。"
+    },
+    {
+     "q": "去關西機場，住難波還是梅田方便？",
+     "a": "難波比較便宜，南海空港急行970日圓，約45～50分鐘。從梅田搭JR關空快速約65～70分鐘，1,210日圓；機場巴士約60分鐘，1,800日圓。"
+    },
+    {
+     "q": "去京都一日遊，住哪裡方便？",
+     "a": "梅田。從大阪站搭JR約29分鐘到京都站。從難波要先搭地鐵到梅田再轉車，建議抓一小時。"
+    },
+    {
+     "q": "難波晚上安全嗎？",
+     "a": "對多數旅客來說沒問題。運河附近到很晚都很多人，也可能遇到拉客的店員，不用理會，繼續走就好。想安靜一點，可以選南海難波站南邊的飯店。"
+    },
+    {
+     "q": "帶小孩住哪一區比較好？",
+     "a": "要去環球影城就住梅田，車程約14～18分鐘。難波的CINQS有兩張雙人床的房間。Nisshin Namba Inn不接待小孩，請避開。"
+    },
+    {
+     "q": "大阪要住幾晚？",
+     "a": "道頓堀、大阪城加上美食，兩晚就夠。要去環球影城多加一晚，京都或奈良每安排一天一日遊，再各加一晚。"
+    },
+    {
+     "q": "心齋橋和難波是同一個地方嗎？",
+     "a": "不是，但就在隔壁。心齋橋在難波北邊一站，兩區之間有整條有屋頂的商店街，可以邊逛邊走。難波客滿時是很好的選擇。"
+    },
+    {
+     "q": "行李很大，住哪間最方便？",
+     "a": "梅田的阪急RESPIRE，從關西機場搭巴士可以直接在大樓下車。難波則是CINQS，從南海難波站走路約5分鐘。"
+    },
+    {
+     "q": "大阪什麼時候的飯店最貴？",
+     "a": "週六和3月底到4月初的櫻花季。以盛泰樂來說，3月平日US$168，4月第一週就漲到US$279。日期不能改的話，早點訂可以免費取消的房間，之後看到更低的價格再換。"
+    },
+    {
+     "q": "要買交通票券嗎？",
+     "a": "先算單程票價再決定。難波到梅田只要240日圓，梅田到京都搭阪急410日圓，一天只搭兩三趟的話，用IC卡刷就好，通常不需要另外買一日券。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "zh-tw",
+ "translation_of": "namba-or-umeda",
+ "year": 2026
+}

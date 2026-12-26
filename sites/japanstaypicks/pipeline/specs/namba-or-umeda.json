@@ -1,0 +1,534 @@
+{
+ "site": "japanstaypicks",
+ "slug": "namba-or-umeda",
+ "title": "Namba or Umeda? Where to Stay in Osaka, with 6 Hotels (2027)",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "osaka",
+ "keyword": "namba or umeda",
+ "checked": "2026-12-26",
+ "agoda_city": "osaka-jp",
+ "excerpt": "Namba or Umeda? Same-date hotel prices, train times to the airport, Kyoto and Universal Studios, and three hotels to book in each area.",
+ "summary": [
+  "Namba is best for a first trip: walk to Dotonbori, direct airport train. Book CINQS Hotel (8.9), $102 for two.",
+  "Umeda is best for day trips to Kyoto, Kobe and Himeji. Book Hotel Hankyu RESPIRE OSAKA (8.6), $125 for two.",
+  "Prices are close, and the subway between them takes 8 minutes. Choose by your day trips."
+ ],
+ "cta": {
+  "label": "Compare hotels in Namba",
+  "search": "Namba, Osaka",
+  "button": "See hotels in Namba",
+  "note": "Saturdays and early April cost the most, so book a room you can cancel."
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/337222452.jpg?k=56b0e1246649b14a006c4bd633af55aa473acbb9affbd732cdec424c2e151d58",
+  "alt": "A room with Osaka city lights at night at Hotel Hankyu RESPIRE OSAKA",
+  "credit": "Photo: Hotel Hankyu RESPIRE OSAKA"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>Stay in Namba for a first trip to Osaka. You can walk to Dotonbori at night, and the airport train ends there. Stay in Umeda if you plan day trips to Kyoto, Kobe or Himeji.</strong> Our first pick in Namba is CINQS Hotel (8.9), $102 for two in March. In Umeda it is Hotel Hankyu RESPIRE OSAKA (8.6), $125, where the airport bus stops at the building."
+  },
+  {
+   "t": "p",
+   "text": "The two areas are only 8 minutes apart on the subway, so neither one is a mistake. Prices are close too. What changes is the end of your day: in Namba you walk home from dinner, and in Umeda you step off the Kyoto train and are almost at your hotel. Below you will find same-date prices for three hotels in each area, and the travel times that should decide it."
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "How we chose",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "Short on time? Our pick at each price",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "Best in Namba for a first trip",
+     "hotel": "CINQS Hotel"
+    },
+    {
+     "icon": "💎",
+     "label": "Best splurge in Namba",
+     "hotel": "Centara Grand Hotel Osaka"
+    },
+    {
+     "icon": "💰",
+     "label": "Best on a budget in Namba",
+     "hotel": "Nisshin Namba Inn"
+    },
+    {
+     "icon": "🚄",
+     "label": "Best in Umeda for day trips",
+     "hotel": "Hotel Hankyu RESPIRE OSAKA"
+    },
+    {
+     "icon": "🛋️",
+     "label": "Best splurge in Umeda",
+     "hotel": "Hotel Hankyu International"
+    },
+    {
+     "icon": "♨️",
+     "label": "Best on a budget in Umeda",
+     "hotel": "Hotel Elcient Osaka Umeda"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "Still not sure? Count your day trips",
+   "text": "None or one: stay in Namba. Two or more to Kyoto, Kobe or Himeji: stay in Umeda. If your day trip is Nara, stay in Namba, because that train starts there."
+  },
+  {
+   "t": "h2",
+   "text": "Namba or Umeda: which area is better?"
+  },
+  {
+   "t": "p",
+   "text": "Namba is better for food, nightlife and a first visit. Umeda is better for trains, shopping in big department stores and quieter evenings. Here is the short version:"
+  },
+  {
+   "t": "compare",
+   "title": "Namba or Umeda at a glance",
+   "items": [
+    {
+     "name": "Namba",
+     "label": "Best for a first trip",
+     "search": "Namba, Osaka",
+     "best": true,
+     "specs": {
+      "Feels like": "Neon signs, street food, crowds until late",
+      "Mid-range hotel": "About $102 for two",
+      "Best for": "First visit, food, Nara, airport train"
+     },
+     "pros": [
+      "Walk to Dotonbori and Kuromon Market",
+      "Direct trains to the airport and Nara"
+     ],
+     "cons": [
+      "Loud and busy at night near the canal",
+      "You change trains for Kyoto"
+     ],
+     "button": "See hotels in Namba"
+    },
+    {
+     "name": "Umeda",
+     "label": "Best for day trips",
+     "search": "Umeda, Osaka",
+     "specs": {
+      "Feels like": "Office towers, department stores, a huge station",
+      "Mid-range hotel": "About $125 for two",
+      "Best for": "Kyoto, Kobe, Himeji, shopping"
+     },
+     "pros": [
+      "Kyoto in about 29 minutes by JR",
+      "Universal Studios is closer"
+     ],
+     "cons": [
+      "The station is easy to get lost in",
+      "Dotonbori is a subway ride away"
+     ],
+     "button": "See hotels in Umeda"
+    }
+   ]
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Your first time in Osaka, two or three nights:</strong> Namba. The places you came to see are outside the door.",
+    "<strong>Osaka as a base for Kyoto:</strong> Umeda. You save a subway ride and a change every morning and every evening.",
+    "<strong>With children:</strong> Umeda for Universal Studios. For a room with two double beds, look at CINQS in Namba.",
+    "<strong>Late nights:</strong> Namba. The last subway leaves around midnight, and a taxi back to Umeda costs much more than the train.",
+    "<strong>A very early flight:</strong> Namba, near the Nankai station.",
+    "<strong>One night before the Shinkansen:</strong> Umeda. It is much closer to Shin-Osaka, where the bullet trains stop."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Is Namba or Umeda cheaper for hotels?"
+  },
+  {
+   "t": "p",
+   "text": "Neither is clearly cheaper. On a Tuesday in March, Namba was $3 to $23 cheaper in every pair. In the first week of April, Umeda won the high-end pair by $89. These are the lowest Booking.com prices for two adults, checked on December 26, 2026:"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Hotel</th><th>Tue, Mar 9</th><th>Sat, Mar 13</th><th>Tue, Apr 6</th></tr></thead><tbody><tr><td><strong>Budget, Namba:</strong> Nisshin</td><td>$49</td><td>Sold out</td><td>$49</td></tr><tr><td><strong>Budget, Umeda:</strong> Elcient</td><td>$52</td><td>$71</td><td>$98</td></tr><tr><td><strong>Mid-range, Namba:</strong> CINQS</td><td>$102</td><td>$144</td><td>$160</td></tr><tr><td><strong>Mid-range, Umeda:</strong> RESPIRE</td><td>$125</td><td>$176</td><td>$165</td></tr><tr><td><strong>Splurge, Namba:</strong> Centara</td><td>$168</td><td>$232</td><td>$279</td></tr><tr><td><strong>Splurge, Umeda:</strong> Hankyu International</td><td>$180</td><td>$231</td><td>$190</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "So the date matters more than the area. A Saturday adds about 30% to 40%, and the cherry blossom weeks can add more. If your dates are flexible, put Osaka on weekdays and move your ryokan night or a smaller town to another part of the week."
+  },
+  {
+   "t": "p",
+   "text": "Osaka also charges a hotel tax for each person and night, and you usually pay it at the hotel. It is 200 yen if the room costs 5,000 to 14,999 yen per person, 400 yen up to 19,999 yen, and 500 yen from 20,000 yen. Cheaper stays pay nothing."
+  },
+  {
+   "t": "h2",
+   "text": "All six hotels at a glance"
+  },
+  {
+   "t": "p",
+   "text": "Tap a name to see the live price for your dates."
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "Namba and Umeda",
+   "hotels": "all",
+   "lat": 34.684,
+   "lng": 135.4995,
+   "zoom": "13",
+   "height": "480",
+   "lead": "Umeda is at the top of the map and Namba at the bottom, about 4 kilometers apart:"
+  },
+  {
+   "t": "h2",
+   "text": "How long does it take from the airport, Kyoto and Universal Studios?"
+  },
+  {
+   "t": "p",
+   "text": "Namba wins for the airport and Nara. Umeda wins for Kyoto and Universal Studios. All fares are for one adult, one way:"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>To or from</th><th>Namba</th><th>Umeda (Osaka Station)</th></tr></thead><tbody><tr><td>Kansai Airport, cheapest train</td><td>Nankai Airport Express: about 45 to 50 min, 970 yen</td><td>JR Kansai Airport Rapid: about 65 to 70 min, 1,210 yen</td></tr><tr><td>Kansai Airport, fastest train</td><td>Rapi:t: about 40 min, 1,490 yen</td><td>JR Haruka: about 47 min; 1,900 yen with the one-way ticket for visitors</td></tr><tr><td>Kansai Airport by bus</td><td>Bus to Namba (OCAT)</td><td>About 60 min, 1,800 yen</td></tr><tr><td>Kyoto</td><td>Subway to Umeda first, then the train</td><td>JR: about 29 min, 580 yen. Hankyu to Kawaramachi: about 43 min, 410 yen</td></tr><tr><td>Nara</td><td>Kintetsu: under 40 min, 680 yen, no change</td><td>JR, or change in Namba</td></tr><tr><td>Universal Studios Japan</td><td>400 yen, change at Nishikujo</td><td>About 14 to 18 min, 200 yen</td></tr><tr><td>Shin-Osaka (Shinkansen)</td><td>About 16 min, 290 yen</td><td>On the same subway line, 8 min closer</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "Between the two areas, take the red Midosuji Line: about 8 minutes, 240 yen. In both directions, the last trains leave shortly after midnight, so check the time before a late dinner on the other side of town."
+  },
+  {
+   "t": "p",
+   "text": "One tip for Kyoto: choose your train by where you are going. JR stops at Kyoto Station, which is good for Fushimi Inari. Hankyu stops at Kawaramachi, a short walk from Gion and Nishiki Market, and it is cheaper."
+  },
+  {
+   "t": "h2",
+   "text": "Best hotels in Namba"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best for a first trip",
+   "booking": "cinqs",
+   "price": "$$",
+   "rating": "8.9",
+   "highlight": "942 reviews; location 9.5, staff 9.3",
+   "area": "About 5 min walk to Nankai Namba Station",
+   "reasons": [
+    "Airport train is about 5 minutes away on foot",
+    "Rooms with two double beds from $174",
+    "Buffet breakfast for only $6",
+    "Soundproof rooms with windows that open"
+   ],
+   "name": "CINQS Hotel",
+   "hcid": 13755508,
+   "lat": 34.66323,
+   "lng": 135.49933,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/669475617.jpg?k=fef36794513ff54960c0567d3ad56defe42de5b11708ceccf21eeadebd9885b5",
+   "photo_alt": "A bright double room with wood details at CINQS Hotel in Namba",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/669475579.jpg?k=1d3eafc4fc3e461fb1414748322f4bd2a38c98e483bfc7e748501ec3a946e769",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/669475508.jpg?k=f068dfe024868bbe7eaff662bcd6f7b14eadb3aac62a9694dec8f33d8ea2cc73",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/669475547.jpg?k=d66ffbb1e92f130daf7531cc40aa257fd1b0e2c37ea9bbc83aaddea43ee35bd1"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "CINQS puts you in the right spot: close to the station with your bags, and about 10 minutes from Dotonbori on foot, but not on the noisy streets themselves. The building is quite new. Rooms have white walls, dark wood and a real shower room instead of the usual plastic bathroom."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests praise the location, the beds and the size of the rooms for Japan. Breakfast costs just $6 and is rated excellent. The bed in the standard double is a full bed, so it is a little narrow for two tall people, and there are no cribs or extra beds. Children aged 4 and older pay as adults."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the Standard Double, 19 square meters, $102. For a family or two friends, the Superior Quadruple has two full beds. It was $174 for two adults, so enter your real group size to see your price. You can cancel for free until three days before."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if this is your first time in Osaka and you want to walk everywhere at night."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best splurge",
+   "booking": "centara-grand-osaka",
+   "price": "$$$",
+   "rating": "9.1",
+   "highlight": "4,495 reviews; comfort 9.6, cleanliness 9.5",
+   "area": "Next to Namba Parks, about 7 min walk to Nankai Namba Station",
+   "reasons": [
+    "Larger rooms: 27 square meters or more",
+    "City views, bathtub and separate shower",
+    "Spa, gym and terrace",
+    "Next to the Namba Parks shopping center"
+   ],
+   "name": "Centara Grand Hotel Osaka",
+   "hcid": 9086692,
+   "lat": 34.65984,
+   "lng": 135.50177,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/858908926.jpg?k=7056109a82515ffc07c39cd7c02ab0caa94fc1c1ab5f3b050196b57dec42c8f2",
+   "photo_alt": "A twin room with a pine painting above the beds at Centara Grand Hotel Osaka",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/546738352.jpg?k=2bf4954411a95a0c2ae5b36f0b2421ed99903f15411e378d2a98c9da63ac31b0",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/826890980.jpg?k=78ca6d49c97f662547cdb5ac79cc5036184e6f7ce14194589ed860b0cf478ff6",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/790575822.jpg?k=7c45236de24b7a1ead1b3f2f3669336a3ddbefc82b0994095e9bbdd4d19f18ab"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "This is the comfortable choice in the south of the city. The Centara is a tall Thai-run hotel beside Namba Parks, a shopping center with a garden on its roofs. You are away from the canal crowds, but still close enough to walk there for dinner."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests say it feels more like a luxury hotel than the price suggests, and many talk about the view. Breakfast costs $32 per person, so compare the rate with breakfast before you book. In the first week of April the price jumped to $279, and that offer could not be canceled."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the Deluxe Twin or King on a standard floor, both $168 on our weekday. The Corner King has 40 square meters for $207. If you like a drink in the evening, look at the club rooms: guests say the lounge is worth the extra money."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for an anniversary or a comfortable last night near the airport train."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best on a budget",
+   "booking": "nisshin-namba-inn",
+   "price": "$",
+   "rating": "8.8",
+   "highlight": "962 reviews; staff 9.6, value 9.2",
+   "area": "5 min walk to Daikokucho Station, about 15 min to Namba",
+   "reasons": [
+    "$49 for two, with a simple breakfast",
+    "Small kitchen with a microwave and fridge",
+    "Coin laundry in the building",
+    "Free cancellation until the day before"
+   ],
+   "name": "Nisshin Namba Inn",
+   "hcid": 365194,
+   "lat": 34.65966,
+   "lng": 135.49708,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/70980810.jpg?k=72057383c6c8b35b8895808ea302f44b4abcf1eba1e1736bbb093b9ed5b136c7",
+   "photo_alt": "A double room in warm light at Nisshin Namba Inn",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/242268845.jpg?k=63146ffc9d58d3a1eb6fc60c792bbbaa283207ece00356283f6f58f172be4af9",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/242264378.jpg?k=bf7bb92102278ee2e4f136ff2efd8af9f3d43fb6acba36d443f54b8ea29fdede",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/242262074.jpg?k=590e4916e47f90e9aef2390d61b1a5ef49c8c5d3033300feee1a53b745892597"
+   ],
+   "agoda": "nissin-namba-inn"
+  },
+  {
+   "t": "p",
+   "text": "Nisshin is an older, simple hotel that wins people over with kindness. The staff score 9.6, the highest of all six hotels here. Breakfast is bread, pastries, juice and coffee in the lobby, and it is included."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests call the rooms clean and large for the price. You pay with distance: it is about 15 minutes on foot to Namba and 20 to 25 to Dotonbori. The nearest subway station, Daikokucho, is one stop south of Namba on the same red line. The furniture and bathrooms look dated, and children are not allowed."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Double Room with Small Double Bed\", 17 square meters, $49. There were no doubles left on our Saturday in March, so book early."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you want to spend your money on food and not on the room."
+  },
+  {
+   "t": "h2",
+   "text": "Best hotels in Umeda"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best for day trips",
+   "booking": "hankyu-respire-osaka",
+   "price": "$$",
+   "rating": "8.6",
+   "highlight": "9,088 reviews; location 9.5, comfort 9.0",
+   "area": "Above Yodobashi Camera, about 5 min walk to Osaka Station",
+   "reasons": [
+    "Airport bus drops you at the building",
+    "Shops and restaurants downstairs",
+    "Many rooms with a high city view",
+    "Ice and water on each floor"
+   ],
+   "name": "Hotel Hankyu RESPIRE OSAKA",
+   "hcid": 4842491,
+   "lat": 34.70497,
+   "lng": 135.49635,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/699519037.jpg?k=defc88d66ffd8f42c899b66982faf01f6f80fca211adc104a75af9699e7cafb9",
+   "photo_alt": "A double room with a large window at Hotel Hankyu RESPIRE OSAKA in Umeda",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/337222452.jpg?k=56b0e1246649b14a006c4bd633af55aa473acbb9affbd732cdec424c2e151d58",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/337223837.jpg?k=4febafe3b80f90963caf77faa7ef7ada076d772f01163ee5b57259973beaa7bd",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/233450937.jpg?k=0a7caa59b6c4a9cccddd49ec9a20f764d6b152a9311170b757643fbcb076b989"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "RESPIRE sits on top of the Yodobashi Camera building, across from the north side of Osaka Station. For a trip with many trains, this is hard to beat. JR, Hankyu and the subway are all a few minutes away, and shops and restaurants are below you when it rains."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> More than 9,000 guests rate it 8.6. They like the location most, and several write that it never feels crowded, although it is huge. Value scores 8.3, the lowest of its marks. The airport bus only drops guests here. On the way back, you board at the Hankyu Sanbangai stop nearby."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the Double on floors 24 to 29, $125, which has a city view and cost $2 less than the lower floors on our date. The Standard Twin at $141 has two beds and 25 square meters, enough space to open two suitcases. Free cancellation until the day before."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you will spend your days in Kyoto, Kobe or Himeji."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best splurge",
+   "booking": "hoteruban-ji-intanasiyonaru",
+   "price": "$$$",
+   "rating": "9.1",
+   "highlight": "1,780 reviews; staff 9.5, comfort 9.5",
+   "area": "3 min walk to Hankyu Osaka-umeda, about 10 min to JR Osaka Station",
+   "reasons": [
+    "40 square meters or more from $180",
+    "High floors with wide city views",
+    "Marble bathrooms with a bathtub",
+    "Three minutes from the Kyoto train"
+   ],
+   "name": "Hotel Hankyu International",
+   "hcid": 10482574,
+   "lat": 34.70851,
+   "lng": 135.4986,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/492695705.jpg?k=7a710c2278a61ddc98c269028fc75ca43d2877fce95ec2e72af3cc1aa0e3f3d9",
+   "photo_alt": "A large bright room with armchairs at Hotel Hankyu International in Umeda",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/562706713.jpg?k=cbc0fba8cd0b8dc6b65d3fc47f042a27047b456622ff6547e4425f23e657f32a",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/492695891.jpg?k=34ff9971bb5323978689bbefbce0ebac0a7b8718755ec4b650f17bbe99d29602",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/479132192.jpg?k=4faf018d2fbf1eab370741a832e1e4ec38083170d4964d0cd52a56accade0aef"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "If you are tired of tiny Japanese rooms, look here. For $180 you get about 40 square meters, twice the size of most rooms in this article, with armchairs by the window and a marble bathroom. The style is classic, not trendy."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests praise the service first, and one calls it the best hotel of the whole trip. Breakfast is $26. It is about 10 minutes on foot from JR Osaka Station, which feels longer with big bags. Do not book it for the pool before you ask: hotel listings say it belongs to a partner club, with an extra fee."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the Deluxe Double with a king bed, or the Superior Twin with two full beds and 42 square meters. Both cost $180. In April the cheapest room was smaller, 26 square meters, so check the size on your dates. Children aged 7 and older pay as adults."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for space and service, and the best value high-end room in April."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best on a budget",
+   "booking": "hotel-elcient-osaka",
+   "price": "$",
+   "rating": "8.8",
+   "highlight": "5,303 reviews; facilities 9.2, cleanliness 9.2",
+   "area": "About 12 min walk to JR Osaka Station",
+   "reasons": [
+    "Large public bath and sauna",
+    "Lounge with free drinks and snacks",
+    "Coin laundry in the building",
+    "Rooms from $52 for two"
+   ],
+   "name": "Hotel Elcient Osaka Umeda",
+   "hcid": 6154799,
+   "lat": 34.69827,
+   "lng": 135.50286,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/642437529.jpg?k=f356d4940a74b35261363a1ebbe7059827fed8cecc97945fbb2fe891a21246f4",
+   "photo_alt": "A double room with a city view at Hotel Elcient Osaka Umeda",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/262422819.jpg?k=ddde62ccd8b38dd5ad19cd62c26571f6c55c663680b1004db2da74780f5d6168",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/711512350.jpg?k=3661b446a37a4239a1b29c49040c9634f49bcaad2614133c86d17e04bbba5f70",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/642437552.jpg?k=0cb3a825c7a30eb565dd37d85458984935b250225e3987cf2c746406e46c32ed"
+   ],
+   "agoda": "hotel-elcient-osaka"
+  },
+  {
+   "t": "p",
+   "text": "Elcient gives you a lot for a budget price. After a long day in Kyoto, you can sit in the big public bath, try the sauna, and then have a drink and a snack in the lounge. It stands southeast of the big station area."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests are surprised by how much is included, and some say they would give it more than four stars. The location scores 8.4, the lowest number here, because the walk to the JR station is about 12 minutes. Swimwear is not worn in Japanese public baths, and many hotels do not allow tattoos, so ask before you book."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the Standard Double \"with Lounge Access\", $67. The $52 room has the same bed, but no daily cleaning, and its name does not include the lounge. For two beds, the Standard Twin with lounge was $81."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you want a bath and a free drink after a day of walking."
+  },
+  {
+   "t": "h2",
+   "text": "Should you split your stay between Namba and Umeda?"
+  },
+  {
+   "t": "p",
+   "text": "No, not for fewer than five nights. The areas are 8 minutes apart, so a change of hotel costs you half a day and saves you very little. A better idea is to choose one area in Osaka and use the extra night somewhere different:"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>A hot spring night:</strong> we compare <a href=\"https://japanstaypicks.com/ryokan-with-private-onsen-near-osaka/\">ryokan with a private onsen near Osaka</a>, most of them in Arima.",
+    "<strong>A bath in your room, in the city:</strong> see <a href=\"https://japanstaypicks.com/osaka-hotel-with-private-onsen/\">Osaka hotels with a private onsen</a> and which ones have real hot spring water.",
+    "<strong>A night in Kyoto:</strong> if you plan two days there, sleep there once. These are <a href=\"https://japanstaypicks.com/kyoto-ryokan-with-private-onsen/\">seven Kyoto ryokan with a private bath</a>."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Are both areas full on your dates? Look between them. Shinsaibashi and Hommachi are on the same red subway line, a few minutes from each side, and business hotels there are often good value."
+  },
+  {
+   "t": "faq",
+   "title": "Namba or Umeda: FAQ",
+   "items": [
+    {
+     "q": "Is it better to stay in Namba or Umeda?",
+     "a": "Namba for a first trip, food and nightlife. Umeda for day trips to Kyoto, Kobe and Himeji, or for Universal Studios. They are 8 minutes apart by subway."
+    },
+    {
+     "q": "Is Namba or Umeda closer to Dotonbori?",
+     "a": "Namba. You can walk to Dotonbori in about 5 to 10 minutes from the station. From Umeda, take the Midosuji Line to Namba, about 8 minutes, and then walk."
+    },
+    {
+     "q": "Which is better for Kansai Airport, Namba or Umeda?",
+     "a": "Namba is cheaper: the Nankai Airport Express costs 970 yen and takes about 45 to 50 minutes. To Umeda, the JR rapid train takes about 65 to 70 minutes for 1,210 yen. The airport bus takes about 60 minutes."
+    },
+    {
+     "q": "Is Namba or Umeda better for Kyoto?",
+     "a": "Umeda. From Osaka Station, JR takes about 29 minutes to Kyoto Station. From Namba you first need the subway to Umeda, so plan about an hour."
+    },
+    {
+     "q": "Is it safe to stay in Namba?",
+     "a": "Yes, for most travelers. It is busy until late, and you may meet pushy bar staff near the canal. Say no and keep walking. For a calmer street, book south of Nankai Namba Station."
+    },
+    {
+     "q": "Is Namba or Umeda better with kids?",
+     "a": "Umeda if Universal Studios is on your list, because the trip takes about 14 to 18 minutes. In Namba, CINQS has rooms with two double beds. Nisshin Namba Inn does not take children."
+    },
+    {
+     "q": "How many nights do you need in Osaka?",
+     "a": "Two nights are enough for Dotonbori, Osaka Castle and good food. Add one night for Universal Studios and one for each day trip to Kyoto or Nara."
+    },
+    {
+     "q": "Is Shinsaibashi the same as Namba?",
+     "a": "No, but it is next to it. Shinsaibashi is one subway stop north, and you can walk between them through a covered shopping street. It is a good choice if Namba is full."
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

@@ -192,7 +192,7 @@ def url_ok(url):
 def agoda_url(name, slug=None, city='seoul-kr'):
     """Agoda hotel page for a hotel, verified live (Stay22 Lift turns it into an affiliate link)."""
     cache = json.loads(AGODA_CACHE.read_text(encoding='utf-8')) if AGODA_CACHE.exists() else {}
-    if name in cache:
+    if name in cache and (cache[name] or not slug):  # retry when a slug is given
         return agoda_local(cache[name])
     tries = [slug] if slug else []
     base = slugify(name)

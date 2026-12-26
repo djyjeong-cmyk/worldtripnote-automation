@@ -9,6 +9,22 @@
  ],
  "queue": [
   {
+   "keyword": "hotels near kspo dome",
+   "slug": "hotels-near-kspo-dome",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "Concert visitors: walk home after the show, Jamsil vs Olympic Park vs Gangnam, last subway, check-in and luggage",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-26",
+   "evidence": {
+    "demand": "Google autocomplete: hotels/accommodation near kspo dome (seoul), best hotel near; volume unknown",
+    "serp": "Trip.com, Traveloka, Tripadvisor, Booking; Reddit #2; one small blog (koreatravelers.com) #9",
+    "checked": "2026-12-26"
+   }
+  },
+  {
    "keyword": "cheap hotels in myeongdong",
    "slug": "cheap-hotels-in-myeongdong",
    "type": "hotel-list",
@@ -785,7 +801,11 @@
    "kd": "0",
    "status": "queued",
    "needs": "chrome (Booking/GYG/Klook facts)",
-   "tier": "money"
+   "tier": "money",
+   "evidence": {
+    "serp": "walkerhill.com holds 5 of the top 9: skip for now",
+    "checked": "2026-12-26"
+   }
   },
   {
    "keyword": "seoul weather",

@@ -1,0 +1,592 @@
+{
+ "site": "japanstaypicks",
+ "slug": "izu-ryokan-with-private-onsen",
+ "title": "7 Best Izu Ryokan with Private Onsen, by Train from Tokyo (2027)",
+ "type": "hotel-list",
+ "category": "stay",
+ "keyword": "izu ryokan private onsen",
+ "checked": "2026-12-26",
+ "agoda_city": "atami-jp",
+ "excerpt": "Seven Izu ryokan with private onsen in Atami, Shuzenji and on the east coast: whose bath is in the room, prices with meals and trains from Tokyo.",
+ "summary": [
+  "Best for most couples: Isaribi (9.4), a hot spring bath in every room, from $424 for two with two meals.",
+  "Closest to Tokyo: Watei Kazekomichi (9.6) in Atami, about 45 minutes by Shinkansen.",
+  "With children: SOKI ATAMI. Most other ryokan with private baths are for adults."
+ ],
+ "cta": {
+  "label": "Compare ryokan in Izu",
+  "search": "Izu Peninsula",
+  "button": "See ryokan in Izu",
+  "note": "Small ryokan sell out first on Saturdays."
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>The best Izu ryokan with a private onsen for most couples is Isaribi (9.4): all 12 rooms have their own hot spring bath and a view of the sea, and two people pay from $424 with dinner and breakfast.</strong> If you want the shortest trip from Tokyo, book Watei Kazekomichi (9.6) in Atami. If you like quiet temples and bamboo more than the beach, go to Shuzenji and sleep in one of the villas of Oni no Sumika (9.4)."
+  },
+  {
+   "t": "p",
+   "text": "Izu is what many people hope to find in Hakone: hot spring water in your own room, fresh fish, and no tour buses at the door. You can be there from Tokyo in one to three hours without a car. The difficult part is the name. \"Izu\" is a whole peninsula, and two ryokan that look close on a booking page can be two hours apart by train. So we sorted our picks by station."
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "How we chose",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "Short on time? The best private onsen ryokan in Izu",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "Best for most couples",
+     "hotel": "Isaribi"
+    },
+    {
+     "icon": "🚄",
+     "label": "Best close to Tokyo",
+     "hotel": "Watei Kazekomichi"
+    },
+    {
+     "icon": "👨‍👩‍👧",
+     "label": "Best with children",
+     "hotel": "SOKI ATAMI"
+    },
+    {
+     "icon": "💎",
+     "label": "Best luxury with an ocean view",
+     "hotel": "Atami Sekaie"
+    },
+    {
+     "icon": "🎋",
+     "label": "Best in Shuzenji",
+     "hotel": "Oni no Sumika"
+    },
+    {
+     "icon": "🌊",
+     "label": "Best right at the beach",
+     "hotel": "Isoaruki no Yuyado Ushiogumo"
+    },
+    {
+     "icon": "💰",
+     "label": "Best price, and best alone",
+     "hotel": "Hanafubuki"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "Not sure? Do this",
+   "text": "One night from Tokyo: Watei Kazekomichi. Two nights: Isaribi or Isoaruki no Yuyado Ushiogumo, because the longer train ride is only worth it if you stay a little."
+  },
+  {
+   "t": "h2",
+   "text": "7 Izu ryokan with private onsen at a glance"
+  },
+  {
+   "t": "p",
+   "text": "Tap a name to see the live price for your dates."
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "Izu",
+   "hotels": "all",
+   "lat": 34.93,
+   "lng": 139.03,
+   "zoom": "10",
+   "height": "480",
+   "lead": "Atami is at the top right, Shuzenji is inland on the left, and the east coast runs down to Kawazu:"
+  },
+  {
+   "t": "h2",
+   "text": "Is the onsen really in your room?"
+  },
+  {
+   "t": "p",
+   "text": "\"Private onsen\" can mean two things on booking sites. Sometimes the bath belongs to your room. Sometimes it is a bath that you lock behind you for a while. And in some ryokan, only the expensive rooms have one. This is what you get in our seven:"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Ryokan</th><th>Your bath</th><th>Water</th><th>Children</th></tr></thead><tbody><tr><td>Isaribi</td><td>Outdoor bath in every room</td><td>Hot spring, free-flowing</td><td>No</td></tr><tr><td>Watei Kazekomichi</td><td>Outdoor bath in every room</td><td>Hot spring, free-flowing</td><td>No, 18 and over</td></tr><tr><td>SOKI ATAMI</td><td>Bath in every room, some on a terrace</td><td>Hot spring</td><td>All ages</td></tr><tr><td>Atami Sekaie</td><td>Outdoor bath in every room</td><td>Hot spring, free-flowing</td><td>All ages</td></tr><tr><td>Oni no Sumika</td><td>Bath in every villa: outdoor, half open or indoor</td><td>Shuzenji hot spring</td><td>Over 10</td></tr><tr><td>Isoaruki no Yuyado Ushiogumo</td><td>Outdoor bath in every room</td><td>Hot spring, free-flowing</td><td>No</td></tr><tr><td>Hanafubuki</td><td><strong>Not in the room.</strong> 7 lockable baths in the forest</td><td>Hot spring, free-flowing</td><td>All ages, some rooms adults only</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "\"Free-flowing\" means that fresh hot spring water runs into the bath all the time and is not used again. In Japanese this is <em>gensen kakenagashi</em>. The ryokan and the Japanese booking sites say so for five of the seven. For the other two, we only found that the water is hot spring water."
+  },
+  {
+   "t": "h2",
+   "text": "How much does an Izu ryokan with private onsen cost?"
+  },
+  {
+   "t": "p",
+   "text": "Compare prices with both meals, because at night there are not many restaurants around these ryokan. This is the lowest price for two adults with dinner and breakfast on Booking.com, checked on December 26, 2026:"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Ryokan</th><th>Tue, Mar 9</th><th>Sat, Mar 13</th><th>Sat, May 22</th></tr></thead><tbody><tr><td>Hanafubuki</td><td>$395</td><td>$419</td><td>$395</td></tr><tr><td>Isaribi</td><td>$424</td><td>$515</td><td>$515</td></tr><tr><td>Isoaruki no Yuyado Ushiogumo</td><td>$447</td><td>$535</td><td>$447</td></tr><tr><td>Watei Kazekomichi</td><td>$540</td><td>$565</td><td>$565</td></tr><tr><td>SOKI ATAMI</td><td>$573</td><td>$753</td><td>$803</td></tr><tr><td>Atami Sekaie</td><td>$623</td><td>$800</td><td>$712</td></tr><tr><td>Oni no Sumika</td><td>$741</td><td>$790</td><td>$756</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "Two things surprised us. First, a Saturday is not always more expensive. At Hanafubuki, Kazekomichi and Oni no Sumika the difference is small, while SOKI costs up to $230 more than on a Tuesday. Second, the ryokan far from Tokyo give you more for your money: a sea view and your own bath in Kawazu cost less than a garden view in Shuzenji."
+  },
+  {
+   "t": "p",
+   "text": "You can also book without dinner. Kazekomichi starts at $388, Isaribi at $321 and Oni no Sumika at $462 for the room alone. But then you have to find a restaurant in the dark, so we would do this only in Atami. How these prices compare with the rest of Japan is in our guide to <a href=\"https://japanstaypicks.com/how-much-does-a-ryokan-cost/\">what a ryokan costs</a>."
+  },
+  {
+   "t": "h2",
+   "text": "Best Izu ryokan for most couples"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best for most couples",
+   "booking": "isaribi",
+   "price": "$$$",
+   "rating": "9.4",
+   "highlight": "199 reviews; staff 9.7, cleanliness 9.5",
+   "area": "Okawa Onsen on the east coast, 8 min walk from Izu-Okawa Station",
+   "agoda": "https://www.agoda.com/isaribi/hotel/izu-jp.html",
+   "reasons": [
+    "Hot spring bath in all 12 rooms",
+    "Rooms of 45 to 60 square meters",
+    "View of Sagami Bay",
+    "Check-out at noon"
+   ],
+   "name": "Isaribi",
+   "hcid": 1500592,
+   "lat": 34.840495,
+   "lng": 139.074806,
+   "photo_alt": "A rock bath under a wooden roof on a private terrace at Isaribi in East Izu",
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/80872395.jpg?k=8f73d0fe43272cd307b9380c6d50fb10258c742f1c00dfd6819410aa05caa1a0",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/80872393.jpg?k=d419d90d908ec6bd608de455a8a03e2bdff46560f99cfdb8dccb96c4b20ddbc2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/131561441.jpg?k=4fa187d82b041f038a3eb3d8712bbaba16a6512dcc819ccc2f2427bc71839470",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/53712854.jpg?k=53863ff9a7a4312e7fed7225a2cc5b573cdb469251ac54d341affe284c8cc34b"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Isaribi is a small house on a hill above a fishing village. The name means the lamps of fishing boats at night. Every room has its own bath with water from the ryokan's own spring. Some baths are made of rock and stand under a small roof on the terrace, others are wooden and look straight at the sea."
+  },
+  {
+   "t": "p",
+   "text": "What makes it our first choice is the time you get. You arrive at 15:00 and you do not have to leave before 12:00, while many ryokan send you away at 10:00. So you can bathe before dinner, after dinner, at sunrise and once more after breakfast. The large shared bath can be locked for private use too, for free, from 21:00 until late morning."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests love the staff and the space, and the price is fair for a bath like this. But the village is tiny. There is nothing to do in the evening, and the road up from the station is steep and narrow. Ask for the free pick-up from Izu-Okawa Station when you book. Children cannot stay here."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Japanese-Style Premium Room with Open-Air Bath\" has 60 square meters and is also the cheapest, from $424 with two meals. If you do not like futons, take one of the \"King Room\" types for about $11 more."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for two people who want to do nothing for a day."
+  },
+  {
+   "t": "h2",
+   "text": "Best private onsen ryokan close to Tokyo"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best close to Tokyo",
+   "booking": "watei-kazekomichi",
+   "price": "$$$",
+   "rating": "9.6",
+   "highlight": "261 reviews; staff 9.8, cleanliness 9.8",
+   "area": "On a hill in Atami, about 10 min by car from Atami Station",
+   "reasons": [
+    "Large outdoor bath in every room",
+    "About 45 min by Shinkansen to Atami",
+    "Station shuttle in the afternoon",
+    "Adults only"
+   ],
+   "name": "Watei Kazekomichi",
+   "hcid": 1189235,
+   "lat": 35.100794,
+   "lng": 139.061302,
+   "photo_alt": "A private outdoor stone bath facing green hills at Watei Kazekomichi in Atami",
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/158625280.jpg?k=3fed5c1f6b9e93ad01aae32e3b58481516400ab14250a7e0ff99dd444ed89a0c",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/158625287.jpg?k=8d6186821630b461319d4e10494fd91175d5543b3ea323453b6811bc36c3c4c2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/158625656.jpg?k=146921a2d409cb3334b58a2438be7f5a49434c551fa2d31af25f6c474e02bf7a",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/88576620.jpg?k=22c696a55876c52dfba8fb6256d7ad3927528bfaaa951d380dbce15ac0979dc7"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Atami is the first town of Izu, and the Shinkansen stops there. That makes this the easiest onsen night in this guide: leave Tokyo after lunch and be in the water before the sun goes down. The baths are not small tubs on a balcony. They are wide stone pools, open to the hills, and big enough for two people to stretch out."
+  },
+  {
+   "t": "p",
+   "text": "A guest from November wrote that the private bath was the reason for the trip and even better than expected, with the colors of the sunrise over the sea. Staff get 9.8, one of the highest scores we have seen for a ryokan in this area."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> It has only a handful of rooms, so weekends go early. There is no elevator, and you use stairs between the floors. The shuttle runs from about 14:45 to 18:00 from Atami and Kinomiya Station; later, you need a taxi. Guests must be at least 18."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> \"Sawarabi\" is the cheapest type, $388 for the room and $540 with both meals. If you have no plan for dinner, take the meals: guests praise the food as much as the bath."
+  },
+  {
+   "t": "take",
+   "text": "the one to book when you have only one night."
+  },
+  {
+   "t": "h2",
+   "text": "Best Izu onsen hotel with children"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best with children",
+   "booking": "jia-re-hai-xiao-lan-ting-lu-guan",
+   "price": "$$$$",
+   "rating": "9.4",
+   "highlight": "1,840 reviews; comfort 9.8, staff 9.7",
+   "area": "Above the center of Atami, 10 min by car from Atami Station",
+   "reasons": [
+    "Hot spring bath in all 54 rooms",
+    "Beds, not futons",
+    "Children of all ages welcome",
+    "Public bath and sauna too"
+   ],
+   "name": "SOKI ATAMI",
+   "hcid": 5979564,
+   "lat": 35.087778,
+   "lng": 139.064195,
+   "photo_alt": "A round hot spring tub on the terrace of a room at SOKI ATAMI",
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/558556662.jpg?k=9d6ee5d605cad7d5b064a60845e7dc64bddb7e1865803f1335c5aa2e6977902a",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/558555331.jpg?k=15d8ef22b771f40689673da6947a19dea682e7699e5db1b95c88982b38c0f506",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/556812255.jpg?k=4a80c9c07874426074d5796319a8a74b4b509a01e0290df1209c1d3a38e79301",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/558556309.jpg?k=216712e47aa8d663a9755df8e9fe7cacb5c039f393fd9bbfa4af55c67e6a4a85"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Most ryokan with private baths do not accept children, and this is the big exception. SOKI is a modern hotel with the soul of a ryokan: light wood, tatami corners, a tea set, and a bath with hot spring water in every single room. Your children can splash without looking at strangers, and you can bathe again when they sleep."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> It has by far the most reviews in this guide, and still 9.4. Dinner is Japanese, with a lot of fish. One guest warns that you should like seafood, or eat in town. There is no free shuttle that we could find: take a taxi for 10 minutes, or the bus and a 5-minute walk. It is also the place where a Saturday costs the most extra."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Standard Twin Room with Hot Spring\" has 40 square meters and costs from $573 with two meals. If you want your bath outside, look for the word \"Terrace\" in the room name."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for families, and for anyone who prefers a real bed."
+  },
+  {
+   "t": "h2",
+   "text": "Best luxury ryokan with an ocean view"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best luxury",
+   "booking": "atami-sekaie",
+   "price": "$$$$",
+   "rating": "9.3",
+   "highlight": "298 reviews; comfort 9.7, staff 9.6",
+   "area": "Izusan, on the coast above Atami, 5 min by car from Atami Station",
+   "reasons": [
+    "Pacific view from the outdoor baths",
+    "Rooms from 48 to 147 square meters",
+    "Free car from Atami Station",
+    "Kaiseki or teppanyaki dinner"
+   ],
+   "name": "Atami Sekaie",
+   "hcid": 9237916,
+   "lat": 35.109913,
+   "lng": 139.082066,
+   "photo_alt": "A private outdoor bath with a wide ocean view at Atami Sekaie",
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/406941401.jpg?k=7f4665a851b06833bbfe72940b5b171ceaf0a7167272516d8ea8415cec8beebb",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/406941387.jpg?k=a82b7d522a530e2f319d717ac3266397a7aa5ed64163d4227ea4c37831bbfcd0",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/406941405.jpg?k=29f2d41c0aa683f12a7572457b9de74ae4fe1c6889733edc67eff492ed2f3b73",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/406941375.jpg?k=44948b118664e575eba30ab7a862e27c13416dbc36d71f5217fae857bf159441"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Here the sea is not a small blue line between two roofs. It fills the whole window. The baths stand on wide balconies, and from the penthouses you look over the entire bay. You choose your dinner with your room: a kaiseki meal in many small courses, or teppanyaki, where the chef cooks in front of you."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests say that the staff treat you like royalty, and one couple even got a ride to the MOA Museum of Art. The value score is lower, 8.5, because drinks and extras add up. It is a stylish building more than an old Japanese house, so choose something else if you dream of paper lanterns."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Superior Room with Open-Air Bath and Ocean View\", from $623 with two meals in March. On a Tuesday in April it was $535, a very good price for this view."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for a birthday or an anniversary."
+  },
+  {
+   "t": "h2",
+   "text": "Best private onsen ryokan in Shuzenji"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best in Shuzenji",
+   "booking": "xiu-shan-si-li-resu-gui-noqi",
+   "price": "$$$$",
+   "rating": "9.4",
+   "highlight": "429 reviews; staff 9.7, facilities 9.6",
+   "area": "Shuzenji Onsen, about 10 min by taxi from Shuzenji Station",
+   "reasons": [
+    "Only 9 separate villas",
+    "Villas of 70 to 150 square meters",
+    "Some villas have two baths",
+    "Garden in the middle"
+   ],
+   "name": "Oni no Sumika",
+   "hcid": 9583679,
+   "lat": 34.970868,
+   "lng": 138.919771,
+   "photo_alt": "A private outdoor bath in the evening light at Oni no Sumika in Shuzenji",
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/731381280.jpg?k=97872d7bc4518fc745d96f606008c284979db2a06674d4e144f3e114e5871256",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/731378050.jpg?k=5e320195311515f802831129bcfc64e18ae225f188c246402514a30295f02d47",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/583023109.jpg?k=348f41da502f07c754950d274407e143593e70fe959419207bd75d2dbbaff581",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/731378368.jpg?k=3ad82a11387df881c32cfe9b2f10d450a3f795287a3f31b273c04d7b78963d9d"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Shuzenji is the old, green side of Izu: a temple, red bridges over a small river, and a path through bamboo. Oni no Sumika has nine villas around a garden, and each one is like a small house with tatami, a bedroom and its own bath. In the evening the lamps go on under the trees, and you hear only water."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> The food is what guests talk about most, both dinner and breakfast. The baths are different: some are outside, some are half open, and some are inside with a window. So read the room name before you pay. Children must be older than 10. Check-in ends at 18:00."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Villa garden view with open air Hot Spring Bath\" costs $462 without meals. The two-story villa with two baths and 150 square meters was only $34 more, and with both meals it was $741. For three or four people it is the best deal in this guide."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you want old Japan and not a beach."
+  },
+  {
+   "t": "p",
+   "text": "Is Oni no Sumika full or too expensive? AKARI et KAORI (9.1), a 5-minute walk from the temple, had rooms with a hot spring bath and two meals from $416 on the same Tuesday."
+  },
+  {
+   "t": "h2",
+   "text": "Best private onsen right at the beach"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best at the beach",
+   "booking": "yi-dou-he-jin-bang-ji-arukinotang-su-chao-yun",
+   "price": "$$$",
+   "rating": "9.7",
+   "highlight": "132 reviews; staff 9.8, value 9.5",
+   "area": "On Kawazu Beach, about 5 min walk from Kawazu Station",
+   "reasons": [
+    "Only 7 rooms, all with a sea view",
+    "Outdoor bath in every room",
+    "Short walk from the train",
+    "Highest score in this guide"
+   ],
+   "name": "Isoaruki no Yuyado Ushiogumo",
+   "hcid": 8890306,
+   "lat": 34.746368,
+   "lng": 138.999738,
+   "photo_alt": "A wooden bath with a view of the sea in a room at Ushiogumo in Kawazu",
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/399466607.jpg?k=37a99b64b854b9b5f04ce66cda6cc18fe25bea5f45216e9c84808b6ec513b443",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/553703775.jpg?k=ec301b61eb7771fbefe617527be56bf491df090f5afdc81ccf597b859cb5bacb",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/399466570.jpg?k=30f1228c59399ca7916fb925ebe02c05973d270de63bf113c0c8852be07299a5",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/399466589.jpg?k=8c24ef0c3026b1fcc55b3a4f5b392c195952d43466426c2ddcde3895d058af0d"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "The long name means \"the bath inn for walking on the rocks\", and the ryokan lends you what you need to look for crabs and small fish on the shore. It opened in its present form in 2022. All seven rooms have a wooden bath with the ocean in front, and you can walk there from the station with your suitcase."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> It has the best score and the best value score of the seven. The coastal road runs between the house and the beach, so do not expect complete silence. Tokyo is more than two and a half hours away. Children cannot stay, and you pay by card, not in cash."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Standard Room with Open-Air Bath - Ocean View\", $447 with two meals, even on a Saturday in May. The corner room costs $13 to $25 more and has more windows."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you want to hear the sea from the bath."
+  },
+  {
+   "t": "p",
+   "text": "Kawazu is also famous for its early pink cherry trees. The festival is reported for February 6 to March 7, 2027. In these weeks the town is full, so book months before, or come one week after it ends."
+  },
+  {
+   "t": "h2",
+   "text": "Best price, and best if you travel alone"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best price",
+   "booking": "habafubuki",
+   "price": "$$",
+   "rating": "9.3",
+   "highlight": "286 reviews; staff, facilities and cleanliness 9.6",
+   "area": "In the forest of Izu-Kogen, about 10 min walk from Izu-Kogen Station",
+   "reasons": [
+    "7 private baths, free, no reservation",
+    "Two meals for two from $395",
+    "About $227 for one person",
+    "Close to the Jogasaki coast"
+   ],
+   "name": "Hanafubuki",
+   "hcid": 353477,
+   "lat": 34.876967,
+   "lng": 139.11121,
+   "photo_alt": "A private hot spring bath under a thatched roof in the forest at Hanafubuki",
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/104589137.jpg?k=f2ea399f716121f5702a469a6f3804244229bb56ef212206622609698133d180",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/104589507.jpg?k=303202d5b1c4f25e44b5e2aefec9e257a571e270d14ad4fed5e9b3604e37cfbc",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/405237057.jpg?k=6a03de9946d43b68038158e583c869b8ccf67076a07f5a3221db5c30b3feec26",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/104589258.jpg?k=fa3ffd807db0a619f2872b7d3b1d1e55faeb7f256fc95865f40985d1245cecf1"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "This one breaks the rule, and we still love it for this list. The rooms have a toilet but no bath. Instead there are seven bath houses between the trees, and all of them are private. You walk along the path, find one that is empty, lock the door, and it is yours. One is round, one is under a thatched roof, one looks into bamboo."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> A guest in April says that a bath was always free on weekdays. On a full Saturday you may have to wait. You walk outside between your room and the water, so think about it in the rain or if stairs are hard for you. The kitchen is careful: one guest got a gluten-free dinner."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> \"Twin Room A\" with a balcony or \"Twin Room B\" cost the same, and both are for adults only. Traveling alone, you paid $227 with two meals on a Tuesday. Many ryokan ask one person for almost the full price of two."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you want many different baths, not one."
+  },
+  {
+   "t": "h2",
+   "text": "How to get to Izu from Tokyo"
+  },
+  {
+   "t": "p",
+   "text": "You do not need a car for any of these seven. The limited express Odoriko goes from Tokyo Station down the east coast, and some of its trains go to Shuzenji. These are the fares for one adult with a reserved seat:"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>To</th><th>For</th><th>Train</th><th>Fare</th></tr></thead><tbody><tr><td>Atami</td><td>Watei Kazekomichi, SOKI ATAMI, Atami Sekaie</td><td>Odoriko, about 1 h 20 min</td><td>3,670 yen</td></tr><tr><td>Shuzenji</td><td>Oni no Sumika</td><td>Odoriko, about 2 h 10 min</td><td>4,750 yen</td></tr><tr><td>Izu-Kogen</td><td>Hanafubuki</td><td>Odoriko, about 2 h 10 min</td><td>5,550 yen</td></tr><tr><td>Kawazu</td><td>Isoaruki no Yuyado Ushiogumo</td><td>Odoriko, a little over 2 h 30 min</td><td>6,380 yen</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>In a hurry:</strong> the Shinkansen needs only about 45 minutes to Atami. It costs a little more than the Odoriko.",
+    "<strong>For Isaribi:</strong> take the Odoriko to Izu-Kogen and change to the local train to Izu-Okawa.",
+    "<strong>For Shuzenji:</strong> only a few Odoriko trains go there each day. At other times, take the Shinkansen to Mishima and change to the local Izuhakone line.",
+    "<strong>With a Japan Rail Pass:</strong> it covers the JR part only. South of Ito, and between Mishima and Shuzenji, you pay a separate fare.",
+    "<strong>Mind the clock:</strong> most of these ryokan end check-in at 18:00. Take a train that arrives by 16:00, and you also get a bath before dinner."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Atami, the east coast or Shuzenji: where should you stay?"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Atami</strong> is the best base for one night. It is a real town with shops, cafes and a beach, and it is close to Tokyo. It is also the least quiet.",
+    "<strong>Izu-Kogen and the east coast</strong> are best for nature. You can walk on the cliffs of Jogasaki, see the round green hill of Mount Omuro, and eat fish that was caught that morning.",
+    "<strong>Kawazu</strong> is best for a beach and for waterfalls. The seven falls of Kawazu are a short bus ride from the station.",
+    "<strong>Shuzenji</strong> is best for old streets, a temple and bamboo. It has no sea."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Do not try to see both sides in one night. The mountains are in the middle, and by train you have to go back almost to Atami to change sides."
+  },
+  {
+   "t": "h2",
+   "text": "Izu or Hakone?"
+  },
+  {
+   "t": "p",
+   "text": "Hakone is better for a first trip: Mount Fuji views, the museum, the ropeway and the lake are all in one loop. Izu is better when you want to rest. There are fewer foreign visitors, the sea is right there, and dinner is mostly fish. If you still like Hakone more, here are our <a href=\"https://japanstaypicks.com/ryokan-with-private-onsen-hakone/\">Hakone ryokan with private onsen</a>. For Fuji from the bath, see <a href=\"https://japanstaypicks.com/mt-fuji-view-hotels-with-private-onsen/\">hotels with a private onsen and a Mount Fuji view</a>."
+  },
+  {
+   "t": "h2",
+   "text": "Which Izu ryokan is right for you?"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>You are</th><th>Book</th></tr></thead><tbody><tr><td>A couple who wants to rest</td><td>Isaribi</td></tr><tr><td>In Tokyo with one free night</td><td>Watei Kazekomichi</td></tr><tr><td>A family with children</td><td>SOKI ATAMI</td></tr><tr><td>Celebrating something</td><td>Atami Sekaie</td></tr><tr><td>Dreaming of old Japan</td><td>Oni no Sumika</td></tr><tr><td>Here for the sea</td><td>Isoaruki no Yuyado Ushiogumo</td></tr><tr><td>Alone, or careful with money</td><td>Hanafubuki</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "h2",
+   "text": "Before you book"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Read the room name.</strong> Look for \"Open-Air Bath\" or \"Hot Spring\". In other Izu ryokan, the cheapest room often has no bath of its own.",
+    "<strong>Tell them what you do not eat.</strong> Fish is in almost every dish on this coast. Write to the ryokan a few days before, not at the table.",
+    "<strong>Tattoos are no problem in your own bath.</strong> This is one more reason to pay for a private one. For the shared baths, ask first.",
+    "<strong>Bring a small bag.</strong> Leave the big suitcase at your Tokyo hotel or in a station locker. Hills and stairs are part of Izu.",
+    "<strong>Take free cancellation.</strong> Almost all prices here had it, and you may want to move the date if a typhoon comes in late summer."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Is it your honeymoon? Then also look at our <a href=\"https://japanstaypicks.com/ryokan-for-honeymoon/\">ryokan for a honeymoon in Japan</a>."
+  },
+  {
+   "t": "faq",
+   "title": "Izu ryokan with private onsen: FAQ",
+   "items": [
+    {
+     "q": "Which Izu ryokan has a private onsen in every room?",
+     "a": "Isaribi, Watei Kazekomichi, SOKI ATAMI, Atami Sekaie, Oni no Sumika and Ushiogumo all have a hot spring bath in every room or villa. Hanafubuki has seven private baths in the garden instead."
+    },
+    {
+     "q": "What is the closest private onsen to Tokyo in Izu?",
+     "a": "Atami. The Shinkansen takes about 45 minutes, and Watei Kazekomichi, SOKI ATAMI and Atami Sekaie are 5 to 10 minutes from the station by car."
+    },
+    {
+     "q": "Can you visit Izu without a car?",
+     "a": "Yes. All seven ryokan in this guide can be reached by train plus a short walk, shuttle or taxi. A car only helps for the west coast and for lonely beaches."
+    },
+    {
+     "q": "Is Izu better than Hakone?",
+     "a": "For rest, sea views and fish, yes. For sightseeing and Mount Fuji on a first trip, Hakone is easier."
+    },
+    {
+     "q": "How many nights do you need in Izu?",
+     "a": "One night is enough for Atami. For Kawazu, Izu-Kogen or Shuzenji, two nights are much better, because you spend two to three hours on the train each way."
+    },
+    {
+     "q": "Can children stay in an Izu ryokan with private onsen?",
+     "a": "In SOKI ATAMI and Atami Sekaie, yes, at any age. Oni no Sumika takes children older than 10. Isaribi, Kazekomichi and Ushiogumo do not take children."
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/399466607.jpg?k=37a99b64b854b9b5f04ce66cda6cc18fe25bea5f45216e9c84808b6ec513b443",
+  "alt": "A wooden bath with a view of the sea in a room at Ushiogumo in Kawazu",
+  "credit": "Photo: Isoaruki no Yuyado Ushiogumo"
+ }
+}

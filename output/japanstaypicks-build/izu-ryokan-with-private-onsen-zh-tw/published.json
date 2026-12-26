@@ -1,0 +1,180 @@
+{
+ "media": {
+  "hotel-isaribi": {
+   "id": 1095,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/izu-ryokan-with-private-onsen-hotel-isaribi.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-isaribi-g1": {
+   "id": 1096,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/izu-ryokan-with-private-onsen-hotel-isaribi-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-isaribi-g2": {
+   "id": 1097,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/izu-ryokan-with-private-onsen-hotel-isaribi-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-isaribi-g3": {
+   "id": 1098,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/izu-ryokan-with-private-onsen-hotel-isaribi-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-watei-kazekomichi": {
+   "id": 1099,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/izu-ryokan-with-private-onsen-hotel-watei-kazekomichi.webp",
+   "w": 1500,
+   "h": 1000
+  },
+  "hotel-watei-kazekomichi-g1": {
+   "id": 1100,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/izu-ryokan-with-private-onsen-hotel-watei-kazekomichi-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-watei-kazekomichi-g2": {
+   "id": 1101,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/izu-ryokan-with-private-onsen-hotel-watei-kazekomichi-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-watei-kazekomichi-g3": {
+   "id": 1102,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/izu-ryokan-with-private-onsen-hotel-watei-kazekomichi-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-jia-re-hai-xiao-lan-ting-lu-guan": {
+   "id": 1103,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/izu-ryokan-with-private-onsen-hotel-jia-re-hai-xiao-lan-ting-lu-guan.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-jia-re-hai-xiao-lan-ting-lu-guan-g1": {
+   "id": 1104,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/izu-ryokan-with-private-onsen-hotel-jia-re-hai-xiao-lan-ting-lu-guan-g1.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-jia-re-hai-xiao-lan-ting-lu-guan-g2": {
+   "id": 1105,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/izu-ryokan-with-private-onsen-hotel-jia-re-hai-xiao-lan-ting-lu-guan-g2.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-jia-re-hai-xiao-lan-ting-lu-guan-g3": {
+   "id": 1106,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/izu-ryokan-with-private-onsen-hotel-jia-re-hai-xiao-lan-ting-lu-guan-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-atami-sekaie": {
+   "id": 1107,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/izu-ryokan-with-private-onsen-hotel-atami-sekaie.webp",
+   "w": 2048,
+   "h": 1369
+  },
+  "hotel-atami-sekaie-g1": {
+   "id": 1108,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/izu-ryokan-with-private-onsen-hotel-atami-sekaie-g1.webp",
+   "w": 900,
+   "h": 599
+  },
+  "hotel-atami-sekaie-g2": {
+   "id": 1109,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/izu-ryokan-with-private-onsen-hotel-atami-sekaie-g2.webp",
+   "w": 900,
+   "h": 599
+  },
+  "hotel-atami-sekaie-g3": {
+   "id": 1110,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/izu-ryokan-with-private-onsen-hotel-atami-sekaie-g3.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-xiu-shan-si-li-resu-gui-noqi": {
+   "id": 1111,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/izu-ryokan-with-private-onsen-hotel-xiu-shan-si-li-resu-gui-noqi.webp",
+   "w": 1800,
+   "h": 1200
+  },
+  "hotel-xiu-shan-si-li-resu-gui-noqi-g1": {
+   "id": 1112,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/izu-ryokan-with-private-onsen-hotel-xiu-shan-si-li-resu-gui-noqi-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-xiu-shan-si-li-resu-gui-noqi-g2": {
+   "id": 1113,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/izu-ryokan-with-private-onsen-hotel-xiu-shan-si-li-resu-gui-noqi-g2.webp",
+   "w": 900,
+   "h": 601
+  },
+  "hotel-xiu-shan-si-li-resu-gui-noqi-g3": {
+   "id": 1114,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/izu-ryokan-with-private-onsen-hotel-xiu-shan-si-li-resu-gui-noqi-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-yi-dou-he-jin-bang-ji-arukinotang-su-chao-yun": {
+   "id": 1115,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/izu-ryokan-with-private-onsen-hotel-yi-dou-he-jin-bang-ji-arukinotang-su-chao-yun.webp",
+   "w": 2048,
+   "h": 1367
+  },
+  "hotel-yi-dou-he-jin-bang-ji-arukinotang-su-chao-yun-g1": {
+   "id": 1116,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/izu-ryokan-with-private-onsen-hotel-yi-dou-he-jin-bang-ji-arukinotang-su-chao-yun-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-yi-dou-he-jin-bang-ji-arukinotang-su-chao-yun-g2": {
+   "id": 1117,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/izu-ryokan-with-private-onsen-hotel-yi-dou-he-jin-bang-ji-arukinotang-su-chao-yun-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-yi-dou-he-jin-bang-ji-arukinotang-su-chao-yun-g3": {
+   "id": 1118,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/izu-ryokan-with-private-onsen-hotel-yi-dou-he-jin-bang-ji-arukinotang-su-chao-yun-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-habafubuki": {
+   "id": 1119,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/izu-ryokan-with-private-onsen-hotel-habafubuki.webp",
+   "w": 2048,
+   "h": 1346
+  },
+  "hotel-habafubuki-g1": {
+   "id": 1120,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/izu-ryokan-with-private-onsen-hotel-habafubuki-g1.webp",
+   "w": 900,
+   "h": 610
+  },
+  "hotel-habafubuki-g2": {
+   "id": 1121,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/izu-ryokan-with-private-onsen-hotel-habafubuki-g2.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-habafubuki-g3": {
+   "id": 1122,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/izu-ryokan-with-private-onsen-hotel-habafubuki-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "featured": {
+   "id": 1123,
+   "src": "https://japanstaypicks.com/wp-content/uploads/2026/12/izu-ryokan-with-private-onsen-featured-399466607.webp",
+   "w": 2400,
+   "h": 1602
+  }
+ },
+ "translation_of_id": 1124,
+ "post_id": 1125
+}

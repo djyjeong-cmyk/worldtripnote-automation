@@ -1,0 +1,622 @@
+{
+ "site": "japanstaypicks",
+ "slug": "izu-ryokan-with-private-onsen-zh-tw",
+ "title": "伊豆溫泉旅館推薦7間｜房內私人溫泉，東京搭電車就到：熱海、修善寺、河津【2027】",
+ "type": "hotel-list",
+ "category": "stay",
+ "keyword": "伊豆溫泉旅館推薦",
+ "checked": "2026-12-26",
+ "agoda_city": "atami-jp",
+ "excerpt": "伊豆有私人溫泉的旅館怎麼選？比較熱海、伊豆高原、河津和修善寺7間旅館：溫泉在不在房內、含兩餐房價、小孩規定，還有東京出發的電車。",
+ "summary": [
+  "大多數情侶、夫妻的首選：いさり火（Isaribi）（評分9.4），每間房都有溫泉，兩人含兩餐US$424起。",
+  "離東京最近：熱海的WA亭 風こみち（Watei Kazekomichi）（評分9.6），搭新幹線約45分鐘到熱海。",
+  "帶小孩：選SOKI ATAMI。其他有私人溫泉的旅館，很多只收大人。"
+ ],
+ "cta": {
+  "label": "比較伊豆的溫泉旅館",
+  "search": "Izu Peninsula",
+  "button": "查看伊豆的溫泉旅館",
+  "note": "小旅館週六最先客滿。"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>想在伊豆住有私人溫泉的旅館，大多數情侶、夫妻的首選是いさり火（Isaribi）（評分9.4）：12間房全都有自己的溫泉，還看得到海，兩人含晚餐和早餐US$424起。</strong>想離東京近一點，就訂熱海的WA亭 風こみち（Watei Kazekomichi）（評分9.6）。比起海邊，更喜歡寺院和竹林的話，就去修善寺，住修善寺 鬼の栖（Oni no Sumika）（評分9.4）的獨棟客房。"
+  },
+  {
+   "t": "p",
+   "text": "很多人想在箱根找的東西，其實伊豆都有：房間裡的溫泉、新鮮的海產，門口也沒有遊覽車。從東京搭電車一到三小時就能到，不用開車。比較麻煩的是「伊豆」這個名字。它是一整個半島，訂房網站上看起來很近的兩間旅館，搭電車可能要兩小時。所以我們按照車站來介紹。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "我們怎麼選",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "沒時間看完？伊豆私人溫泉旅館推薦",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "情侶、夫妻首選",
+     "hotel": "いさり火（Isaribi）"
+    },
+    {
+     "icon": "🚄",
+     "label": "離東京最近",
+     "hotel": "WA亭 風こみち（Watei Kazekomichi）"
+    },
+    {
+     "icon": "👨‍👩‍👧",
+     "label": "帶小孩首選",
+     "hotel": "SOKI ATAMI"
+    },
+    {
+     "icon": "💎",
+     "label": "豪華海景首選",
+     "hotel": "ATAMI せかいえ（Atami Sekaie）"
+    },
+    {
+     "icon": "🎋",
+     "label": "修善寺首選",
+     "hotel": "修善寺 鬼の栖（Oni no Sumika）"
+    },
+    {
+     "icon": "🌊",
+     "label": "海灘旁首選",
+     "hotel": "潮雲（Ushiogumo）"
+    },
+    {
+     "icon": "💰",
+     "label": "最便宜，一個人也適合",
+     "hotel": "花吹雪（Hanafubuki）"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "還是不知道怎麼選？",
+   "text": "從東京出發住一晚：風こみち。住兩晚：Isaribi或潮雲，車程比較長，多待一天才划算。"
+  },
+  {
+   "t": "h2",
+   "text": "伊豆7間私人溫泉旅館一覽"
+  },
+  {
+   "t": "p",
+   "text": "點名稱可以查看你的日期的即時房價。"
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "伊豆",
+   "hotels": "all",
+   "lat": 34.93,
+   "lng": 139.03,
+   "zoom": "10",
+   "height": "480",
+   "lead": "熱海在右上方，修善寺在左邊的內陸，東海岸一路往南到河津："
+  },
+  {
+   "t": "h2",
+   "text": "溫泉真的在房間裡嗎？"
+  },
+  {
+   "t": "p",
+   "text": "訂房網站上的「私人溫泉」有兩種意思。一種是房間裡就有，一種是可以鎖門、輪流使用的包場浴池。有些旅館則只有比較貴的房間才有。這7間的情況如下："
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>旅館</th><th>你的溫泉</th><th>泉水</th><th>小孩</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:5.5em\">Isaribi</span></td><td>每間房都有露天風呂</td><td>溫泉，源泉放流</td><td>不可</td></tr><tr><td><span style=\"display:inline-block;min-width:5.5em\">風こみち</span></td><td>每間房都有露天風呂</td><td>溫泉，源泉放流</td><td>不可，18歲以上</td></tr><tr><td><span style=\"display:inline-block;min-width:5.5em\">SOKI</span></td><td>每間房都有，部分在露台</td><td>溫泉</td><td>都可以</td></tr><tr><td><span style=\"display:inline-block;min-width:5.5em\">せかいえ</span></td><td>每間房都有露天風呂</td><td>溫泉，源泉放流</td><td>都可以</td></tr><tr><td><span style=\"display:inline-block;min-width:5.5em\">鬼の栖</span></td><td>每棟都有：露天、半露天或室內</td><td>修善寺溫泉</td><td>10歲以上</td></tr><tr><td><span style=\"display:inline-block;min-width:5.5em\">潮雲</span></td><td>每間房都有露天風呂</td><td>溫泉，源泉放流</td><td>不可</td></tr><tr><td><span style=\"display:inline-block;min-width:5.5em\">花吹雪</span></td><td><strong>不在房內。</strong>森林裡有7座可鎖門的浴池</td><td>溫泉，源泉放流</td><td>都可以，部分房型限成人</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "「源泉放流」（源泉掛け流し）是指新鮮的溫泉水一直流進浴池，不會循環再使用。7間裡有5間，旅館或日本的訂房網站都有這樣標示。另外兩間，我們只能確認用的是溫泉水。"
+  },
+  {
+   "t": "h2",
+   "text": "伊豆私人溫泉旅館要多少錢？"
+  },
+  {
+   "t": "p",
+   "text": "建議用含兩餐的價格來比較，因為這些旅館附近晚上沒什麼餐廳。下表是2026年12月26日在Booking.com查到的兩位成人含晚餐和早餐最低價："
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>旅館</th><th>3月9日（二）</th><th>3月13日（六）</th><th>5月22日（六）</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:5.5em\">花吹雪</span></td><td>US$395</td><td>US$419</td><td>US$395</td></tr><tr><td><span style=\"display:inline-block;min-width:5.5em\">Isaribi</span></td><td>US$424</td><td>US$515</td><td>US$515</td></tr><tr><td><span style=\"display:inline-block;min-width:5.5em\">潮雲</span></td><td>US$447</td><td>US$535</td><td>US$447</td></tr><tr><td><span style=\"display:inline-block;min-width:5.5em\">風こみち</span></td><td>US$540</td><td>US$565</td><td>US$565</td></tr><tr><td><span style=\"display:inline-block;min-width:5.5em\">SOKI</span></td><td>US$573</td><td>US$753</td><td>US$803</td></tr><tr><td><span style=\"display:inline-block;min-width:5.5em\">せかいえ</span></td><td>US$623</td><td>US$800</td><td>US$712</td></tr><tr><td><span style=\"display:inline-block;min-width:5.5em\">鬼の栖</span></td><td>US$741</td><td>US$790</td><td>US$756</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "有兩件事讓我們意外。第一，週六不一定貴很多。花吹雪、風こみち和鬼の栖差不多，SOKI卻可能比週二貴到US$230。第二，離東京越遠越划算：河津有海景、有私人溫泉的房間，比修善寺看庭園的還便宜。"
+  },
+  {
+   "t": "p",
+   "text": "也可以不訂晚餐。只住宿的話，風こみちUS$388起，IsaribiUS$321起，鬼の栖US$462起。不過晚上要自己摸黑找餐廳，所以我們只建議在熱海這樣做。想知道日本其他地方的價格，可以看<a href=\"https://japanstaypicks.com/zh-tw/how-much-does-a-ryokan-cost/\">日本溫泉旅館一晚多少錢</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "情侶、夫妻首選的伊豆溫泉旅館"
+  },
+  {
+   "t": "hotel",
+   "badge": "情侶、夫妻首選",
+   "booking": "isaribi",
+   "price": "$$$",
+   "rating": "9.4",
+   "highlight": "199則評論；工作人員9.7、清潔度9.5",
+   "area": "東海岸的大川溫泉，伊豆大川站走路8分鐘",
+   "agoda": "https://www.agoda.com/isaribi/hotel/izu-jp.html",
+   "reasons": [
+    "12間房全都有溫泉",
+    "房間45到60平方公尺",
+    "看得到相模灣",
+    "中午12點退房"
+   ],
+   "name": "いさり火（Isaribi）",
+   "hcid": 1500592,
+   "lat": 34.840495,
+   "lng": 139.074806,
+   "photo_alt": "東伊豆Isaribi露台上有木屋頂的岩石浴池",
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/80872395.jpg?k=8f73d0fe43272cd307b9380c6d50fb10258c742f1c00dfd6819410aa05caa1a0",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/80872393.jpg?k=d419d90d908ec6bd608de455a8a03e2bdff46560f99cfdb8dccb96c4b20ddbc2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/131561441.jpg?k=4fa187d82b041f038a3eb3d8712bbaba16a6512dcc819ccc2f2427bc71839470",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/53712854.jpg?k=53863ff9a7a4312e7fed7225a2cc5b573cdb469251ac54d341affe284c8cc34b"
+   ],
+   "name_en": "Isaribi"
+  },
+  {
+   "t": "p",
+   "text": "Isaribi是一間小旅館，建在漁村上方的山坡上，名字是夜晚漁船燈火的意思。每間房都有自己的溫泉，水來自旅館自己的源泉。有的是露台上有屋頂的岩石浴池，有的是木造浴池，正對著大海。"
+  },
+  {
+   "t": "p",
+   "text": "我們最喜歡的是時間很充裕。15:00入住，隔天12:00才退房，很多旅館10:00就要離開。所以晚餐前、晚餐後、日出時都能泡，早餐後還能再泡一次。從21:00到隔天上午，大浴場也可以免費包場。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客很喜歡這裡的工作人員和寬敞的房間，以這種溫泉來說，價格也合理。不過村子很小，晚上沒有地方可以逛，從車站上來的路又窄又陡。訂房時請先預約伊豆大川站的免費接送。小孩不能入住。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Japanese-Style Premium Room with Open-Air Bath」有60平方公尺，也是最便宜的，含兩餐US$424起。不習慣睡墊被的話，加約US$11可以選「King Room」。"
+  },
+  {
+   "t": "take",
+   "text": "兩個人想好好休息一整天，就訂這間。"
+  },
+  {
+   "t": "h2",
+   "text": "離東京最近的私人溫泉旅館"
+  },
+  {
+   "t": "hotel",
+   "badge": "離東京最近",
+   "booking": "watei-kazekomichi",
+   "price": "$$$",
+   "rating": "9.6",
+   "highlight": "261則評論；工作人員9.8、清潔度9.8",
+   "area": "熱海的山坡上，從熱海站搭車約10分鐘",
+   "reasons": [
+    "每間房都有大露天風呂",
+    "搭新幹線約45分鐘到熱海",
+    "下午有車站接送",
+    "只收成人"
+   ],
+   "name": "WA亭 風こみち（Watei Kazekomichi）",
+   "hcid": 1189235,
+   "lat": 35.100794,
+   "lng": 139.061302,
+   "photo_alt": "熱海風こみち面向綠色山景的私人石造露天風呂",
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/158625280.jpg?k=3fed5c1f6b9e93ad01aae32e3b58481516400ab14250a7e0ff99dd444ed89a0c",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/158625287.jpg?k=8d6186821630b461319d4e10494fd91175d5543b3ea323453b6811bc36c3c4c2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/158625656.jpg?k=146921a2d409cb3334b58a2438be7f5a49434c551fa2d31af25f6c474e02bf7a",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/88576620.jpg?k=22c696a55876c52dfba8fb6256d7ad3927528bfaaa951d380dbce15ac0979dc7"
+   ],
+   "name_en": "Watei Kazekomichi"
+  },
+  {
+   "t": "p",
+   "text": "熱海是伊豆的入口，新幹線直接停靠，所以這是7間裡最輕鬆的一晚。吃完午餐從東京出發，太陽下山前就能泡在溫泉裡。這裡的浴池不是陽台上的小浴缸，而是寬敞的石造浴池，面向山景，兩個人一起泡也能伸直腳。"
+  },
+  {
+   "t": "p",
+   "text": "有位11月入住的客人說，就是為了私人溫泉而來，結果比期待的還好，日出時看著海面的顏色慢慢變化。工作人員拿到9.8分，非常高。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>只有幾間房，週末很快就客滿。館內沒有電梯，上下樓要走樓梯。接駁車大約14:45到18:00，從熱海站和來宮站出發，更晚就要搭計程車。要年滿18歲才能入住。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>最便宜的是「Sawarabi」，只住宿US$388，含兩餐US$540。晚餐沒有安排的話，建議含餐，住客稱讚料理的程度不輸溫泉。"
+  },
+  {
+   "t": "take",
+   "text": "只有一晚的話，就訂這間。"
+  },
+  {
+   "t": "h2",
+   "text": "帶小孩住伊豆的首選"
+  },
+  {
+   "t": "hotel",
+   "badge": "帶小孩首選",
+   "booking": "jia-re-hai-xiao-lan-ting-lu-guan",
+   "price": "$$$$",
+   "rating": "9.4",
+   "highlight": "1,840則評論；舒適度9.8、工作人員9.7",
+   "area": "熱海市中心上方，從熱海站搭車10分鐘",
+   "reasons": [
+    "54間房全都有溫泉",
+    "睡床，不是墊被",
+    "各年齡的小孩都能入住",
+    "還有大浴場和三溫暖"
+   ],
+   "name": "SOKI ATAMI",
+   "hcid": 5979564,
+   "lat": 35.087778,
+   "lng": 139.064195,
+   "photo_alt": "SOKI ATAMI客房露台上的圓形溫泉浴池",
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/558556662.jpg?k=9d6ee5d605cad7d5b064a60845e7dc64bddb7e1865803f1335c5aa2e6977902a",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/558555331.jpg?k=15d8ef22b771f40689673da6947a19dea682e7699e5db1b95c88982b38c0f506",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/556812255.jpg?k=4a80c9c07874426074d5796319a8a74b4b509a01e0290df1209c1d3a38e79301",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/558556309.jpg?k=216712e47aa8d663a9755df8e9fe7cacb5c039f393fd9bbfa4af55c67e6a4a85"
+   ],
+   "name_en": "SOKI ATAMI"
+  },
+  {
+   "t": "p",
+   "text": "有私人溫泉的旅館，大多不收小孩，這裡是很大的例外。SOKI是現代飯店，但保留了旅館的感覺：淺色木頭、榻榻米空間、茶具，而且每間房都有溫泉。小孩可以盡情玩水，不用在意別人，等他們睡了，大人還能再泡一次。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>評論數是7間裡最多的，還能維持9.4分。晚餐是日本料理，魚很多，有住客提醒，不愛吃海鮮的話，最好去市區吃。我們沒有查到免費接駁車，可以搭10分鐘計程車，或搭巴士後再走5分鐘。週六漲價的幅度也是這裡最大。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Standard Twin Room with Hot Spring」有40平方公尺，含兩餐US$573起。想要戶外的浴池，就找房型名稱裡有「Terrace」的。"
+  },
+  {
+   "t": "take",
+   "text": "適合家庭，也適合想睡一般床的人。"
+  },
+  {
+   "t": "h2",
+   "text": "豪華海景溫泉旅館首選"
+  },
+  {
+   "t": "hotel",
+   "badge": "豪華首選",
+   "booking": "atami-sekaie",
+   "price": "$$$$",
+   "rating": "9.3",
+   "highlight": "298則評論；舒適度9.7、工作人員9.6",
+   "area": "熱海上方海岸的伊豆山，從熱海站搭車5分鐘",
+   "reasons": [
+    "露天風呂面向太平洋",
+    "房間48到147平方公尺",
+    "熱海站有免費接送",
+    "晚餐是懷石料理或鐵板燒"
+   ],
+   "name": "ATAMI せかいえ（Atami Sekaie）",
+   "hcid": 9237916,
+   "lat": 35.109913,
+   "lng": 139.082066,
+   "photo_alt": "ATAMI せかいえ看得到寬闊海景的私人露天風呂",
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/406941401.jpg?k=7f4665a851b06833bbfe72940b5b171ceaf0a7167272516d8ea8415cec8beebb",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/406941387.jpg?k=a82b7d522a530e2f319d717ac3266397a7aa5ed64163d4227ea4c37831bbfcd0",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/406941405.jpg?k=29f2d41c0aa683f12a7572457b9de74ae4fe1c6889733edc67eff492ed2f3b73",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/406941375.jpg?k=44948b118664e575eba30ab7a862e27c13416dbc36d71f5217fae857bf159441"
+   ],
+   "name_en": "Atami Sekaie"
+  },
+  {
+   "t": "p",
+   "text": "這裡的海不是屋頂之間的一小條藍色，而是占滿整個窗戶。浴池在寬敞的陽台上，頂樓的房間可以看到整個海灣。訂房時就要選晚餐：一道一道上的懷石料理，或廚師在面前料理的鐵板燒。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客說，工作人員讓人覺得自己像貴賓，還有人請他們載去MOA美術館。CP值是比較低的8.5，因為酒水等費用加起來不少。建築走時尚風格，不是老式的日本房子，喜歡傳統氣氛的人可以選別間。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Superior Room with Open-Air Bath and Ocean View」，3月含兩餐US$623起。4月的週二是US$535，以這種景色來說很划算。"
+  },
+  {
+   "t": "take",
+   "text": "適合生日或結婚紀念日。"
+  },
+  {
+   "t": "h2",
+   "text": "修善寺私人溫泉旅館首選"
+  },
+  {
+   "t": "hotel",
+   "badge": "修善寺首選",
+   "booking": "xiu-shan-si-li-resu-gui-noqi",
+   "price": "$$$$",
+   "rating": "9.4",
+   "highlight": "429則評論；工作人員9.7、設施9.6",
+   "area": "修善寺溫泉，從修善寺站搭計程車約10分鐘",
+   "reasons": [
+    "只有9棟獨立客房",
+    "每棟70到150平方公尺",
+    "部分客房有兩座浴池",
+    "中間有日式庭園"
+   ],
+   "name": "修善寺 鬼の栖（Oni no Sumika）",
+   "hcid": 9583679,
+   "lat": 34.970868,
+   "lng": 138.919771,
+   "photo_alt": "修善寺鬼の栖傍晚的私人露天風呂",
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/731381280.jpg?k=97872d7bc4518fc745d96f606008c284979db2a06674d4e144f3e114e5871256",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/731378050.jpg?k=5e320195311515f802831129bcfc64e18ae225f188c246402514a30295f02d47",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/583023109.jpg?k=348f41da502f07c754950d274407e143593e70fe959419207bd75d2dbbaff581",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/731378368.jpg?k=3ad82a11387df881c32cfe9b2f10d450a3f795287a3f31b273c04d7b78963d9d"
+   ],
+   "name_en": "Oni no Sumika"
+  },
+  {
+   "t": "p",
+   "text": "修善寺是伊豆古老、綠意多的一面：有寺院、小河上的紅色橋，還有竹林小徑。鬼の栖有9棟客房，圍著庭園，每一棟都像小房子，有榻榻米、臥室和自己的溫泉。到了晚上，樹下的燈亮起來，只聽得到水聲。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客最常提到的是料理，晚餐和早餐都很受好評。每棟的浴池不一樣，有露天、半露天，也有室內有窗戶的，付款前請看清楚房型名稱。小孩要超過10歲。18:00以後不能辦理入住。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Villa garden view with open air Hot Spring Bath」只住宿US$462。兩層樓、有兩座浴池、150平方公尺的客房只貴US$34，含兩餐US$741。三四個人一起住的話，是這篇裡最划算的選擇。"
+  },
+  {
+   "t": "take",
+   "text": "想感受古老的日本、不一定要看海的人，就訂這間。"
+  },
+  {
+   "t": "p",
+   "text": "鬼の栖客滿或太貴的話，可以看AKARI et KAORI（評分9.1）。走路約5分鐘到修善寺，同一個週二，有溫泉的房間含兩餐US$416起。"
+  },
+  {
+   "t": "h2",
+   "text": "海灘旁的私人溫泉旅館首選"
+  },
+  {
+   "t": "hotel",
+   "badge": "海灘旁首選",
+   "booking": "yi-dou-he-jin-bang-ji-arukinotang-su-chao-yun",
+   "price": "$$$",
+   "rating": "9.7",
+   "highlight": "132則評論；工作人員9.8、CP值9.5",
+   "area": "河津海灘前，河津站走路約5分鐘",
+   "reasons": [
+    "只有7間房，全都有海景",
+    "每間房都有露天風呂",
+    "從車站走路就到",
+    "這篇評分最高"
+   ],
+   "name": "潮雲（Ushiogumo）",
+   "hcid": 8890306,
+   "lat": 34.746368,
+   "lng": 138.999738,
+   "photo_alt": "河津潮雲客房裡看得到海的木造浴池",
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/399466607.jpg?k=37a99b64b854b9b5f04ce66cda6cc18fe25bea5f45216e9c84808b6ec513b443",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/553703775.jpg?k=ec301b61eb7771fbefe617527be56bf491df090f5afdc81ccf597b859cb5bacb",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/399466570.jpg?k=30f1228c59399ca7916fb925ebe02c05973d270de63bf113c0c8852be07299a5",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/399466589.jpg?k=8c24ef0c3026b1fcc55b3a4f5b392c195952d43466426c2ddcde3895d058af0d"
+   ],
+   "name_en": "Isoaruki no Yuyado Ushiogumo"
+  },
+  {
+   "t": "p",
+   "text": "全名是「磯あるきの湯宿」，意思是可以在海邊礁石散步的溫泉旅館，旅館還會借你用具，去找小螃蟹和小魚。2022年重新開幕。7間房都有面向大海的木造浴池，拉著行李箱從車站走過來也不遠。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>總分和CP值都是7間裡最高的。旅館和海灘中間有一條馬路，所以不會完全安靜。從東京過來要兩個半小時以上。小孩不能入住，只收信用卡，不收現金。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Standard Room with Open-Air Bath - Ocean View」含兩餐US$447，5月的週六也是這個價格。邊間貴US$13到25，窗戶比較多。"
+  },
+  {
+   "t": "take",
+   "text": "想一邊泡溫泉一邊聽海浪聲，就訂這間。"
+  },
+  {
+   "t": "p",
+   "text": "河津也以早開的粉紅色櫻花聞名。2027年的河津櫻花祭，據報導是2月6日到3月7日。這段時間到處客滿，請提早幾個月訂房，或等結束一週後再去。"
+  },
+  {
+   "t": "h2",
+   "text": "最便宜，一個人旅行也適合"
+  },
+  {
+   "t": "hotel",
+   "badge": "價格首選",
+   "booking": "habafubuki",
+   "price": "$$",
+   "rating": "9.3",
+   "highlight": "286則評論；工作人員、設施、清潔度都是9.6",
+   "area": "伊豆高原的森林裡，伊豆高原站走路約10分鐘",
+   "reasons": [
+    "7座私人浴池，免費、不用預約",
+    "兩人含兩餐US$395起",
+    "一個人約US$227",
+    "離城崎海岸很近"
+   ],
+   "name": "花吹雪（Hanafubuki）",
+   "hcid": 353477,
+   "lat": 34.876967,
+   "lng": 139.11121,
+   "photo_alt": "花吹雪森林裡茅草屋頂下的私人溫泉浴池",
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/104589137.jpg?k=f2ea399f716121f5702a469a6f3804244229bb56ef212206622609698133d180",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/104589507.jpg?k=303202d5b1c4f25e44b5e2aefec9e257a571e270d14ad4fed5e9b3604e37cfbc",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/405237057.jpg?k=6a03de9946d43b68038158e583c869b8ccf67076a07f5a3221db5c30b3feec26",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/104589258.jpg?k=fa3ffd807db0a619f2872b7d3b1d1e55faeb7f256fc95865f40985d1245cecf1"
+   ],
+   "name_en": "Hanafubuki"
+  },
+  {
+   "t": "p",
+   "text": "這間不太一樣，但我們還是很想推薦。房間只有廁所，沒有浴室。不過森林裡有7座浴池，全部都是包場使用。沿著小路走，找到空的就鎖上門，這座就是你的。有的是圓形，有的在茅草屋頂下，有的看得到竹林。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>有位4月平日入住的客人說，每次都找得到空的浴池。週六客滿時可能要等一下。從房間到浴池要走戶外，下雨天，或不方便走樓梯的人請先考慮。料理很用心，還有人吃到無麩質的餐點。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>有陽台的「Twin Room A」和「Twin Room B」價格一樣，兩種都限成人。一個人的話，週二含兩餐US$227。很多旅館一個人住，價格幾乎和兩個人一樣。"
+  },
+  {
+   "t": "take",
+   "text": "想泡很多種不同的浴池，而不是只泡一種，就訂這間。"
+  },
+  {
+   "t": "h2",
+   "text": "從東京怎麼去伊豆"
+  },
+  {
+   "t": "p",
+   "text": "這7間都不用開車。特急「踊り子」從東京站出發，沿著東海岸往南，部分班次開往修善寺。以下是一位成人含指定席的票價："
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>到</th><th>旅館</th><th>電車</th><th>票價</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:5.5em\">熱海</span></td><td>風こみち、SOKI、せかいえ</td><td>踊り子，約1小時20分</td><td>3,670日圓</td></tr><tr><td><span style=\"display:inline-block;min-width:5.5em\">修善寺</span></td><td>鬼の栖</td><td>踊り子，約2小時10分</td><td>4,750日圓</td></tr><tr><td><span style=\"display:inline-block;min-width:5.5em\">伊豆高原</span></td><td>花吹雪</td><td>踊り子，約2小時10分</td><td>5,550日圓</td></tr><tr><td><span style=\"display:inline-block;min-width:5.5em\">河津</span></td><td>潮雲</td><td>踊り子，2小時30分多一點</td><td>6,380日圓</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>趕時間：</strong>搭新幹線到熱海只要約45分鐘，比踊り子貴一點。",
+    "<strong>去Isaribi：</strong>搭踊り子到伊豆高原，再換普通車到伊豆大川站。",
+    "<strong>去修善寺：</strong>踊り子每天只有幾班。其他時間可以搭新幹線到三島，再換伊豆箱根鐵道。",
+    "<strong>用JR Pass：</strong>只包含JR的路段。伊東以南，還有三島到修善寺，都要另外付費。",
+    "<strong>注意時間：</strong>這些旅館大多18:00截止入住。搭16:00前會到的電車，晚餐前還能先泡一次。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "熱海、東海岸、修善寺，住哪裡好？"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>熱海</strong>最適合只住一晚。這裡有商店街、咖啡店和海灘，離東京也近，但也是最熱鬧的。",
+    "<strong>伊豆高原和東海岸</strong>最適合喜歡大自然的人。可以走城崎海岸的懸崖步道，看圓圓的大室山，吃當天早上捕的魚。",
+    "<strong>河津</strong>適合看海和瀑布。從車站搭巴士不遠，就能到河津七瀧。",
+    "<strong>修善寺</strong>適合喜歡老街、寺院和竹林的人，但看不到海。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "不要想一晚就走完兩邊。中間隔著山，搭電車幾乎要回到熱海才能換到另一邊。"
+  },
+  {
+   "t": "h2",
+   "text": "伊豆還是箱根？"
+  },
+  {
+   "t": "p",
+   "text": "第一次去，箱根比較好：富士山景、美術館、纜車和湖，一圈就能走完。想好好休息，伊豆比較好：外國遊客少，海就在旁邊，晚餐幾乎都是海鮮。還是比較喜歡箱根的話，可以看<a href=\"https://japanstaypicks.com/zh-tw/ryokan-with-private-onsen-hakone/\">箱根有私人溫泉的旅館</a>。想邊泡溫泉邊看富士山，請看<a href=\"https://japanstaypicks.com/zh-tw/mt-fuji-view-hotels-with-private-onsen/\">看得到富士山的私人溫泉飯店</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "哪一間伊豆溫泉旅館適合你？"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>你是</th><th>推薦</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:5.5em\">想好好休息的兩個人</span></td><td>いさり火（Isaribi）</td></tr><tr><td><span style=\"display:inline-block;min-width:5.5em\">人在東京，只有一晚</span></td><td>WA亭 風こみち（Watei Kazekomichi）</td></tr><tr><td><span style=\"display:inline-block;min-width:5.5em\">帶小孩的家庭</span></td><td>SOKI ATAMI</td></tr><tr><td><span style=\"display:inline-block;min-width:5.5em\">慶祝特別的日子</span></td><td>ATAMI せかいえ（Atami Sekaie）</td></tr><tr><td><span style=\"display:inline-block;min-width:5.5em\">喜歡傳統日本的人</span></td><td>修善寺 鬼の栖（Oni no Sumika）</td></tr><tr><td><span style=\"display:inline-block;min-width:5.5em\">為了看海而來</span></td><td>潮雲（Ushiogumo）</td></tr><tr><td><span style=\"display:inline-block;min-width:5.5em\">一個人，或想省錢</span></td><td>花吹雪（Hanafubuki）</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "h2",
+   "text": "訂房前先看"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>看清楚房型名稱。</strong>要有「Open-Air Bath」或「Hot Spring」。伊豆其他旅館最便宜的房間，常常沒有自己的溫泉。",
+    "<strong>先說不吃的東西。</strong>這裡幾乎每道菜都有魚，請在幾天前寫信告訴旅館，不要等到上桌才說。",
+    "<strong>有刺青，在自己的溫泉就沒問題。</strong>這也是選私人溫泉的好理由。要去大浴場的話，請先詢問。",
+    "<strong>帶小包就好。</strong>大行李箱放在東京的飯店或車站置物櫃。伊豆到處都是坡道和樓梯。",
+    "<strong>選免費取消的方案。</strong>這裡的價格幾乎都可以免費取消。夏末有颱風時，可能會想改日期。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "是蜜月旅行嗎？也可以看<a href=\"https://japanstaypicks.com/zh-tw/ryokan-for-honeymoon/\">日本蜜月溫泉旅館推薦</a>。"
+  },
+  {
+   "t": "faq",
+   "title": "伊豆私人溫泉旅館：常見問題",
+   "items": [
+    {
+     "q": "伊豆哪些旅館每間房都有私人溫泉？",
+     "a": "Isaribi、風こみち、SOKI ATAMI、ATAMI せかいえ、鬼の栖和潮雲，每間房或每棟客房都有溫泉。花吹雪則是庭園裡有7座包場浴池。"
+    },
+    {
+     "q": "伊豆離東京最近的私人溫泉在哪裡？",
+     "a": "熱海。搭新幹線約45分鐘，風こみち、SOKI ATAMI和せかいえ從車站搭車5到10分鐘就到。"
+    },
+    {
+     "q": "不開車可以去伊豆嗎？",
+     "a": "可以。這7間都能搭電車，再走一小段路，或搭接駁車、計程車抵達。只有西海岸和比較偏僻的海灘，開車才比較方便。"
+    },
+    {
+     "q": "伊豆和箱根哪個好？",
+     "a": "想休息、看海、吃海鮮，選伊豆。第一次去，想觀光和看富士山，選箱根比較輕鬆。"
+    },
+    {
+     "q": "伊豆要住幾晚？",
+     "a": "熱海一晚就夠。河津、伊豆高原和修善寺建議住兩晚，因為單程電車就要兩到三小時。"
+    },
+    {
+     "q": "帶小孩可以住伊豆的私人溫泉旅館嗎？",
+     "a": "SOKI ATAMI和せかいえ各年齡都可以。鬼の栖要超過10歲。Isaribi、風こみち和潮雲不收小孩。"
+    },
+    {
+     "q": "伊豆什麼時候去最好？",
+     "a": "2月到3月初可以看河津櫻，5月天氣舒服、人也比較少，秋天和冬天最適合泡湯。夏天海邊人多，8月和9月要注意颱風。"
+    },
+    {
+     "q": "一個人可以住伊豆的溫泉旅館嗎？",
+     "a": "可以。最划算的是花吹雪，週二含兩餐約US$227。SOKI ATAMI也有一人住的價格，但貴很多。訂房時人數請選1位，才看得到正確的價格。"
+    },
+    {
+     "q": "住這些旅館一定要訂晚餐嗎？",
+     "a": "不一定，但建議訂。除了熱海，附近晚上開的餐廳很少。如果不訂晚餐，請先在車站附近買好，或確認餐廳的營業時間。"
+    },
+    {
+     "q": "旅館的員工會說中文嗎？",
+     "a": "不要抱太大期待，小旅館通常以日文為主。飲食限制和抵達時間，最好在訂房後用訊息寫清楚，對方可以慢慢翻譯，也比打電話不容易出錯。"
+    },
+    {
+     "q": "從伊豆可以看到富士山嗎？",
+     "a": "東海岸幾乎看不到。天氣好的時候，伊豆西側和伊豆長岡一帶比較有機會。如果富士山是重點，建議改住河口湖或箱根。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/399466607.jpg?k=37a99b64b854b9b5f04ce66cda6cc18fe25bea5f45216e9c84808b6ec513b443",
+  "alt": "河津潮雲客房裡看得到海的木造浴池",
+  "credit": "Photo: Isoaruki no Yuyado Ushiogumo"
+ },
+ "lang": "zh-tw",
+ "translation_of": "izu-ryokan-with-private-onsen",
+ "year": 2026
+}

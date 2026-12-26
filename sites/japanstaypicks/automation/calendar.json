@@ -473,14 +473,18 @@
    "category": "stay",
    "angle": "Atami, Ito, Shuzenji by train from Tokyo",
    "tier": "money",
-   "status": "queued",
-   "needs": "chrome (Booking facts)",
+   "status": "published",
    "priority": "longtail-2026-12-24",
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown. Phrases: izu ryokan (peninsula, private onsen, shuzenji)",
     "serp": "3 blogs, Reddit; Booking and Tripadvisor 1 each",
     "checked": "2026-12-24"
-   }
+   },
+   "date": "2027-01-08",
+   "post_ids": [
+    1124,
+    1125
+   ]
   },
   {
    "keyword": "things to do in hakone",

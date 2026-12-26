@@ -15,14 +15,19 @@
    "category": "stay",
    "angle": "Concert visitors: walk home after the show, Jamsil vs Olympic Park vs Gangnam, last subway, check-in and luggage",
    "tier": "money",
-   "status": "queued",
-   "needs": "chrome (Booking facts)",
+   "status": "published",
    "priority": "longtail-2026-12-26",
    "evidence": {
     "demand": "Google autocomplete: hotels/accommodation near kspo dome (seoul), best hotel near; volume unknown",
     "serp": "Trip.com, Traveloka, Tripadvisor, Booking; Reddit #2; one small blog (koreatravelers.com) #9",
     "checked": "2026-12-26"
-   }
+   },
+   "date": "2027-01-05",
+   "post_ids": [
+    1700,
+    1702,
+    1701
+   ]
   },
   {
    "keyword": "cheap hotels in myeongdong",

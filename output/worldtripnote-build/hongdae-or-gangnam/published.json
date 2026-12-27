@@ -1,0 +1,179 @@
+{
+ "media": {
+  "hotel-holiday-inn-express-seoul-hongdae": {
+   "id": 1822,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hongdae-or-gangnam-hotel-holiday-inn-express-seoul-hongdae.webp",
+   "w": 1800,
+   "h": 1200
+  },
+  "hotel-holiday-inn-express-seoul-hongdae-g1": {
+   "id": 1823,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hongdae-or-gangnam-hotel-holiday-inn-express-seoul-hongdae-g1.webp",
+   "w": 900,
+   "h": 638
+  },
+  "hotel-holiday-inn-express-seoul-hongdae-g2": {
+   "id": 1824,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hongdae-or-gangnam-hotel-holiday-inn-express-seoul-hongdae-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-l7-hongdae": {
+   "id": 1825,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hongdae-or-gangnam-hotel-l7-hongdae.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-l7-hongdae-g1": {
+   "id": 1826,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hongdae-or-gangnam-hotel-l7-hongdae-g1.webp",
+   "w": 900,
+   "h": 602
+  },
+  "hotel-l7-hongdae-g2": {
+   "id": 1827,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hongdae-or-gangnam-hotel-l7-hongdae-g2.webp",
+   "w": 512,
+   "h": 768
+  },
+  "hotel-l7-hongdae-g3": {
+   "id": 1828,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hongdae-or-gangnam-hotel-l7-hongdae-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-amanti-seoul": {
+   "id": 1829,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hongdae-or-gangnam-hotel-amanti-seoul.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-amanti-seoul-g1": {
+   "id": 1830,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hongdae-or-gangnam-hotel-amanti-seoul-g1.webp",
+   "w": 900,
+   "h": 460
+  },
+  "hotel-amanti-seoul-g2": {
+   "id": 1831,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hongdae-or-gangnam-hotel-amanti-seoul-g2.webp",
+   "w": 900,
+   "h": 576
+  },
+  "hotel-elriena": {
+   "id": 1832,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hongdae-or-gangnam-hotel-elriena.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-elriena-g1": {
+   "id": 1833,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hongdae-or-gangnam-hotel-elriena-g1.webp",
+   "w": 614,
+   "h": 768
+  },
+  "hotel-elriena-g2": {
+   "id": 1834,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hongdae-or-gangnam-hotel-elriena-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-elriena-g3": {
+   "id": 1835,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hongdae-or-gangnam-hotel-elriena-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-dormyinn-seoul-gangnam": {
+   "id": 1836,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hongdae-or-gangnam-hotel-dormyinn-seoul-gangnam.webp",
+   "w": 2048,
+   "h": 1170
+  },
+  "hotel-dormyinn-seoul-gangnam-g1": {
+   "id": 1837,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hongdae-or-gangnam-hotel-dormyinn-seoul-gangnam-g1.webp",
+   "w": 513,
+   "h": 768
+  },
+  "hotel-dormyinn-seoul-gangnam-g2": {
+   "id": 1838,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hongdae-or-gangnam-hotel-dormyinn-seoul-gangnam-g2.webp",
+   "w": 900,
+   "h": 599
+  },
+  "hotel-dormyinn-seoul-gangnam-g3": {
+   "id": 1839,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hongdae-or-gangnam-hotel-dormyinn-seoul-gangnam-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-voco-seoul-gangnam-an-ihg": {
+   "id": 1840,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hongdae-or-gangnam-hotel-voco-seoul-gangnam-an-ihg.webp",
+   "w": 2048,
+   "h": 1468
+  },
+  "hotel-voco-seoul-gangnam-an-ihg-g1": {
+   "id": 1841,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hongdae-or-gangnam-hotel-voco-seoul-gangnam-an-ihg-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-voco-seoul-gangnam-an-ihg-g2": {
+   "id": 1842,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hongdae-or-gangnam-hotel-voco-seoul-gangnam-an-ihg-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-voco-seoul-gangnam-an-ihg-g3": {
+   "id": 1843,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hongdae-or-gangnam-hotel-voco-seoul-gangnam-an-ihg-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-l7-gangnam": {
+   "id": 1844,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hongdae-or-gangnam-hotel-l7-gangnam.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-l7-gangnam-g1": {
+   "id": 1845,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hongdae-or-gangnam-hotel-l7-gangnam-g1.webp",
+   "w": 900,
+   "h": 661
+  },
+  "hotel-l7-gangnam-g2": {
+   "id": 1846,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hongdae-or-gangnam-hotel-l7-gangnam-g2.webp",
+   "w": 512,
+   "h": 768
+  },
+  "hotel-l7-gangnam-g3": {
+   "id": 1847,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hongdae-or-gangnam-hotel-l7-gangnam-g3.webp",
+   "w": 900,
+   "h": 577
+  },
+  "featured": {
+   "id": 1848,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hongdae-or-gangnam-featured-131113700.webp",
+   "w": 2400,
+   "h": 1600
+  },
+  "img-hongdae": {
+   "id": 1849,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hongdae-or-gangnam-img-hongdae.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "img-starfield-library": {
+   "id": 1850,
+   "src": "https://worldtripnote.com/wp-content/uploads/2026/12/hongdae-or-gangnam-img-starfield-library.webp",
+   "w": 1600,
+   "h": 1205
+  }
+ },
+ "post_id": 1851
+}

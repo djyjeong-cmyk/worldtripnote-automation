@@ -595,14 +595,19 @@
    "category": "stay",
    "angle": "Same pattern; add nightlife and shopping; link gangnam-or-myeongdong and myeongdong-or-hongdae",
    "tier": "money",
-   "status": "queued",
-   "needs": "chrome (Booking facts)",
+   "status": "published",
    "priority": "longtail-2026-12-27",
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown. Phrases: hongdae or gangnam, ...which is better, ...reddit, stay in...",
     "serp": "Reddit, Facebook x2, Tripadvisor forum, 2 small blogs",
     "checked": "2026-12-27"
-   }
+   },
+   "date": "2027-01-08",
+   "post_ids": [
+    1851,
+    1852,
+    1853
+   ]
   },
   {
    "keyword": "where to stay near inspire arena",

@@ -1,0 +1,577 @@
+{
+ "slug": "seoul-hotel-with-private-pool-zh-tw",
+ "title": "首爾私人泳池飯店推薦7間｜哪間是溫水、要加多少錢【2027】",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "seoul",
+ "keyword": "首爾 私人泳池 飯店",
+ "checked": "2026-12-27",
+ "excerpt": "首爾市區和近郊7間房內有私人泳池的住宿：哪間是溫水、額外費用、實際房價，還有哪些「私人泳池」其實不是泳池。",
+ "summary": [
+  "首爾首選：首爾悅榕莊（Banyan Tree Club & Spa Seoul），房間裡就有溫水池，US$635起。",
+  "想省一點又要住江南：首爾江南AC飯店（AC Hotel Seoul Gangnam）（評分8.8）的泳池房，平日US$274。",
+  "最划算：加平Boreum-Dal泳池別墅，室內溫水泳池，US$121起，溫水費另付5萬韓元。"
+ ],
+ "cta": {
+  "label": "查有私人泳池的房間",
+  "search": "Seoul",
+  "button": "看首爾的飯店",
+  "note": "付款前，先在房型說明裡確認有「私人泳池」。"
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/590810983.jpg?k=98dac87c65edbd8be270ce08e2fad5a4b476d3446d958b373516077fe7ca6ee2",
+  "alt": "首爾悅榕莊床邊的泳池和大片窗戶",
+  "credit": "Photo: Banyan Tree Club & Spa Seoul"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>想在首爾住有私人泳池的飯店，首選是首爾悅榕莊（Banyan Tree Club & Spa Seoul）（評分7.9）：溫水池就在房間的窗邊，兩人一晚US$635起。</strong>想在市區省一點，首爾江南AC飯店（AC Hotel Seoul Gangnam）（評分8.8）有戶外泳池的房型，2月平日US$274。最划算的在搭火車約一小時的加平：加平Boreum-Dal泳池別墅（評分8.8）有自己專用的室內溫水泳池，US$121起，另加溫水費。"
+  },
+  {
+   "t": "p",
+   "text": "這種房間在首爾其實很少。搜尋「私人泳池」跳出來的飯店，大多只有一個大家共用的泳池，有些只是大浴缸，還有一間飯店的泳池早就關閉了，卻還掛在網站上。所以我們把房型說明和照片一間一間看過，只留下泳池真的屬於你房間的7間。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "我們怎麼選",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "沒時間看完？私人泳池住宿推薦",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "慶祝紀念日",
+     "hotel": "首爾悅榕莊（Banyan Tree Club & Spa Seoul）"
+    },
+    {
+     "icon": "🏙️",
+     "label": "市區裡比較省",
+     "hotel": "首爾江南AC飯店（AC Hotel Seoul Gangnam）"
+    },
+    {
+     "icon": "🥂",
+     "label": "最寬敞的頂樓套房",
+     "hotel": "江南Sohsul精品飯店（Hotel Sohsul）"
+    },
+    {
+     "icon": "🛏️",
+     "label": "最新的飯店",
+     "hotel": "Hotel The Designers 首爾大學店"
+    },
+    {
+     "icon": "✈️",
+     "label": "夏天的屋頂泳池",
+     "hotel": "Miracle Suite House 1"
+    },
+    {
+     "icon": "🧒",
+     "label": "帶小孩",
+     "hotel": "加平Ttonggangaji親子泳池別墅"
+    },
+    {
+     "icon": "💰",
+     "label": "情侶最划算",
+     "hotel": "加平Boreum-Dal泳池別墅"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "還是不知道選哪間？",
+   "text": "過紀念日，就選首爾悅榕莊名稱裡有Pool的房型。覺得太貴，就搭火車去Boreum-Dal住一晚，其他天住首爾一般的飯店。"
+  },
+  {
+   "t": "h2",
+   "text": "7間私人泳池住宿一覽"
+  },
+  {
+   "t": "p",
+   "text": "4間在首爾市區，1間在仁川機場附近，2間在首爾東邊、有山有湖的加平。點名稱可以看即時房價。多數飯店只有一兩種房型有泳池，請一定要選下面寫的那一種。"
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "首爾",
+   "hotels": "all",
+   "lat": 37.6,
+   "lng": 127.0,
+   "zoom": "9",
+   "height": "460",
+   "lead": "右邊兩間在加平，從首爾搭火車約一小時。最左邊那間靠近仁川機場："
+  },
+  {
+   "t": "h2",
+   "text": "泳池是溫水嗎？要另外加錢嗎？"
+  },
+  {
+   "t": "p",
+   "text": "玩得開不開心，就看水溫，但訂房網站幾乎都不寫。首爾12月到3月常常在零度以下，冷水池只能拍照。我們查到的資料整理如下："
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>住宿</th><th>泳池在哪裡</th><th>溫水</th><th>額外費用</th><th>開放時間</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\">首爾悅榕莊</span></td><td>房間裡的窗邊</td><td><strong>有</strong></td><td>沒看到</td><td>全年</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Boreum-Dal</span></td><td>室內，2×5.8公尺，水深90公分</td><td><strong>32～34°C</strong></td><td>每晚5萬韓元（約US$35），一定要付</td><td>全年，到22:00</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Ttonggangaji</span></td><td>室內，約4×2～2.4公尺</td><td><strong>32～34°C</strong></td><td>每晚5萬韓元（約US$35），冷水免費</td><td>全年，到22:00</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Miracle Suite</span></td><td>屋頂</td><td>要先預約</td><td>泳池8萬＋溫水7萬韓元（約US$105）</td><td><strong>只有5～10月</strong></td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Hotel Sohsul</span></td><td>頂樓套房室內</td><td>沒寫，要問</td><td>沒寫</td><td>沒寫</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">江南AC飯店</span></td><td>自己的露台（戶外）</td><td>沒寫，要問</td><td>沒寫</td><td>沒寫</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">The Designers</span></td><td>玻璃門外，水較淺</td><td>沒寫，要問</td><td>沒寫</td><td>沒寫</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "加平兩間的泳池大小、水溫和費用，來自韓國的旅遊網站，溫水費是到現場付，不是訂房時付。費用可能會變，訂房時請再確認。寫「要問」的三間，可以用Booking.com的訊息問一句：「我住的日期，房間的泳池是溫水嗎？要加錢嗎？」趁還能免費取消的時候問最好。"
+  },
+  {
+   "t": "h2",
+   "text": "首爾最推薦的私人泳池"
+  },
+  {
+   "t": "hotel",
+   "badge": "紀念日首選",
+   "name": "首爾悅榕莊（Banyan Tree Club & Spa Seoul）",
+   "booking": "banyan-tree-club",
+   "hcid": 308242,
+   "lat": 37.550562,
+   "lng": 127.001181,
+   "price": "$$$$",
+   "rating": "7.9",
+   "highlight": "109則評論；舒適度9.0、清潔度8.8",
+   "area": "首爾市中心，南山山腰",
+   "reasons": [
+    "窗邊的溫水池",
+    "房內設備列有桑拿",
+    "房間約50平方公尺起",
+    "南山或市區景觀"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/590810983.jpg?k=98dac87c65edbd8be270ce08e2fad5a4b476d3446d958b373516077fe7ca6ee2",
+   "photo_alt": "首爾悅榕莊床邊的泳池和大片窗戶",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/612407041.jpg?k=06a40005e4680ae055514c9555757ae7e4c34fb57413adeb2db422f4de391eeb",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/590339659.jpg?k=140ef52a7ec770f5dc1e42543a47fc33dc957a3e4ed9921d9f5adf60a79effc9",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/590811205.jpg?k=728b780bc84c82716163514581dd16d334ab51b1440d316ac519e6baa085e5a0"
+   ],
+   "name_en": "Banyan Tree Club & Spa Seoul"
+  },
+  {
+   "t": "p",
+   "text": "說到首爾房間裡有泳池的飯店，第一個就會想到這裡。打開房門，先看到一座裝滿水的深色石砌水池，後面是床，窗外是山。飯店叫它「放鬆池」，不是拿來游泳的。兩個人泡在溫水裡看著首爾的夜景，旁邊沒有別人，這就是住這裡的理由。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>住客很喜歡舒適度和景觀，我們看到的2月房價含早餐。但性價比只有6.9分：房價高，又在山坡上，離地鐵站有一段路，出門基本上要搭計程車。日期也要留意：有共用室內泳池、健身房和桑拿的俱樂部大樓，2027年2月15日到3月7日休館，戶外工程預計到2027年6月。滿20歲才能辦理入住。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>選名稱裡有「Pool」的房型。最便宜的「Banyan Pool Deluxe」在3月週二是US$635，「Deluxe Pool」是US$723，週六分別是US$834和US$950。「Banyan Room」和「Banyan Suite」<strong>沒有泳池</strong>。"
+  },
+  {
+   "t": "take",
+   "text": "過紀念日、求婚，或蜜月想住一晚特別的，就訂這間。"
+  },
+  {
+   "t": "h2",
+   "text": "江南比較省的私人泳池"
+  },
+  {
+   "t": "hotel",
+   "badge": "市區裡比較省",
+   "name": "首爾江南AC飯店（AC Hotel Seoul Gangnam）",
+   "booking": "ac-hotel-by-marriott-seoul-gangnam",
+   "hcid": 410312,
+   "lat": 37.5014,
+   "lng": 127.03545,
+   "price": "$$$",
+   "rating": "8.8",
+   "highlight": "414則評論；舒適度9.4、員工9.3",
+   "area": "江南，走路約2分鐘到驛三站（2號線）",
+   "reasons": [
+    "露台上有泳池和沙發",
+    "走路約2分鐘到地鐵站",
+    "住客可用的洗衣設備",
+    "中午12:00退房"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/643202316.jpg?k=a72aab8e9d15dfa7630e2a5bbf79c7d052fca96801a40fb7183f16303b509303",
+   "photo_alt": "江南AC飯店客房露台上的私人戶外泳池",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/643441566.jpg?k=cab97bf0b0bc3708e8b3784629c4c32ca6869e5f02fed2aa7ef7f43e8cf196e9",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/468534506.jpg?k=7b62fe9b194821c7323c8270f950df7c850751b5a117bd5a9e730e98c0a54b7f",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/643441553.jpg?k=c9735be5fe20927f0f603934be50e6e1bef374d4655da23c6665f48a55f6d67e"
+   ],
+   "name_en": "AC Hotel by Marriott Seoul Gangnam"
+  },
+  {
+   "t": "p",
+   "text": "推開房間的玻璃門，就是藍色泳池、木頭平台、沙發和一整面綠牆，很難相信這裡是江南市中心。飯店本身是現代風格的萬豪系列，員工很親切。搭2號線去弘大或聖水都不用轉車。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>員工和地點的評價最好。韓國旅遊網站說，這種泳池房只有4間，加上1間泳池套房，所以很快就訂滿。我們查3月到7月的日期時，Booking.com上都沒有出現。泳池在戶外，也沒有寫是不是溫水，冬天要住請先問。飯店沒有共用泳池。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Queen Bed Room with Outdoor Pool」，2月週二US$274、週六US$299，不含早餐。其他US$178起的房型都沒有泳池。"
+  },
+  {
+   "t": "take",
+   "text": "天氣暖的週末如果看到有空房，直接訂就對了。"
+  },
+  {
+   "t": "h2",
+   "text": "有泳池的頂樓套房"
+  },
+  {
+   "t": "hotel",
+   "badge": "頂樓套房第一名",
+   "name": "江南Sohsul精品飯店（Hotel Sohsul）",
+   "booking": "snow",
+   "hcid": 1222721,
+   "lat": 37.486314,
+   "lng": 127.013797,
+   "price": "$$$$",
+   "rating": "7.8",
+   "highlight": "195則評論；舒適度8.6、性價比8.3",
+   "area": "瑞草，走路5分鐘內到南部客運站（3號線）",
+   "reasons": [
+    "兩個人住152平方公尺",
+    "頂樓12樓的室內泳池",
+    "房內有桑拿和按摩浴缸",
+    "含兩人早餐"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/552492485.jpg?k=1ba63a111dcd882bf0b8b42ae2a55d83016613e4f998e34bf67dc66669e5a28f",
+   "photo_alt": "Hotel Sohsul頂樓套房斜面窗下的室內泳池",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/530139618.jpg?k=d3e788aba53a12c9d36bbd46631a3ee927e04b3f3e6f9a86b4f394aaf38579d6",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/530139639.jpg?k=1aff2bffb28fa23be5ba85d5ecf62944708cf1abb54f8205add56008e2d1b74a",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/530139608.jpg?k=67dd2cf3693600c4f3fdec55f5948012a8b9ea98120ff19d7ed1561028f01c76"
+   ],
+   "name_en": "Gangnam Boutique Hotel Sohsul"
+  },
+  {
+   "t": "p",
+   "text": "從外面看，這只是一間普通的精品飯店，頂樓卻是另一個世界：斜斜的大窗下有一座又長又亮的泳池，白色磁磚、躺椅，旁邊就是臥室。泳池在室內，下雨下雪都不影響。市區這四間裡，只有這裡能真的游幾下。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>152平方公尺，還有桑拿和按摩浴缸，多數日期卻比悅榕莊的泳池房便宜。住客說乾淨又舒服。不過瑞草是辦公區，晚上沒什麼好逛的。韓國訂房網站寫明，頂樓套房不能提早入住，也不能延後退房。水溫的資料我們沒找到，請先問。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Spa Pool Penthouse」，2月到7月平日US$435、週六US$509，含早餐。不要和「Triple Cinema Penthouse」搞混，那間是家庭劇院套房，沒有泳池。"
+  },
+  {
+   "t": "take",
+   "text": "想要市區最大的私人泳池，就訂這間。"
+  },
+  {
+   "t": "h2",
+   "text": "新飯店的泳池套房"
+  },
+  {
+   "t": "hotel",
+   "badge": "最新的飯店",
+   "name": "Hotel The Designers 首爾大學店",
+   "booking": "hoteldeodijaineoseuseouldae",
+   "hcid": 17072246,
+   "lat": 37.479037,
+   "lng": 126.957806,
+   "price": "$$$",
+   "rating": "8.5",
+   "highlight": "107則評論；清潔度8.9、舒適度8.9",
+   "area": "冠岳區，靠近落星垈站（2號線）",
+   "reasons": [
+    "2026年開幕",
+    "皇家套房有兩張雙人床",
+    "含早餐",
+    "有住客說用餐區飲料免費"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/906775768.jpg?k=6e419af49f54f56685f3414dd5eb269b3bc20914fb1e587658132c48f32288e3",
+   "photo_alt": "The Designers首爾大學店皇家套房的淺藍色小泳池",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/907227964.jpg?k=f030498b8ed986fc9a780e21d551f0537c89061babe3bfb695f70077de25d931",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/907227974.jpg?k=e1ea0a4eabe3d229d53fc5cf273e4630cc25635bf9adc3fa8cf8c15d53742865",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/907227993.jpg?k=75d0140d81bc98bfe517d0a36fa7072b2fe5ae8402a7b3219a6823293543526d"
+   ],
+   "name_en": "Hotel The Designers Seoul National University"
+  },
+  {
+   "t": "p",
+   "text": "這間飯店2026年夏末才開幕，住客都說什麼都是全新的。皇家套房55平方公尺，有兩張雙人床和一整排玻璃門，門外是種著小樹的淺藍色水池。水比較淺，適合晚上泡泡腳、放鬆聊天，不適合游泳。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>飯店乾淨、員工親切，附近有很多平價韓國餐館。這裡是首爾南邊的大學區，搭地鐵到江南約10分鐘，離古宮比較遠。<strong>要小心「Terrace Double」：</strong>Booking.com上也標示有私人泳池，但照片裡是石砌小庭院中的戶外浴缸。泡起來也很不錯，但不是泳池。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Royal Suite」，2月週二US$395，3月週六US$473。有戶外浴缸的「Terrace Double」是US$227。"
+  },
+  {
+   "t": "take",
+   "text": "兩個朋友想分床睡，或帶一個小孩的家庭，選這間很適合。"
+  },
+  {
+   "t": "h2",
+   "text": "仁川機場附近的屋頂泳池"
+  },
+  {
+   "t": "hotel",
+   "badge": "夏天首選",
+   "name": "Miracle Suite House 1",
+   "booking": "pool-villa-no-1-karaoke-cinema",
+   "hcid": 10310302,
+   "lat": 37.476477,
+   "lng": 126.531525,
+   "price": "$$$",
+   "rating": "9.0",
+   "highlight": "只有4則評論；員工、設施、舒適度9.2",
+   "area": "永宗島海邊，離仁川機場約8公里",
+   "reasons": [
+    "整組人專用的屋頂泳池",
+    "卡拉OK和電影房",
+    "大型檜木浴池",
+    "海景和免費停車"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/508583727.jpg?k=bc4a80054fa2730cd76d73a044229077065c13de0f315a4f35df2ab00b54a7eb",
+   "photo_alt": "仁川機場附近Miracle Suite House 1夜晚的屋頂泳池",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/535535199.jpg?k=dc1b08370c89726d0360cea0492c2ff600ce1a498f99f74f9e32a91ab68949c4",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/601908768.jpg?k=234443994a997ea2552442f527877f5551e5782ce2d64265fbd36bb4354602d7",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/601908670.jpg?k=54a44fdb76b8023c7c20e52c7c66c7057f776fdc83469edec9b62273d39901ce"
+   ],
+   "name_en": "Miracle Suite House 1"
+  },
+  {
+   "t": "p",
+   "text": "回家前的最後一晚，一群朋友在亮著燈的屋頂泳池裡聊天，這棟別墅就是這種玩法。199平方公尺，有廚房、卡拉OK房和大檜木浴池。有住客說，網站沒寫清楚，到了才發現整個屋頂都是他們的。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>只有4則評論，資料比其他間少。泳池從2026年11月14日到2027年4月30日關閉。5月到10月使用，兩房別墅的泳池費是8萬韓元，大一點的是10萬韓元，溫水再加7萬韓元，要在前一天之前告訴屋主。檜木浴池4萬韓元，含熱水。另外要付10萬韓元押金，22:00以後要保持安靜。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Two-Bedroom Villa」，2月平日US$221、週六US$323。價格會依人數改變，請輸入實際人數再查。"
+  },
+  {
+   "t": "take",
+   "text": "5月到10月一群人出遊，就選這間。"
+  },
+  {
+   "t": "h2",
+   "text": "帶小孩最推薦的泳池別墅"
+  },
+  {
+   "t": "hotel",
+   "badge": "帶小孩首選",
+   "name": "加平Ttonggangaji親子泳池別墅",
+   "booking": "gapyeong-ttonggangaji-kids-poolvilla",
+   "hcid": 13166666,
+   "lat": 37.850207,
+   "lng": 127.509294,
+   "price": "$$",
+   "rating": "9.7",
+   "highlight": "11則評論；員工10、設施9.8",
+   "area": "加平，從首爾搭火車約1小時，再搭計程車",
+   "reasons": [
+    "房間裡有室內溫水泳池",
+    "房間裡有溜滑梯和遊戲區",
+    "免費吐司和咖啡",
+    "有救生衣和泳圈"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/619218935.jpg?k=139f6f495a8b471c0683217aa7c727e4291916fb5c7118fb27fcec4cef57d047",
+   "photo_alt": "加平Ttonggangaji親子泳池別墅的私人室內泳池",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/810903763.jpg?k=d73d52460f3a28a2c1ab6bf3c07025598ebe9cabcedb014f246ca8f9f4faa900",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/810903771.jpg?k=4474b5a27f99d175ee28f1dc7c513b15ff234da0da086b385b04214b17060a37",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/619218886.jpg?k=cfdffca54d8661968a5f5ab2b98aaf4da9dd56dc138ac86bde78b1ee8deb9e80"
+   ],
+   "name_en": "Gapyeong Ttonggangaji Kids Poolvilla"
+  },
+  {
+   "t": "p",
+   "text": "小孩早上醒來，發現溜滑梯和泳池就在房間裡，會有多開心？這就是韓國很流行的「親子泳池別墅」。一位講中文的住客說，一定要多花點錢選有泳池的房型，溫水雖然要加錢，但很合理，小孩真的會玩到瘋掉。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>員工拿到滿分10分，也有住客說老闆英文很好。溫水費每晚5萬韓元，要在前一天預約。加人每人2萬韓元。這裡不走設計感路線，重點是好玩又實用。我們沒查到車站接送，請搭計程車。<strong>比較便宜的「Studio 5」和「Studio 6」，Booking.com上沒有標示私人泳池。</strong>"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>小家庭選「Studio 4」，3月平日US$89；遊戲區比較大的「Studio 2」是US$105。週六會漲到US$216和US$266。"
+  },
+  {
+   "t": "take",
+   "text": "平日帶8歲以下的小孩，訂這間就對了。"
+  },
+  {
+   "t": "h2",
+   "text": "情侶最划算的泳池別墅"
+  },
+  {
+   "t": "hotel",
+   "badge": "最划算",
+   "name": "加平Boreum-Dal泳池別墅",
+   "booking": "gapyeong-boreum-dal-poolvilla",
+   "hcid": 13166529,
+   "lat": 37.803658,
+   "lng": 127.523049,
+   "price": "$$",
+   "rating": "8.8",
+   "highlight": "8則評論；員工9.5、清潔度9.5",
+   "area": "加平，靠近往南怡島的碼頭",
+   "reasons": [
+    "5.8公尺長的室內溫水泳池",
+    "河景",
+    "加平站免費接送",
+    "廚房和烤肉"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/895927635.jpg?k=573ec1b3785271d1346dca5cfa00ac62335fbe6a09fbf982351b0bffeaed0cba",
+   "photo_alt": "加平Boreum-Dal泳池別墅的私人室內泳池和木躺椅",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/895927629.jpg?k=d0771b04f3881b46096838eac7e6a575a3563c291203b40645d49d97c96b2b63",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/895927634.jpg?k=d0b4fd56c5255651b28028986f15af711c57045fad796b7146ec9e23e29123bc",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/895927657.jpg?k=be8bd56f35be8efe9a153a72d3c85de269fbe97910d9137850a74c0e9b271f94"
+   ],
+   "name_en": "Gapyeong Boreum-Dal Poolvilla"
+  },
+  {
+   "t": "p",
+   "text": "用明洞普通飯店的價錢，就能住79平方公尺的房間，看得到河景，玻璃牆後面還有一座放著木躺椅的藍色泳池。往南怡島的碼頭就在附近，可以趁一日遊的團還沒到，早上先去走那條林蔭大道，下午再回來泡溫水。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>住客稱讚房間乾淨，員工還會幫忙搬行李。從加平站接送最多4人免費，但要事先聯絡。有泳池的房型一定要付每晚5萬韓元的溫水費。員工只說韓文，請準備翻譯App。週六很貴，我們看到US$318到US$441。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Studio 3」或「Studio 4」，2月週二US$121和US$130，3月US$169和US$178。便宜的「Studio 1」和「Studio 2」<strong>沒有泳池</strong>。"
+  },
+  {
+   "t": "take",
+   "text": "平日有一晚空檔的情侶，最推薦這間。"
+  },
+  {
+   "t": "h2",
+   "text": "這些「私人泳池」要小心"
+  },
+  {
+   "t": "p",
+   "text": "有三種住宿搜尋時看起來很棒，到了卻可能失望："
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>蠶室Raum觀光飯店（Jamsil Raum）：</strong>頂樓套房標示有私人泳池，US$147起。但飯店的照片裡夾著一張公告：頂樓泳池因為施工，暫停使用，恢復時間另行通知。韓國旅遊網站說，以前開放時也只有8、9月，而且是冷水。",
+    "<strong>瑞草的Happy House：</strong>六間臥室的別墅，US$619，寫著有「溫水泳池」。照片裡是廚房旁邊一座貼磁磚的大浴池。目前沒有評論，也不能免費取消。一大群人住可能很好玩，兩個人就不必了。",
+    "<strong>寫著「可使用泳池」的大飯店：</strong>指的是共用泳池。如果這樣就夠了，看我們的<a href=\"https://worldtripnote.com/zh-tw/luxury-hotels-in-seoul/\">首爾豪華飯店推薦</a>比較適合。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "付款前有個簡單的檢查方法：看「房型」，不要只看飯店。那個房型的設備裡要有「私人泳池」，而且要有一張泳池照片，看得出和臥室是同一個地板或同一扇窗。"
+  },
+  {
+   "t": "h2",
+   "text": "住首爾市區還是加平？"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th></th><th>首爾市區</th><th>加平</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>兩人房價</strong></span></td><td>US$274～950</td><td>平日US$89～178，週六最高US$441</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>泳池</strong></span></td><td>比較小，大的就很貴</td><td>比較大，室內溫水</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>交通</strong></span></td><td>地鐵或計程車</td><td>ITX約1小時，再搭計程車或接送車</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>周邊</strong></span></td><td>餐廳和購物</td><td>山和河、南怡島，晚上餐廳少</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>適合</strong></span></td><td>短天數、想住一晚特別的</td><td>家庭、時間多的情侶、預算少的人</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "ITX青春列車從龍山站到加平站約1小時，票價約6,900韓元；從清涼里站出發約45分鐘。週末座位常常賣完，請早點買票。別墅附近晚上店家不多，入住前先去超市買好食材最方便。"
+  },
+  {
+   "t": "h2",
+   "text": "哪一間適合你？"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>你是</th><th>推薦</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\">要慶祝紀念日</span></td><td>首爾悅榕莊</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">想住江南的情侶</span></td><td>江南AC飯店</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">想要市區最大的泳池</span></td><td>Hotel Sohsul</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">想分床睡的兩個朋友</span></td><td>The Designers</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">夏天要回國的一群朋友</span></td><td>Miracle Suite</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">帶小小孩的家庭</span></td><td>Ttonggangaji</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">預算有限的情侶</span></td><td>Boreum-Dal</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "h2",
+   "text": "訂私人泳池房的小技巧"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>選平日。</strong>在加平，同一間房週六要貴兩到三倍。",
+    "<strong>沒有空房就過一陣子再查。</strong>2026年12月底時，小型住宿只開放到3月，5月和7月都還沒有房價。可以在出發前兩三個月再看一次。",
+    "<strong>問清楚使用時間。</strong>加平的泳池只開到22:00，晚上9點才到，就只能玩一小時。",
+    "<strong>帶泳衣和一點現金。</strong>溫水費和烤肉費多半是到現場付。",
+    "<strong>確認年齡限制。</strong>有幾間飯店規定，辦理入住的人要滿19歲或20歲。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "比起泳池更想泡熱水澡的話，有專屬浴池的韓屋也很浪漫，請看<a href=\"https://worldtripnote.com/zh-tw/luxury-hanok-stay-seoul/\">首爾豪華韓屋住宿</a>。其他天的住宿可以參考<a href=\"https://worldtripnote.com/zh-tw/hotels-in-gangnam/\">江南飯店推薦</a>，搭早班機的前一晚看<a href=\"https://worldtripnote.com/zh-tw/hotels-near-incheon-airport/\">仁川機場附近飯店</a>。"
+  },
+  {
+   "t": "faq",
+   "title": "首爾私人泳池飯店：常見問題",
+   "items": [
+    {
+     "q": "首爾哪些飯店房間裡有私人泳池？",
+     "a": "首爾悅榕莊幾乎每間房都有。江南AC飯店、Hotel Sohsul和The Designers首爾大學店，各有一兩種房型有泳池。"
+    },
+    {
+     "q": "最便宜的私人泳池住宿是哪間？",
+     "a": "加平Ttonggangaji親子泳池別墅的「Studio 4」，平日US$89，要溫水的話再加5萬韓元（約US$35）。首爾市區最便宜的是江南AC飯店的泳池房，US$274。"
+    },
+    {
+     "q": "冬天泳池是溫水嗎？",
+     "a": "首爾悅榕莊是溫水，加平兩間會加熱到32～34°C。市區另外三間查不到明確資料，訂房前請先問。Miracle Suite的屋頂泳池冬天不開放。"
+    },
+    {
+     "q": "仁川機場附近有私人泳池的住宿嗎？",
+     "a": "離機場約8公里的Miracle Suite House 1，有整組人專用的屋頂泳池，5月到10月開放，泳池費和溫水費要另外付。"
+    },
+    {
+     "q": "首爾悅榕莊每間房都有泳池嗎？",
+     "a": "不是。「Banyan Room」和「Banyan Suite」沒有泳池，請選名稱裡有「Pool」的房型。"
+    },
+    {
+     "q": "韓國的「泳池別墅」是什麼？",
+     "a": "就是附專用泳池的度假小屋或大套房，多半在郊區，泳池通常在室內。溫水費和烤肉費一般要另外付。"
+    },
+    {
+     "q": "情侶過紀念日推薦哪間？",
+     "a": "預算夠就選首爾悅榕莊。想要空間大、泳池大，選Hotel Sohsul的頂樓套房。想省錢，平日去加平Boreum-Dal最划算。"
+    },
+    {
+     "q": "需要帶泳衣嗎？",
+     "a": "加平兩間規定要穿泳衣或防磨衣下水。其他間多半有露台或大窗戶，帶著比較安心。"
+    },
+    {
+     "q": "身上有刺青可以下水嗎？",
+     "a": "房間裡的私人泳池沒有這個問題。首爾悅榕莊的共用室內泳池和桑拿規定，超過15×15公分的刺青要用貼布或防磨衣遮住。"
+    },
+    {
+     "q": "從首爾怎麼去加平？",
+     "a": "從龍山站搭ITX青春列車約1小時，從清涼里站約45分鐘。Boreum-Dal可以免費到加平站接人，要事先聯絡。去Ttonggangaji請搭計程車。"
+    },
+    {
+     "q": "帶小孩住哪間最好？",
+     "a": "加平Ttonggangaji親子泳池別墅。房間裡就有溜滑梯和泳池，也有救生衣和泳圈。"
+    },
+    {
+     "q": "要多早訂房？",
+     "a": "江南AC飯店和Hotel Sohsul的泳池房非常少，日期確定就先訂。加平的別墅大概兩三個月前才開放訂房。"
+    },
+    {
+     "q": "住有共用泳池的飯店就好了嗎？",
+     "a": "想好好游泳，共用泳池比較大，也比較適合。想和另一半或家人安靜地玩，不被別人打擾，私人泳池房才值得多花這筆錢。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "zh-tw",
+ "translation_of": "seoul-hotel-with-private-pool",
+ "year": 2026
+}

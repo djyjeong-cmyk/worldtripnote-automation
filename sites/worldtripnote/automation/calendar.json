@@ -553,14 +553,19 @@
    "category": "stay",
    "angle": "Rooms with their own pool in or near Seoul; heated or not, months open, price, extra heating fee; say which only have a shared pool",
    "tier": "money",
-   "status": "queued",
-   "needs": "chrome (Booking facts)",
+   "status": "published",
    "priority": "longtail-2026-12-27",
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown. Phrases: seoul/korea hotel with private pool",
     "serp": "Reddit, small lists (hotelswithprivatepool, hotel.com.au), OTA lists",
     "checked": "2026-12-27"
-   }
+   },
+   "date": "2027-01-06",
+   "post_ids": [
+    1777,
+    1778,
+    1779
+   ]
   },
   {
    "keyword": "myeongdong or dongdaemun to stay",

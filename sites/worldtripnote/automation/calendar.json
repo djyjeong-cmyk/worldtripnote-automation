@@ -644,7 +644,13 @@
    "angle": "Things to do in Incheon: Chinatown, Songdo Central Park, Wolmido, islands; good for layovers",
    "volume": 720,
    "kd": "1",
-   "status": "queued"
+   "status": "published",
+   "post_ids": [
+    1742,
+    1743,
+    1744
+   ],
+   "date": "2026-12-27"
   },
   {
    "keyword": "itinerary for seoul korea",

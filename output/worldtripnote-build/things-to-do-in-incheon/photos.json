@@ -1,0 +1,215 @@
+{
+ "img-songwol-dong-fairy-tale-village": {
+  "file": "things-to-do-in-incheon-img-songwol-dong-fairy-tale-village.webp",
+  "query": "Songwol-dong Fairy Tale Village|송월동 동화마을",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/39/4120639.jpg",
+  "alt": "The entrance arch of Songwol-dong Fairy Tale Village, with a Chinatown gate behind it",
+  "credit": "Photo: Korea Tourism Organization / 임귀빈",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "송월동 동화마을"
+ },
+ "img-jayu-park": {
+  "file": "things-to-do-in-incheon-img-jayu-park.webp",
+  "query": "Jayu Park|자유공원",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/31/3581431.jpg",
+  "alt": "Jayu Park on its wooded hill, with Incheon and the sea behind",
+  "credit": "Photo: Korea Tourism Organization / 김지연",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "자유공원"
+ },
+ "img-sinpo-international-market": {
+  "file": "things-to-do-in-incheon-img-sinpo-international-market.webp",
+  "query": "Sinpo International Market|신포국제시장",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/01/4133901.jpg",
+  "alt": "Food stalls in the covered lane of Sinpo International Market, Incheon",
+  "credit": "Photo: Korea Tourism Organization / 김봉완",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "신포국제시장"
+ },
+ "img-wolmi-sea-train": {
+  "file": "things-to-do-in-incheon-img-wolmi-sea-train.webp",
+  "query": "Wolmi Sea Train|월미바다열차",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/89/3580789.jpg",
+  "alt": "The Wolmi Sea Train passing the Ferris wheel on Wolmido, Incheon",
+  "credit": "Photo: Korea Tourism Organization / 김지연",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "월미바다열차"
+ },
+ "img-wolmi-park": {
+  "file": "things-to-do-in-incheon-img-wolmi-park.webp",
+  "query": "Wolmi Park|월미공원",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/03/3097003.jpg",
+  "alt": "Picnic tables under ginkgo trees in Wolmi Park, Incheon",
+  "credit": "Photo: Korea Tourism Organization / 김경빈",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "월미공원"
+ },
+ "img-sorae-port": {
+  "file": "things-to-do-in-incheon-img-sorae-port.webp",
+  "query": "Sorae Port|소래포구",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/18/2563918.jpg",
+  "alt": "Low sun over the tidal flats and channel at Sorae Port, Incheon",
+  "credit": "Photo: Korea Tourism Organization / 지성근",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "소래포구"
+ },
+ "img-eulwangni-beach": {
+  "file": "things-to-do-in-incheon-img-eulwangni-beach.webp",
+  "query": "Eulwangni Beach|을왕리해수욕장",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/35/4158435.jpg",
+  "alt": "Eulwangni Beach on Yeongjongdo, Incheon",
+  "credit": "Photo: Korea Tourism Organization / 이지윤",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "을왕리해수욕장"
+ },
+ "img-hanagae-beach": {
+  "file": "things-to-do-in-incheon-img-hanagae-beach.webp",
+  "query": "Hanagae Beach|하나개해수욕장",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/44/3037744.jpg",
+  "alt": "Cliffs, rocks and the seaside boardwalk at Hanagae Beach, Muuido",
+  "credit": "Photo: Korea Tourism Organization / 최린",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "하나개해수욕장"
+ },
+ "img-jeondeungsa": {
+  "file": "things-to-do-in-incheon-img-jeondeungsa.webp",
+  "query": "Jeondeungsa|전등사",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/19/3474419.jpg",
+  "alt": "A red wooden pavilion among autumn trees at Jeondeungsa Temple, Ganghwa Island",
+  "credit": "Photo: Korea Tourism Organization / 정규진",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "강화 전등사"
+ },
+ "featured": {
+  "file": "things-to-do-in-incheon-featured-2508100.webp",
+  "query": "Songdo Central Park|송도센트럴파크",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/00/2508100.jpg",
+  "alt": "Songdo Central Park, its canal and the Tri-Bowl from above, Incheon",
+  "credit": "Photo: Korea Tourism Organization / 김지호",
+  "source": "chosen",
+  "title": "Songdo Central Park, its canal and the Tri-Bowl from above, Incheon",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-incheon-chinatown": {
+  "file": "things-to-do-in-incheon-img-incheon-chinatown-2350922.webp",
+  "query": "Incheon Chinatown|인천 차이나타운",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/22/2350922.jpg",
+  "alt": "Red lanterns and restaurant fronts on a street in Incheon Chinatown",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "source": "chosen",
+  "title": "Red lanterns and restaurant fronts on a street in Incheon Chinatown",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-jjajangmyeon": {
+  "file": "things-to-do-in-incheon-img-jjajangmyeon-2488468.webp",
+  "query": "Jjajangmyeon|짜장면",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/68/2488468.jpg",
+  "alt": "Old-style jjajangmyeon with black bean sauce at a restaurant in Incheon Chinatown",
+  "credit": "Photo: Korea Tourism Organization / 김지호",
+  "source": "chosen",
+  "title": "Old-style jjajangmyeon with black bean sauce at a restaurant in Incheon Chinatown",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-incheon-open-port-museum": {
+  "file": "things-to-do-in-incheon-img-incheon-open-port-museum-4120598.webp",
+  "query": "Incheon Open Port Museum|인천개항박물관",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/98/4120598.jpg",
+  "alt": "The old stone bank that houses the Incheon Open Port Museum",
+  "credit": "Photo: Korea Tourism Organization / 임귀빈",
+  "source": "chosen",
+  "title": "The old stone bank that houses the Incheon Open Port Museum",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-songdo-central-park": {
+  "file": "things-to-do-in-incheon-img-songdo-central-park-2704970.webp",
+  "query": "Songdo Central Park|송도 센트럴파크",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/70/2704970.jpg",
+  "alt": "A lit-up moon boat on the canal in Songdo Central Park at night",
+  "credit": "Photo: Korea Tourism Organization / 라이브스튜디오",
+  "source": "chosen",
+  "title": "A lit-up moon boat on the canal in Songdo Central Park at night",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-songdo-at-night": {
+  "file": "things-to-do-in-incheon-img-songdo-at-night-2704976.webp",
+  "query": "Songdo at night|송도국제도시",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/76/2704976.jpg",
+  "alt": "Songdo and Central Park at night, seen from above",
+  "credit": "Photo: Korea Tourism Organization / 라이브스튜디오",
+  "source": "chosen",
+  "title": "Songdo and Central Park at night, seen from above",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-tri-bowl": {
+  "file": "things-to-do-in-incheon-img-tri-bowl-2620289.webp",
+  "query": "Tri-Bowl|트라이보울",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/89/2620289.jpg",
+  "alt": "The Tri-Bowl reflected in the water at night, Songdo",
+  "credit": "Photo: Korea Tourism Organization / 박인배",
+  "source": "chosen",
+  "title": "The Tri-Bowl reflected in the water at night, Songdo",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

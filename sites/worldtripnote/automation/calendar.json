@@ -547,6 +547,86 @@
    ]
   },
   {
+   "keyword": "seoul hotel with private pool",
+   "slug": "seoul-hotel-with-private-pool",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "Rooms with their own pool in or near Seoul; heated or not, months open, price, extra heating fee; say which only have a shared pool",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-27",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown. Phrases: seoul/korea hotel with private pool",
+    "serp": "Reddit, small lists (hotelswithprivatepool, hotel.com.au), OTA lists",
+    "checked": "2026-12-27"
+   }
+  },
+  {
+   "keyword": "myeongdong or dongdaemun to stay",
+   "slug": "myeongdong-or-dongdaemun",
+   "type": "where-to-stay",
+   "category": "stay",
+   "angle": "Same pattern as myeongdong-or-insadong: same-date prices, walk times, airport bus, 3 hotels each",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-27",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown. Phrases: myeongdong or dongdaemun, ...which is better, stay in...",
+    "serp": "Facebook x2, Reddit, Tripadvisor forum x2, note.com; no full guide",
+    "checked": "2026-12-27"
+   }
+  },
+  {
+   "keyword": "hongdae or gangnam to stay",
+   "slug": "hongdae-or-gangnam",
+   "type": "where-to-stay",
+   "category": "stay",
+   "angle": "Same pattern; add nightlife and shopping; link gangnam-or-myeongdong and myeongdong-or-hongdae",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-27",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown. Phrases: hongdae or gangnam, ...which is better, ...reddit, stay in...",
+    "serp": "Reddit, Facebook x2, Tripadvisor forum, 2 small blogs",
+    "checked": "2026-12-27"
+   }
+  },
+  {
+   "keyword": "where to stay near inspire arena",
+   "slug": "where-to-stay-near-inspire-arena",
+   "type": "where-to-stay",
+   "category": "stay",
+   "angle": "Resort vs Unseo/airport hotels vs Seoul; how to get back after a concert; last trains and shuttles",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-27",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown. Phrases: hotels near inspire arena, how to get to inspire arena from seoul/myeongdong/hongdae/airport",
+    "serp": "Trip.com and Tripadvisor on top, then Reddit, Facebook, aviewfrommyseat",
+    "checked": "2026-12-27"
+   }
+  },
+  {
+   "keyword": "seoul hotel with private onsen",
+   "slug": "seoul-hotel-with-onsen",
+   "type": "hotel-list",
+   "category": "stay",
+   "angle": "Real hot spring water vs heated bath; hanok with private bath; link luxury-hanok-stay-seoul",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-27",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown. Phrases: seoul hotel with (private) onsen, myeongdong hotel with onsen",
+    "serp": "Tripadvisor, Trip.com, Booking, then Reddit and thin list sites",
+    "checked": "2026-12-27"
+   }
+  },
+  {
    "keyword": "seoul layover tour",
    "slug": "seoul-layover-tour",
    "type": "tour-compare",

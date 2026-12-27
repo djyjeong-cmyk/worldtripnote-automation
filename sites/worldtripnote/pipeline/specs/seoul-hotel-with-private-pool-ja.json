@@ -116,7 +116,7 @@
   },
   {
    "t": "html",
-   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>宿</th><th>プールの場所</th><th>温水</th><th>追加料金</th><th>使える時期</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\">バンヤンツリー</span></td><td>部屋の中の窓辺</td><td><strong>温かい</strong></td><td>記載なし</td><td>一年中</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">ポルムダル</span></td><td>室内、2×5.8m、水深90cm</td><td><strong>32〜34℃</strong></td><td>1泊5万ウォン（約35ドル）、必ずかかる</td><td>一年中、22時まで</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">トンガンアジ</span></td><td>室内、約4×2〜2.4m</td><td><strong>32〜34℃</strong></td><td>1泊5万ウォン（約35ドル）、冷水なら無料</td><td>一年中、22時まで</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">ミラクルスイート</span></td><td>屋上</td><td>頼めば温水</td><td>プール8万＋温水7万ウォン（約105ドル）</td><td><strong>5〜10月だけ</strong></td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">ホテル ソソル</span></td><td>ペントハウスの室内</td><td>記載なし、要確認</td><td>記載なし</td><td>記載なし</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">ACホテル江南</span></td><td>専用テラス（屋外）</td><td>記載なし、要確認</td><td>記載なし</td><td>記載なし</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">ザ デザイナーズ</span></td><td>ガラス戸の向こう、浅め</td><td>記載なし、要確認</td><td>記載なし</td><td>記載なし</td></tr></tbody></table></figure>"
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>宿</th><th>プールの場所</th><th>温水</th><th>追加料金</th><th>使える時期</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\">バンヤンツリー</span></td><td>部屋の中の窓辺</td><td><strong>温かい</strong></td><td>記載なし</td><td>一年中</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">ポルムダル</span></td><td>室内、2×5.8m、水深90cm</td><td><strong>32〜34℃</strong></td><td>1泊5万ウォン（約37ドル）、必ずかかる</td><td>一年中、22時まで</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">トンガンアジ</span></td><td>室内、約4×2〜2.4m</td><td><strong>32〜34℃</strong></td><td>1泊5万ウォン（約37ドル）、冷水なら無料</td><td>一年中、22時まで</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">ミラクルスイート</span></td><td>屋上</td><td>頼めば温水</td><td>プール8万＋温水7万ウォン（約110ドル）</td><td><strong>5〜10月だけ</strong></td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">ホテル ソソル</span></td><td>ペントハウスの室内</td><td>記載なし、要確認</td><td>記載なし</td><td>記載なし</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">ACホテル江南</span></td><td>専用テラス（屋外）</td><td>記載なし、要確認</td><td>記載なし</td><td>記載なし</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">ザ デザイナーズ</span></td><td>ガラス戸の向こう、浅め</td><td>記載なし、要確認</td><td>記載なし</td><td>記載なし</td></tr></tbody></table></figure>"
   },
   {
    "t": "p",
@@ -519,7 +519,7 @@
     },
     {
      "q": "一番安いプライベートプール付きの宿は？",
-     "a": "加平のトンガンアジ キッズプールヴィラの「Studio 4」で、平日89ドルでした。温水にするなら5万ウォン（約35ドル）が加わります。ソウル市内では、ACホテル江南の274ドルが最安でした。"
+     "a": "加平のトンガンアジ キッズプールヴィラの「Studio 4」で、平日89ドルでした。温水にするなら5万ウォン（約37ドル）が加わります。ソウル市内では、ACホテル江南の274ドルが最安でした。"
     },
     {
      "q": "冬でもプールは温かいですか？",

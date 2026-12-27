@@ -1,0 +1,608 @@
+{
+ "slug": "myeongdong-or-dongdaemun",
+ "title": "Myeongdong or Dongdaemun? Where to Stay in Seoul, 7 Hotels (2027)",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "seoul",
+ "keyword": "myeongdong or dongdaemun",
+ "checked": "2026-12-27",
+ "excerpt": "Myeongdong or Dongdaemun? The same hotel brand was 20% cheaper in one. Prices on three dates, subway and airport bus tips, and seven hotels to book.",
+ "summary": [
+  "Myeongdong is best for a first visit. L7 Myeongdong by Lotte (8.8), at the subway station, starts at $214 for two in March.",
+  "Dongdaemun is best for value. Nine Tree by Parnas Seoul Dongdaemun (8.8) starts at $124, about 20 percent less than its sister hotel in Myeongdong.",
+  "The two areas are two stops apart on Line 4, so you can visit both wherever you stay."
+ ],
+ "cta": {
+  "label": "Compare hotels in both areas",
+  "search": "Dongdaemun, Seoul",
+  "button": "See hotels in Dongdaemun",
+  "note": "Saturdays and cherry blossom weeks sell out first."
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/343025588.jpg?k=0f9d282526399086b74ae00169aca47da90cdf2b5cb51cfc9bc77f02a71382a9",
+  "alt": "A sunny double room at Nine Tree by Parnas Seoul Dongdaemun",
+  "credit": "Photo: Nine Tree by Parnas Seoul Dongdaemun"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>Stay in Myeongdong if this is your first trip to Seoul and you want shops, street food and N Seoul Tower on foot. Stay in Dongdaemun if you want to pay less, use the subway a lot, or shop late at night.</strong> Our picks are L7 Myeongdong by Lotte (8.8), at Myeongdong Station, from $214 in March, and Nine Tree by Parnas Seoul Dongdaemun (8.8), from $124."
+  },
+  {
+   "t": "p",
+   "text": "The price gap is real. The hotel brand Nine Tree has a hotel in both areas, with the same room size and the same rules. On all three dates that we checked, the one in Dongdaemun was about 20 percent cheaper. And the two areas are only two subway stops apart."
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "How we chose",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "Short on time? Our picks in each area",
+   "items": [
+    {
+     "icon": "🏙️",
+     "label": "Best in Dongdaemun",
+     "hotel": "Nine Tree by Parnas Seoul Dongdaemun"
+    },
+    {
+     "icon": "🛒",
+     "label": "Best for mall shopping",
+     "hotel": "Hotel Skypark Kingstown Dongdaemun"
+    },
+    {
+     "icon": "💰",
+     "label": "Cheapest on weekdays",
+     "hotel": "Acube Hotel Dongdaemun"
+    },
+    {
+     "icon": "🥂",
+     "label": "Best luxury hotel",
+     "hotel": "JW Marriott Dongdaemun Square Seoul"
+    },
+    {
+     "icon": "🛍️",
+     "label": "Best in Myeongdong",
+     "hotel": "L7 Myeongdong by Lotte"
+    },
+    {
+     "icon": "💑",
+     "label": "Best for couples",
+     "hotel": "Hotel28 Myeongdong"
+    },
+    {
+     "icon": "🌃",
+     "label": "Cheapest in Myeongdong",
+     "hotel": "Nine Tree by Parnas Seoul Myeongdong 1"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "Still not sure? Do this",
+   "text": "Think about what you will do after dinner. If you want to walk around, eat snacks and buy cosmetics, stay in Myeongdong. If you will be out all day and only need a good room near the subway, stay in Dongdaemun and keep the difference."
+  },
+  {
+   "t": "h2",
+   "text": "Myeongdong or Dongdaemun: which area is better to stay in?"
+  },
+  {
+   "t": "p",
+   "text": "Myeongdong is better for a short first visit, and Dongdaemun is better value. Here is the short version:"
+  },
+  {
+   "t": "compare",
+   "title": "Myeongdong or Dongdaemun at a glance",
+   "items": [
+    {
+     "name": "Myeongdong",
+     "label": "Best for a first visit",
+     "best": true,
+     "search": "Myeongdong, Seoul",
+     "specs": {
+      "Feels like": "Bright signs, shops, crowds",
+      "Same hotel brand (Nine Tree), Tuesday": "$155",
+      "Best for": "First trips, cosmetics, street food"
+     },
+     "pros": [
+      "Shops and food stalls outside the door",
+      "N Seoul Tower cable car on foot",
+      "Airport buses stop in both directions"
+     ],
+     "cons": [
+      "Higher prices, above all on Saturdays",
+      "Crowded in the evening",
+      "Only Line 4 at Myeongdong Station"
+     ],
+     "button": "See hotels in Myeongdong"
+    },
+    {
+     "name": "Dongdaemun",
+     "label": "Best value",
+     "search": "Dongdaemun, Seoul",
+     "specs": {
+      "Feels like": "Fashion malls, wide roads, markets",
+      "Same hotel brand (Nine Tree), Tuesday": "$124",
+      "Best for": "Longer stays, night shopping, subway trips"
+     },
+     "pros": [
+      "About 20 percent cheaper for the same kind of room",
+      "Lines 1, 2, 4 and 5 in one area",
+      "Gwangjang Market food alley on foot"
+     ],
+     "cons": [
+      "Less to see on a short evening walk",
+      "Hotels are spread out, so check the map",
+      "The palaces need a subway ride"
+     ],
+     "button": "See hotels in Dongdaemun"
+    }
+   ]
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>First time in Seoul, two or three days:</strong> Myeongdong. You lose no time in the evening.",
+    "<strong>Four nights or more:</strong> Dongdaemun. At $31 to $67 less per night, the difference pays for many dinners.",
+    "<strong>You buy clothes:</strong> Dongdaemun. The malls are next to each other, and the wholesale buildings open at night.",
+    "<strong>You buy cosmetics:</strong> Myeongdong. The brand shops are on the same few streets.",
+    "<strong>Couples:</strong> Hotel28 Myeongdong (9.4) in Myeongdong for a small, special hotel, or JW Marriott Dongdaemun Square Seoul (9.2) in Dongdaemun for a pool and a big room.",
+    "<strong>A family or three friends:</strong> Acube Hotel Dongdaemun. The rooms with two double beds cost $105 on our Tuesday.",
+    "<strong>You come in cherry blossom season:</strong> compare both. Some cheap hotels in Dongdaemun are suddenly not cheap at all, as you will see below."
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Dongdaemun Design Plaza|동대문디자인플라자|DDP",
+   "alt": "Dongdaemun Design Plaza and the shopping malls around it at night"
+  },
+  {
+   "t": "h2",
+   "text": "Is Dongdaemun cheaper than Myeongdong?"
+  },
+  {
+   "t": "p",
+   "text": "Yes, by about 20 percent for the same kind of hotel. These are the lowest Booking.com prices for two adults in one room, taxes included, checked on December 27, 2026. April 3 is a Saturday in cherry blossom season:"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Hotel</th><th>Tue, Mar 9</th><th>Sat, Mar 13</th><th>Sat, Apr 3</th><th>Smallest room</th></tr></thead><tbody><tr><td><strong>Dongdaemun:</strong> Nine Tree</td><td>$124</td><td>$202</td><td>$254</td><td>21 square meters</td></tr><tr><td><strong>Myeongdong:</strong> Nine Tree 1</td><td>$155</td><td>$249</td><td>$321</td><td>21 square meters</td></tr><tr><td><strong>Dongdaemun:</strong> Skypark</td><td>$174</td><td>$305</td><td>$352</td><td>21 square meters</td></tr><tr><td><strong>Myeongdong:</strong> L7</td><td>$214</td><td>$321</td><td>$387</td><td>25 square meters</td></tr><tr><td><strong>Dongdaemun:</strong> Acube</td><td>$73</td><td>$150</td><td>$374</td><td>20 square meters</td></tr><tr><td><strong>Myeongdong:</strong> Hotel28</td><td>$293 with breakfast</td><td>$325</td><td>$432</td><td>22 square meters</td></tr><tr><td><strong>Dongdaemun:</strong> JW Marriott</td><td>$345</td><td>$498</td><td>$734 with breakfast</td><td>38 square meters</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "The two Nine Tree hotels are the fair test. The room size and the cancellation rule are the same, and you save $31, $47 and $67 in Dongdaemun. For four nights in March, that is well over $100."
+  },
+  {
+   "t": "p",
+   "text": "Now look at Acube. It costs $73 on a Tuesday, but $374 on the Saturday in April. That is five times as much, and $120 more than the better hotel next door. So \"Dongdaemun is cheap\" is only true if you check your own dates."
+  },
+  {
+   "t": "h2",
+   "text": "All seven hotels at a glance"
+  },
+  {
+   "t": "p",
+   "text": "Tap a name to check the live price for your dates."
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "Myeongdong and Dongdaemun",
+   "hotels": "all",
+   "lat": 37.5658,
+   "lng": 126.9965,
+   "zoom": "14",
+   "height": "480",
+   "lead": "All seven on one map. Myeongdong is on the left, Dongdaemun on the right:"
+  },
+  {
+   "t": "h2",
+   "text": "Best hotels in Dongdaemun"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best in Dongdaemun",
+   "booking": "nine-tree-dongdaemun",
+   "price": "$$",
+   "rating": "8.8",
+   "highlight": "1,589 reviews; staff 9.4, cleanliness 9.3",
+   "area": "Between Euljiro 4-ga and Dongdaemun History & Culture Park stations",
+   "reasons": [
+    "From $124 for two on a weekday in March",
+    "Two subway stations within about 8 min walk",
+    "Better scores than its sister hotel in Myeongdong"
+   ],
+   "name": "Nine Tree by Parnas Seoul Dongdaemun",
+   "hcid": 5821055,
+   "lat": 37.566621,
+   "lng": 127.002988,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/343025588.jpg?k=0f9d282526399086b74ae00169aca47da90cdf2b5cb51cfc9bc77f02a71382a9",
+   "photo_alt": "A sunny double room at Nine Tree by Parnas Seoul Dongdaemun",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/343024433.jpg?k=903699d5aacb2748bc6600266029d6ebfc6b365a441b416931db05f7be416616",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/619221749.jpg?k=6627bf9d6311b19ed9c06524148c6a6657474d52472b2cd35dcf352b083d2365",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/357865696.jpg?k=14d23dc0bbba8ca07ca7677f4e1eaff549d372f6fd54b60c04573e2c440e8d05"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "This is the reason to choose Dongdaemun. The hotel gets 8.8, while the Nine Tree in Myeongdong gets 8.6, and you pay less. Guests like the free coffee and tea in the lounge, the lockers for your bags, and the machine with filtered water and ice on every floor."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Staff get 9.4, and cleanliness and comfort 9.3. One guest writes that the airport bus stops 50 meters from the hotel. The rooms are not large, with 21 square meters, and value for money gets the lowest score, 8.6. The hotel holds a deposit of 100,000 won on your card until checkout. Guests under 18 need a parent with them."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Standard Twin\", $124 on our Tuesday and free to cancel until two weeks before. For $5 more, you can cancel until three days before. There are also rooms with a bunk bed above the double bed, which children will like."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for most people who choose Dongdaemun."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best for mall shopping",
+   "booking": "skypark-kingstown-dongdaemun",
+   "price": "$$",
+   "rating": "8.7",
+   "highlight": "2,713 reviews; staff 9.2, location 9.1",
+   "area": "Above Hyundai City Outlet, about 5 min walk to Dongdaemun Station",
+   "reasons": [
+    "Connected to the Hyundai City Outlet mall",
+    "Doota Mall about 2 min away, DDP about 5 min",
+    "7-Eleven on the lobby floor"
+   ],
+   "name": "Hotel Skypark Kingstown Dongdaemun",
+   "hcid": 1778038,
+   "lat": 37.568681,
+   "lng": 127.007657,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/75369846.jpg?k=125c59453ab5cc34d81f5b3cf3d262a874fefef64ff67271491c7ac8fc480876",
+   "photo_alt": "A double room with city and mountain views at Hotel Skypark Kingstown Dongdaemun",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/75369070.jpg?k=f5f64613cb4008f92e58da653362b67f5c0ba5467eccb8cc09a04542c1f23ce5",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/104822943.jpg?k=94dfb532d75e140a83916295274a24166598c40e9f93d7ee2a8a1dd9c6e3f731",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/730313210.jpg?k=4e3e32968383296295e9431ecba179fab2902ae59e2a99833a05b94f0cc58d2e"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Here you live on top of the shops. The hotel is directly connected to an outlet mall with restaurants, so you can eat and shop on a rainy day without an umbrella. The Cheonggyecheon stream is right outside for a walk in the evening."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests praise the quiet rooms, and some could see N Seoul Tower from the window. Value for money gets 8.2, the lowest score of the hotel, and Wi-Fi gets 8.3. Toothbrushes are not free. You must be 19 to check in, and children aged 6 and over pay as adults."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Standard Double\" or \"Standard Twin\", 21 square meters, both $174 and free to cancel until three days before. A few rooms have their own terrace with a table. Search for \"terrace\" in the room list."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you come to Dongdaemun for the malls."
+  },
+  {
+   "t": "hotel",
+   "badge": "Cheapest on weekdays",
+   "booking": "acubhe-dongdaemun",
+   "price": "$",
+   "rating": "8.7",
+   "highlight": "749 reviews; staff 9.5, cleanliness 9.1",
+   "area": "About 2 min walk from Nine Tree, 6 min to Euljiro 4-ga Station",
+   "reasons": [
+    "From $73 for two on a weekday in March",
+    "Room with two double beds from $105",
+    "Gwangjang Market about 8 min on foot"
+   ],
+   "name": "Acube Hotel Dongdaemun",
+   "hcid": 1555962,
+   "lat": 37.566136,
+   "lng": 127.001677,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/923868945.jpg?k=d039d2426a21815af44cf26488c9aa69ccabea56d39b9450b4e5149354c430ec",
+   "photo_alt": "A family room with large beds at Acube Hotel Dongdaemun",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/888843636.jpg?k=5275395b26e5c5c533c4ecd4c8b7fa13c8f0903b73747d32fda08cfe1554016d",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/888846945.jpg?k=f6677a367fa23ef95abc1b3da1548100cc730a051815d7474ffd11511a32bbf8",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/79976504.jpg?k=5d50026921e3cccb00bccf42e605da45d1eac5ac4776dd818531878ccf5ab34e"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "From Sunday to Thursday, this small hotel is hard to beat. The staff get 9.5, and guests say that the family rooms are quite big. There is a coin laundry, and the food stalls of Gwangjang Market are close enough for breakfast and dinner."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests like the strong shower and the daily cleaning. The cheapest rooms have a limited view, and the Wi-Fi gets only 7.8. Check-in ends at midnight, so write to the hotel if your flight lands late. On Saturdays the price doubles, and in April it was five times higher."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Studio (Limited View)\", 20 square meters. The $73 rate cannot be canceled, and $81 is free to cancel until one week before. Three or four people should take the \"Studio Plus\" with two double beds and 28 square meters."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for a low price on a weekday."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best luxury hotel",
+   "booking": "jw-marriott-dongdaemun-square-seoul",
+   "price": "$$$",
+   "rating": "9.2",
+   "highlight": "348 reviews; staff 9.7, comfort 9.5",
+   "area": "At Dongdaemun Station, across from Heunginjimun Gate",
+   "reasons": [
+    "The smallest room has 38 square meters",
+    "Indoor pool, spa and rooftop bar",
+    "At Exits 8 and 9 of Dongdaemun Station"
+   ],
+   "name": "JW Marriott Dongdaemun Square Seoul",
+   "hcid": 842439,
+   "lat": 37.57043,
+   "lng": 127.0088,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/446558672.jpg?k=5504a943f9900e1c2007d5db683f607267ee86d00525d095f8cfe2d788ff8bed",
+   "photo_alt": "A king room with big windows at JW Marriott Dongdaemun Square Seoul",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/774417408.jpg?k=c4a190947101944113975641d98754cb848ca8f4a7a41b0fddfde8b74b1d2768",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/446558706.jpg?k=e2fa2630879864a0b7adda228f0d31fdf511b0f17deea07960aa093f1e38327f",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/430871396.jpg?k=27cf0af542cdde88311c9730f8c26d71d269496bddcb127711e29df9f3d08d4e"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "If you want a real five-star hotel, Dongdaemun has it. Some rooms look at Heunginjimun, the old east gate of the city, which is lit up at night. The subway is at the door, and the old city wall starts across the road, for a walk up to Naksan Park."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests love the staff, the pool and the breakfast. The pool is closed for maintenance from January 1 to 31, 2027. Booking.com shows the price without 21 percent tax and service: $285 becomes $345. We have already added it in our table. Breakfast costs $56 per person if you add it later."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Deluxe Guest room\" with one king or two double beds, $345 with tax. The rate with breakfast for two was $398, much cheaper than paying for breakfast at the hotel. You can cancel very late, but check the exact time."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for a birthday, a honeymoon or a rest after a long trip."
+  },
+  {
+   "t": "img",
+   "query": "Myeongdong|명동거리",
+   "alt": "Small fruit desserts at a street stall in Myeongdong"
+  },
+  {
+   "t": "h2",
+   "text": "Best hotels in Myeongdong"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best in Myeongdong",
+   "booking": "l7-myeongdong-by-lotte",
+   "price": "$$",
+   "rating": "8.8",
+   "highlight": "3,275 reviews; location 9.7",
+   "area": "By Myeongdong Station Exit 9",
+   "reasons": [
+    "Subway entrance almost at the door",
+    "Airport buses 6001 and 6015 stop at Myeongdong Station",
+    "Free cancellation until 3 days before arrival"
+   ],
+   "name": "L7 Myeongdong by Lotte",
+   "hcid": 1446347,
+   "lat": 37.56129,
+   "lng": 126.98696,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/537971601.jpg?k=1a36f49fc4c7392977ed12064aacb00a3c105ce9e253942430cef0067ad6d409",
+   "photo_alt": "A double room at L7 Myeongdong by Lotte",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/391030109.jpg?k=85b1f168948fb175c1abfc4ada616085282d1d3c5b5f8d6786057f0b297f87f2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/756009212.jpg?k=8ccab417ed20ddd0b4d8ddec1bfecaa066b0bbda1326d150b7f42c58bdfa8afc",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/607064907.jpg?k=fbdad8e7f12278ee08e2a1ea0544bc283d43fbb77432ad79ea83e5ee8acac89a"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "L7 is the easy choice for a first visit. You come out of the subway or off the airport bus, and you are there. The shopping streets start across the road, and there is a rooftop bar for the evening."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests love the location (9.7) and the friendly staff (9.2). Value for money is the weak point with 8.2, and toothbrushes are not free. Booking.com shows the price without the 10 percent tax. We have already added it in our table."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Standard Double\" or \"Standard Twin\", both 25 square meters, $214 with tax. The city view costs about $16 more."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for shopping, and for people who do not like to walk with luggage."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best for couples",
+   "booking": "hotel28-myeongdong",
+   "price": "$$$",
+   "rating": "9.4",
+   "highlight": "2,503 reviews; staff 9.8",
+   "area": "North Myeongdong, near Euljiro 1-ga Station",
+   "reasons": [
+    "Rated 9.4, the highest of our seven hotels",
+    "About 4 min walk to Line 2, for Hongdae",
+    "Deluxe Double from $293 with breakfast in March"
+   ],
+   "name": "Hotel28 Myeongdong",
+   "hcid": 1850621,
+   "lat": 37.56434,
+   "lng": 126.98392,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/249464497.jpg?k=61dfcaaa93b624096cd77d551fe917362739a02e413877da588d29939687ef94",
+   "photo_alt": "A suite with a sitting area at Hotel28 Myeongdong",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/72734450.jpg?k=4de203de04e423cd4bb04f230ba93f4da6b8ac3189a9cd31db3ab1d7cd6fe78c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/72734463.jpg?k=02042ef7a3387bd5ea633ecb14919008dffdb9ea573c37a7c9f44688bbaeed43"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Hotel28 is a small hotel with a film theme and a rooftop garden. It has one thing that most hotels in Myeongdong do not have: Line 2 is close, so you can go to Hongdae without changing trains."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> The staff score of 9.8 is the best on this page. The street has many restaurants, and one guest called the earplugs essential. Taxis cannot always stop at the door. Children aged 7 and over pay as adults, and the rates that we saw could not be canceled."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Standard Queen\" with 22 square meters, if you can get it. It was gone on our Tuesday, when the cheapest regular room was a \"Deluxe Double\" for $293 with breakfast. Book early here."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for an anniversary or a trip for two."
+  },
+  {
+   "t": "hotel",
+   "badge": "Cheapest in Myeongdong",
+   "booking": "nine-tree",
+   "price": "$$",
+   "rating": "8.6",
+   "highlight": "2,268 reviews; location 9.5",
+   "area": "Central Myeongdong, 2 min walk to the station",
+   "reasons": [
+    "From $155 for two on a weekday in March",
+    "In the middle of the shopping streets",
+    "Free tea and coffee in the lounge on the 11th floor"
+   ],
+   "name": "Nine Tree by Parnas Seoul Myeongdong 1",
+   "hcid": 452390,
+   "lat": 37.5616,
+   "lng": 126.98593,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/617159953.jpg?k=7aef749f6d3d8428988e4beb17d2cdeebf17ecf2d1deaed8e5a41ff126d52be3",
+   "photo_alt": "A twin room at Nine Tree by Parnas Seoul Myeongdong 1",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/809534497.jpg?k=97011d71f1cc0a1ea7568d6ecce5ef38d1d7fc239718a1df89c7a40295262e10",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/344867960.jpg?k=643c6eb2c823592d5c33b4f7c8f7cdab7cbce5f711b2c268368db079a9616d63",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/617155987.jpg?k=eed00ca03db72f06cce423ef65648d4eb101fce4171eb3956c42ed37f0334eed"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "This is the sister of our first pick in Dongdaemun. You pay $31 more on a weekday, and for that you step out of the door into the shops and the smell of grilled food. If you like to go back to your room between two rounds of shopping, that is money well spent."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> The place is perfect for shopping, and the staff get 9.0. The rooms and bathrooms are tight, and shorter guests found the side of the bathtub hard to climb over. It also takes a deposit of 100,000 won on your card."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Double\" or the \"Standard Twin\", both 21 square meters and both $155. Here the twin costs nothing extra, which is good for friends."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you want Myeongdong for a fair price."
+  },
+  {
+   "t": "p",
+   "text": "For more choice, see our guide to the <a href=\"/hotels-in-myeongdong/\">best hotels in Myeongdong</a>."
+  },
+  {
+   "t": "h2",
+   "text": "How far is it to the main sights?"
+  },
+  {
+   "t": "p",
+   "text": "Myeongdong wins on foot, and Dongdaemun wins by subway. The walking times start at the two Nine Tree hotels and are our estimates from the map:"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Sight</th><th>From Myeongdong</th><th>From Dongdaemun</th></tr></thead><tbody><tr><td>Myeongdong shopping streets</td><td>At the door</td><td>Line 4, two stops</td></tr><tr><td>N Seoul Tower cable car</td><td>10 to 15 min on foot, uphill</td><td>Line 4 to Myeongdong, then on foot</td></tr><tr><td>DDP and the fashion malls</td><td>Line 4, two stops</td><td>About 10 min on foot</td></tr><tr><td>Gwangjang Market</td><td>About 25 min on foot</td><td>About 8 min on foot</td></tr><tr><td>Gyeongbokgung Palace</td><td>About 30 min on foot, or Lines 4 and 3</td><td><strong>Line 5, three stops</strong> to Gwanghwamun</td></tr><tr><td>Hongdae</td><td>Line 2 from Euljiro 1-ga, about 10 min walk first</td><td><strong>Line 2, no change</strong>, nine stops</td></tr><tr><td>Seongsu cafes</td><td>Subway with one change</td><td><strong>Line 2, no change</strong>, six stops</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "The station to know is Dongdaemun History & Culture Park. Three lines meet there: 2, 4 and 5. That is why Dongdaemun works well when you have a new part of the city on the plan every day."
+  },
+  {
+   "t": "h2",
+   "text": "Which is easier from Incheon Airport?"
+  },
+  {
+   "t": "p",
+   "text": "Myeongdong is a little easier, because the bus gets there first and the stop is at the subway station. The bus 6001 serves both areas, but it is not the same in both directions:"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Route</th><th>Myeongdong</th><th>Dongdaemun</th></tr></thead><tbody><tr><td>Airport bus into the city</td><td>6001 or 6015 to Myeongdong Station</td><td><strong>6001 to the last stop</strong>, near Beyton Hotel</td></tr><tr><td>Airport bus back</td><td>6001 or 6015 from Myeongdong Station</td><td>6001 from Nine Tree, Novotel or Dongdaemun History & Culture Park</td></tr><tr><td>For JW Marriott</td><td>Not needed</td><td>6002 to Dongdaemun (Heunginjimun Gate)</td></tr><tr><td>Bus fare</td><td>17,000 won, children 12,000 won</td><td>17,000 won, children 12,000 won</td></tr><tr><td>Airport train</td><td>To Seoul Station, then Line 4 for two stops</td><td>To Seoul Station, then Line 4 for four stops</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Ask the driver when you get on.</strong> The bus company's own list for 6001 into the city ends at Chungmuro Station. Two other route lists show that the bus goes on to Dongdaemun. Show the name of your hotel in Korean before you put your bag in the bus.",
+    "<strong>Going home is easy from Dongdaemun.</strong> The bus starts there, so you get a seat before the people from Myeongdong get on.",
+    "<strong>Check the last bus.</strong> If you land after about 21:00, look at the timetable on airportlimousine.co.kr or plan for a taxi."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Is Dongdaemun really open all night?"
+  },
+  {
+   "t": "p",
+   "text": "Only a part of it. Many guides still say that you can shop until 5:00, but the hours have become shorter. This is what we found:"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Place</th><th>Usual hours</th><th>Good to know</th></tr></thead><tbody><tr><td>Doota Mall</td><td>10:30 to midnight</td><td>Some shops and restaurants close earlier</td></tr><tr><td>Hyundai City Outlet</td><td>10:30 to 21:00, Friday to Sunday 21:30</td><td>Below Hotel Skypark</td></tr><tr><td>Wholesale buildings (apM and others)</td><td>About 20:00 to 5:00</td><td>apM is closed on Friday and Saturday nights</td></tr><tr><td>Gwangjang Market food alley</td><td>About 9:00 to 23:00</td><td>Fabric and clothes shops close on Sundays</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "The wholesale buildings are for shop owners. Some sellers do not sell single pieces, and you often cannot try things on. Go on a night between Sunday and Thursday, bring cash, and see it as a show."
+  },
+  {
+   "t": "p",
+   "text": "In Myeongdong, the food stalls open from late afternoon, and it is bright and full of people until late in the evening. If you want bars and clubs, neither area is right. Read <a href=\"/myeongdong-or-hongdae/\">Myeongdong or Hongdae</a>."
+  },
+  {
+   "t": "h2",
+   "text": "Hotel rules to check before you book"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Hotel</th><th>Check-in</th><th>Checkout</th><th>Children pay as adults from</th><th>Deposit</th></tr></thead><tbody><tr><td>Nine Tree Dongdaemun</td><td>15:00</td><td>12:00</td><td>Not stated</td><td>100,000 won</td></tr><tr><td>Skypark</td><td>15:00</td><td>12:00</td><td>Age 6</td><td>None listed</td></tr><tr><td>Acube</td><td>15:00 to 24:00</td><td>11:00</td><td>Age 18</td><td>None listed</td></tr><tr><td>JW Marriott</td><td>15:00</td><td>12:00</td><td>Not stated</td><td>None listed</td></tr><tr><td>L7 Myeongdong</td><td>15:00</td><td>11:00</td><td>Not stated</td><td>None listed</td></tr><tr><td>Hotel28</td><td>15:00</td><td>12:00</td><td>Age 7</td><td>None listed</td></tr><tr><td>Nine Tree Myeongdong 1</td><td>15:00</td><td>12:00</td><td>Not stated</td><td>100,000 won</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "faq",
+   "title": "Myeongdong or Dongdaemun: FAQ",
+   "items": [
+    {
+     "q": "Is it better to stay in Myeongdong or Dongdaemun?",
+     "a": "Myeongdong is better for a short first trip, for cosmetics and for street food. Dongdaemun is better for lower prices, for clothes and for the subway. For the same hotel brand, Dongdaemun was about 20 percent cheaper."
+    },
+    {
+     "q": "How far is Dongdaemun from Myeongdong?",
+     "a": "Two stops on Line 4, from Dongdaemun History & Culture Park to Myeongdong. On foot, it takes about 30 minutes."
+    },
+    {
+     "q": "Is Dongdaemun a good area for tourists?",
+     "a": "Yes. It has hotels in every price class, four subway lines, DDP, the malls and Gwangjang Market. The palaces are a subway ride away."
+    },
+    {
+     "q": "Does the airport bus go to Dongdaemun?",
+     "a": "Yes. 6001 goes through Myeongdong and ends in Dongdaemun, and 6002 stops at Heunginjimun Gate, near JW Marriott. An adult pays 17,000 won. Ask the driver about your stop."
+    },
+    {
+     "q": "Are the shops in Dongdaemun open all night?",
+     "a": "The wholesale buildings are, from about 20:00 to 5:00, but not every night. The malls for normal shoppers close at about midnight or earlier."
+    },
+    {
+     "q": "Which subway station is best in Dongdaemun?",
+     "a": "Dongdaemun History & Culture Park, because Lines 2, 4 and 5 meet there. Dongdaemun Station, a little to the north, has Lines 1 and 4."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Still thinking about a quieter area? Compare <a href=\"/myeongdong-or-insadong/\">Myeongdong or Insadong</a>, where you can walk to the palaces."
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

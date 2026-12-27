@@ -1,0 +1,646 @@
+{
+ "slug": "myeongdong-or-dongdaemun-zh-tw",
+ "title": "明洞還是東大門？首爾住宿怎麼選：房價、交通與7間飯店比較【2027】",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "seoul",
+ "keyword": "明洞 東大門 住宿",
+ "checked": "2026-12-27",
+ "excerpt": "首爾住明洞還是東大門？同品牌飯店，東大門便宜約20%。比較三天房價、地鐵路線、機場巴士怎麼搭，兩區共推薦7間飯店。",
+ "summary": [
+  "第一次來首爾，住明洞。地鐵站旁的明洞樂天L7酒店（評分8.8）3月兩人US$214起。",
+  "想省錢，住東大門。首爾東大門九樹酒店（評分8.8）US$124起，比明洞的同品牌飯店便宜約20%。",
+  "兩區搭地鐵4號線只要2站，住哪一區都能玩到另一區。"
+ ],
+ "cta": {
+  "label": "比較兩區的飯店",
+  "search": "Dongdaemun, Seoul",
+  "button": "查看東大門的飯店",
+  "note": "週六和櫻花季最先客滿。"
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max3000/343025588.jpg?k=0f9d282526399086b74ae00169aca47da90cdf2b5cb51cfc9bc77f02a71382a9",
+  "alt": "首爾東大門九樹酒店採光明亮的雙人房",
+  "credit": "Photo: Nine Tree by Parnas Seoul Dongdaemun"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>第一次來首爾，想走路就能購物、吃小吃、去N首爾塔，就住明洞。想省房價、每天搭地鐵到處玩，或晚上也想逛街，就住東大門。</strong>明洞推薦明洞站旁的明洞樂天L7酒店（評分8.8，3月US$214起），東大門推薦首爾東大門九樹酒店（評分8.8，US$124起）。"
+  },
+  {
+   "t": "p",
+   "text": "兩區的價差很明顯。「九樹酒店」（Nine Tree）在兩區都有，房間大小和規定都一樣。我們比了三天的房價，每一天都是東大門便宜約20%。而且兩區搭地鐵只要2站。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "我們怎麼選",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "沒時間看完？兩區飯店推薦",
+   "items": [
+    {
+     "icon": "🏙️",
+     "label": "東大門首選",
+     "hotel": "首爾東大門九樹酒店"
+    },
+    {
+     "icon": "🛒",
+     "label": "逛商場最方便",
+     "hotel": "東大門Skypark Kingstown飯店"
+    },
+    {
+     "icon": "💰",
+     "label": "平日最便宜",
+     "hotel": "東大門Acube飯店"
+    },
+    {
+     "icon": "🥂",
+     "label": "豪華飯店首選",
+     "hotel": "首爾東大門廣場JW萬豪酒店"
+    },
+    {
+     "icon": "🛍️",
+     "label": "明洞首選",
+     "hotel": "明洞樂天L7酒店"
+    },
+    {
+     "icon": "💑",
+     "label": "情侶首選",
+     "hotel": "Hotel28明洞"
+    },
+    {
+     "icon": "🌃",
+     "label": "明洞3間中最便宜",
+     "hotel": "首爾明洞九樹酒店1號店"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "還是不知道選哪區？",
+   "text": "想想晚餐後要做什麼。想散步、吃小吃、買美妝，就住明洞。整天都在外面玩，只要地鐵站附近有一間好房間，就住東大門，把差價省下來。"
+  },
+  {
+   "t": "h2",
+   "text": "明洞還是東大門，住哪區比較好？"
+  },
+  {
+   "t": "p",
+   "text": "第一次來、天數不多選明洞，看重CP值選東大門。重點整理如下："
+  },
+  {
+   "t": "compare",
+   "title": "明洞和東大門比較",
+   "items": [
+    {
+     "name": "明洞",
+     "label": "第一次來首選",
+     "specs": {
+      "氣氛": "明亮的招牌、商店、人潮",
+      "同品牌九樹酒店週二房價": "US$155",
+      "適合": "第一次來、買美妝、吃小吃"
+     },
+     "pros": [
+      "出門就是商店和小吃攤",
+      "走路就能到N首爾塔纜車",
+      "機場巴士來回都有停"
+     ],
+     "cons": [
+      "房價較高，週六更貴",
+      "晚上人很多",
+      "明洞站只有4號線"
+     ],
+     "button": "查看明洞的飯店",
+     "search": "Myeongdong, Seoul",
+     "best": true
+    },
+    {
+     "name": "東大門",
+     "label": "CP值最高",
+     "specs": {
+      "氣氛": "服飾商場、大馬路、傳統市場",
+      "同品牌九樹酒店週二房價": "US$124",
+      "適合": "住比較多天、晚上逛街、搭地鐵玩"
+     },
+     "pros": [
+      "同等級的房間便宜約20%",
+      "有地鐵1、2、4、5號線",
+      "走路就能到廣藏市場"
+     ],
+     "cons": [
+      "晚上散步能逛的比較少",
+      "飯店分布很散，要先看地圖",
+      "去古宮要搭地鐵"
+     ],
+     "button": "查看東大門的飯店",
+     "search": "Dongdaemun, Seoul"
+    }
+   ]
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>第一次來，住2～3天：</strong>明洞。晚上的時間不會浪費。",
+    "<strong>住4晚以上：</strong>東大門。每晚省US$31～67，可以多吃好幾頓晚餐。",
+    "<strong>想買衣服：</strong>東大門。商場一間接一間，批發大樓晚上才開。",
+    "<strong>想買美妝：</strong>明洞。品牌店都集中在幾條街上。",
+    "<strong>情侶：</strong>喜歡有特色的小飯店，選明洞的Hotel28明洞（評分9.4）；想要泳池和大房間，選東大門的首爾東大門廣場JW萬豪酒店（評分9.2）。",
+    "<strong>家庭或三個朋友：</strong>東大門Acube飯店。有兩張雙人床的房間，週二是US$105。",
+    "<strong>櫻花季來：</strong>兩區都要比價。東大門有些便宜飯店會突然變很貴，下面會說明。"
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Dongdaemun Design Plaza|동대문디자인플라자|DDP",
+   "alt": "夜晚的東大門設計廣場和周圍的商場"
+  },
+  {
+   "t": "h2",
+   "text": "東大門住宿比明洞便宜嗎？"
+  },
+  {
+   "t": "p",
+   "text": "是的，同等級的飯店大約便宜20%。下表是2026年12月27日在Booking.com查到的兩位成人一間房最低價，已含稅。4月3日是櫻花季的週六："
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>飯店</th><th>3月9日（二）</th><th>3月13日（六）</th><th>4月3日（六）</th><th>最小房型</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>東大門：</strong>九樹酒店</span></td><td>US$124</td><td>US$202</td><td>US$254</td><td>21平方公尺</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>明洞：</strong>九樹酒店1號店</span></td><td>US$155</td><td>US$249</td><td>US$321</td><td>21平方公尺</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>東大門：</strong>Skypark</span></td><td>US$174</td><td>US$305</td><td>US$352</td><td>21平方公尺</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>明洞：</strong>L7</span></td><td>US$214</td><td>US$321</td><td>US$387</td><td>25平方公尺</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>東大門：</strong>Acube</span></td><td>US$73</td><td>US$150</td><td>US$374</td><td>20平方公尺</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>明洞：</strong>Hotel28</span></td><td>US$293含早餐</td><td>US$325</td><td>US$432</td><td>22平方公尺</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>東大門：</strong>JW萬豪</span></td><td>US$345</td><td>US$498</td><td>US$734含早餐</td><td>38平方公尺</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "最公平的比較是兩間九樹酒店，因為房間大小和取消規定都一樣。住東大門分別省下US$31、US$47和US$67。3月住4晚，就能省超過US$100。"
+  },
+  {
+   "t": "p",
+   "text": "要小心的是Acube。週二只要US$73，4月的週六卻要US$374，漲了五倍，比附近更好的九樹酒店還貴US$120。所以不要以為東大門一定便宜，記得查你自己的日期。"
+  },
+  {
+   "t": "h2",
+   "text": "7間飯店一覽"
+  },
+  {
+   "t": "p",
+   "text": "點飯店名稱，就能查看你日期的即時價格。"
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "明洞和東大門",
+   "hotels": "all",
+   "lat": 37.5658,
+   "lng": 126.9965,
+   "zoom": "14",
+   "height": "480",
+   "lead": "7間都在這張地圖上。左邊是明洞，右邊是東大門："
+  },
+  {
+   "t": "h2",
+   "text": "東大門飯店推薦"
+  },
+  {
+   "t": "hotel",
+   "badge": "東大門首選",
+   "booking": "nine-tree-dongdaemun",
+   "price": "$$",
+   "rating": "8.8",
+   "highlight": "1,589則評論；員工9.4、清潔度9.3",
+   "area": "乙支路4街站和東大門歷史文化公園站之間",
+   "reasons": [
+    "3月平日兩人US$124起",
+    "走路約8分鐘有兩個地鐵站",
+    "評分比明洞的同品牌飯店高"
+   ],
+   "name": "首爾東大門九樹酒店",
+   "hcid": 5821055,
+   "lat": 37.566621,
+   "lng": 127.002988,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/343025588.jpg?k=0f9d282526399086b74ae00169aca47da90cdf2b5cb51cfc9bc77f02a71382a9",
+   "photo_alt": "首爾東大門九樹酒店採光明亮的雙人房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/343024433.jpg?k=903699d5aacb2748bc6600266029d6ebfc6b365a441b416931db05f7be416616",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/619221749.jpg?k=6627bf9d6311b19ed9c06524148c6a6657474d52472b2cd35dcf352b083d2365",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/357865696.jpg?k=14d23dc0bbba8ca07ca7677f4e1eaff549d372f6fd54b60c04573e2c440e8d05"
+   ],
+   "name_en": "Nine Tree by Parnas Seoul Dongdaemun"
+  },
+  {
+   "t": "p",
+   "text": "想住東大門，這間就是最好的理由。明洞的九樹酒店是8.6分，這間有8.8分，價格還更低。住客喜歡休息區免費的咖啡和茶、行李寄物櫃，還有每層樓的過濾水和製冰機。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>員工9.4分，清潔度和舒適度都是9.3分。有住客說機場巴士站離飯店只有50公尺。房間不大，21平方公尺；分數最低的是CP值，8.6分。飯店會用信用卡收10萬韓元押金，退房後退還。未滿18歲要有家長同行。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Standard Twin」，週二US$124，入住兩週前都能免費取消；多付US$5，就能延到3天前。還有雙人床上面加一張上舖的房型，小朋友會很喜歡。"
+  },
+  {
+   "t": "take",
+   "text": "決定住東大門的話，大部分的人訂這間就對了。"
+  },
+  {
+   "t": "hotel",
+   "badge": "逛商場最方便",
+   "booking": "skypark-kingstown-dongdaemun",
+   "price": "$$",
+   "rating": "8.7",
+   "highlight": "2,713則評論；員工9.2、地點9.1",
+   "area": "現代City Outlet樓上，走路約5分鐘到東大門站",
+   "reasons": [
+    "直接連通現代City Outlet",
+    "走路約2分鐘到斗山塔，約5分鐘到DDP",
+    "大廳同一層有7-Eleven"
+   ],
+   "name": "東大門Skypark Kingstown飯店",
+   "hcid": 1778038,
+   "lat": 37.568681,
+   "lng": 127.007657,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/75369846.jpg?k=125c59453ab5cc34d81f5b3cf3d262a874fefef64ff67271491c7ac8fc480876",
+   "photo_alt": "東大門Skypark Kingstown飯店看得到市景和山景的雙人房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/75369070.jpg?k=f5f64613cb4008f92e58da653362b67f5c0ba5467eccb8cc09a04542c1f23ce5",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/104822943.jpg?k=94dfb532d75e140a83916295274a24166598c40e9f93d7ee2a8a1dd9c6e3f731",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/730313210.jpg?k=4e3e32968383296295e9431ecba179fab2902ae59e2a99833a05b94f0cc58d2e"
+   ],
+   "name_en": "Hotel Skypark Kingstown Dongdaemun"
+  },
+  {
+   "t": "p",
+   "text": "就像住在商場樓上。飯店直接連通暢貨中心，裡面也有餐廳，下雨天不用撐傘就能吃飯、逛街。外面就是清溪川，晚上很適合散步。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客說房間很安靜，也有人從窗戶看到N首爾塔。分數最低的是CP值，8.2分，Wi-Fi是8.3分。牙刷要另外買。滿19歲才能辦理入住，6歲以上算成人價。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Standard Double」或「Standard Twin」，都是21平方公尺、US$174，入住3天前可免費取消。少數房間有自己的露台和桌椅，可以在房型列表裡找「terrace」。"
+  },
+  {
+   "t": "take",
+   "text": "來東大門主要是為了逛商場，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "平日最便宜",
+   "booking": "acubhe-dongdaemun",
+   "price": "$",
+   "rating": "8.7",
+   "highlight": "749則評論；員工9.5、清潔度9.1",
+   "area": "離九樹酒店走路約2分鐘，到乙支路4街站約6分鐘",
+   "reasons": [
+    "3月平日兩人US$73起",
+    "有兩張雙人床的房間US$105起",
+    "走路約8分鐘到廣藏市場"
+   ],
+   "name": "東大門Acube飯店",
+   "hcid": 1555962,
+   "lat": 37.566136,
+   "lng": 127.001677,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/923868945.jpg?k=d039d2426a21815af44cf26488c9aa69ccabea56d39b9450b4e5149354c430ec",
+   "photo_alt": "東大門Acube飯店有大床的家庭房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/888843636.jpg?k=5275395b26e5c5c533c4ecd4c8b7fa13c8f0903b73747d32fda08cfe1554016d",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/888846945.jpg?k=f6677a367fa23ef95abc1b3da1548100cc730a051815d7474ffd11511a32bbf8",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/79976504.jpg?k=5d50026921e3cccb00bccf42e605da45d1eac5ac4776dd818531878ccf5ab34e"
+   ],
+   "name_en": "Acube Hotel Dongdaemun"
+  },
+  {
+   "t": "p",
+   "text": "週日到週四入住，這間小飯店的CP值很難贏過。員工有9.5分，住客也說家庭房很大。飯店有投幣洗衣機，廣藏市場的小吃攤走路就到。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客喜歡水壓強的淋浴和每天的打掃。最便宜的房間景觀不好，Wi-Fi只有7.8分。入住只到24:00，班機晚到的話要先聯絡飯店。週六房價加倍，4月的週六更漲到五倍。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>20平方公尺的「Studio (Limited View)」。US$73的方案不能取消，入住一週前可免費取消的是US$81。3～4個人就選28平方公尺、有兩張雙人床的「Studio Plus」。"
+  },
+  {
+   "t": "take",
+   "text": "平日想住得便宜，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "豪華飯店首選",
+   "booking": "jw-marriott-dongdaemun-square-seoul",
+   "price": "$$$",
+   "rating": "9.2",
+   "highlight": "348則評論；員工9.7、舒適度9.5",
+   "area": "東大門站旁，興仁之門對面",
+   "reasons": [
+    "最小的房間也有38平方公尺",
+    "室內泳池、水療和頂樓酒吧",
+    "就在東大門站8、9號出口"
+   ],
+   "name": "首爾東大門廣場JW萬豪酒店",
+   "hcid": 842439,
+   "lat": 37.57043,
+   "lng": 127.0088,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/446558672.jpg?k=5504a943f9900e1c2007d5db683f607267ee86d00525d095f8cfe2d788ff8bed",
+   "photo_alt": "首爾東大門廣場JW萬豪酒店有大窗戶的特大床房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/774417408.jpg?k=c4a190947101944113975641d98754cb848ca8f4a7a41b0fddfde8b74b1d2768",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/446558706.jpg?k=e2fa2630879864a0b7adda228f0d31fdf511b0f17deea07960aa093f1e38327f",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/430871396.jpg?k=27cf0af542cdde88311c9730f8c26d71d269496bddcb127711e29df9f3d08d4e"
+   ],
+   "name_en": "JW Marriott Dongdaemun Square Seoul"
+  },
+  {
+   "t": "p",
+   "text": "想住真正的五星級飯店，東大門就有。部分房間看得到興仁之門，也就是首爾以前的東大門，晚上會點燈。地鐵站就在門口，對面就是城牆步道的起點，可以一路散步到駱山公園。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客很喜歡員工、泳池和早餐。泳池2027年1月1日～31日維修，不開放。Booking.com上顯示的價格不含21%的稅和服務費，US$285其實是US$345，我們的表格已經加好了。早餐另外加的話，一個人US$56。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Deluxe Guest room」，可選一張特大床或兩張雙人床，含稅US$345。含兩人早餐的方案是US$398，比在飯店另外付早餐划算很多。很晚都還能取消，但要先看清楚截止時間。"
+  },
+  {
+   "t": "take",
+   "text": "慶生、蜜月，或旅行最後想好好休息，就訂這間。"
+  },
+  {
+   "t": "img",
+   "query": "Myeongdong|명동거리",
+   "alt": "明洞小吃攤上的小巧水果甜點"
+  },
+  {
+   "t": "h2",
+   "text": "明洞飯店推薦"
+  },
+  {
+   "t": "hotel",
+   "badge": "明洞首選",
+   "booking": "l7-myeongdong-by-lotte",
+   "price": "$$",
+   "rating": "8.8",
+   "highlight": "3,275則評論；地點9.7",
+   "area": "明洞站9號出口旁",
+   "reasons": [
+    "地鐵入口幾乎就在門口",
+    "機場巴士6001和6015停明洞站",
+    "入住3天前可免費取消"
+   ],
+   "name": "明洞樂天L7酒店",
+   "hcid": 1446347,
+   "lat": 37.56129,
+   "lng": 126.98696,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/537971601.jpg?k=1a36f49fc4c7392977ed12064aacb00a3c105ce9e253942430cef0067ad6d409",
+   "photo_alt": "明洞樂天L7酒店的客房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/391030109.jpg?k=85b1f168948fb175c1abfc4ada616085282d1d3c5b5f8d6786057f0b297f87f2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/756009212.jpg?k=8ccab417ed20ddd0b4d8ddec1bfecaa066b0bbda1326d150b7f42c58bdfa8afc",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/607064907.jpg?k=fbdad8e7f12278ee08e2a1ea0544bc283d43fbb77432ad79ea83e5ee8acac89a"
+   ],
+   "name_en": "L7 Myeongdong by Lotte"
+  },
+  {
+   "t": "p",
+   "text": "第一次來首爾，住L7最省事。出了地鐵站或下了機場巴士，飯店就到了。過馬路就是購物街，晚上還可以去頂樓酒吧。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客很喜歡地點（9.7）和親切的員工（9.2）。弱點是CP值，8.2分，牙刷也要另外買。Booking.com上顯示的價格不含10%稅金，我們的表格已經加好了。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Standard Double」或「Standard Twin」，都是25平方公尺，含稅US$214。市景房大約多US$16。"
+  },
+  {
+   "t": "take",
+   "text": "主要想購物，或不想拖著行李走路，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "情侶首選",
+   "booking": "hotel28-myeongdong",
+   "price": "$$$",
+   "rating": "9.4",
+   "highlight": "2,503則評論；員工9.8",
+   "area": "明洞北側，靠近乙支路入口站",
+   "reasons": [
+    "評分9.4，7間中最高",
+    "走路約4分鐘到2號線，去弘大不用轉車",
+    "3月「Deluxe Double」含早餐US$293起"
+   ],
+   "name": "Hotel28明洞",
+   "hcid": 1850621,
+   "lat": 37.56434,
+   "lng": 126.98392,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/249464497.jpg?k=61dfcaaa93b624096cd77d551fe917362739a02e413877da588d29939687ef94",
+   "photo_alt": "Hotel28明洞的客房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/72734450.jpg?k=4de203de04e423cd4bb04f230ba93f4da6b8ac3189a9cd31db3ab1d7cd6fe78c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/72734463.jpg?k=02042ef7a3387bd5ea633ecb14919008dffdb9ea573c37a7c9f44688bbaeed43"
+   ],
+   "name_en": "Hotel28 Myeongdong"
+  },
+  {
+   "t": "p",
+   "text": "以電影為主題的小飯店，還有屋頂花園。它有一個明洞飯店少見的優點：離2號線很近，去弘大不用轉車。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>員工評分9.8，是這篇裡最高的。飯店在餐廳很多的街上，有住客說耳塞是必需品。計程車不一定能開到門口。7歲以上算成人價，我們查到的方案都不能取消。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>有空房的話，選22平方公尺的「Standard Queen」。我們查的週二已經訂完，一般房型最便宜的是「Deluxe Double」，含早餐US$293。這間要早點訂。"
+  },
+  {
+   "t": "take",
+   "text": "慶祝紀念日，或兩個人的旅行，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "明洞3間中最便宜",
+   "booking": "nine-tree",
+   "price": "$$",
+   "rating": "8.6",
+   "highlight": "2,268則評論；地點9.5",
+   "area": "明洞中心，走路2分鐘到地鐵站",
+   "reasons": [
+    "3月平日兩人US$155起",
+    "就在購物街中間",
+    "11樓休息區有免費的茶和咖啡"
+   ],
+   "name": "首爾明洞九樹酒店1號店",
+   "hcid": 452390,
+   "lat": 37.5616,
+   "lng": 126.98593,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/617159953.jpg?k=7aef749f6d3d8428988e4beb17d2cdeebf17ecf2d1deaed8e5a41ff126d52be3",
+   "photo_alt": "首爾明洞九樹酒店1號店的客房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/809534497.jpg?k=97011d71f1cc0a1ea7568d6ecce5ef38d1d7fc239718a1df89c7a40295262e10",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/344867960.jpg?k=643c6eb2c823592d5c33b4f7c8f7cdab7cbce5f711b2c268368db079a9616d63",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/617155987.jpg?k=eed00ca03db72f06cce423ef65648d4eb101fce4171eb3956c42ed37f0334eed"
+   ],
+   "name_en": "Nine Tree by Parnas Seoul Myeongdong 1"
+  },
+  {
+   "t": "p",
+   "text": "跟東大門首選是同一個品牌，平日貴US$31，換來的是一出門就有商店和小吃攤。逛街逛到一半，喜歡先回房間放東西再出門的人，這筆錢花得值得。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>購物地點很完美，員工也有9.0分。房間和浴室偏小，個子比較小的住客覺得浴缸邊緣太高，不好跨進去。這裡也會用信用卡收10萬韓元押金。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Double」和「Standard Twin」都是21平方公尺，也都是US$155。雙床房不用加價，很適合朋友同行。"
+  },
+  {
+   "t": "take",
+   "text": "想用合理的價格住明洞，就訂這間。"
+  },
+  {
+   "t": "p",
+   "text": "想看更多選擇，請看<a href=\"/zh-tw/hotels-in-myeongdong/\">明洞飯店推薦</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "到主要景點要多久？"
+  },
+  {
+   "t": "p",
+   "text": "走路的話明洞方便，搭地鐵的話東大門方便。以下是從兩間九樹酒店出發，我們按地圖估算的走路時間："
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>景點</th><th>從明洞</th><th>從東大門</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\">明洞購物街</span></td><td>就在門口</td><td>4號線2站</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">N首爾塔纜車</span></td><td>上坡走路10～15分鐘</td><td>搭4號線到明洞站，再走路</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">DDP和服飾商場</span></td><td>4號線2站</td><td>走路約10分鐘</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">廣藏市場</span></td><td>走路約25分鐘</td><td>走路約8分鐘</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">景福宮</span></td><td>走路約30分鐘，或搭4號線轉3號線</td><td><strong>5號線3站</strong>到光化門站</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">弘大</span></td><td>先走約10分鐘到乙支路入口站，再搭2號線</td><td><strong>2號線9站</strong>，不用轉車</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">聖水咖啡廳</span></td><td>搭地鐵，轉一次車</td><td><strong>2號線6站</strong>，不用轉車</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "要記住的車站是「東大門歷史文化公園站」，2、4、5號線都在這裡。如果每天都要去不同的地區，住東大門很方便。"
+  },
+  {
+   "t": "h2",
+   "text": "從仁川機場去哪一區比較方便？"
+  },
+  {
+   "t": "p",
+   "text": "明洞稍微方便一點，因為巴士會先到，站牌也在地鐵站旁。6001巴士兩區都會到，但去程和回程停的地方不一樣："
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>交通方式</th><th>明洞</th><th>東大門</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\">機場到市區的巴士</span></td><td>搭6001或6015到明洞站</td><td><strong>搭6001到終點站</strong>（Beyton飯店附近）</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">市區到機場的巴士</span></td><td>在明洞站搭6001或6015</td><td>在九樹酒店、諾富特或東大門歷史文化公園搭6001</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">去JW萬豪</span></td><td>不適用</td><td>搭6002到東大門（興仁之門）</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">巴士票價</span></td><td>成人17,000韓元，兒童12,000韓元</td><td>成人17,000韓元，兒童12,000韓元</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">機場鐵路</span></td><td>到首爾站轉4號線，2站</td><td>到首爾站轉4號線，4站</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>上車前先問司機。</strong>巴士公司官網上，6001往市區方向的站名只列到忠武路站，但另外兩份路線資料都顯示會開到東大門。放行李之前，先把飯店的韓文名稱給司機看。",
+    "<strong>回程從東大門搭車很輕鬆。</strong>巴士從這一區出發，明洞的旅客上車前，你就有位子坐了。",
+    "<strong>先查末班車。</strong>21:00以後才降落的話，先到巴士公司官網（airportlimousine.co.kr）查時刻，或準備搭計程車。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "東大門真的整晚都營業嗎？"
+  },
+  {
+   "t": "p",
+   "text": "只有一部分。很多攻略還寫可以逛到早上5點，但現在營業時間已經縮短了。以下是我們查到的時間："
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>地點</th><th>大概的營業時間</th><th>注意事項</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\">斗山塔（Doota Mall）</span></td><td>10:30～24:00</td><td>有些商店和餐廳比較早關</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">現代City Outlet</span></td><td>10:30～21:00，週五到週日到21:30</td><td>就在Skypark飯店樓下</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">批發大樓（apM等）</span></td><td>約20:00～隔天5:00</td><td>apM週五和週六晚上休息</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">廣藏市場小吃街</span></td><td>約9:00～23:00</td><td>布料和服飾店週日休息</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "批發大樓主要是給開店的人進貨的。有些店不賣單件，通常也不能試穿。選週日到週四的晚上去，帶現金，當作去感受氣氛就好。"
+  },
+  {
+   "t": "p",
+   "text": "明洞的小吃攤傍晚開始營業，到很晚都又亮又熱鬧。想去酒吧和夜店的話，兩區都不適合，請看<a href=\"/zh-tw/myeongdong-or-hongdae/\">明洞還是弘大</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "訂房前要確認的飯店規定"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>飯店</th><th>入住</th><th>退房</th><th>幾歲起算成人價</th><th>押金</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\">東大門九樹酒店</span></td><td>15:00</td><td>12:00</td><td>未註明</td><td>10萬韓元</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Skypark</span></td><td>15:00</td><td>12:00</td><td>6歲</td><td>未註明</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Acube</span></td><td>15:00～24:00</td><td>11:00</td><td>18歲</td><td>未註明</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">JW萬豪</span></td><td>15:00</td><td>12:00</td><td>未註明</td><td>未註明</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">明洞L7</span></td><td>15:00</td><td>11:00</td><td>未註明</td><td>未註明</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Hotel28</span></td><td>15:00</td><td>12:00</td><td>7歲</td><td>未註明</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">明洞九樹酒店1號店</span></td><td>15:00</td><td>12:00</td><td>未註明</td><td>10萬韓元</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "faq",
+   "title": "明洞、東大門住宿：常見問題",
+   "items": [
+    {
+     "q": "住明洞好，還是住東大門好？",
+     "a": "第一次來、天數不多，或想買美妝、吃小吃，選明洞。想要房價低、買衣服、搭地鐵方便，選東大門。同品牌的飯店，東大門便宜約20%。"
+    },
+    {
+     "q": "東大門離明洞多遠？",
+     "a": "從東大門歷史文化公園站搭4號線，2站就到明洞站。走路大約30分鐘。"
+    },
+    {
+     "q": "東大門適合觀光客住嗎？",
+     "a": "適合。從便宜旅館到五星級飯店都有，附近有四條地鐵線、DDP、服飾商場和廣藏市場。去古宮要搭地鐵。"
+    },
+    {
+     "q": "機場巴士會到東大門嗎？",
+     "a": "會。6001經過明洞，終點在東大門；6002停JW萬豪附近的興仁之門。成人17,000韓元。上車時請跟司機確認要在哪一站下車。"
+    },
+    {
+     "q": "東大門的商店整晚都開嗎？",
+     "a": "批發大樓大約從20:00開到隔天5:00，但不是每天晚上都開。一般遊客逛的商場，最晚24:00左右就關門。"
+    },
+    {
+     "q": "住東大門，哪個地鐵站最方便？",
+     "a": "東大門歷史文化公園站，因為有2、4、5號線。再往北一點的東大門站有1號線和4號線。"
+    },
+    {
+     "q": "三天兩夜怎麼安排？",
+     "a": "以住東大門為例：第一天先寄放行李，去看DDP，晚餐到廣藏市場吃。第二天搭5號線到光化門站，逛景福宮和北村，傍晚再去明洞購物、吃小吃。第三天搭2號線去聖水喝咖啡，再搭6001去機場。住明洞的話，把前兩天的晚上對調就可以。"
+    },
+    {
+     "q": "什麼時候房價最貴？",
+     "a": "我們查的三天裡，最貴的是櫻花季的週六。東大門九樹酒店在3月的週二是US$124，4月3日週六是US$254。Acube更從US$73漲到US$374。4月要去的話，選週日到週四，並提早訂可以取消的方案。"
+    },
+    {
+     "q": "一家四口可以住同一間嗎？",
+     "a": "Acube的「Studio Plus」有兩張雙人床，28平方公尺，3月9日是US$105，不能取消。JW萬豪也有兩張雙人床的房間，加床一張60,500韓元。人數不同，價格可能不同，搜尋時請輸入全部人數和小孩的年齡。"
+    },
+    {
+     "q": "選東大門的飯店要注意什麼？",
+     "a": "名字裡有「東大門」，位置卻可能差很多。例如從九樹酒店走到東大門站大約13分鐘，從Skypark只要5分鐘左右。先決定最常搭哪一條地鐵線，再看地圖確認離車站多遠。"
+    },
+    {
+     "q": "半夜才到仁川機場怎麼辦？",
+     "a": "入境和領行李都要時間，21:00以後才降落可能趕不上末班巴士，這時就搭計程車。Acube的入住只到24:00；東大門九樹酒店和Skypark的櫃台24小時都有人，晚到比較安心。"
+    },
+    {
+     "q": "需要明洞和東大門各住幾晚嗎？",
+     "a": "不太需要。兩區搭地鐵只要2站，換飯店反而浪費時間。真的想住兩區，另一區可以選弘大或江南這種離得比較遠的地方。"
+    },
+    {
+     "q": "押金10萬韓元會退還嗎？",
+     "a": "會。兩間九樹酒店都是入住時用信用卡收取，房間沒有問題的話會全額退還。退款到信用卡可能要等幾天，記得帶額度夠的卡。"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": "想住安靜一點的地區？可以看看<a href=\"/zh-tw/myeongdong-or-insadong/\">明洞還是仁寺洞</a>，從仁寺洞走路就能到古宮。"
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "zh-tw",
+ "translation_of": "myeongdong-or-dongdaemun",
+ "year": 2026
+}

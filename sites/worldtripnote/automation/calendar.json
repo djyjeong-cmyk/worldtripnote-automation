@@ -574,14 +574,19 @@
    "category": "stay",
    "angle": "Same pattern as myeongdong-or-insadong: same-date prices, walk times, airport bus, 3 hotels each",
    "tier": "money",
-   "status": "queued",
-   "needs": "chrome (Booking facts)",
+   "status": "published",
    "priority": "longtail-2026-12-27",
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown. Phrases: myeongdong or dongdaemun, ...which is better, stay in...",
     "serp": "Facebook x2, Reddit, Tripadvisor forum x2, note.com; no full guide",
     "checked": "2026-12-27"
-   }
+   },
+   "date": "2027-01-07",
+   "post_ids": [
+    1816,
+    1817,
+    1818
+   ]
   },
   {
    "keyword": "hongdae or gangnam to stay",

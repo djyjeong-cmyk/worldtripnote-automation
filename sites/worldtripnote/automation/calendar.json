@@ -616,14 +616,19 @@
    "category": "stay",
    "angle": "Resort vs Unseo/airport hotels vs Seoul; how to get back after a concert; last trains and shuttles",
    "tier": "money",
-   "status": "queued",
-   "needs": "chrome (Booking facts)",
+   "status": "published",
    "priority": "longtail-2026-12-27",
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown. Phrases: hotels near inspire arena, how to get to inspire arena from seoul/myeongdong/hongdae/airport",
     "serp": "Trip.com and Tripadvisor on top, then Reddit, Facebook, aviewfrommyseat",
     "checked": "2026-12-27"
-   }
+   },
+   "date": "2027-01-09",
+   "post_ids": [
+    1893,
+    1895,
+    1894
+   ]
   },
   {
    "keyword": "seoul hotel with private onsen",

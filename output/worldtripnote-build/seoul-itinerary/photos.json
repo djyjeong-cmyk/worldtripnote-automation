@@ -1,0 +1,321 @@
+{
+ "hotel-l7-myeongdong-by-lotte": {
+  "file": "seoul-itinerary-hotel-l7-myeongdong-by-lotte.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/537971601.jpg?k=1a36f49fc4c7392977ed12064aacb00a3c105ce9e253942430cef0067ad6d409",
+  "alt": "A double room at L7 Myeongdong by Lotte",
+  "credit": "Photo: L7 Myeongdong by Lotte",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-nine-tree": {
+  "file": "seoul-itinerary-hotel-nine-tree.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/617159953.jpg?k=7aef749f6d3d8428988e4beb17d2cdeebf17ecf2d1deaed8e5a41ff126d52be3",
+  "alt": "A twin room at Nine Tree by Parnas Seoul Myeongdong 1",
+  "credit": "Photo: Nine Tree by Parnas Seoul Myeongdong 1",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-the-prima-jongno": {
+  "file": "seoul-itinerary-hotel-the-prima-jongno.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/532283298.jpg?k=3ad70fd5bfb9c28737c1305e6eb0a6b3da4635b38f4dd2b90fe413a6735457fc",
+  "alt": "The Prima Hotel Jongno Insadong in the evening",
+  "credit": "Photo: The Prima Hotel Jongno Insadong",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-holiday-inn-express-seoul-hongdae": {
+  "file": "seoul-itinerary-hotel-holiday-inn-express-seoul-hongdae.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/399689132.jpg?k=7f56f75723c710fcbef51e7e352b555ee389020a973e84c5333f60c57cfda743",
+  "alt": "A double room with a city-view window at Holiday Inn Express Seoul Hongdae",
+  "credit": "Photo: Holiday Inn Express Seoul Hongdae",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-bukchon-hanok-village": {
+  "file": "seoul-itinerary-img-bukchon-hanok-village.webp",
+  "query": "Bukchon Hanok Village|북촌한옥마을",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/96/4134196.JPG",
+  "alt": "Traditional hanok houses in Bukchon Hanok Village",
+  "credit": "Photo: Korea Tourism Organization / 김창수",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "북촌한옥마을"
+ },
+ "img-ikseon-dong": {
+  "file": "seoul-itinerary-img-ikseon-dong.webp",
+  "query": "Ikseon-dong|익선동",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/36/3364936.jpg",
+  "alt": "The tiled roofs of the Ikseon-dong hanok neighborhood from above",
+  "credit": "Photo: Korea Tourism Organization / 정규진",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "익선동 한옥거리"
+ },
+ "img-gwangjang-market": {
+  "file": "seoul-itinerary-img-gwangjang-market.webp",
+  "query": "Gwangjang Market|광장시장",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/07/2506207.jpg",
+  "alt": "Food stalls inside Gwangjang Market",
+  "credit": "Photo: Korea Tourism Organization / IR 스튜디오",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "광장시장"
+ },
+ "img-national-museum-of-korea": {
+  "file": "seoul-itinerary-img-national-museum-of-korea.webp",
+  "query": "National Museum of Korea|국립중앙박물관",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/46/4150546.jpg",
+  "alt": "The National Museum of Korea in Yongsan, Seoul",
+  "credit": "Photo: Korea Tourism Organization / 임귀빈",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "국립중앙박물관"
+ },
+ "img-hangang-bus": {
+  "file": "seoul-itinerary-img-hangang-bus.webp",
+  "query": "Hangang Bus|한강버스",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Hangang_Bus_%28Water_Bus_In_Seoul%29.jpg/1920px-Hangang_Bus_%28Water_Bus_In_Seoul%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "A Hangang Bus ferry on the Han River",
+  "credit": "Photo: Republic of  Korea / CC BY-SA 4.0 via Wikimedia Commons",
+  "link": "https://commons.wikimedia.org/wiki/File:Hangang_Bus_(Water_Bus_In_Seoul).jpg",
+  "license": "CC BY-SA 4.0",
+  "modifiable": true,
+  "source": "commons",
+  "title": "Hangang Bus (Water Bus In Seoul).jpg"
+ },
+ "img-seongsu-dong-cafe-street": {
+  "file": "seoul-itinerary-img-seongsu-dong-cafe-street-4095807-imag.webp",
+  "query": "Seongsu-dong cafe street|성수동 카페거리",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/07/4095807_image2_1.jpg",
+  "alt": "Converted brick factory buildings in Seongsu-dong",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+  "source": "chosen",
+  "title": "Converted brick factory buildings in Seongsu-dong",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.14
+  ]
+ },
+ "img-coex": {
+  "file": "seoul-itinerary-img-coex.webp",
+  "query": "COEX|코엑스",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/67/2733867.jpg",
+  "alt": "Inside COEX Mall in Gangnam, Seoul",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "스타필드 코엑스몰"
+ },
+ "featured": {
+  "file": "seoul-itinerary-featured-3487599-imag.webp",
+  "query": "Hyangwonjeong|향원정",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/99/3487599_image2_1.jpg",
+  "alt": "Hyangwonjeong Pavilion at Gyeongbokgung Palace, with Bugaksan mountain behind",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+  "source": "chosen",
+  "title": "Hyangwonjeong Pavilion at Gyeongbokgung Palace, with Bugaksan mountain behind",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.14
+  ]
+ },
+ "img-cheonggyecheon": {
+  "file": "seoul-itinerary-img-cheonggyecheon-3538135-imag.webp",
+  "query": "Cheonggyecheon|청계천",
+  "url": "https://tong.visitkorea.or.kr/cms/resource_photo/35/3538135_image2_1.jpg",
+  "alt": "Cheonggyecheon Stream in downtown Seoul",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+  "source": "chosen",
+  "title": "Cheonggyecheon Stream in downtown Seoul",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.14
+  ]
+ },
+ "img-changdeokgung-huwon": {
+  "file": "seoul-itinerary-img-changdeokgung-huwon-2029149.webp",
+  "query": "Changdeokgung Huwon|창덕궁 후원",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/49/2029149.jpg",
+  "alt": "A pavilion by a pond in the Secret Garden of Changdeokgung Palace",
+  "credit": "Photo: Korea Tourism Organization / 박기주",
+  "source": "chosen",
+  "title": "A pavilion by a pond in the Secret Garden of Changdeokgung Palace",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-myeongdong-cathedral": {
+  "file": "seoul-itinerary-img-myeongdong-cathedral-4135034.webp",
+  "query": "Myeongdong Cathedral|명동성당",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/34/4135034.jpg",
+  "alt": "Myeongdong Cathedral in central Seoul",
+  "credit": "Photo: Korea Tourism Organization / 김형민",
+  "source": "chosen",
+  "title": "Myeongdong Cathedral in central Seoul",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-namsan-park": {
+  "file": "seoul-itinerary-img-namsan-park-3590447-imag.webp",
+  "query": "Namsan Park|남산공원",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/47/3590447_image2_1.jpg",
+  "alt": "A Namsan cable car above its station",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+  "source": "chosen",
+  "title": "A Namsan cable car above its station",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.14
+  ]
+ },
+ "img-yeouido-hangang-park": {
+  "file": "seoul-itinerary-img-yeouido-hangang-park-3544391-imag.webp",
+  "query": "Yeouido Hangang Park|여의도한강공원",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/91/3544391_image2_1.jpg",
+  "alt": "The Han River and the city skyline from Yeouido Hangang Park",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+  "source": "chosen",
+  "title": "The Han River and the city skyline from Yeouido Hangang Park",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.14
+  ]
+ },
+ "img-hongdae-street": {
+  "file": "seoul-itinerary-img-hongdae-street-2553353.webp",
+  "query": "Hongdae street|홍대거리",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/53/2553353.jpg",
+  "alt": "A shopping street in Hongdae",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "source": "chosen",
+  "title": "A shopping street in Hongdae",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-gyeongui-line-forest-park": {
+  "file": "seoul-itinerary-img-gyeongui-line-forest-park-2553211.webp",
+  "query": "Gyeongui Line Forest Park|경의선숲길",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/11/2553211.jpg",
+  "alt": "The path through Gyeongui Line Forest Park",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "source": "chosen",
+  "title": "The path through Gyeongui Line Forest Park",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-imjingak-peace-nuri-park": {
+  "file": "seoul-itinerary-img-imjingak-peace-nuri-park-4118906.webp",
+  "query": "Imjingak Peace Nuri Park|평화누리공원",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/06/4118906.JPG",
+  "alt": "A pond and lawns at Peace Nuri Park, next to Imjingak",
+  "credit": "Photo: Korea Tourism Organization / 김창수",
+  "source": "chosen",
+  "title": "A pond and lawns at Peace Nuri Park, next to Imjingak",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-seoul-forest": {
+  "file": "seoul-itinerary-img-seoul-forest-3511765.webp",
+  "query": "Seoul Forest|서울숲",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/65/3511765.jpg",
+  "alt": "Trees and paths in Seoul Forest",
+  "credit": "Photo: Korea Tourism Organization / 서문교",
+  "source": "chosen",
+  "title": "Trees and paths in Seoul Forest",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-gwanghwamun-square": {
+  "file": "seoul-itinerary-img-gwanghwamun-square-4120478.webp",
+  "query": "Gwanghwamun Square|광화문광장",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/78/4120478.JPG",
+  "alt": "Gwanghwamun Square, in front of Gyeongbokgung Palace, in the evening",
+  "credit": "Photo: Korea Tourism Organization / 임귀빈",
+  "source": "chosen",
+  "title": "Gwanghwamun Square, in front of Gyeongbokgung Palace, in the evening",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-lotte-world-tower": {
+  "file": "seoul-itinerary-img-lotte-world-tower-3092577-imag.webp",
+  "query": "Lotte World Tower|롯데월드타워",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/77/3092577_image2_1.jpg",
+  "alt": "Lotte World Tower and Seokchon Lake at sunset",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+  "source": "chosen",
+  "title": "Lotte World Tower and Seokchon Lake at sunset",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.14
+  ]
+ }
+}

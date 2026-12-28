@@ -761,7 +761,13 @@
    "volume": 480,
    "kd": "0",
    "cpc": "1.79",
-   "status": "queued"
+   "status": "published",
+   "post_ids": [
+    1922,
+    1923,
+    1924
+   ],
+   "date": "2026-12-28"
   },
   {
    "keyword": "10 day itinerary south korea",

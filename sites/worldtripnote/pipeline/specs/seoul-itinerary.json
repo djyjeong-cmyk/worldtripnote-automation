@@ -1,0 +1,831 @@
+{
+ "slug": "seoul-itinerary",
+ "title": "Itinerary for Seoul, Korea: 3 Days or 5 Days, Planned Day by Day",
+ "type": "itinerary",
+ "category": "itineraries",
+ "destination": "seoul",
+ "keyword": "itinerary for seoul korea",
+ "checked": "2026-12-28",
+ "excerpt": "A 3-day and 5-day itinerary for Seoul, Korea: palaces, markets, Namsan, the DMZ and Seongsu, with subway routes, closing days and where to stay.",
+ "summary": [
+  "3 days: palaces and Gwangjang Market, then the Secret Garden and Namsan, then the National Museum, Han River and Hongdae.",
+  "5 days: add a DMZ, Suwon or Nami Island day trip, then Seongsu, COEX and Seoul Sky.",
+  "Gyeongbokgung closes on Tuesdays and Changdeokgung on Mondays. Namsan Seoul Tower is due to close from January to March 2027."
+ ],
+ "cta": {
+  "label": "Find a hotel for this route",
+  "search": "Myeongdong, Seoul",
+  "button": "See Myeongdong hotels",
+  "note": "Prices change daily; check your dates."
+ },
+ "featured": {
+  "query": "Hyangwonjeong|향원정",
+  "alt": "Hyangwonjeong Pavilion at Gyeongbokgung Palace, with Bugaksan mountain behind",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/99/3487599_image2_1.jpg",
+  "photo_crop": [
+   0,
+   0,
+   0,
+   0.14
+  ],
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>The best itinerary for Seoul, Korea groups the city by area: palaces and old Seoul on day 1, the Secret Garden, Myeongdong and Namsan on day 2, and the National Museum, the Han River and Hongdae on day 3.</strong> With 5 days, add a day trip to the DMZ or Suwon, then spend the last day in Seongsu and Jamsil."
+  },
+  {
+   "t": "p",
+   "text": "That order keeps you off the subway. Each day stays in one or two neighborhoods, and the longest rides happen in the middle of the day, not at 8 in the morning. Days 1 to 3 work as a full 3-day trip, so you can stop there or keep going."
+  },
+  {
+   "t": "tip",
+   "type": "warn",
+   "title": "Check the closing days before you pick your dates",
+   "text": "Gyeongbokgung is closed on Tuesdays. Changdeokgung and Deoksugung are closed on Mondays, according to the Royal Palaces and Tombs Center. The Paju DMZ site also closes on Mondays. The days in this plan can be swapped, and the table further down shows how."
+  },
+  {
+   "t": "h2",
+   "text": "Your 3-day and 5-day itinerary for Seoul, Korea at a glance"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table\"><table><thead><tr><th>Day</th><th>Morning</th><th>Afternoon</th><th>Evening</th></tr></thead><tbody><tr><td><strong>1. Old Seoul</strong></td><td>Gyeongbokgung Palace</td><td>Bukchon, Insadong, Ikseon-dong</td><td>Gwangjang Market, Cheonggyecheon</td></tr><tr><td><strong>2. Garden and hill</strong></td><td>Changdeokgung and the Secret Garden</td><td>Myeongdong</td><td>Namsan at sunset</td></tr><tr><td><strong>3. Museum and river</strong></td><td>National Museum of Korea</td><td>Yeouido Hangang Park</td><td>Hongdae</td></tr><tr><td><strong>4. Day trip</strong></td><td colspan=\"2\">DMZ, Suwon or Nami Island</td><td>Deoksugung or an early night</td></tr><tr><td><strong>5. New Seoul</strong></td><td>Seoul Forest and Seongsu</td><td>COEX and Starfield Library</td><td>Seokchon Lake and Seoul Sky</td></tr></tbody></table><figcaption class=\"wp-element-caption\">Days 1 to 3 are the 3-day itinerary. Add days 4 and 5 for the 5-day version.</figcaption></figure>"
+  },
+  {
+   "t": "p",
+   "text": "Is 3 days enough? For the famous sights, yes. I'd still choose 5 if your flights allow it, because the DMZ takes most of a day and Seongsu is a side of the city that a short trip usually skips."
+  },
+  {
+   "t": "h3",
+   "text": "Swap the days if your trip starts on a Monday or Tuesday"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Arriving for a Monday start:</strong> Do day 1 first. Gyeongbokgung is open on Mondays, while Changdeokgung is not.",
+    "<strong>Starting on a Tuesday:</strong> Do day 2 first, then day 1 on Wednesday.",
+    "<strong>Day trip to the DMZ:</strong> Choose Tuesday to Sunday. The Paju DMZ site lists Mondays, weekday public holidays and New Year's Day as closed.",
+    "<strong>Museum day:</strong> Wednesday or Saturday is best, because the National Museum stays open until 21:00.",
+    "<strong>Visiting in early February 2027:</strong> The Seollal (Lunar New Year) holiday runs from February 6 to 9. Many small restaurants and shops close, so check opening hours again just before you fly."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Before you go: cards, fees and what's changing in 2027"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Transit card:</strong> A subway ride costs ₩1,550 with a T-money card (Seoul Metro). Our <a href=\"/t-money-card-guide/\">T-money guide</a> shows where to buy one and how to top it up.",
+    "<strong>Unlimited pass:</strong> The Seoul city government sells short-term Climate Card passes at ₩10,000 for 3 days and ₩15,000 for 5 days, plus ₩3,000 for the card. By my math, the 3-day pass pays off from your 9th ride and the 5-day pass from your 12th. It doesn't cover stations in Suwon.",
+    "<strong>Palace tickets:</strong> Gyeongbokgung is ₩3,000 for foreign adults aged 19 to 64, and free for ages 18 and under or 65 and over. A combined ticket for four palaces and Jongmyo Shrine is ₩6,000 and lasts six months, but it leaves out the Secret Garden.",
+    "<strong>Wear a hanbok, skip the ticket:</strong> Visitors in hanbok enter the palaces free, according to the same official fee page.",
+    "<strong>Cash or card:</strong> Cards work almost everywhere, but keep some small notes for market stalls."
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "Fees that may go up in 2027",
+   "text": "The government planned to raise palace fees from January 1, 2027. In October 2026, Yonhap News reported that the start date had been changed to \"undecided\", and the official fee page still lists ₩3,000 today. The government also plans to charge for the National Museum of Korea from 2027, but the museum's own site still says admission is free. Check both sites the week before you go."
+  },
+  {
+   "t": "h2",
+   "text": "Day 1: Gyeongbokgung, Bukchon and Gwangjang Market"
+  },
+  {
+   "t": "p",
+   "text": "Start with the Seoul you have seen in photos. Everything today is on or near Line 3, and most of it is on foot."
+  },
+  {
+   "t": "h3",
+   "text": "Morning: Gyeongbokgung Palace"
+  },
+  {
+   "t": "img",
+   "query": "Gwanghwamun Square|광화문광장",
+   "alt": "Gwanghwamun Square, in front of Gyeongbokgung Palace, in the evening",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/78/4120478.JPG",
+   "credit": "Photo: Korea Tourism Organization / 임귀빈"
+  },
+  {
+   "t": "p",
+   "text": "Gyeongbokgung (경복궁) is the largest of Seoul's royal palaces. Aim to be at the gate when it opens at 09:00, before the tour groups. In January and February it closes at 17:00, with last entry at 16:00."
+  },
+  {
+   "t": "p",
+   "text": "The royal guard changing ceremony takes place at Gwanghwamun, the main gate, at 10:00 and 14:00 except on Tuesdays, according to the Korea Heritage Agency. It lasts about 20 minutes and it's free. See the inner courtyards first, then walk back to the gate for 10:00. In extreme cold or heavy rain it may be canceled."
+  },
+  {
+   "t": "p",
+   "text": "Renting a hanbok (한복), the traditional Korean dress, turns the palace into a photo morning. In winter, ask the shop for a padded set or a warm outer layer."
+  },
+  {
+   "t": "tour",
+   "badge": "Best first morning",
+   "name": "Seoul: Hanbok Rental with Gyeongbokgung Palace Entry",
+   "duration": "1 hour to a full day",
+   "url": "https://www.getyourguide.com/seoul-l197/seoul-hanbok-rental-with-gyeongbokgung-palace-entry-t568307/",
+   "reasons": [
+    "Shop close to Gyeongbokgung Station",
+    "Hairstyling, a handbag and a locker for your things",
+    "Choose how many hours you need"
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "Afternoon: Bukchon, Insadong and Ikseon-dong"
+  },
+  {
+   "t": "img",
+   "query": "Bukchon Hanok Village|북촌한옥마을",
+   "alt": "Traditional hanok houses in Bukchon Hanok Village"
+  },
+  {
+   "t": "p",
+   "text": "Bukchon (북촌) is a hillside of traditional wooden houses, called hanok, one subway stop east of the palace. People live here. In the red zone around Bukchon-ro 11-gil, tourists may visit only from 10:00 to 17:00, and there is a ₩100,000 fine outside those hours. Go right after lunch and keep your voice low."
+  },
+  {
+   "t": "p",
+   "text": "From there it's downhill to Insadong (인사동) for tea, paper crafts and souvenirs. Then walk about 10 minutes to Ikseon-dong (익선동), a small grid of hanok alleys full of cafes and dessert shops. I'd save the long coffee break for here."
+  },
+  {
+   "t": "img",
+   "query": "Ikseon-dong|익선동",
+   "alt": "The tiled roofs of the Ikseon-dong hanok neighborhood from above"
+  },
+  {
+   "t": "h3",
+   "text": "Evening: Gwangjang Market and Cheonggyecheon"
+  },
+  {
+   "t": "img",
+   "query": "Gwangjang Market|광장시장",
+   "alt": "Food stalls inside Gwangjang Market"
+  },
+  {
+   "t": "p",
+   "text": "Take Line 1 one stop from Jongno 3-ga to Jongno 5-ga for dinner at Gwangjang Market (광장시장). Order bindaetteok, a crispy mung bean pancake, and mayak gimbap, small rice rolls with mustard sauce. Visit Seoul lists the food alley as open daily from 09:00 to 23:00. Check the price on the sign before you sit down."
+  },
+  {
+   "t": "p",
+   "text": "Finish with a walk along Cheonggyecheon (청계천), the stream that runs past the market and into downtown. Until January 31, 2027, the Seoul Lantern Festival lights up the downtown end from 18:00 to 23:00, and it's free. For more evening ideas, see <a href=\"/seoul-at-night/\">Seoul at night</a> and our guide to <a href=\"/seoul-night-markets/\">Seoul night markets</a>."
+  },
+  {
+   "t": "img",
+   "query": "Cheonggyecheon|청계천",
+   "alt": "Cheonggyecheon Stream in downtown Seoul",
+   "url": "https://tong.visitkorea.or.kr/cms/resource_photo/35/3538135_image2_1.jpg",
+   "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+   "photo_crop": [
+    0,
+    0,
+    0,
+    0.14
+   ]
+  },
+  {
+   "t": "tour",
+   "badge": "Easiest first dinner",
+   "name": "Seoul: Gwangjang Market Street Food Tasting Walking Tour",
+   "duration": "About 3 hours",
+   "url": "https://www.getyourguide.com/seoul-l197/netflix-street-food-market-of-seoul-walking-tour-t456767/",
+   "reasons": [
+    "Starts in Insadong, so it follows this day's route",
+    "A local guide orders and explains the dishes",
+    "A tasting walk, not a full meal"
+   ]
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Hotel to palace:</strong> Gyeongbokgung Station, Line 3",
+    "<strong>Palace to Bukchon:</strong> One stop to Anguk Station, Line 3, or walk",
+    "<strong>Insadong to Ikseon-dong:</strong> About 10 minutes on foot",
+    "<strong>Ikseon-dong to the market:</strong> Jongno 3-ga to Jongno 5-ga, one stop on Line 1"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Day 2: the Secret Garden, Myeongdong and Namsan"
+  },
+  {
+   "t": "p",
+   "text": "Day 2 starts quietly under old trees and ends with the city lights. Book the garden tour before you leave home, and plan the rest around it."
+  },
+  {
+   "t": "h3",
+   "text": "Morning: Changdeokgung and the Secret Garden"
+  },
+  {
+   "t": "img",
+   "query": "Changdeokgung Huwon|창덕궁 후원",
+   "alt": "A pavilion by a pond in the Secret Garden of Changdeokgung Palace",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/49/2029149.jpg",
+   "credit": "Photo: Korea Tourism Organization / 박기주"
+  },
+  {
+   "t": "p",
+   "text": "Changdeokgung (창덕궁) is a UNESCO World Heritage palace, and I like its layout better than Gyeongbokgung's: the buildings follow the hill instead of a straight line. The palace opens at 09:00 and is closed on Mondays."
+  },
+  {
+   "t": "p",
+   "text": "Behind it is the Secret Garden, or Huwon (후원), which you can enter only at set times. From December to February, English tours start at 10:30, 11:30 and 14:30, according to the Royal Palaces and Tombs Center. From March to November there is one more at 15:30. It has its own ticket on top of palace entry: ₩5,000, the Korea Herald reported in August 2026."
+  },
+  {
+   "t": "p",
+   "text": "Take the 10:30 tour. See the palace halls from 09:00, then go straight to the garden entrance. If online tickets are gone, some places are sold at the palace on the day, so arrive early."
+  },
+  {
+   "t": "h3",
+   "text": "Afternoon: Myeongdong"
+  },
+  {
+   "t": "img",
+   "query": "Myeongdong Cathedral|명동성당",
+   "alt": "Myeongdong Cathedral in central Seoul",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/34/4135034.jpg",
+   "credit": "Photo: Korea Tourism Organization / 김형민"
+  },
+  {
+   "t": "p",
+   "text": "Ride Line 3 from Anguk to Chungmuro, change to Line 4 and get off one stop later at Myeongdong (명동). This is the place for skincare, cosmetics and a late lunch of kalguksu, Korean knife-cut noodles. The brick cathedral at the top of the hill is a calm break from the shops."
+  },
+  {
+   "t": "p",
+   "text": "Street food carts set up from late afternoon. Have a snack here, but leave before it gets dark."
+  },
+  {
+   "t": "h3",
+   "text": "Evening: Namsan at sunset"
+  },
+  {
+   "t": "img",
+   "query": "Namsan Park|남산공원",
+   "alt": "A Namsan cable car above its station",
+   "url": "https://tong.visitkorea.or.kr/cms/resource/47/3590447_image2_1.jpg",
+   "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+   "photo_crop": [
+    0,
+    0,
+    0,
+    0.14
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Namsan (남산) is the green hill above Myeongdong. Walk from Myeongdong Station exit 5 to the free Namsan Oreumi, an inclined elevator, then take the cable car. You can also walk up in 30 to 45 minutes."
+  },
+  {
+   "t": "p",
+   "text": "One change matters for 2027: Namsan Seoul Tower, often called N Seoul Tower, is due to close from January to March 2027 for renovation, its owner YTN said in December 2026. Korean news reports say the restaurants and cafes in the plaza below will stay open. The view from the hill is still free. If you want a high observation deck, save it for Seoul Sky on day 5, or do that instead tonight."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Hotel to Changdeokgung:</strong> Anguk Station, Line 3, exit 3, then about 5 minutes on foot",
+    "<strong>Changdeokgung to Myeongdong:</strong> Line 3 to Chungmuro, then Line 4 for one stop",
+    "<strong>Myeongdong to Namsan:</strong> Exit 5 of Myeongdong Station, then the Oreumi and the cable car",
+    "<strong>If it's a Monday:</strong> The Oreumi is closed from 09:00 to 14:00 for maintenance, according to the tower's site"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Day 3: National Museum, the Han River and Hongdae"
+  },
+  {
+   "t": "p",
+   "text": "The last day of the 3-day itinerary is slower: a warm museum, fresh air by the river, and a lively night."
+  },
+  {
+   "t": "h3",
+   "text": "Morning: National Museum of Korea"
+  },
+  {
+   "t": "img",
+   "query": "National Museum of Korea|국립중앙박물관",
+   "alt": "The National Museum of Korea in Yongsan, Seoul"
+  },
+  {
+   "t": "p",
+   "text": "The National Museum of Korea (국립중앙박물관) opens at 09:30. Don't try to see it all. Go to the Room of Quiet Contemplation, where two pensive bodhisattva statues sit in a dim hall, then the Silla gold crown and the celadon. Two hours is enough."
+  },
+  {
+   "t": "p",
+   "text": "It closes at 17:30, or 21:00 on Wednesdays and Saturdays. It's shut on January 1 and Lunar New Year's Day. The permanent halls are free today; see the note above about 2027. History fans can add the War Memorial of Korea nearby, which is closed on Mondays."
+  },
+  {
+   "t": "h3",
+   "text": "Afternoon: Yeouido Hangang Park"
+  },
+  {
+   "t": "img",
+   "query": "Yeouido Hangang Park|여의도한강공원",
+   "alt": "The Han River and the city skyline from Yeouido Hangang Park",
+   "url": "https://tong.visitkorea.or.kr/cms/resource/91/3544391_image2_1.jpg",
+   "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+   "photo_crop": [
+    0,
+    0,
+    0,
+    0.14
+   ]
+  },
+  {
+   "t": "p",
+   "text": "At Yeouido Hangang Park (여의도한강공원), do what locals do: buy instant ramyeon at a riverside convenience store, cook it in the machine and eat it facing the water. In winter, warm up afterward in The Hyundai Seoul, a department store with a large indoor garden."
+  },
+  {
+   "t": "p",
+   "text": "You can also ride the Hangang Bus, the city's river ferry. From December 1, 2026 to February 28, 2027 it leaves about once an hour, and eastbound boats from Yeouido to Jamsil run from 11:00 to 21:04, according to the Seoul city government. Check the day's timetable first, because weather can stop the boats."
+  },
+  {
+   "t": "img",
+   "query": "Hangang Bus|한강버스",
+   "alt": "A Hangang Bus ferry on the Han River"
+  },
+  {
+   "t": "h3",
+   "text": "Evening: Hongdae"
+  },
+  {
+   "t": "img",
+   "query": "Hongdae street|홍대거리",
+   "alt": "A shopping street in Hongdae",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/53/2553353.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이범수"
+  },
+  {
+   "t": "p",
+   "text": "Hongdae (홍대) is the student district around Hongik University: street performers, photo booths, vintage shops and late dinners. Order Korean barbecue, then walk Gyeongui Line Forest Park, a long, narrow park on an old railway, to the cafes of Yeonnam-dong."
+  },
+  {
+   "t": "p",
+   "text": "Hongdae is also on the airport railroad, so it suits a last evening. If you fly home tomorrow, our <a href=\"/incheon-airport-to-seoul/\">Incheon Airport transfer guide</a> has the train and bus times, which work in both directions as a rough guide."
+  },
+  {
+   "t": "img",
+   "query": "Gyeongui Line Forest Park|경의선숲길",
+   "alt": "The path through Gyeongui Line Forest Park",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/11/2553211.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이범수"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Myeongdong to the museum:</strong> Line 4 direct to Ichon Station",
+    "<strong>Museum to the river:</strong> Gyeongui-Jungang Line from Ichon to Gongdeok, then Line 5 to Yeouinaru",
+    "<strong>River to Hongdae:</strong> Line 5 back to Gongdeok, then the airport railroad one stop to Hongik University Station"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Day 4: take a day trip to the DMZ, Suwon or Nami Island"
+  },
+  {
+   "t": "p",
+   "text": "From here on, it's the 5-day itinerary. Day 4 leaves the city. My first choice is the DMZ, because there's nothing like it anywhere else, and you can't do it alone."
+  },
+  {
+   "t": "h3",
+   "text": "Option A: the DMZ, for history"
+  },
+  {
+   "t": "img",
+   "query": "Imjingak Peace Nuri Park|평화누리공원",
+   "alt": "A pond and lawns at Peace Nuri Park, next to Imjingak",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/06/4118906.JPG",
+   "credit": "Photo: Korea Tourism Organization / 김창수"
+  },
+  {
+   "t": "p",
+   "text": "Most tours go to Imjingak park, the Third Infiltration Tunnel and Dora Observatory, where you look into North Korea. Bring your physical passport. A tour takes most of the day. It can be changed or canceled for security or weather reasons, so don't book this for your last day. Our <a href=\"/dmz-tour-from-seoul/\">DMZ tour comparison</a> explains which type to choose."
+  },
+  {
+   "t": "tour",
+   "badge": "Top day trip",
+   "name": "Seoul: DMZ, 3rd Infiltration Tunnel and optional Suspension Bridge Tour",
+   "duration": "7 to 9.5 hours",
+   "url": "https://www.getyourguide.com/seoul-l197/seoul-dmz-the-3rd-tunnel-and-suspension-bridge-tour-t63309/",
+   "reasons": [
+    "Imjingak, the Third Tunnel and Dora Observatory in one day",
+    "Optional suspension bridge stop",
+    "Choose this if it's your only DMZ day"
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "Option B: Suwon, for an easy day on your own"
+  },
+  {
+   "t": "p",
+   "text": "Suwon Hwaseong (수원화성) is a UNESCO-listed fortress wall about 5.7 kilometers long, with gates, towers and wide views. VisitKorea lists it as free and open all day. The small palace inside, Hwaseong Haenggung, sells its own ticket."
+  },
+  {
+   "t": "p",
+   "text": "Take Line 1 from Seoul Station to Suwon Station, about 50 minutes, then a short taxi or bus ride to Paldalmun Gate. You don't need a tour, but a guide helps if you like stories more than walls."
+  },
+  {
+   "t": "tour",
+   "badge": "Best for UNESCO fans",
+   "name": "From Seoul: Suwon Hwaseong Fortress Tour",
+   "duration": "4 to 8 hours",
+   "url": "https://www.getyourguide.com/seoul-l197/from-seoul-day-trip-to-unesco-suwon-fortress-adventure-t63201/",
+   "reasons": [
+    "Hwaseong Fortress and Haenggung Palace with a guide",
+    "Meets in Myeongdong",
+    "Half-day and full-day versions"
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "Option C: Nami Island, for photos"
+  },
+  {
+   "t": "p",
+   "text": "Nami Island (남이섬) is a small river island with long rows of trees, known from the drama <em>Winter Sonata</em>. The ferry and the bus connections take time, so a tour that also stops at the Garden of Morning Calm is the simple way to go. Expect a long day."
+  },
+  {
+   "t": "tour",
+   "badge": "Best for photos",
+   "name": "From Seoul: Nami Island, K-Garden and Rail Bike Tour",
+   "duration": "A full day",
+   "url": "https://www.getyourguide.com/seoul-l197/from-seoul-nami-island-korean-garden-rail-bike-day-trip-t430253/",
+   "reasons": [
+    "Transport between stops that are far apart",
+    "Nami Island and the Garden of Morning Calm in one day",
+    "Check the date's exact stops before you book, as they change with the season"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Back in Seoul with energy left? Deoksugung Palace stays open until 21:00, with last entry at 20:00, every day except Monday. It's my pick for a short evening: small, central and lit up."
+  },
+  {
+   "t": "h2",
+   "text": "Day 5: Seongsu, COEX and Jamsil"
+  },
+  {
+   "t": "p",
+   "text": "Day 5 shows you new Seoul. It runs along Line 2, so there's almost nothing to plan."
+  },
+  {
+   "t": "h3",
+   "text": "Morning: Seoul Forest and Seongsu"
+  },
+  {
+   "t": "img",
+   "query": "Seoul Forest|서울숲",
+   "alt": "Trees and paths in Seoul Forest",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/65/3511765.jpg",
+   "credit": "Photo: Korea Tourism Organization / 서문교"
+  },
+  {
+   "t": "p",
+   "text": "Begin with a walk in Seoul Forest (서울숲), then continue to Seongsu-dong (성수동), where old shoe factories have become cafes, fashion stores and brand pop-ups. Shops tend to open late in the morning, so there's no need to hurry. The pop-ups change all the time, and weekdays mean shorter lines."
+  },
+  {
+   "t": "img",
+   "query": "Seongsu-dong cafe street|성수동 카페거리",
+   "alt": "Converted brick factory buildings in Seongsu-dong",
+   "url": "https://tong.visitkorea.or.kr/cms/resource/07/4095807_image2_1.jpg",
+   "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+   "photo_crop": [
+    0,
+    0,
+    0,
+    0.14
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "Afternoon: COEX and Starfield Library"
+  },
+  {
+   "t": "img",
+   "query": "COEX|코엑스",
+   "alt": "Inside COEX Mall in Gangnam, Seoul"
+  },
+  {
+   "t": "p",
+   "text": "Ride Line 2 from Seongsu to Samseong for COEX Mall, a huge underground mall. In the middle is Starfield Library, a free open library with giant bookshelves. Bongeunsa, a Buddhist temple across the road, has towers behind its tiled roofs, and that contrast sums up Seoul well."
+  },
+  {
+   "t": "h3",
+   "text": "Evening: Seokchon Lake and Seoul Sky"
+  },
+  {
+   "t": "img",
+   "query": "Lotte World Tower|롯데월드타워",
+   "alt": "Lotte World Tower and Seokchon Lake at sunset",
+   "url": "https://tong.visitkorea.or.kr/cms/resource/77/3092577_image2_1.jpg",
+   "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+   "photo_crop": [
+    0,
+    0,
+    0,
+    0.14
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Go back three stops on Line 2 to Jamsil. Walk around Seokchon Lake, then ride up Lotte World Tower to Seoul Sky, the observation deck on floors 117 to 123. While Namsan Seoul Tower is closed, this is the big view to book. Arrive about an hour before sunset to see the city by day and by night with one ticket."
+  },
+  {
+   "t": "p",
+   "text": "Travel sites list 10:30 to 22:00 from Sunday to Thursday and until 23:00 on Fridays and Saturdays, but I couldn't open the official page today, so confirm the time when you book."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Hotel to Seoul Forest:</strong> Seoul Forest Station on the Suin-Bundang Line, or Ttukseom Station on Line 2",
+    "<strong>Seongsu to COEX:</strong> Line 2 direct to Samseong Station",
+    "<strong>COEX to Jamsil:</strong> Line 2, three stops"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Where to stay for this Seoul itinerary"
+  },
+  {
+   "t": "p",
+   "text": "Stay in one hotel for the whole trip. Moving costs you half a day. For this route, I'd pick Myeongdong first and Insadong second, because days 1 and 2 are close by and Line 4 or Line 1 covers the rest. If you'd like more choice, see our guides to <a href=\"/hotels-in-myeongdong/\">hotels in Myeongdong</a>, <a href=\"/myeongdong-or-insadong/\">Myeongdong or Insadong</a> and <a href=\"/myeongdong-or-hongdae/\">Myeongdong or Hongdae</a>."
+  },
+  {
+   "t": "compare",
+   "title": "Best areas to stay for 3 or 5 days in Seoul",
+   "items": [
+    {
+     "name": "Myeongdong",
+     "label": "Best for this itinerary",
+     "best": true,
+     "search": "Myeongdong, Seoul",
+     "specs": {
+      "Subway": "Lines 2 and 4",
+      "Closest to": "Day 2 and day 3",
+      "Airport": "Direct airport bus"
+     },
+     "pros": [
+      "Street food and shops at the door",
+      "Direct train to the National Museum"
+     ],
+     "cons": [
+      "Busy in the evening"
+     ],
+     "button": "See Myeongdong hotels"
+    },
+    {
+     "name": "Insadong and Jongno",
+     "label": "Best for palaces",
+     "search": "Insadong, Seoul",
+     "specs": {
+      "Subway": "Lines 1, 3 and 5",
+      "Closest to": "Day 1 and day 2",
+      "Feel": "Historic and calm"
+     },
+     "pros": [
+      "Walk to most of day 1",
+      "Line 1 goes to Suwon"
+     ],
+     "cons": [
+      "Less nightlife"
+     ],
+     "button": "See Insadong hotels"
+    },
+    {
+     "name": "Hongdae",
+     "label": "Best for nightlife",
+     "search": "Hongdae, Seoul",
+     "specs": {
+      "Subway": "Line 2 and the airport railroad",
+      "Closest to": "Day 3",
+      "Airport": "Direct train"
+     },
+     "pros": [
+      "Easy arrival and departure",
+      "Late dinners and bars"
+     ],
+     "cons": [
+      "Farther from the palaces"
+     ],
+     "button": "See Hongdae hotels"
+    },
+    {
+     "name": "Jamsil",
+     "label": "Best for families",
+     "search": "Jamsil, Seoul",
+     "specs": {
+      "Subway": "Lines 2 and 8",
+      "Closest to": "Day 5",
+      "Feel": "Modern, lake and theme park"
+     },
+     "pros": [
+      "Lotte World and the lake",
+      "Newer, wider streets"
+     ],
+     "cons": [
+      "Long ride to old Seoul"
+     ],
+     "button": "See Jamsil hotels"
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "Four hotels that fit this route"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best for a first trip",
+   "booking": "l7-myeongdong-by-lotte",
+   "price": "$$",
+   "rating": "8.8",
+   "highlight": "Station and airport bus outside",
+   "area": "By Myeongdong Station Exit 9",
+   "reasons": [
+    "Airport bus 6015 stops by the hotel",
+    "50 meters from Myeongdong Station on Line 4, the line for day 3",
+    "Rooftop bar and a coin laundry"
+   ],
+   "name": "L7 Myeongdong by Lotte",
+   "hcid": 1446347,
+   "lat": 37.56129,
+   "lng": 126.98696,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/537971601.jpg?k=1a36f49fc4c7392977ed12064aacb00a3c105ce9e253942430cef0067ad6d409",
+   "photo_alt": "A double room at L7 Myeongdong by Lotte"
+  },
+  {
+   "t": "p",
+   "text": "L7 makes this plan easy: Namsan is behind you and the shopping streets are across the road."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests rate the location very highly and often mention friendly staff. Value for money scores lowest, and there is no kettle in the room, though coffee is free in the third-floor lounge."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you want everything outside the door."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best value in Myeongdong",
+   "booking": "nine-tree",
+   "price": "$$",
+   "rating": "8.6",
+   "highlight": "Triple and family rooms",
+   "area": "Central Myeongdong, near the station",
+   "reasons": [
+    "In the middle of the Myeongdong shopping streets",
+    "Triple and family rooms, so three people can share",
+    "Laundry in the building"
+   ],
+   "name": "Nine Tree by Parnas Seoul Myeongdong 1",
+   "hcid": 452390,
+   "lat": 37.5616,
+   "lng": 126.98593,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/617159953.jpg?k=7aef749f6d3d8428988e4beb17d2cdeebf17ecf2d1deaed8e5a41ff126d52be3",
+   "photo_alt": "A twin room at Nine Tree by Parnas Seoul Myeongdong 1"
+  },
+  {
+   "t": "p",
+   "text": "Nine Tree is the practical choice if you'll be out from breakfast to bedtime, which this itinerary makes likely."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests love the location. Rooms and bathrooms are tight, and the hotel holds a deposit on your credit card until checkout."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you travel light and want to save."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best near the palaces",
+   "name": "The Prima Hotel Jongno Insadong",
+   "booking": "the-prima-jongno",
+   "hcid": 11420195,
+   "lat": 37.573095,
+   "lng": 126.983296,
+   "price": "$$",
+   "rating": "9.0",
+   "highlight": "Walk to Insadong and Jogyesa",
+   "area": "West side of Insadong, 6 min walk to Jonggak Station",
+   "reasons": [
+    "About 6 minutes on foot to Jonggak Station on Line 1, the line to Suwon",
+    "Gym, self-service laundry and a breakfast buffet",
+    "The bus to Incheon Airport stops close to the hotel"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/532283298.jpg?k=3ad70fd5bfb9c28737c1305e6eb0a6b3da4635b38f4dd2b90fe413a6735457fc",
+   "photo_alt": "The Prima Hotel Jongno Insadong in the evening",
+   "agoda": "https://www.agoda.com/hotel-aventree-jongno_10/hotel/seoul-kr.html"
+  },
+  {
+   "t": "p",
+   "text": "The Prima puts you a short walk from Insadong and Jogyesa Temple, so day 1 can start and end on foot."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests praise the cleanliness, the breakfast and the staff. The rooms are small, about 18 square meters, and the elevators can be slow."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if the palaces are the reason for your trip."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best for the airport train",
+   "booking": "holiday-inn-express-seoul-hongdae",
+   "price": "$$",
+   "rating": "8.8",
+   "highlight": "Breakfast included, at the station",
+   "area": "Above Hongik Univ. Station",
+   "reasons": [
+    "Airport train and subway Line 2 below the hotel",
+    "Breakfast is part of the price",
+    "Line 2 goes direct to Seongsu, Samseong and Jamsil on day 5"
+   ],
+   "name": "Holiday Inn Express Seoul Hongdae",
+   "hcid": 3606104,
+   "lat": 37.5575,
+   "lng": 126.92677,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/399689132.jpg?k=7f56f75723c710fcbef51e7e352b555ee389020a973e84c5333f60c57cfda743",
+   "photo_alt": "A double room with a city-view window at Holiday Inn Express Seoul Hongdae"
+  },
+  {
+   "t": "p",
+   "text": "With an early or late flight, sleeping on top of the airport line is worth a lot."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests like the location, the breakfast and the views from upper floors. The rooms are compact, and the hotel says breakfast may stop from January 1 to 31, 2027 because of renovation, so ask first."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if your evenings matter more than your mornings."
+  },
+  {
+   "t": "map",
+   "name": "central Seoul",
+   "lat": 37.5665,
+   "lng": 126.985,
+   "zoom": 12
+  },
+  {
+   "t": "h2",
+   "text": "What to book before you fly"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>First: the hotel.</strong> Prices jump in cherry blossom season and in fall. Choose a rate with free cancellation.",
+    "<strong>Second: the Secret Garden.</strong> Reserve on the Royal Palaces website. If you miss out, try for a same-day ticket in the morning.",
+    "<strong>Third: the DMZ tour.</strong> Book it for the middle of your trip, so you can move it if it's canceled.",
+    "<strong>Fourth: Seoul Sky.</strong> Wait for the forecast, then book a day or two ahead. Haze can hide the view.",
+    "<strong>No booking needed:</strong> Gyeongbokgung, Bukchon, the markets, the river and Seongsu."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Also pack a plug for Type C or F sockets; our <a href=\"/korea-power-adapter/\">Korea power adapter guide</a> tells you which one. Want more ideas to swap in? See <a href=\"/things-to-do-in-seoul/\">25 things to do in Seoul</a>. If you have a week, the <a href=\"/ktx-seoul-to-busan/\">KTX from Seoul to Busan</a> is the natural next step."
+  },
+  {
+   "t": "faq",
+   "title": "Seoul itinerary FAQ",
+   "items": [
+    {
+     "q": "How many days do you need in Seoul?",
+     "a": "Three full days cover the palaces, Myeongdong, Namsan, the Han River and Hongdae. Five days add the DMZ or another day trip, plus Seongsu and Jamsil. I'd choose five for a first visit."
+    },
+    {
+     "q": "Is 3 days in Seoul enough?",
+     "a": "Yes, for the main sights, if you group them by area. Skip the day trip, and don't count your arrival day as one of the three."
+    },
+    {
+     "q": "What should I not miss on a first trip to Seoul?",
+     "a": "Gyeongbokgung Palace, Bukchon, the Secret Garden at Changdeokgung, dinner at Gwangjang Market and a sunset from Namsan. All five fit into days 1 and 2 of this plan."
+    },
+    {
+     "q": "Is N Seoul Tower open in 2027?",
+     "a": "Not at the start of the year. Its owner, YTN, says the tower will close from January to March 2027 for renovation. You can still go up Namsan hill for the view. Check the tower's site for the reopening date."
+    },
+    {
+     "q": "Should I get a T-money card or a Climate Card for this itinerary?",
+     "a": "T-money is simpler and works all over Korea. The 3-day Climate Card pass saves money only from about the 9th ride, so it suits busy days in the city. Our <a href=\"/wowpass-vs-t-money/\">WOWPASS vs T-money comparison</a> has the details."
+    },
+    {
+     "q": "Can I do this itinerary with kids?",
+     "a": "Yes, but cut one stop per day. Drop Ikseon-dong on day 1, take the cable car up Namsan, and swap Seongsu for Lotte World on day 5. When you book, look for a triple or family room, since many standard rooms in Seoul are small."
+    },
+    {
+     "q": "What is the best area to stay in Seoul for first-timers?",
+     "a": "Myeongdong. It has an airport bus, Line 4 to the National Museum, and food and shops outside the door. Choose Insadong if you prefer a calmer area near the palaces."
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

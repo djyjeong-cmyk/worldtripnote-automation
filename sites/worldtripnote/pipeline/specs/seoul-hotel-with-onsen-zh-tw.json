@@ -1,0 +1,578 @@
+{
+ "slug": "seoul-hotel-with-onsen-zh-tw",
+ "title": "首爾溫泉飯店推薦7間：客房檜木浴池、大浴場，是真溫泉嗎？【2027】",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "seoul",
+ "keyword": "首爾 溫泉 飯店",
+ "checked": "2026-12-29",
+ "excerpt": "首爾有溫泉飯店嗎？比較7間有私人浴池或大浴場的飯店與韓屋，US$104起，整理該訂的房型、刺青規定，還有真正的溫泉在哪裡。",
+ "summary": [
+  "私人浴池首選：voco首爾江南飯店（評分8.9）的檜木浴池房，US$267起。預算有限選Ondo，US$131起。",
+  "大浴場首選：Dormy Inn首爾江南（評分8.6），但有刺青的客人不能使用。",
+  "我們沒找到標明天然溫泉的首爾飯店。想泡真溫泉，要去奉日溫泉這類大眾浴場，約US$8。"
+ ],
+ "cta": {
+  "label": "查有浴池的客房",
+  "search": "Seoul",
+  "button": "看首爾的飯店",
+  "note": "付款前先打開房型說明，確認有沒有浴池。"
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/594963539.jpg?k=5b9561755cf92960882fbcfd66bfe43d29c25cfb59a7aa248c309a056680a34b",
+  "alt": "北村Moonlight Hill韓屋裡有窗景的深浴池",
+  "credit": "Photo: Luxury Hanok Moonlight Hill"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>想在首爾飯店享受泡湯的感覺，首選是voco首爾江南飯店（評分8.9）。訂「Premium King Room with Hinoki Bath」這個房型，就有自己專用的深檜木浴池，一晚US$267起。預算少一點，Ondo Hotel and Spa鐘路（評分8.1）有房內大浴池，US$131起；Dormy Inn EXPRESS首爾仁寺洞（評分8.9）有日式大浴場，US$104起。</strong>"
+  },
+  {
+   "t": "p",
+   "text": "先說實話：<strong>我們沒有找到任何一間首爾飯店，寫明客房用的是天然溫泉。</strong>訂房網站上的「onsen」，指的是裝普通熱水的日式浴池。不過冬天逛完宮殿，回來泡個熱水澡還是很幸福。想泡真正的溫泉，首爾也有幾間當地人去的大眾浴場，大約US$8，後面會介紹。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "我們怎麼選",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "沒時間看完？首爾泡湯飯店推薦",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "飯店私人浴池首選",
+     "hotel": "voco首爾江南飯店"
+    },
+    {
+     "icon": "💰",
+     "label": "平價私人浴池",
+     "hotel": "Ondo Hotel and Spa鐘路"
+    },
+    {
+     "icon": "🌿",
+     "label": "韓屋半露天浴池",
+     "hotel": "Single-use Hanok Palace韓屋"
+    },
+    {
+     "icon": "🌙",
+     "label": "景色最好的韓屋浴池",
+     "hotel": "Luxury Hanok Moonlight Hill韓屋"
+    },
+    {
+     "icon": "💑",
+     "label": "紀念日住這裡",
+     "hotel": "Luxury Hanok Heritage Courtyard韓屋"
+    },
+    {
+     "icon": "♨️",
+     "label": "最大的日式大浴場",
+     "hotel": "Dormy Inn首爾江南"
+    },
+    {
+     "icon": "🍜",
+     "label": "便宜又有大浴場",
+     "hotel": "Dormy Inn EXPRESS首爾仁寺洞"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "還是不知道選哪間？",
+   "text": "有刺青，或不習慣和別人一起泡，就選有私人浴池的voco江南或Ondo。喜歡日本的大浴場，選Dormy Inn首爾江南最像。"
+  },
+  {
+   "t": "h2",
+   "text": "首爾7間可以泡湯的飯店一覽"
+  },
+  {
+   "t": "p",
+   "text": "前5間的浴池只有你們自己用，後2間是男女分開的大浴場。點名稱可以看即時房價。有些飯店只有一兩種房型有浴池，請認明下面寫的房型名稱。"
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "首爾",
+   "hotels": "all",
+   "lat": 37.548,
+   "lng": 127.0,
+   "zoom": "12",
+   "height": "460",
+   "lead": "5間在宮殿附近的老城區，2間在漢江南邊的江南："
+  },
+  {
+   "t": "h2",
+   "text": "首爾的飯店有真正的溫泉嗎？"
+  },
+  {
+   "t": "p",
+   "text": "沒有像箱根或別府那樣的溫泉旅館。在首爾的訂房頁面上，「onsen」「spa」「hot tub」這幾個字用得很隨意。每間實際的情況是這樣："
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>飯店</th><th>浴池</th><th>誰能用</th><th>水</th><th>刺青</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\">voco江南</span></td><td>浴室裡的檜木浴池</td><td>只有你們</td><td>普通熱水</td><td>沒問題</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Ondo</span></td><td>床邊的大浴池</td><td>只有你們</td><td>普通熱水</td><td>沒問題</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Hanok Palace</span></td><td>面向庭院的石造風浴池</td><td>只有你們</td><td>普通熱水</td><td>沒問題</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Moonlight Hill</span></td><td>有窗景的深浴池</td><td>只有你們</td><td>普通熱水</td><td>沒問題</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Heritage Courtyard</span></td><td>獨立小屋裡的按摩浴缸</td><td>只有你們</td><td>普通熱水</td><td>沒問題</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Dormy Inn首爾江南</span></td><td>大浴場、圓形浴池、桑拿</td><td>所有房客，男女分開</td><td>沒寫是溫泉</td><td><strong>不能使用</strong></td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Dormy Inn EXPRESS首爾仁寺洞</span></td><td>地下室的大浴場和桑拿</td><td>所有房客，男女分開</td><td>沒寫是溫泉</td><td>沒有寫，請先問</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "寫「普通熱水」，是因為這些地方都沒有說自己用的是溫泉水。我們在2026年12月29日看過Booking.com上的說明。如果看到首爾的住宿寫「房內天然溫泉」，付款前先問問溫泉的名字。"
+  },
+  {
+   "t": "h2",
+   "text": "飯店私人浴池首選：檜木浴池房"
+  },
+  {
+   "t": "hotel",
+   "badge": "私人浴池首選",
+   "booking": "voco-seoul-gangnam-an-ihg",
+   "price": "$$$",
+   "rating": "8.9",
+   "highlight": "482則評價；舒適度9.4，員工9.3",
+   "area": "江南一帶，走到新沙站（3號線）約8分鐘",
+   "reasons": [
+    "浴室有深檜木浴池",
+    "30㎡特大床房",
+    "共用廚房和洗衣設備",
+    "中午12點退房"
+   ],
+   "name": "voco首爾江南飯店",
+   "hcid": 8358797,
+   "lat": 37.51788,
+   "lng": 127.024655,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/350410143.jpg?k=1a526460b16192a8d942e533fa34d79460ba77f190a5c39e3cb5a55921cdb197",
+   "photo_alt": "voco首爾江南飯店客房裡的方形檜木浴池",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/350409691.jpg?k=bc5bce9e28923b7dc9789444a28fe0d2ec8ec65e8551dfc37f56b7a8a41ce827",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/498341760.jpg?k=87f9581240182de8c7fc7ef9a2744bba19da5f20773c2173bbe4aeeaf9cc02d7",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/887283977.jpg?k=c588f765c8a635637d01cb48db7296be2671ebdf0b7e0c7933b663b566bb3d2f"
+   ],
+   "name_en": "voco Seoul Gangnam"
+  },
+  {
+   "t": "p",
+   "text": "在林蔭道逛到手都冰了，回房間放一池熱水，慢慢等它滿。浴池又方又深，四周是木牆，邊上放著一個小木盤。它是坐著泡的，水可以到肩膀，和日本一樣。IHG官網介紹這個房型時，也用了「Onsen」這個字。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>客人稱讚員工、乾淨的房間，還有現做歐姆蛋的早餐。晚上很安靜，離新沙和狎鷗亭的咖啡廳都近。缺點是離宮殿遠，搭地鐵大約要30分鐘。只有這個房型有木製浴池，所以訂房時一定要看清楚名稱。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Premium King Room with Hinoki Bath」。1、2月平日US$267～271，週六US$320，4月的週二US$477。「Premium King Room with Round Tub」便宜US$15～20，也有浴缸，但不是木製的。"
+  },
+  {
+   "t": "take",
+   "text": "想住正規飯店，又想好好泡澡的人，訂這間最安心。"
+  },
+  {
+   "t": "h2",
+   "text": "平價又有房內浴池"
+  },
+  {
+   "t": "hotel",
+   "badge": "平價首選",
+   "booking": "ondo-and-spa-seoul-jongro",
+   "price": "$$",
+   "rating": "8.1",
+   "highlight": "47則評價；位置9.2，清潔8.5",
+   "area": "走到鐘路3街站（1、3、5號線）約4分鐘",
+   "reasons": [
+    "床邊就是大浴池",
+    "有附桑拿的房型",
+    "提供睡衣和茶具",
+    "以市中心來說很便宜"
+   ],
+   "name": "Ondo Hotel and Spa鐘路",
+   "hcid": 14449085,
+   "lat": 37.56923,
+   "lng": 126.990177,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/710546744.jpg?k=f3a9ff5fe7a9e228ba4fdc5c4b8d1c802864d7c646233bc05a49eb19e8d9b6d8",
+   "photo_alt": "Ondo Hotel and Spa鐘路客房裡的大浴池",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/710546695.jpg?k=436905da37a7b16f8e5f8e771d77132c737884e00e72c153697c64838cf40608",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/710546680.jpg?k=9dc43a24c250fd4ea0e17eab4ab9796a274e6dce92f2ca35af24a0787eb547dc",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/730790115.jpg?k=9e79f5416647316792af748a82f294aebd479b5c85be318eacca1f736f49114e"
+   ],
+   "name_en": "Ondo Hotel and Spa Jongno"
+  },
+  {
+   "t": "p",
+   "text": "這個價位的飯店，很多只有小小的淋浴間。這裡的房間裡，有一個架高的寬大浴池，燈光柔和，還附一組茶具。有客人寫說，在冷得要命的晚上能泡澡，真的很奢侈。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>走路就能到益善洞、仁寺洞和清溪川。客人也喜歡它在安靜的小巷裡，浴室又大。不過這是一間小飯店，評價只有47則，4月的房間也還沒開賣。辦理入住的人要滿20歲。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Deluxe Double Room with Spa」平日US$131，週六US$200。「Suite with Spa」US$156。和朋友一起，可以選有桑拿的「Signature Twin Room with Spa & Sauna」，US$175。便宜的「Standard」和「Superior」房型<strong>沒有</strong>列出浴池。"
+  },
+  {
+   "t": "take",
+   "text": "想泡澡，又不想花到US$270的情侶，選這間。"
+  },
+  {
+   "t": "h2",
+   "text": "韓屋裡的半露天浴池"
+  },
+  {
+   "t": "hotel",
+   "badge": "半露天浴池首選",
+   "booking": "single-use-hanok-palace-3min-subway-5min-park-1min",
+   "price": "$$",
+   "rating": "10",
+   "highlight": "只有3則評價；設施、舒適度、清潔都是10",
+   "area": "景福宮旁邊，走到安國站（3號線）約6分鐘",
+   "reasons": [
+    "浴池就在庭院旁",
+    "整棟都是你們的",
+    "有黑膠唱機和茶具",
+    "可以帶寵物"
+   ],
+   "name": "Single-use Hanok Palace韓屋",
+   "hcid": 13738461,
+   "lat": 37.577709,
+   "lng": 126.981143,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/730686000.jpg?k=a23e5e2df1423ab7b8e6dec3179307798a8a1650ef8c975ae69c188d15da9405",
+   "photo_alt": "首爾Single-use Hanok Palace韓屋的庭院與木造涼亭",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/730685952.jpg?k=fa2ea40bb4217dbe09a8c48473c1010ce7762b07ce2099b103539de4645f7117",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/730686014.jpg?k=ebf84bf4da275c59e192c40d4797820123bd1fb0a97136109085885fd389a300",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/730685961.jpg?k=6ec17458b7dfb963089016e7671c98f2f4e000891438f2eb41e9dc767f7e8a79"
+   ],
+   "name_en": "Single-use Hanok Palace"
+  },
+  {
+   "t": "p",
+   "text": "推開木門，眼前是紅色碎石和竹子，旁邊有一座面向庭院的黑色浴池。冬天泡在裡面，臉涼涼的，身體暖暖的。這是我們在首爾找到最像日本旅館的地方。門口招牌上寫的是它的韓文名字「송현 다미」。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>以這個地點的整棟韓屋來說，價格低得讓人驚訝。有簡易廚房，中午12點才退房。但是滿分10分只來自3位客人，參考就好。浴池有一半在戶外，1月會不會冷，最好先問屋主。房子有一間臥室，另外有沙發床。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「One-Bedroom Villa」，42㎡。1、2月平日US$178，週六US$237，3、4月平日US$251。"
+  },
+  {
+   "t": "take",
+   "text": "想看著庭院泡熱水的兩個人，就訂這間。"
+  },
+  {
+   "t": "h2",
+   "text": "景色最好的韓屋浴池"
+  },
+  {
+   "t": "hotel",
+   "badge": "浴池景色首選",
+   "booking": "luxury-hanok-with-private-bathtub-sn18-seoul",
+   "price": "$$$",
+   "rating": "9.1",
+   "highlight": "9則評價；舒適度10，設施9.9",
+   "area": "北村高處，走到安國站（3號線）約16分鐘",
+   "reasons": [
+    "浴池大得像小泳池",
+    "窗外是一片屋頂",
+    "有廚房和洗衣機",
+    "有投影機可以看電影"
+   ],
+   "name": "Luxury Hanok Moonlight Hill韓屋",
+   "hcid": 12760030,
+   "lat": 37.584908,
+   "lng": 126.985788,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/594963539.jpg?k=5b9561755cf92960882fbcfd66bfe43d29c25cfb59a7aa248c309a056680a34b",
+   "photo_alt": "北村Moonlight Hill韓屋裡有窗景的深浴池",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/594963579.jpg?k=4886387339d477d474c023b53d63bcbf39dcf4572b62137ffd0403f49bf1a89b",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/594963523.jpg?k=7ed585bd9e491df83b5d35b61c3b5df19e0d32ab3142870b79f156fafab13eeb",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/594963555.jpg?k=640da5fa40a81400c518cd7308e7046ef2ace77e2771b2702d7a924b4d047c20"
+   ],
+   "name_en": "Luxury Hanok Moonlight Hill"
+  },
+  {
+   "t": "p",
+   "text": "這間韓屋最棒的地方就是浴室。浴池占滿一整面，上方是一扇長長的窗，可以邊泡邊看北村的山坡和瓦片屋頂。床在深色的老木樑下，房間之間還有一個小小的石頭庭院。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>客人說房子溫暖又舒服。也有人提到天氣熱的時候蚊子不少，還有一盞燈會閃。它在坡上，帶大行李請搭計程車。這裡沒有櫃檯，用密碼自己進門。隔壁就是住家，晚上10點以後請小聲一點。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>只有一種房型「One-Bedroom Apartment」，36㎡。平日1月US$252，3月US$298，4月US$379；週六US$385～448。"
+  },
+  {
+   "t": "take",
+   "text": "比起離地鐵近，更在意泡澡的人，選這間。"
+  },
+  {
+   "t": "h2",
+   "text": "紀念日的晚上住這裡"
+  },
+  {
+   "t": "hotel",
+   "badge": "紀念日推薦",
+   "booking": "gawonjae-by-butler-lee",
+   "price": "$$$$",
+   "rating": "9.8",
+   "highlight": "11則評價；舒適度10，設施9.9",
+   "area": "北村，走到安國站（3號線）約7分鐘",
+   "reasons": [
+    "獨立小屋裡的按摩浴缸",
+    "屋主說全年都能用",
+    "兩間臥室、兩間浴室",
+    "離地鐵近，好走"
+   ],
+   "name": "Luxury Hanok Heritage Courtyard韓屋",
+   "hcid": 8644265,
+   "lat": 37.58007,
+   "lng": 126.9845,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/366081145.jpg?k=7ba55cba2bfcdce863f51d645e1e68ada252ea184f7b1a3c846c1a6c00c3028e",
+   "photo_alt": "Heritage Courtyard韓屋亮著燈的小庭院",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/951984355.jpg?k=6823147d9b8db487c866c041f7dee0898165fdde1cbee67915f3f36427984655",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/951984360.jpg?k=81a3e72f286569b08e7a75380a4d1c5cea6b8f25cd13b1a069b88397f2c848de",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/951984348.jpg?k=65273c3a5a2993d3356b8ed6ea307ca4cf81b5bd9b07593520be7e3197280ed0"
+   ],
+   "name_en": "Luxury Hanok Heritage Courtyard"
+  },
+  {
+   "t": "p",
+   "text": "踩著小庭院的石板，走到自己的浴池。它在一間獨立的小屋裡，門一關，就只剩你們兩個人。深色的木頭配上柔和的燈光，很適合過紀念日。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>它是7間裡最貴的，但也是很好走到的韓屋，最多可以住4個人。下午3點前和早上11點後不能寄放行李，可以用安國站的置物櫃。更多介紹請看<a href=\"/zh-tw/luxury-hanok-stay-seoul/\">首爾高級韓屋住宿</a>。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Two-Bedroom House」。1、2月平日US$388，4月US$557，週六US$484～674。"
+  },
+  {
+   "t": "take",
+   "text": "蜜月旅行住一晚，或兩對情侶一起分攤，都很適合。"
+  },
+  {
+   "t": "h2",
+   "text": "最像日本的大浴場"
+  },
+  {
+   "t": "hotel",
+   "badge": "大浴場首選",
+   "booking": "dormyinn-seoul-gangnam",
+   "price": "$$",
+   "rating": "8.6",
+   "highlight": "635則評價；員工9.4，清潔9.2",
+   "area": "江南，走到新論峴站、彥州站（9號線）約5～8分鐘",
+   "reasons": [
+    "大浴場和圓形石浴池",
+    "泡完有免費冰淇淋",
+    "晚上9點半起有免費拉麵",
+    "雙床房21㎡起"
+   ],
+   "name": "Dormy Inn首爾江南",
+   "hcid": 2043485,
+   "lat": 37.50563,
+   "lng": 127.029467,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/87709848.jpg?k=0f47d17e6c46d4292d5394a73ca71c102383df44616cf9c158bc3dc2e38b3d3c",
+   "photo_alt": "Dormy Inn首爾江南寬敞的大浴場",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/87709825.jpg?k=d5d161a1dc3e14014aea2568763968a6b9ca3e4657de8ec6527a82ffa332b20e",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/257564835.jpg?k=4695d667e091189a78e5c307a1ce65e60e924617c01458b4da5c4259908180c6",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/87709792.jpg?k=781a2fae18f7286c4871af4bba048cc94082ecc5b6ac8c3bc630d9575f3a00d2"
+   ],
+   "name_en": "Dormy Inn SEOUL Gangnam"
+  },
+  {
+   "t": "p",
+   "text": "Dormy Inn是日本的連鎖飯店，很多人就是為了大浴場去住。江南這間的浴池又寬又暗，後面是一整面畫著樹枝的發光屏風，另外還有圓形石浴池和桑拿。泡完吃一支免費冰淇淋，有位客人每天晚上都去報到。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>房客免費使用，下午3點開到隔天早上10點，只有乾式桑拿在凌晨1點到5點停止。Booking.com上寫明<strong>有刺青的客人不能使用大浴場</strong>，請不要抱著僥倖的心情去。4歲以上的小孩，不能和不同性別的爸媽一起進去。最小的雙人房只有15㎡。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>21㎡的「Standard Queen Room」，平日US$142～150，週六US$187。「Standard Double」便宜US$15左右，但只有15㎡。"
+  },
+  {
+   "t": "take",
+   "text": "每天晚上都想泡澡，而且沒有刺青的人，選這間。"
+  },
+  {
+   "t": "h2",
+   "text": "便宜又有大浴場"
+  },
+  {
+   "t": "hotel",
+   "badge": "便宜首選",
+   "booking": "dormyinnexpressseoulinsadong",
+   "price": "$",
+   "rating": "8.9",
+   "highlight": "1,345則評價；員工9.4，清潔9.2",
+   "area": "仁寺洞和益善洞之間，走到鐘路3街站4分鐘",
+   "reasons": [
+    "地下室有大浴場和桑拿",
+    "晚上有免費拉麵",
+    "入住送一杯飲料",
+    "走路就能到宮殿"
+   ],
+   "name": "Dormy Inn EXPRESS首爾仁寺洞",
+   "hcid": 2975174,
+   "lat": 37.57241,
+   "lng": 126.987132,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/630981552.jpg?k=a9bb6ee1ff91a189382828213363de645c39b21db7c73c7096c8db3f6bd22193",
+   "photo_alt": "Dormy Inn EXPRESS首爾仁寺洞的雙人房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/630981574.jpg?k=0456b283885bf2f233d778dae86424b958ed67b0d0dc82e1feae1cba6b44adb3",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/630981520.jpg?k=02981439febd877850d4d023e469e0b8df2cdff3658f393379c3618eec1394f7",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/630981570.jpg?k=d34af7e5a971350efd642d267d02b37c49ab1c0f19595f53ac1f2916ab28e6d1"
+   ],
+   "agoda": "https://www.agoda.com/hotel-kuretakeso-insadong_3/hotel/seoul-kr.html",
+   "name_en": "Dormy Inn EXPRESS SEOUL Insadong"
+  },
+  {
+   "t": "p",
+   "text": "這是老城區的姊妹店。從宮殿走回來，泡個澡，吃碗拉麵，倒頭就睡。US$104就能這樣過一晚，很難不滿意。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>大家最愛員工和拉麵。房間很小，行李箱不太好攤開。這裡只收大人，小孩不能入住，而且要滿19歲。Booking.com上沒有寫刺青的規定，但江南店不行，所以訂房前先問一下。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Standard Double」，17㎡。1、2月平日US$104，4月US$133，週六US$160。「Superior Twin」大約貴US$20。"
+  },
+  {
+   "t": "take",
+   "text": "行程短、想把錢花在美食上的人，選這間。"
+  },
+  {
+   "t": "h2",
+   "text": "首爾和近郊，真正的溫泉在哪裡？"
+  },
+  {
+   "t": "p",
+   "text": "下面這幾間用的是從地底深處抽上來的溫泉水。它們不是飯店，也不浪漫，就是韓國家庭和阿嬤週日早上會去的大眾浴場，但這正是有趣的地方。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>地點</th><th>泉質</th><th>怎麼去</th><th>成人票</th><th>營業時間</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>奉日溫泉</strong>（봉일온천）</span></td><td>鹼性溫泉</td><td>奉天站（2號線）4號出口，700公尺</td><td>11,000韓元（約US$8）</td><td>5:00～23:00，全年無休</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>Uri硫磺溫泉</strong>（우리유황온천）</span></td><td>硫磺泉，地下1,040公尺</td><td>九宜站（2號線），再走一段</td><td>未確認</td><td>未確認，請查地圖App</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>北水原溫泉</strong>（북수원온천）</span></td><td>鹼性溫泉，地下約800公尺</td><td>成均館大站（1號線）2號出口，走路1分鐘</td><td>12,000韓元，20:00後13,000韓元</td><td>24小時</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "對旅客來說，北水原溫泉最方便：一出站就到，24小時不打烊，還能和水原華城排在同一天。裡面也有檜木池，多付2,000韓元租衣服，就能使用汗蒸幕。想留在首爾市區，就選時間和票價都清楚的奉日溫泉。資料來自首爾觀光網站和2026年的韓國報導，票價可能會變動。"
+  },
+  {
+   "t": "p",
+   "text": "這三間的刺青規定，我們都查不到。有刺青的話，付錢前先在櫃檯問一聲。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>有真溫泉的飯店：</strong>楊平的Sherville，從首爾開車約40分鐘，有硫磺泉大浴場和露天池。外來客12,000韓元，房客9,000韓元。至於客房浴缸是不是溫泉水，我們查不到證明。",
+    "<strong>想在房間泡溫泉：</strong>有一個韓國旅遊網頁說，利川的Hotel Miranda把溫泉水接到客房。那個網頁沒有日期，如果是專程為了這個去，請先打電話確認。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "名字像溫泉，其實不是"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Anook Hotel and Spa（安國）：</strong>私人浴池在公共區域，入住前要先預約，不在客房裡。",
+    "<strong>Stay Passport新堂旅館：</strong>名字很日本，但評分只有4.4（8則）。我們不推薦。",
+    "<strong>北村的Sowol Jeong：</strong>照片裡的檜木浴池對著瓦片屋頂，非常漂亮，US$221起。因為還沒有評價，這次沒有列入，過幾個月可以再看看。",
+    "<strong>大飯店的「Spa」：</strong>通常指按摩，桑拿有時要另外付費。想一次享受泳池和桑拿，請看<a href=\"/zh-tw/luxury-hotels-in-seoul/\">首爾五星級飯店</a>。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "同一天的房價比較"
+  },
+  {
+   "t": "p",
+   "text": "兩位大人住一晚的Booking.com含稅價，以有浴池或能使用大浴場的最便宜房型比較，2026年12月29日查詢。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>飯店</th><th>1月20日（三）</th><th>週六（1月30日或2月27日）</th><th>4月平日</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\">Dormy Inn EXPRESS首爾仁寺洞</span></td><td>US$104</td><td>US$160</td><td>US$133</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Ondo</span></td><td>US$131</td><td>US$200</td><td>尚未開賣</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Dormy Inn首爾江南</span></td><td>US$135</td><td>US$172</td><td>US$135</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Hanok Palace</span></td><td>US$178</td><td>US$237</td><td>US$251</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Moonlight Hill</span></td><td>US$252</td><td>US$385</td><td>US$379</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">voco江南</span></td><td>US$271</td><td>US$320</td><td>US$477</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Heritage Courtyard</span></td><td>US$388</td><td>US$484</td><td>US$557</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "最想泡熱水的1月平日，價格比4月低很多。另外，櫻花季時韓屋和voco都漲了四成以上，Dormy Inn江南卻幾乎沒漲。"
+  },
+  {
+   "t": "h2",
+   "text": "哪一種浴池適合你？"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>你是</th><th>推薦</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\">想住一般飯店的情侶</span></td><td>voco江南</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">預算有限的情侶</span></td><td>Ondo</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">想要日本旅館的感覺</span></td><td>Hanok Palace</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">為了拍照和景色</span></td><td>Moonlight Hill</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">蜜月旅行</span></td><td>Heritage Courtyard</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">大浴場愛好者</span></td><td>Dormy Inn首爾江南</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">一個人旅行、想省錢</span></td><td>Dormy Inn EXPRESS首爾仁寺洞</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "訂韓屋的話，趁還能免費取消時，先傳一則訊息給屋主：<em>\"Is the hot tub ready to use on my dates, is there an extra fee, and until what time can we use it?\"</em>意思是「我入住那天浴池能用嗎？要不要另外收費？可以用到幾點？」住宿的設備說明有時會改，庭院裡的浴池遇到特別冷的日子也可能暫停使用。如果晚上和早上都想泡，可以順便請屋主多準備一套毛巾。在Booking.com的聊天室裡問，對方的回覆就有文字紀錄。"
+  },
+  {
+   "t": "h2",
+   "text": "在韓國怎麼用大浴場？"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>要脫光。</strong>不能穿泳衣，男女分開。",
+    "<strong>先洗澡。</strong>坐在淋浴區用肥皂洗乾淨，才能進浴池。",
+    "<strong>長髮綁起來，</strong>毛巾不要泡進水裡。",
+    "<strong>不能帶手機。</strong>就算沒有別人，也請放在置物櫃。",
+    "<strong>避開晚餐後。</strong>清晨通常比較安靜。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "如果不習慣這樣泡，多花一點錢住有私人浴池的房間很值得。想要專屬泳池，請看<a href=\"/zh-tw/seoul-hotel-with-private-pool/\">首爾私人泳池飯店</a>。想看這兩區的一般飯店，可以比較<a href=\"/zh-tw/hotels-in-insadong/\">仁寺洞飯店</a>和<a href=\"/zh-tw/hotels-in-gangnam/\">江南飯店</a>。"
+  },
+  {
+   "t": "faq",
+   "title": "首爾溫泉飯店：常見問題",
+   "items": [
+    {
+     "q": "首爾有天然溫泉飯店嗎？",
+     "a": "我們沒有找到標明客房使用天然溫泉的首爾飯店。飯店的浴池裝的是普通熱水。真正的溫泉在大眾浴場，例如奉天站附近的奉日溫泉。"
+    },
+    {
+     "q": "首爾哪間飯店的房間有私人浴池？",
+     "a": "voco首爾江南飯店有檜木浴池房，US$267起。Ondo Hotel and Spa鐘路有房內大浴池，US$131起。北村也有幾間韓屋附私人浴池。"
+    },
+    {
+     "q": "明洞有溫泉飯店嗎？",
+     "a": "我們沒有找到有真溫泉的。附近比較好的選擇是Ondo Hotel and Spa鐘路，走到明洞商圈約15分鐘，部分房型有私人浴池。"
+    },
+    {
+     "q": "有刺青可以用首爾Dormy Inn的大浴場嗎？",
+     "a": "江南店不行，Booking.com上寫明有刺青的客人不能使用。仁寺洞店沒有寫，訂房前請先問，或直接選有私人浴池的房間。"
+    },
+    {
+     "q": "首爾的溫泉門票多少錢？",
+     "a": "奉日溫泉成人11,000韓元，約US$8。搭1號線往南約一小時的北水原溫泉是12,000韓元，晚上13,000韓元。"
+    },
+    {
+     "q": "溫泉、汗蒸幕和桑拿有什麼不同？",
+     "a": "溫泉用的是天然溫泉水。韓國的「桑拿」是有冷熱池的大眾浴場，多半是普通熱水。汗蒸幕規模比較大，大家穿著棉質衣服在溫熱的房間休息，可以待好幾個小時。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "zh-tw",
+ "translation_of": "seoul-hotel-with-onsen",
+ "year": 2026
+}

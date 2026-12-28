@@ -637,14 +637,19 @@
    "category": "stay",
    "angle": "Real hot spring water vs heated bath; hanok with private bath; link luxury-hanok-stay-seoul",
    "tier": "money",
-   "status": "queued",
-   "needs": "chrome (Booking facts)",
+   "status": "published",
    "priority": "longtail-2026-12-27",
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown. Phrases: seoul hotel with (private) onsen, myeongdong hotel with onsen",
     "serp": "Tripadvisor, Trip.com, Booking, then Reddit and thin list sites",
     "checked": "2026-12-27"
-   }
+   },
+   "date": "2027-01-10",
+   "post_ids": [
+    1963,
+    1964,
+    1965
+   ]
   },
   {
    "keyword": "seoul layover tour",

@@ -605,6 +605,96 @@
     1091,
     1092
    ]
+  },
+  {
+   "keyword": "kusatsu onsen ryokan with private onsen",
+   "slug": "kusatsu-ryokan-with-private-onsen",
+   "type": "hotel-list",
+   "category": "stay",
+   "destination": "kusatsu",
+   "angle": "Rooms with own hot spring bath vs bookable private bath; distance to Yubatake; tattoo rules",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-29",
+   "planned": "2027-01-09",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown",
+    "serp": "reddit, erikastravelventures, selected-ryokan, booking, rakuten, ryokanear, nipponstays: several small sites",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "keyword": "asakusa or ueno to stay",
+   "slug": "asakusa-or-ueno",
+   "type": "where-to-stay",
+   "category": "stay",
+   "destination": "tokyo",
+   "angle": "Which area to sleep in: airport trains, evenings, room size, price on the same dates",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-29",
+   "planned": "2027-01-10",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown",
+    "serp": "reddit, fujiseat, tokyostaymap, roamtokyo, nipponstays, flyertalk: small sites on page one",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "keyword": "where to stay takayama or shirakawago",
+   "slug": "takayama-or-shirakawago",
+   "type": "where-to-stay",
+   "category": "stay",
+   "destination": "takayama",
+   "angle": "One night in a farmhouse or base in Takayama: bus times, booking rules, winter",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-29",
+   "planned": "2027-01-11",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown",
+    "serp": "reddit, japan.travel, japan-guide, byemyself, tokyo.how, tripbase: mixed",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "keyword": "tokyo hotel with view of tokyo tower",
+   "slug": "tokyo-hotels-with-tokyo-tower-view",
+   "type": "hotel-list",
+   "category": "stay",
+   "destination": "tokyo",
+   "angle": "Which room types really face the tower, price gap to a normal room",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-29",
+   "planned": "2027-01-12",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown",
+    "serp": "tripadvisor, prince, apicturesquelife, ryokougirl, sealthedealtravels: blogs on page one",
+    "checked": "2026-12-29"
+   }
+  },
+  {
+   "keyword": "miyajima ryokan onsen",
+   "slug": "miyajima-ryokan-with-onsen",
+   "type": "hotel-list",
+   "category": "stay",
+   "destination": "miyajima",
+   "angle": "Staying on the island after day visitors leave; real hot spring or heated water; ferry times",
+   "tier": "money",
+   "status": "queued",
+   "needs": "chrome (Booking facts)",
+   "priority": "longtail-2026-12-29",
+   "planned": "2027-01-13",
+   "evidence": {
+    "demand": "Google autocomplete (US, en); volume unknown",
+    "serp": "booking, globaltripdiaries, selected-ryokan, erikastravelventures, gethiroshima: small sites",
+    "checked": "2026-12-29"
+   }
   }
  ],
  "_strategy_longtail": "2026-12-22 (user): win long-tail booking queries first. Gate for every money post: (1) demand signal, (2) page 1 has blogs/forums, not only OTAs, (3) leads to a booking; record it in \"evidence\". Winnable: \"A or B to stay\", \"ryokan with private onsen in <smaller town>\", \"without a car\". Skip: \"hotels near X\", \"hotels in terminal 2\", COEX (OTA-only page 1). Tattoo pages for Kusatsu/Beppu are held by specialist sites: cover tattoos inside the lists instead. Checked 2026-12-24 and skipped: Hakuba, Niseko (Booking + local lodge firms), Koyasan temple stay (official booking sites), Ginzan (demand and SERP good, but few inns bookable online: check Booking stock first), Noboribetsu (medium).",

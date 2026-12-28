@@ -1,0 +1,1035 @@
+{
+ "slug": "south-korea-itinerary-10-days-zh-tw",
+ "title": "韓國10天自由行行程：首爾、慶州、釜山，也能加濟州島",
+ "type": "itinerary",
+ "category": "itineraries",
+ "destination": "korea",
+ "keyword": "韓國10天自由行",
+ "checked": "2026-12-29",
+ "excerpt": "韓國10天自由行怎麼排？首爾、DMZ、慶州、釜山每天的路線，另有濟州島版本，附KTX、休館日和住宿區域建議。",
+ "summary": [
+  "路線A：首爾4晚、慶州1晚、釜山3晚，最後回首爾住1晚。",
+  "路線B：拿掉DMZ和釜山的一天，從釜山飛濟州島住2晚。",
+  "大多數人不用買鐵路通票。排日期時注意週一和週二的休館日。"
+ ],
+ "cta": {
+  "label": "先找首爾第一站的飯店",
+  "search": "Myeongdong, Seoul",
+  "button": "看明洞飯店",
+  "note": "房價每天變動，請輸入日期查看。"
+ },
+ "featured": {
+  "query": "Woljeonggyo Bridge|월정교",
+  "alt": "慶州的月精橋",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/13/3502013.JPG",
+  "credit": "Photo: Korea Tourism Organization / 손명권"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>韓國10天自由行，我建議首爾4晚、慶州1晚、釜山3晚，最後回首爾住1晚。</strong>古宮、DMZ、千年古墳和海邊都走得到，長途移動只有兩段高鐵。想去離島的話，就拿掉DMZ和釜山的一天，改飛濟州島。"
+  },
+  {
+   "t": "p",
+   "text": "這樣排，是因為旅程會越走越輕鬆。剛到最有精神，先玩首爾；慶州剛好把南下的車程切成兩段；最後在釜山看海，再準備回家。下面把兩種路線逐日寫清楚，附上火車、休館日和每個城市的住宿區域。請幾天假接上連假，就能走完整趟。"
+  },
+  {
+   "t": "tip",
+   "type": "warn",
+   "title": "2027年1月6日以前入境，請填紙本入境卡",
+   "text": "根據中央社英文網站Focus Taiwan引述韓國觀光公社的消息，韓國的線上入境卡（e-Arrival Card）系統維護到2027年1月6日。這段時間請在飛機上或抵達機場後填紙本。兩種都免費，看到要收代辦費的網站，不要付錢。"
+  },
+  {
+   "t": "h2",
+   "text": "韓國10天自由行行程一覽表"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table\"><table><thead><tr><th>天數</th><th>路線A：首爾、慶州、釜山</th><th>路線B：加濟州島</th><th>住宿（A／B）</th></tr></thead><tbody><tr><td><strong>第1天</strong></td><td>抵達、明洞</td><td>抵達、明洞</td><td>首爾／首爾</td></tr><tr><td><strong>第2天</strong></td><td>景福宮、北村、廣藏市場</td><td>相同</td><td>首爾／首爾</td></tr><tr><td><strong>第3天</strong></td><td>祕苑、聖水、南山</td><td>相同</td><td>首爾／首爾</td></tr><tr><td><strong>第4天</strong></td><td>DMZ一日遊</td><td>搭KTX到慶州，逛舊市區</td><td>首爾／慶州</td></tr><tr><td><strong>第5天</strong></td><td>搭KTX到慶州，逛舊市區</td><td>佛國寺，搭巴士到釜山</td><td>慶州／釜山</td></tr><tr><td><strong>第6天</strong></td><td>佛國寺，搭巴士到釜山</td><td>釜山：海岸線和廣安里</td><td>釜山／釜山</td></tr><tr><td><strong>第7天</strong></td><td>釜山：海邊寺廟、海雲台、廣安里</td><td>早上飛濟州島</td><td>釜山／濟州</td></tr><tr><td><strong>第8天</strong></td><td>釜山：甘川文化村和舊港區</td><td>濟州島：東海岸</td><td>釜山／濟州</td></tr><tr><td><strong>第9天</strong></td><td>搭KTX回首爾，逛弘大</td><td>濟州島，晚上飛首爾</td><td>首爾／首爾</td></tr><tr><td><strong>第10天</strong></td><td>回台灣</td><td>回台灣</td><td></td></tr></tbody></table><figcaption class=\"wp-element-caption\">路線A會住4間飯店，路線B住5間。第1天是抵達日。</figcaption></figure>"
+  },
+  {
+   "t": "p",
+   "text": "該選哪一條？第一次在韓國跑多個城市，或是冬天去，選路線A。比起DMZ更想看自然風景，也不介意多搭兩段國內線，就選路線B。10天硬塞全部景點也不是不行，但你會一直在收行李。"
+  },
+  {
+   "t": "h3",
+   "text": "遇到休館日，怎麼調整？"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>週二：</strong>景福宮休館，把第2天和第3天對調。",
+    "<strong>週一：</strong>昌德宮和祕苑休館，坡州的DMZ景點也不開放。週一適合去景福宮，或排成搭火車的日子。",
+    "<strong>每月第一、第三個週二：</strong>釜山觀光官網Visit Busan寫明札嘎其市場公休，那天改走東邊海岸。",
+    "<strong>週六：</strong>盡量排在釜山。廣安里海灘每週六晚上有免費的無人機秀。",
+    "<strong>2027年2月6日到9日：</strong>韓國農曆新年連假，和台灣過年重疊。火車票難買，很多小餐廳也休息，可以的話，提前或延後一週再去。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "出發前準備：入境、火車票和交通卡"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>K-ETA：</strong>根據韓國政府新聞網站Korea.net，22個國家和地區的旅客在2027年12月31日前免申請這項電子旅行許可。持台灣護照目前也免申請，出發前請到k-eta.go.kr再確認一次。",
+    "<strong>入境卡：</strong>沒有K-ETA的旅客還是要填。韓國出入境單位說明，線上系統恢復後，抵達前3天就可以開始填寫。",
+    "<strong>火車票：</strong>韓國鐵道公社（KORAIL）在乘車日前2個月的早上7點開賣，官網可以刷海外信用卡。週五和週日的車次最先賣完，先訂這兩天。",
+    "<strong>交通卡：</strong>一張<a href=\"/zh-tw/t-money-card-guide/\">T-money卡</a>可以搭首爾、慶州、釜山和濟州的大眾運輸，整趟旅程帶一張就夠。",
+    "<strong>護照：</strong>第4天去DMZ和搭國內線時，都要帶護照正本。DMZ檢查站不接受照片或影本。",
+    "<strong>轉接頭：</strong>韓國用C型和F型插座，台灣的插頭插不進去。請看<a href=\"/zh-tw/korea-power-adapter/\">韓國轉接頭教學</a>。"
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "玩10天，需要買韓國鐵路通票嗎？"
+  },
+  {
+   "t": "p",
+   "text": "大多數人不需要。2026年9月降價後，KTX首爾到釜山的一般室是54,400韓元（約NT$1,360），來回共108,800韓元（約NT$2,720）。最便宜的2日券，在KORAIL 2026年11月的說明裡是131,000韓元（約NT$3,275）。中途停慶州，總價會有些不同，買之前先把實際車次的票價加起來比較。訂票步驟請看<a href=\"/zh-tw/ktx-seoul-to-busan/\">首爾到釜山KTX攻略</a>。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "小心過時的攻略",
+   "text": "KTX和SRT在2026年9月1日合併成同一個服務。如果攻略還在教你比較KTX和SRT，裡面的票價也已經過時了。"
+  },
+  {
+   "t": "h2",
+   "text": "第1天：抵達首爾，在明洞慢慢逛"
+  },
+  {
+   "t": "img",
+   "query": "Myeongdong|명동",
+   "alt": "首爾市中心的明洞購物街",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/01/2546301.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이범수"
+  },
+  {
+   "t": "p",
+   "text": "第一天不要排太滿。入境、領行李加上進市區，半天就過去了。住明洞可以搭機場巴士，住首爾站或弘大就搭機場鐵路。從松山機場飛金浦的話，離市區更近。各種交通方式的比較，請看<a href=\"/zh-tw/incheon-airport-to-seoul/\">仁川機場到首爾交通攻略</a>。"
+  },
+  {
+   "t": "p",
+   "text": "晚上到明洞（명동）走走。攤販從傍晚開始擺，買幾串小吃，再吃一碗韓式刀削麵，晚餐就解決了。明天是整趟走最多路的一天，今晚早點睡。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>機場到飯店：</strong>機場巴士或機場鐵路",
+    "<strong>簡單吃晚餐：</strong>明洞街頭小吃",
+    "<strong>今天先不要排：</strong>有固定入場時間的門票，以免班機延誤"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "第2天：景福宮、北村、廣藏市場"
+  },
+  {
+   "t": "h3",
+   "text": "上午：景福宮"
+  },
+  {
+   "t": "img",
+   "query": "Gyeongbokgung Palace|경복궁",
+   "alt": "景福宮的香遠亭，後方是北岳山",
+   "url": "https://tong.visitkorea.or.kr/cms/resource/99/3487599_image2_1.jpg",
+   "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+   "photo_crop": [
+    0,
+    0,
+    0,
+    0.14
+   ]
+  },
+  {
+   "t": "p",
+   "text": "景福宮（경복궁）是首爾最大的古宮，最好在09:00開門時就到。根據韓國國家遺產振興院，正門在10:00和14:00有免費的守門將交接儀式，週二除外。外國成人門票3,000韓元（約NT$75），穿韓服免費。"
+  },
+  {
+   "t": "tour",
+   "badge": "第一個早上首選",
+   "name": "首爾：韓服租借與景福宮門票",
+   "duration": "1小時到一整天",
+   "url": "https://www.getyourguide.com/seoul-l197/seoul-hanbok-rental-with-gyeongbokgung-palace-entry-t568307/",
+   "reasons": [
+    "店面靠近景福宮站",
+    "含髮型、手提包和置物櫃",
+    "租幾個小時可以自己選"
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "下午：北村和仁寺洞"
+  },
+  {
+   "t": "img",
+   "query": "Bukchon Hanok Village|북촌한옥마을",
+   "alt": "北村韓屋的瓦片屋頂，遠方是南山首爾塔",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/96/4134196.JPG",
+   "credit": "Photo: Korea Tourism Organization / 김창수"
+  },
+  {
+   "t": "p",
+   "text": "北村（북촌）是一片傳統韓屋林立的山坡，現在還有人住，經過時請放低音量。最熱門的北村路11街一帶，遊客只能在10:00到17:00進入，其他時間會罰100,000韓元（約NT$2,500）。逛完一路往下坡走到仁寺洞，喝杯傳統茶，看看韓紙小物。"
+  },
+  {
+   "t": "h3",
+   "text": "晚上：廣藏市場"
+  },
+  {
+   "t": "img",
+   "query": "Gwangjang Market|광장시장",
+   "alt": "晚上的廣藏市場，屋頂下滿是小吃攤和人潮",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/68/2540168.jpg",
+   "credit": "Photo: Korea Tourism Organization / IR 스튜디오"
+  },
+  {
+   "t": "p",
+   "text": "晚餐到廣藏市場（광장시장），就在鍾路5街站旁邊。必點綠豆煎餅，還有沾芥末醬吃的迷你飯捲「麻藥飯捲」。坐下前先看一下招牌上的價格。"
+  },
+  {
+   "t": "tour",
+   "badge": "第一次吃市場",
+   "name": "首爾：廣藏市場街頭美食導覽",
+   "duration": "約3小時",
+   "url": "https://www.getyourguide.com/seoul-l197/netflix-street-food-market-of-seoul-walking-tour-t456767/",
+   "reasons": [
+    "當地導遊幫忙點菜和介紹",
+    "適合不知道該點什麼的人",
+    "每樣吃一點，不是一頓正餐"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "第3天：祕苑、聖水、南山"
+  },
+  {
+   "t": "h3",
+   "text": "上午：昌德宮和祕苑"
+  },
+  {
+   "t": "img",
+   "query": "Changdeokgung Huwon|창덕궁 후원",
+   "alt": "昌德宮祕苑池塘邊的涼亭",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/49/2029149.jpg",
+   "credit": "Photo: Korea Tourism Organization / 박기주"
+  },
+  {
+   "t": "p",
+   "text": "如果在韓國只能看一座古宮，我會選昌德宮（창덕궁）。建築順著山勢蓋，後面的祕苑有池塘、涼亭和老樹。祕苑只能在固定時段入場：12月到2月的英文導覽是10:30、11:30和14:30，3月到11月多一場15:30。中文場次的時間不同，請在官網查。日期一確定就預約。"
+  },
+  {
+   "t": "h3",
+   "text": "下午：聖水"
+  },
+  {
+   "t": "img",
+   "query": "Seongsu-dong cafe street|성수동 카페거리",
+   "alt": "聖水洞紅磚工廠改建的建築",
+   "url": "https://tong.visitkorea.or.kr/cms/resource/07/4095807_image2_1.jpg",
+   "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+   "photo_crop": [
+    0,
+    0,
+    0,
+    0.14
+   ]
+  },
+  {
+   "t": "p",
+   "text": "下午換個完全不同的首爾。聖水洞（성수동）以前是製鞋工廠區，現在變成咖啡館、服飾店和品牌快閃店。店家常常換，從聖水站往首爾林一帶隨意逛，看到喜歡的就進去。下雨或太冷的日子，可以改去國立中央博物館。"
+  },
+  {
+   "t": "h3",
+   "text": "晚上：南山"
+  },
+  {
+   "t": "img",
+   "query": "Seoul night view|서울 야경",
+   "alt": "傍晚的漢江和亮燈的大橋，遠方是南山首爾塔",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/03/4062103.jpg",
+   "credit": "Photo: Korea Tourism Organization / 정규진"
+  },
+  {
+   "t": "p",
+   "text": "最後到明洞後面的南山（남산）看夜景，走路或搭纜車都可以上去。2027年初要注意：所有者YTN表示，南山首爾塔預計1月到3月整修休館。站在山上看夜景還是免費。這段時間如果想上高樓觀景台，改訂蠶室的Seoul Sky。"
+  },
+  {
+   "t": "p",
+   "text": "各景點之間怎麼搭地鐵，請看<a href=\"/zh-tw/seoul-itinerary/\">首爾3天、5天行程</a>；晚上想多排一點，請看<a href=\"/zh-tw/seoul-at-night/\">首爾夜晚好去處</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "第4天：DMZ一日遊"
+  },
+  {
+   "t": "img",
+   "query": "Imjingak|임진각",
+   "alt": "臨津閣旁平和努里公園的池塘和草地",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/06/4118906.JPG",
+   "credit": "Photo: Korea Tourism Organization / 김창수"
+  },
+  {
+   "t": "p",
+   "text": "DMZ是南北韓之間的非軍事區，也是我最推薦的首爾一日遊。大部分行程會去臨津閣、第三地道和都羅展望台，在展望台可以看到邊界另一邊。跟團最省事，記得帶護照正本。"
+  },
+  {
+   "t": "p",
+   "text": "這些景點週一、平日的國定假日和元旦都不開放。也可能因為安全或天氣，臨時取消。所以我把它排在第4天，而不是回國前。選行程前，先看<a href=\"/zh-tw/dmz-tour-from-seoul/\">DMZ一日遊比較</a>。"
+  },
+  {
+   "t": "tour",
+   "badge": "最推薦的一日遊",
+   "name": "首爾：DMZ、第三地道與吊橋（可加選）行程",
+   "duration": "7到9.5小時",
+   "url": "https://www.getyourguide.com/seoul-l197/seoul-dmz-the-3rd-tunnel-and-suspension-bridge-tour-t63309/",
+   "reasons": [
+    "一天走完臨津閣、第三地道和都羅展望台",
+    "吊橋可以自由加選",
+    "含首爾來回交通"
+   ]
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>對歷史沒興趣？</strong>搭地鐵1號線去水原華城，看世界遺產城牆，自己去就行。",
+    "<strong>走路線B的人：</strong>跳過這天，直接去慶州。",
+    "<strong>今晚：</strong>收好行李，再確認明天的火車時間。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "第5天：搭KTX到新羅古都慶州"
+  },
+  {
+   "t": "p",
+   "text": "慶州（경주）當了將近一千年的新羅首都，感覺有點像韓國的京都。很多人排10天行程時會刪掉這一站，我覺得很可惜。在首爾待了4天後，來到咖啡館之間就有草坡古墳的小城，會覺得像到了另一個國家。"
+  },
+  {
+   "t": "h3",
+   "text": "上午：搭火車"
+  },
+  {
+   "t": "img",
+   "query": "Seoul Station|서울역",
+   "alt": "首爾站前寬闊的馬路和公車站",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/00/3344100.jpg",
+   "credit": "Photo: Korea Tourism Organization / 안영관"
+  },
+  {
+   "t": "p",
+   "text": "KTX從首爾站到慶州站約2小時。車站不在市中心。根據慶州市的交通說明，往皇理團路可以搭50、51、60、61、70或700號公車，在「徐羅伐文化會館」下車，再走約10分鐘。有大行李就搭計程車。"
+  },
+  {
+   "t": "h3",
+   "text": "下午：古墳公園和瞻星臺"
+  },
+  {
+   "t": "img",
+   "query": "Daereungwon Tomb Complex|대릉원",
+   "alt": "從空中看秋天的慶州大陵苑，草坡古墳",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/98/2620298.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이명진"
+  },
+  {
+   "t": "p",
+   "text": "先把行李放在飯店，從大陵苑（대릉원）開始逛，園裡都是圓圓的綠色古墳，免費入場。唯一可以走進去的天馬塚，慶州市公告的成人票是3,000韓元（約NT$75）。接著走皇理團路，看看老房子改成的咖啡館和小店，再到新羅時代的石造天文台瞻星臺（첨성대），也是免費。"
+  },
+  {
+   "t": "img",
+   "query": "Cheomseongdae|첨성대",
+   "alt": "春天鬱金香花田後方的瞻星臺",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/67/3501967.jpg",
+   "credit": "Photo: Korea Tourism Organization / 정규진"
+  },
+  {
+   "t": "p",
+   "text": "天氣冷或下雨，就把其中一站換成國立慶州博物館。這裡展示古墳出土的黃金飾品等文物，常設展免費，開放時間10:00到18:00。1月1日、農曆新年當天和中秋節當天休館。"
+  },
+  {
+   "t": "h3",
+   "text": "晚上：東宮與月池"
+  },
+  {
+   "t": "img",
+   "query": "Donggung Palace and Wolji Pond|동궁과 월지",
+   "alt": "慶州東宮與月池的樓閣",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/79/4153579.jpg",
+   "credit": "Photo: Korea Tourism Organization / 신민정"
+  },
+  {
+   "t": "p",
+   "text": "要在慶州住一晚，就是為了這裡。天黑後，東宮與月池（동궁과 월지）的樓閣會亮燈，倒映在池水裡。慶州市公告的成人票是3,000韓元（約NT$75）。觀光資訊網站寫的時間是09:00到22:00，最後入場21:30，不要拖到最後一刻才去。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>首爾到慶州：</strong>KTX約2小時",
+    "<strong>車站到舊市區：</strong>公車或計程車",
+    "<strong>舊市區裡：</strong>今天的景點都可以用走的",
+    "<strong>晚餐：</strong>皇理團路附近的巷子"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "第6天：佛國寺、石窟庵，再到釜山"
+  },
+  {
+   "t": "h3",
+   "text": "上午：佛國寺"
+  },
+  {
+   "t": "img",
+   "query": "Bulguksa|불국사",
+   "alt": "佛國寺的石階和木造殿堂",
+   "url": "https://tong.visitkorea.or.kr/cms/resource/73/3506173_image2_1.jpg",
+   "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+   "photo_crop": [
+    0,
+    0,
+    0,
+    0.14
+   ]
+  },
+  {
+   "t": "p",
+   "text": "佛國寺（불국사）是韓國最有名的寺廟，和山上的石窟庵一起列入世界遺產。市區客運站和佛國寺之間，可以搭10號或11號公車。行李寄放在飯店，早點出發。主院子裡有兩座石塔並排，一座樸素、一座雕工精細，看看你比較喜歡哪一座。2023年起免費參觀。"
+  },
+  {
+   "t": "h3",
+   "text": "接近中午：石窟庵"
+  },
+  {
+   "t": "p",
+   "text": "石窟庵（석굴암）裡有一尊大石佛，從8世紀起就面向東海。官網寫明免費參觀，每天09:00開放，最後入場時間11月到1月是17:00，2月和10月是17:30，3月到9月是18:00。從佛國寺可以搭12號公車上山，但大約一小時才一班。進去之前先看好回程時間，或單程搭計程車。"
+  },
+  {
+   "t": "tour",
+   "badge": "不開車首選",
+   "name": "慶州：聯合國教科文組織世界遺產小團導覽",
+   "duration": "7到9小時",
+   "url": "https://www.getyourguide.com/gyeongju-l90389/gyeongju-unesco-sites-storytelling-tour-with-local-guide-t1290673/",
+   "reasons": [
+    "當地導遊帶的小團",
+    "可在慶州或釜山上車",
+    "不用等往石窟庵的公車"
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "傍晚前：搭巴士或火車到釜山"
+  },
+  {
+   "t": "p",
+   "text": "領了行李就往釜山出發。搭市外巴士最方便，因為車站就在舊市區，約1小時到老圃的釜山綜合巴士客運站，也就是地鐵1號線的最北站。KTX比較快，但要先到市郊的慶州站。飯店在釜山站旁邊的話，搭KTX比較合適。"
+  },
+  {
+   "t": "h2",
+   "text": "第7天：釜山海岸線，從海邊寺廟到廣安里"
+  },
+  {
+   "t": "h3",
+   "text": "上午：海東龍宮寺"
+  },
+  {
+   "t": "img",
+   "query": "Haedong Yonggungsa|해동용궁사",
+   "alt": "釜山岩岸上的海東龍宮寺",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/27/2928427.jpg",
+   "credit": "Photo: Korea Tourism Organization / 부산관광공사"
+  },
+  {
+   "t": "p",
+   "text": "韓國的寺廟大多在山裡，海東龍宮寺（해동용궁사）卻蓋在海浪上方的岩石上。根據Visit Busan，免費參觀，開放時間04:30到19:20，最後入場18:50。接近中午人就很多，最好10:00前到。從海雲台站7號出口搭181或100號公車，或搭計程車。"
+  },
+  {
+   "t": "h3",
+   "text": "下午：天空膠囊列車和海雲台海灘"
+  },
+  {
+   "t": "img",
+   "query": "Haeundae Beach|해운대해수욕장",
+   "alt": "釜山海雲台海灘和高樓天際線",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/74/4141574.jpg",
+   "credit": "Photo: Korea Tourism Organization / 송현우"
+  },
+  {
+   "t": "p",
+   "text": "從寺廟搭計程車到松亭海灘。這裡是海雲台藍線公園的起點，利用舊的海岸鐵路改建。先搭海岸列車到青沙浦，再換高架軌道上的彩色小車廂「天空膠囊列車」到尾浦，就在海雲台海灘的盡頭。2026年12月官網的票價，松亭出發的海岸列車單程10,000韓元（約NT$250），膠囊列車兩人一車廂50,000韓元（約NT$1,250）。週末的膠囊列車會賣完，先上網訂好。"
+  },
+  {
+   "t": "h3",
+   "text": "晚上：廣安里海灘"
+  },
+  {
+   "t": "img",
+   "query": "Gwangan Bridge|광안대교",
+   "alt": "釜山的廣安大橋",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/43/3042943.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이수빈"
+  },
+  {
+   "t": "p",
+   "text": "晚餐從海雲台搭地鐵2號線，坐6站到廣安站，再走到廣安里（광안리），餐廳正對著亮燈的廣安大橋。釜山市公告，每週六有免費無人機秀，10月到2月是19:00和21:00，3月到9月是20:00和22:00，風大或下雨可能取消。不知道該住哪個海灘，請看<a href=\"/zh-tw/haeundae-or-gwangalli/\">海雲台還是廣安里</a>。"
+  },
+  {
+   "t": "tour",
+   "badge": "最熱門的一日遊",
+   "name": "釜山：海雲台天空膠囊列車與海東龍宮寺一日遊",
+   "duration": "9小時",
+   "url": "https://www.getyourguide.com/busan-l32281/busan-gamcheon-village-and-haeundae-blueline-park-tour-t557737/",
+   "reasons": [
+    "一天去海邊寺廟、藍線公園和文化村",
+    "含交通",
+    "走路線B、在釜山只有一整天的人也適合"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "第8天：甘川文化村和舊港區"
+  },
+  {
+   "t": "h3",
+   "text": "上午：甘川文化村"
+  },
+  {
+   "t": "img",
+   "query": "Gamcheon Culture Village|감천문화마을",
+   "alt": "釜山甘川文化村的狹窄巷弄，兩旁有小店和燈籠",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/87/4143387.jpg",
+   "credit": "Photo: Korea Tourism Organization / 신민정"
+  },
+  {
+   "t": "p",
+   "text": "甘川文化村（감천문화마을）是一片粉彩色房子的山坡，最早是韓戰難民住的地方。免費參觀，不過現在還有居民，請走有標示的路線。根據Visit Busan，搭地鐵1號線到土城站，從6號出口轉搭社區小巴沙下區1-1、西區2或西區2-2。"
+  },
+  {
+   "t": "h3",
+   "text": "中午到下午：札嘎其市場和南浦洞"
+  },
+  {
+   "t": "img",
+   "query": "Jagalchi Market|자갈치시장",
+   "alt": "釜山港邊的札嘎其市場大樓",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/47/2927847.jpg",
+   "credit": "Photo: Korea Tourism Organization / 부산관광공사"
+  },
+  {
+   "t": "p",
+   "text": "札嘎其市場（자갈치시장）是韓國最有名的魚市場。在1樓挑海鮮，拿到樓上請人料理。決定前先問清楚總價，包括座位費。對面的BIFF廣場有賣堅果糖餅，是包了糖和堅果種子的煎餅。釜山的小吃裡，我最推薦這一樣。"
+  },
+  {
+   "t": "h3",
+   "text": "晚上：釜山塔"
+  },
+  {
+   "t": "img",
+   "query": "Yongdusan Park|용두산공원",
+   "alt": "從釜山塔裡看出去的港口景色",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/93/2952293.jpg",
+   "credit": "Photo: Korea Tourism Organization / 디자인글꼴"
+  },
+  {
+   "t": "p",
+   "text": "從商店街搭手扶梯到龍頭山公園，就能看到俯瞰港口的釜山塔。Visit Busan寫的營業時間是10:00到22:00，21:30停止入場。還想多排幾個景點，請看<a href=\"/zh-tw/things-to-do-in-busan/\">釜山必玩20個景點</a>。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>今天的交通：</strong>地鐵1號線可以到釜山站、南浦、札嘎其和土城",
+    "<strong>從海雲台出發：</strong>2號線到西面，再轉1號線，抓1小時左右",
+    "<strong>想有人帶？</strong>小團行程一天就能走完東邊海岸和舊市區"
+   ]
+  },
+  {
+   "t": "tour",
+   "badge": "小團行程首選",
+   "name": "釜山：飯店接送小團一日遊",
+   "duration": "約11.5小時",
+   "url": "https://www.getyourguide.com/busan-l32281/busan-small-group-tour-with-certified-guide-t772952/",
+   "reasons": [
+    "持證導遊帶的小團",
+    "到飯店接人",
+    "一天走完海岸線和舊市區"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "第9天：回首爾過最後一晚"
+  },
+  {
+   "t": "img",
+   "query": "Busan Station|부산역",
+   "alt": "釜山站，往首爾的KTX從這裡出發",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/08/2928308.jpg",
+   "credit": "Photo: Korea Tourism Organization / 부산관광공사"
+  },
+  {
+   "t": "p",
+   "text": "接近中午從釜山站搭KTX。最快的班次2小時18分到首爾，大部分要2.5到3小時。有些車次停很多站，所以選車時要看抵達時間，不要只看出發時間。"
+  },
+  {
+   "t": "p",
+   "text": "最後一晚住機場鐵路沿線最方便。我會選弘大（홍대）：買伴手禮、吃韓式烤肉，隔天一班車就到機場。如果搭早班機，就直接住機場附近，請看<a href=\"/zh-tw/hotels-near-incheon-airport/\">仁川機場附近飯店</a>。"
+  },
+  {
+   "t": "img",
+   "query": "Gyeongui Line Forest Park|경의선숲길",
+   "alt": "弘大附近的京義線林蔭道",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/11/2553211.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이범수"
+  },
+  {
+   "t": "h2",
+   "text": "第10天：回台灣"
+  },
+  {
+   "t": "p",
+   "text": "從弘大入口站和首爾站都可以搭機場鐵路到仁川機場和金浦機場。國際線建議起飛前2到3小時到機場。搭晚班機的話，行李先寄放在飯店，到弘大旁邊的延南洞喝杯咖啡再走。"
+  },
+  {
+   "t": "p",
+   "text": "還有更聰明的排法：查查看首爾進、釜山出的機票。釜山的金海機場也有國際線，如果票價合適，就不用再搭火車回首爾，等於多出將近一天。"
+  },
+  {
+   "t": "h2",
+   "text": "想去濟州島，路線怎麼改？"
+  },
+  {
+   "t": "img",
+   "query": "Seongsan Ilchulbong|성산일출봉",
+   "alt": "濟州島東海岸，從海邊隆起的城山日出峰",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/12/2390012.jpg",
+   "credit": "Photo: Korea Tourism Organization / 김지호"
+  },
+  {
+   "t": "p",
+   "text": "濟州島是火山島，有火山口、瀑布、黑色岩石和橘子園，風景和本島很不一樣。想排進去，就照上面的路線B，拿掉DMZ和釜山的一天。記得從釜山飛，不要從首爾飛。航程一個多小時，也不用走回頭路。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>第7天，抵達後玩南部：</strong>早上飛到濟州，行李放在濟州市，再去西歸浦的天地淵瀑布和市場。",
+    "<strong>第8天，東部：</strong>爬上從海邊隆起的火山口城山日出峰，風浪不大就搭船去牛島。資料寫日出峰每月第一個週一休息，去之前先確認。",
+    "<strong>第9天，西部，晚上離開：</strong>挾才海灘和O'sulloc茶園，再搭晚上的班機到首爾金浦機場。",
+    "<strong>第10天：</strong>回台灣。"
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Cheonjiyeon Waterfall|천지연폭포",
+   "alt": "濟州島天地淵瀑布的夜間步道，兩旁立著石頭爺爺",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/15/4156315.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이정수"
+  },
+  {
+   "t": "p",
+   "text": "濟州的國內線和仁川出發的回程機票，不要訂在同一天。強風或下雪都可能讓島上的班機停飛，而且金浦和仁川是兩座不同的機場。怎麼轉機，請看<a href=\"/zh-tw/gimpo-to-incheon-airport/\">金浦機場到仁川機場</a>。"
+  },
+  {
+   "t": "p",
+   "text": "濟州島沒有地鐵，景點又分散。習慣在國外開車的人可以租車，出發前先確認台灣駕照能不能在韓國使用。不開車就參加有接送的一日遊，住宿請看<a href=\"/zh-tw/where-to-stay-in-jeju-without-a-car/\">濟州島不開車住哪裡</a>。"
+  },
+  {
+   "t": "tour",
+   "badge": "玩東部首選",
+   "name": "濟州島：東部世界遺產一日遊，城山日出峰與海女",
+   "duration": "10小時",
+   "url": "https://www.getyourguide.com/jeju-province-l32347/jeju-eastern-jeju-unesco-spots-day-tour-t608456/",
+   "reasons": [
+    "城山日出峰和潛水的海女",
+    "可以接送，不用開車",
+    "剛好排在路線B的第8天"
+   ]
+  },
+  {
+   "t": "tour",
+   "badge": "玩西部和南部首選",
+   "name": "濟州島：西部與南部觀光一日遊",
+   "duration": "10小時",
+   "url": "https://www.getyourguide.com/jeju-province-l32347/jeju-western-and-southern-sightseeing-day-tour-t517264/",
+   "reasons": [
+    "海灘、瀑布和斷崖",
+    "可以接送",
+    "能在島上多住一晚的人再加這個"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "這份行程住哪裡最方便？"
+  },
+  {
+   "t": "p",
+   "text": "挑飯店先看交通，再看裝潢。10天要換3到4次住宿，離車站或站牌近，比大廳漂亮更有用。我會從這幾個區域開始找。"
+  },
+  {
+   "t": "compare",
+   "title": "每個城市最推薦的住宿區域",
+   "items": [
+    {
+     "name": "首爾明洞",
+     "label": "第1到第4天",
+     "best": true,
+     "search": "Myeongdong, Seoul",
+     "specs": {
+      "交通": "4號線、機場巴士",
+      "住幾晚": "4晚（路線B為3晚）"
+     },
+     "pros": [
+      "走路就到南山和小吃攤",
+      "去古宮很方便"
+     ],
+     "cons": [
+      "晚上人很多"
+     ],
+     "button": "看明洞飯店"
+    },
+    {
+     "name": "慶州皇理團路",
+     "label": "第5天",
+     "search": "Hwangnidan-gil, Gyeongju",
+     "specs": {
+      "交通": "靠近客運站",
+      "住幾晚": "1晚"
+     },
+     "pros": [
+      "走路就到古墳和月池",
+      "韓屋民宿多"
+     ],
+     "cons": [
+      "大飯店很少"
+     ],
+     "button": "看皇理團路附近住宿"
+    },
+    {
+     "name": "釜山海雲台",
+     "label": "第6到第8天",
+     "search": "Haeundae Beach, Busan",
+     "specs": {
+      "交通": "地鐵2號線",
+      "住幾晚": "3晚（路線B為2晚）"
+     },
+     "pros": [
+      "走路就到海灘和膠囊列車",
+      "各種價位都有"
+     ],
+     "cons": [
+      "離釜山站遠"
+     ],
+     "button": "看海雲台飯店"
+    },
+    {
+     "name": "首爾弘大",
+     "label": "第9天",
+     "search": "Hongdae, Seoul",
+     "specs": {
+      "交通": "機場鐵路、2號線",
+      "住幾晚": "1晚"
+     },
+     "pros": [
+      "直達機場",
+      "晚上也能吃飯購物"
+     ],
+     "cons": [
+      "週末比較吵"
+     ],
+     "button": "看弘大飯店"
+    }
+   ]
+  },
+  {
+   "t": "compare",
+   "title": "其他不錯的選擇",
+   "items": [
+    {
+     "name": "首爾仁寺洞",
+     "label": "想住安靜一點",
+     "best": true,
+     "search": "Insadong, Seoul",
+     "specs": {
+      "交通": "1、3、5號線",
+      "適合": "喜歡古宮的人"
+     },
+     "pros": [
+      "第2天幾乎都能用走的"
+     ],
+     "cons": [
+      "夜生活比較少"
+     ],
+     "button": "看仁寺洞飯店"
+    },
+    {
+     "name": "釜山站",
+     "label": "搭早班車首選",
+     "search": "Busan Station, Busan",
+     "specs": {
+      "交通": "KTX、1號線",
+      "適合": "第8天和第9天"
+     },
+     "pros": [
+      "離舊港區近"
+     ],
+     "cons": [
+      "離海灘遠"
+     ],
+     "button": "看釜山站飯店"
+    },
+    {
+     "name": "濟州市",
+     "label": "路線B第7、第8天",
+     "search": "Yeon-dong, Jeju",
+     "specs": {
+      "交通": "搭計程車到機場10到15分鐘",
+      "適合": "跟一日遊的人"
+     },
+     "pros": [
+      "大部分行程在這裡上車"
+     ],
+     "cons": [
+      "到熱門景點要一小時以上"
+     ],
+     "button": "看濟州市飯店"
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "適合這條路線的5間飯店"
+  },
+  {
+   "t": "hotel",
+   "badge": "首爾：第1到第4天",
+   "booking": "l7-myeongdong-by-lotte",
+   "price": "$$",
+   "rating": "8.8",
+   "highlight": "地鐵站和機場巴士就在門口",
+   "area": "明洞站9號出口旁",
+   "reasons": [
+    "機場巴士6015停在飯店旁，第1天很方便",
+    "離4號線明洞站50公尺",
+    "有頂樓酒吧，還有投幣洗衣機，南下前可以洗好衣服"
+   ],
+   "name": "明洞樂天L7酒店",
+   "hcid": 1446347,
+   "lat": 37.56129,
+   "lng": 126.98696,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/537971601.jpg?k=1a36f49fc4c7392977ed12064aacb00a3c105ce9e253942430cef0067ad6d409",
+   "photo_alt": "明洞樂天L7酒店的客房",
+   "agoda": "l7-myeongdong-by-lotte",
+   "name_en": "L7 Myeongdong by Lotte"
+  },
+  {
+   "t": "p",
+   "text": "前4晚我會訂這裡。飯店後面就是南山，第1天的晚餐過馬路就有。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客給地點的分數很高，也常提到工作人員親切。最低的是CP值。房間沒有煮水設備，不過3樓休息區有免費咖啡。"
+  },
+  {
+   "t": "take",
+   "text": "想要什麼都在門口，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "慶州：第5天",
+   "booking": "dorandoran-guesthouse",
+   "price": "$$",
+   "rating": "9.3",
+   "highlight": "韓屋風，靠近瞻星臺",
+   "area": "瞻星臺旁",
+   "reasons": [
+    "2,000則以上評論、評分9.3；位置9.8、員工9.7",
+    "有庭院的韓屋風民宿，附私人浴室的家庭房",
+    "主人親手做的早餐"
+   ],
+   "name": "Dorandoran民宿",
+   "hcid": 2043443,
+   "lat": 35.8361,
+   "lng": 129.21911,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/269065983.jpg?k=a8b6702e3a21b2eee6796cad76eb0cd63b351fd9a077749cd37d30125acbe9ac",
+   "photo_alt": "Dorandoran民宿的韓屋庭院",
+   "agoda": "https://www.agoda.com/doran-doran-guesthouse/hotel/gyeongju-si-kr.html",
+   "name_en": "Dorandoran Guesthouse"
+  },
+  {
+   "t": "p",
+   "text": "在慶州的這一晚，應該要和首爾不一樣。這間家庭經營的韓屋風民宿就有這種感覺。走到瞻星臺只要幾分鐘，晚上去月池也方便。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客喜歡主人的親切、早餐和安靜的房間。浴室幾乎沒有檯面可以放東西。"
+  },
+  {
+   "t": "take",
+   "text": "只住一晚、想離景點近，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "釜山：第6到第8天",
+   "booking": "l7-haeundae-busan",
+   "price": "$$",
+   "rating": "8.9",
+   "highlight": "頂樓泳池、3,400則以上評論",
+   "area": "海雲台，走路就到海灘",
+   "reasons": [
+    "3,400則以上評論、評分8.9；位置9.6、清潔度9.3",
+    "看得到海的頂樓泳池、健身房和酒吧",
+    "入住前和退房後可用的行李置物櫃"
+   ],
+   "name": "L7海雲台樂天飯店",
+   "hcid": 11695013,
+   "lat": 35.1601,
+   "lng": 129.16009,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/574252874.jpg?k=6f7d12a8a142de31aeb1bb5fc7a054764ea9c4be928f7073899511da39ff8968",
+   "photo_alt": "L7海雲台樂天飯店看得到海的頂樓泳池",
+   "agoda": "https://www.agoda.com/l7-haeundae-by-lotte/hotel/busan-kr.html",
+   "name_en": "L7 Haeundae by LOTTE"
+  },
+  {
+   "t": "p",
+   "text": "這是一間走路就到海灘的現代飯店，第7天玩海岸線很順。入住前先到也沒關係，有行李置物櫃可以用。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客稱讚房間乾淨、頂樓泳池和有禮貌的員工。CP值是最低的分數，建議用你的日期比價。"
+  },
+  {
+   "t": "take",
+   "text": "想要泳池和海灘，又不想付海景第一排的價格，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "釜山：搭早班車",
+   "booking": "asti-busan",
+   "price": "$$",
+   "rating": "8.7",
+   "highlight": "步行1分鐘到釜山站、港口景色",
+   "area": "釜山站正對面",
+   "reasons": [
+    "1,700則以上評論、評分8.7；位置9.5、清潔度和舒適度9.0",
+    "看得到港口的頂樓餐廳和酒吧",
+    "自助早餐、健身房和24小時櫃檯"
+   ],
+   "name": "釜山站ASTI飯店",
+   "hcid": 3670914,
+   "lat": 35.11632,
+   "lng": 129.04168,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/202495489.jpg?k=1dea687752587eb82c5080d49c94a8656ba27a729e439cf062e011cb63bc867b",
+   "photo_alt": "釜山站旁黃昏時的釜山站ASTI飯店",
+   "agoda": "https://www.agoda.com/asti-hotel-busan-station/hotel/busan-kr.html",
+   "name_en": "ASTI Hotel Busan Station"
+  },
+  {
+   "t": "p",
+   "text": "比起海灘更愛逛市場？那就住釜山站正對面。第8天的景點搭1號線幾站就到，第9天走路就能去搭火車。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客喜歡它的位置、寬敞的房間和港口景色。抱怨主要是早餐和枕頭。"
+  },
+  {
+   "t": "take",
+   "text": "不想拖著行李箱搭地鐵，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "濟州島：路線B",
+   "booking": "lotte-city-jeju",
+   "price": "$$",
+   "rating": "8.6",
+   "highlight": "送機服務，一日遊上車點",
+   "area": "蓮洞，開車到機場約7分鐘",
+   "reasons": [
+    "走路約5分鐘到機場巴士600的站牌",
+    "飯店提供送機服務",
+    "很多一日遊從這裡出發"
+   ],
+   "name": "濟州機場樂天城市飯店",
+   "hcid": 894485,
+   "lat": 33.49062,
+   "lng": 126.48658,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/235842067.jpg?k=469c9462e039fff032ea8a523700d69a8bab67c79c763d66d10bec1bf11b7d5b",
+   "photo_alt": "濟州機場樂天城市飯店附陽台的客房",
+   "agoda": "https://www.agoda.com/lotte-city-hotel-jeju/hotel/jeju-island-kr.html",
+   "name_en": "LOTTE CITY HOTEL Jeju Airport"
+  },
+  {
+   "t": "p",
+   "text": "不開車、只住兩晚的話，這裡是濟州島最方便的據點。機場巴士600停在附近，很多一日遊也從這裡出發。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>地點和舒適度的分數都很高，以這個價格來說房間算大。泳池要另外付費。"
+  },
+  {
+   "t": "take",
+   "text": "打算跟一日遊玩濟州島，就訂這間。"
+  },
+  {
+   "t": "p",
+   "text": "想看更多選擇，請看<a href=\"/zh-tw/hotels-in-myeongdong/\">明洞飯店推薦</a>、<a href=\"/zh-tw/where-to-stay-in-gyeongju/\">慶州住宿推薦</a>和<a href=\"/zh-tw/where-to-stay-in-busan/\">釜山住宿推薦</a>。"
+  },
+  {
+   "t": "map",
+   "name": "韓國",
+   "lat": 36.3,
+   "lng": 127.9,
+   "zoom": 7
+  },
+  {
+   "t": "h2",
+   "text": "先訂什麼？預訂順序"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>2個月以前：</strong>機票，還有可以免費取消的飯店。<a href=\"/zh-tw/cherry-blossom-korea/\">櫻花季</a>和10月房價會上漲，遇到台灣連假，機票也要早點買。",
+    "<strong>2個月前：</strong>第5天和第9天的KTX。2027年2月去的人，請看KORAIL公告：2月5日到9日的車票有另外的預訂期間，2月19日以後的車票延後開賣。",
+    "<strong>幾週前：</strong>DMZ行程；選路線B的人，加上濟州島機票。",
+    "<strong>一開放就訂：</strong>祕苑和天空膠囊列車。",
+    "<strong>不用預訂：</strong>市場、北村、慶州的景點和釜山的海東龍宮寺。"
+   ]
+  },
+  {
+   "t": "faq",
+   "title": "韓國10天行程常見問題",
+   "items": [
+    {
+     "q": "韓國玩10天夠嗎？",
+     "a": "夠。10天可以用舒服的步調玩首爾、慶州和釜山，再加一天DMZ。想加濟州島，就拿掉DMZ和釜山的一天，或多留3天左右。"
+    },
+    {
+     "q": "首爾和釜山各要住幾晚？",
+     "a": "我會排首爾5晚（含最後一晚）、釜山3晚、慶州1晚。首爾的景點和一日遊比較多。釜山需要兩個整天，一天玩海岸線，一天逛舊港區。"
+    },
+    {
+     "q": "濟州島和釜山，該選哪一個？",
+     "a": "喜歡城市、市場美食，想搭火車就到，選釜山。想看自然風景，也不介意搭飛機、租車或跟團，就選濟州島。第一次玩10天，我會選釜山。"
+    },
+    {
+     "q": "慶州值得住一晚嗎？還是一日遊就好？",
+     "a": "值得住一晚。從釜山當天來回也能看到主要景點，但通常會錯過晚上亮燈的月池。真的排不出一晚，就從釜山參加有導遊的一日遊。"
+    },
+    {
+     "q": "這份行程需要租車嗎？",
+     "a": "首爾、慶州和釜山都不用。火車、公車、地鐵，偶爾搭計程車就夠了。只有濟州島有車會比較方便。"
+    },
+    {
+     "q": "韓國10天自由行，幾月去最好？",
+     "a": "4月和10月最受歡迎，天氣舒服，還有櫻花或楓葉，不過房價也比較高。冬天又冷又乾，但人比較少，大部分景點照常開放，這份行程一樣走得通。"
+    },
+    {
+     "q": "台灣人去韓國10天要簽證或K-ETA嗎？",
+     "a": "短期觀光不用簽證，持台灣護照目前也免申請K-ETA，韓國已把免申請措施延長到2027年12月31日。入境卡還是要填。規定可能改變，出發前請到k-eta.go.kr確認。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "zh-tw",
+ "translation_of": "south-korea-itinerary-10-days"
+}

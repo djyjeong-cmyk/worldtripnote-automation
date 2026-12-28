@@ -783,7 +783,13 @@
    "volume": 370,
    "kd": "0",
    "cpc": "4.6",
-   "status": "queued"
+   "status": "published",
+   "post_ids": [
+    1999,
+    2000,
+    2001
+   ],
+   "date": "2026-12-29"
   },
   {
    "keyword": "seoul itinerary 5 days",

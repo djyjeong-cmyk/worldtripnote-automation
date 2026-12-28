@@ -1,0 +1,1028 @@
+{
+ "slug": "south-korea-itinerary-10-days",
+ "title": "10 Day Itinerary for South Korea: Seoul, Gyeongju, Busan or Jeju",
+ "type": "itinerary",
+ "category": "itineraries",
+ "destination": "korea",
+ "keyword": "10 day itinerary south korea",
+ "checked": "2026-12-29",
+ "excerpt": "A 10 day itinerary for South Korea, day by day: Seoul, the DMZ, Gyeongju and Busan, or a version with Jeju. Trains, closing days and where to stay.",
+ "summary": [
+  "Route A: 4 nights in Seoul, 1 in Gyeongju, 3 in Busan, then a last night in Seoul.",
+  "Route B: skip the DMZ and a Busan day, and fly from Busan to Jeju for 2 nights.",
+  "No rail pass needed for most people. Watch the Monday and Tuesday closing days."
+ ],
+ "cta": {
+  "label": "Find your first hotel in Seoul",
+  "search": "Myeongdong, Seoul",
+  "button": "See Myeongdong hotels",
+  "note": "Prices change daily; check your dates."
+ },
+ "featured": {
+  "query": "Woljeonggyo Bridge|월정교",
+  "alt": "Woljeonggyo Bridge in Gyeongju",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/13/3502013.JPG",
+  "credit": "Photo: Korea Tourism Organization / 손명권"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>The best 10 day itinerary for South Korea is four nights in Seoul, one in Gyeongju, three in Busan and a last night back in Seoul.</strong> You get palaces, the DMZ, thousand-year-old royal tombs and the coast, and the only long rides are two fast trains. Want an island instead? Skip the DMZ, cut a day from Busan and fly to Jeju."
+  },
+  {
+   "t": "p",
+   "text": "I like this order because the trip gets calmer as you go. Seoul comes first, while you're excited. Gyeongju breaks up the train ride south. Busan gives you sea air before the flight home. Below you'll find both versions day by day, with trains, closing days and the best area to sleep in each city."
+  },
+  {
+   "t": "tip",
+   "type": "warn",
+   "title": "Landing before January 7, 2027? Expect a paper arrival card",
+   "text": "Korea's online e-Arrival Card is down for maintenance until January 6, 2027, the Korea Tourism Organization said, according to Focus Taiwan. Until then, fill in the paper card on the plane or at the airport. Both are free, so don't pay a website that offers to do it for you."
+  },
+  {
+   "t": "h2",
+   "text": "10 day itinerary for South Korea at a glance"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table\"><table><thead><tr><th>Day</th><th>Route A: Seoul, Gyeongju, Busan</th><th>Route B: with Jeju</th><th>Sleep (A / B)</th></tr></thead><tbody><tr><td><strong>1</strong></td><td>Land, Myeongdong</td><td>Land, Myeongdong</td><td>Seoul / Seoul</td></tr><tr><td><strong>2</strong></td><td>Gyeongbokgung, Bukchon, Gwangjang Market</td><td>Same</td><td>Seoul / Seoul</td></tr><tr><td><strong>3</strong></td><td>Secret Garden, Seongsu, Namsan</td><td>Same</td><td>Seoul / Seoul</td></tr><tr><td><strong>4</strong></td><td>DMZ day trip</td><td>Train to Gyeongju, old town</td><td>Seoul / Gyeongju</td></tr><tr><td><strong>5</strong></td><td>Train to Gyeongju, old town</td><td>Bulguksa, bus to Busan</td><td>Gyeongju / Busan</td></tr><tr><td><strong>6</strong></td><td>Bulguksa, bus to Busan</td><td>Busan: coast and Gwangalli</td><td>Busan / Busan</td></tr><tr><td><strong>7</strong></td><td>Busan: temple, coast, Gwangalli</td><td>Morning flight to Jeju</td><td>Busan / Jeju</td></tr><tr><td><strong>8</strong></td><td>Busan: Gamcheon and the old harbor</td><td>Jeju: the east coast</td><td>Busan / Jeju</td></tr><tr><td><strong>9</strong></td><td>Train to Seoul, Hongdae</td><td>Jeju, evening flight to Seoul</td><td>Seoul / Seoul</td></tr><tr><td><strong>10</strong></td><td>Fly home</td><td>Fly home</td><td></td></tr></tbody></table><figcaption class=\"wp-element-caption\">Route A has four hotels, Route B has five. Day 1 is your arrival day.</figcaption></figure>"
+  },
+  {
+   "t": "p",
+   "text": "Which one is right for you? Pick Route A for a first trip, especially in winter. Pick Route B if nature matters more to you than the DMZ, and if two short flights don't put you off. Doing everything in 10 days is possible on paper, but you'd spend it packing."
+  },
+  {
+   "t": "h3",
+   "text": "Change the order if a sight is closed"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Tuesday:</strong> Gyeongbokgung is closed. Swap day 2 with day 3.",
+    "<strong>Monday:</strong> Changdeokgung and its Secret Garden are closed, and so are the DMZ sites in Paju. Use a Monday for Gyeongbokgung or for a train day.",
+    "<strong>First and third Tuesday of the month:</strong> Jagalchi Market in Busan closes, according to Visit Busan. Do the east coast that day.",
+    "<strong>Saturday:</strong> Try to be in Busan. The free drone show at Gwangalli Beach runs every Saturday night.",
+    "<strong>February 6 to 9, 2027:</strong> This is the Seollal (Lunar New Year) holiday. Trains fill up and many small restaurants close, so I'd travel a week earlier or later."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Before you go: entry rules, trains and cards"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>K-ETA:</strong> Travelers from 22 countries and regions, including the US, UK, Japan and Australia, don't need this online travel permit until December 31, 2027, according to Korea.net. Check your passport on k-eta.go.kr.",
+    "<strong>Arrival card:</strong> Without a K-ETA you still need one. Once the online system is back, you can submit it from three days before you land, according to the Korea Immigration Service.",
+    "<strong>Train tickets:</strong> Korail opens sales at 7:00 a.m. two months before the travel date. Its website takes overseas credit cards. Book Friday and Sunday trains first.",
+    "<strong>Transit card:</strong> A <a href=\"/t-money-card-guide/\">T-money card</a> works on subways and city buses in Seoul, Gyeongju, Busan and Jeju, so one card covers the whole trip.",
+    "<strong>Passport:</strong> Carry the real one on day 4 and on domestic flights. The DMZ checkpoint doesn't accept photos or copies.",
+    "<strong>Plug:</strong> Korea uses Type C and F sockets. See our <a href=\"/korea-power-adapter/\">power adapter guide</a>."
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "Do you need a Korea Rail Pass for 10 days?"
+  },
+  {
+   "t": "p",
+   "text": "Probably not. A standard KTX seat between Seoul and Busan costs ₩54,400 since the September 2026 fare cut, so both directions add up to ₩108,800. The cheapest pass, for two travel days, was ₩131,000 in Korail's November 2026 guide. The stop in Gyeongju changes the total a little, so add up your exact trains on Korail before you decide. Our guide to the <a href=\"/ktx-seoul-to-busan/\">KTX from Seoul to Busan</a> shows how to book."
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "Older guides may be out of date",
+   "text": "KTX and SRT became one service on September 1, 2026. If a guide tells you to compare the two, its prices are old as well."
+  },
+  {
+   "t": "h2",
+   "text": "Day 1: land in Seoul and take it easy in Myeongdong"
+  },
+  {
+   "t": "img",
+   "query": "Myeongdong|명동",
+   "alt": "A shopping street in Myeongdong, central Seoul",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/01/2546301.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이범수"
+  },
+  {
+   "t": "p",
+   "text": "Keep the first day almost empty. Between immigration, bags and the ride into the city, half of it is gone anyway. Take the airport bus if your hotel is in Myeongdong, or the airport railroad if you're staying near Seoul Station or Hongdae. Our <a href=\"/incheon-airport-to-seoul/\">Incheon Airport to Seoul guide</a> compares the options."
+  },
+  {
+   "t": "p",
+   "text": "In the evening, walk through Myeongdong (명동). The street food carts set up from late afternoon, so dinner can be a few skewers and a bowl of kalguksu, Korean knife-cut noodles. Then go to bed early. Tomorrow is the biggest walking day of the trip."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Airport to hotel:</strong> airport bus or airport railroad",
+    "<strong>Easy dinner:</strong> Myeongdong street food",
+    "<strong>Skip today:</strong> anything with a fixed ticket time, in case your flight is late"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Day 2: Gyeongbokgung, Bukchon and Gwangjang Market"
+  },
+  {
+   "t": "h3",
+   "text": "Morning: Gyeongbokgung Palace"
+  },
+  {
+   "t": "img",
+   "query": "Gyeongbokgung Palace|경복궁",
+   "alt": "Hyangwonjeong Pavilion at Gyeongbokgung Palace, with Bugaksan mountain behind",
+   "url": "https://tong.visitkorea.or.kr/cms/resource/99/3487599_image2_1.jpg",
+   "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+   "photo_crop": [
+    0,
+    0,
+    0,
+    0.14
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Be at Gyeongbokgung (경복궁), the largest royal palace in Seoul, when it opens at 09:00. The free guard changing ceremony at the main gate starts at 10:00 and 14:00, except on Tuesdays, according to the Korea Heritage Agency. Entry is ₩3,000 for foreign adults, or free if you wear a hanbok, the traditional Korean dress."
+  },
+  {
+   "t": "tour",
+   "badge": "Best first morning",
+   "name": "Seoul: Hanbok Rental with Gyeongbokgung Palace Entry",
+   "duration": "1 hour to a full day",
+   "url": "https://www.getyourguide.com/seoul-l197/seoul-hanbok-rental-with-gyeongbokgung-palace-entry-t568307/",
+   "reasons": [
+    "Shop close to Gyeongbokgung Station",
+    "Hairstyling, a handbag and a locker for your things",
+    "Choose how many hours you need"
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "Afternoon: Bukchon and Insadong"
+  },
+  {
+   "t": "img",
+   "query": "Bukchon Hanok Village|북촌한옥마을",
+   "alt": "Tiled hanok roofs in Bukchon with N Seoul Tower in the distance",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/96/4134196.JPG",
+   "credit": "Photo: Korea Tourism Organization / 김창수"
+  },
+  {
+   "t": "p",
+   "text": "Bukchon (북촌) is a hillside of traditional wooden houses called hanok. People live here, so keep your voice low. On the busiest lanes around Bukchon-ro 11-gil, visitors are allowed only from 10:00 to 17:00, with a ₩100,000 fine outside those hours. Afterward, walk downhill to Insadong for tea and paper crafts."
+  },
+  {
+   "t": "h3",
+   "text": "Evening: Gwangjang Market"
+  },
+  {
+   "t": "img",
+   "query": "Gwangjang Market|광장시장",
+   "alt": "Food stalls and evening crowds under the roof of Gwangjang Market, Seoul",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/68/2540168.jpg",
+   "credit": "Photo: Korea Tourism Organization / IR 스튜디오"
+  },
+  {
+   "t": "p",
+   "text": "Have dinner at Gwangjang Market (광장시장), next to Jongno 5-ga Station. Order bindaetteok, a crispy mung bean pancake, and mayak gimbap, small rice rolls with mustard sauce. Look at the price on the sign before you sit down."
+  },
+  {
+   "t": "tour",
+   "badge": "Easiest first food tour",
+   "name": "Seoul: Gwangjang Market Street Food Tasting Walking Tour",
+   "duration": "About 3 hours",
+   "url": "https://www.getyourguide.com/seoul-l197/netflix-street-food-market-of-seoul-walking-tour-t456767/",
+   "reasons": [
+    "A local guide orders and explains the dishes",
+    "Good if you don't know what to point at",
+    "A tasting walk, not a full meal"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Day 3: the Secret Garden, Seongsu and Namsan"
+  },
+  {
+   "t": "h3",
+   "text": "Morning: Changdeokgung and the Secret Garden"
+  },
+  {
+   "t": "img",
+   "query": "Changdeokgung Huwon|창덕궁 후원",
+   "alt": "A pavilion by a pond in the Secret Garden of Changdeokgung Palace",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/49/2029149.jpg",
+   "credit": "Photo: Korea Tourism Organization / 박기주"
+  },
+  {
+   "t": "p",
+   "text": "If I could see only one palace in Korea, I'd choose Changdeokgung (창덕궁). Its buildings follow the hill, and behind them is the Secret Garden, with ponds and pavilions under old trees. You can enter the garden only at set times. From December to February the English tours start at 10:30, 11:30 and 14:30, and from March to November there's one more at 15:30. Reserve on the Royal Palaces website as soon as your dates are fixed."
+  },
+  {
+   "t": "h3",
+   "text": "Afternoon: Seongsu"
+  },
+  {
+   "t": "img",
+   "query": "Seongsu-dong cafe street|성수동 카페거리",
+   "alt": "Converted brick factory buildings in Seongsu-dong, Seoul",
+   "url": "https://tong.visitkorea.or.kr/cms/resource/07/4095807_image2_1.jpg",
+   "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+   "photo_crop": [
+    0,
+    0,
+    0,
+    0.14
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Now see the opposite of a palace. Seongsu-dong (성수동) is an area of old shoe factories that have become cafes, fashion stores and brand pop-ups. The shops change all the time, so just walk around Seongsu Station and Seoul Forest and see what's open. Prefer museums? The National Museum of Korea is the better choice on a rainy or freezing day."
+  },
+  {
+   "t": "h3",
+   "text": "Evening: Namsan"
+  },
+  {
+   "t": "img",
+   "query": "Seoul night view|서울 야경",
+   "alt": "The Han River and a lit bridge at dusk, with N Seoul Tower on the skyline",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/03/4062103.jpg",
+   "credit": "Photo: Korea Tourism Organization / 정규진"
+  },
+  {
+   "t": "p",
+   "text": "End on Namsan (남산), the hill above Myeongdong, for the city lights. You can walk up or take the cable car. One warning for early 2027: N Seoul Tower is due to close from January to March for renovation, its owner YTN said. The view from the hill stays free. If you want a high observation deck during those months, book Seoul Sky in Jamsil instead."
+  },
+  {
+   "t": "p",
+   "text": "Our <a href=\"/seoul-itinerary/\">Seoul itinerary for 3 or 5 days</a> has the subway routes between all these stops, and <a href=\"/seoul-at-night/\">Seoul at night</a> has more ideas for the evening."
+  },
+  {
+   "t": "h2",
+   "text": "Day 4: take a day trip to the DMZ"
+  },
+  {
+   "t": "img",
+   "query": "Imjingak|임진각",
+   "alt": "A pond and lawns at Peace Nuri Park, next to Imjingak",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/06/4118906.JPG",
+   "credit": "Photo: Korea Tourism Organization / 김창수"
+  },
+  {
+   "t": "p",
+   "text": "The DMZ is the strip of land between South and North Korea, and it's my top day trip from Seoul. Most tours stop at Imjingak park, the Third Infiltration Tunnel and Dora Observatory, where you look across the border. The easy way to visit is with a tour, and you need your passport."
+  },
+  {
+   "t": "p",
+   "text": "The sites close on Mondays, on weekday public holidays and on New Year's Day. A tour can also be canceled at short notice for security or weather reasons. That's another reason to do it on day 4 and not at the end of the trip. Read our <a href=\"/dmz-tour-from-seoul/\">DMZ tour comparison</a> before you choose."
+  },
+  {
+   "t": "tour",
+   "badge": "Top day trip",
+   "name": "Seoul: DMZ, 3rd Infiltration Tunnel and optional Suspension Bridge Tour",
+   "duration": "7 to 9.5 hours",
+   "url": "https://www.getyourguide.com/seoul-l197/seoul-dmz-the-3rd-tunnel-and-suspension-bridge-tour-t63309/",
+   "reasons": [
+    "Imjingak, the Third Tunnel and Dora Observatory in one day",
+    "Optional suspension bridge stop",
+    "Transport from Seoul included"
+   ]
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Not interested in history?</strong> Suwon Hwaseong, a UNESCO-listed fortress wall, is an easy trip on subway Line 1.",
+    "<strong>Taking Route B?</strong> Skip this day and go straight to Gyeongju.",
+    "<strong>Tonight:</strong> pack, and check your train time for the morning."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Day 5: KTX to Gyeongju, the old Silla capital"
+  },
+  {
+   "t": "p",
+   "text": "Gyeongju (경주) was the capital of the Silla kingdom for almost a thousand years. It's the stop many people cut from a 10-day trip, and I think that's a mistake. After four days of big-city Seoul, a small town with grass-covered tombs between the cafes feels like a different country."
+  },
+  {
+   "t": "h3",
+   "text": "Morning: the train"
+  },
+  {
+   "t": "img",
+   "query": "Seoul Station|서울역",
+   "alt": "The wide road and bus stops in front of Seoul Station",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/00/3344100.jpg",
+   "credit": "Photo: Korea Tourism Organization / 안영관"
+  },
+  {
+   "t": "p",
+   "text": "KTX trains run from Seoul Station to Gyeongju Station in about two hours. The station is outside the center. According to the city's own directions, buses 50, 51, 60, 61, 70 and 700 go to the Hwangnidan-gil area, where you get off at Seorabeol Culture Hall and walk about 10 minutes. With a suitcase, take a taxi."
+  },
+  {
+   "t": "h3",
+   "text": "Afternoon: royal tombs and Cheomseongdae"
+  },
+  {
+   "t": "img",
+   "query": "Daereungwon Tomb Complex|대릉원",
+   "alt": "The grassy royal tombs of Daereungwon in central Gyeongju, seen from above in autumn",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/98/2620298.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이명진"
+  },
+  {
+   "t": "p",
+   "text": "Leave your bags at the hotel and start at Daereungwon (대릉원), a park of round green royal tombs. The park is free. The one tomb you can go inside, Cheonmachong, costs ₩3,000 for adults, according to the city. From there, walk along Hwangnidan-gil, a street of cafes and shops in old houses, to Cheomseongdae (첨성대), a stone observatory from the Silla period. It's free too."
+  },
+  {
+   "t": "img",
+   "query": "Cheomseongdae|첨성대",
+   "alt": "Cheomseongdae, the ancient stone observatory, behind a field of spring tulips",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/67/3501967.jpg",
+   "credit": "Photo: Korea Tourism Organization / 정규진"
+  },
+  {
+   "t": "p",
+   "text": "If it's cold or wet, swap one of these for the Gyeongju National Museum. It shows gold jewelry and other finds from the tombs, the permanent halls are free, and it's open from 10:00 to 18:00. The museum closes on January 1, Lunar New Year's Day and Chuseok."
+  },
+  {
+   "t": "h3",
+   "text": "Evening: Donggung Palace and Wolji Pond"
+  },
+  {
+   "t": "img",
+   "query": "Donggung Palace and Wolji Pond|동궁과 월지",
+   "alt": "A pavilion at Donggung Palace and Wolji Pond in Gyeongju",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/79/4153579.jpg",
+   "credit": "Photo: Korea Tourism Organization / 신민정"
+  },
+  {
+   "t": "p",
+   "text": "This is why you sleep here and don't just visit for the day. After dark, the pavilions of Donggung Palace (동궁과 월지) light up and reflect in the pond. The city charges ₩3,000 for adults. Tourism listings give the hours as 09:00 to 22:00, with the last entry at 21:30, but don't arrive at the last minute."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Seoul to Gyeongju:</strong> KTX, about two hours",
+    "<strong>Station to the old town:</strong> bus or taxi",
+    "<strong>In the old town:</strong> everything today is walkable",
+    "<strong>Dinner:</strong> the lanes around Hwangnidan-gil"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Day 6: Bulguksa and Seokguram, then on to Busan"
+  },
+  {
+   "t": "h3",
+   "text": "Morning: Bulguksa Temple"
+  },
+  {
+   "t": "img",
+   "query": "Bulguksa|불국사",
+   "alt": "Stone stairways and wooden halls of Bulguksa Temple",
+   "url": "https://tong.visitkorea.or.kr/cms/resource/73/3506173_image2_1.jpg",
+   "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+   "photo_crop": [
+    0,
+    0,
+    0,
+    0.14
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Bulguksa (불국사) is Korea's best-known temple and a UNESCO World Heritage site, together with the Seokguram Grotto above it. City buses 10 and 11 run between the bus terminals in town and the temple. Go early and leave your suitcase at your hotel. Two stone pagodas stand side by side in the main courtyard, one plain and one richly carved. Decide which one you like better. Entry has been free since 2023."
+  },
+  {
+   "t": "h3",
+   "text": "Late morning: Seokguram Grotto"
+  },
+  {
+   "t": "p",
+   "text": "Seokguram (석굴암) holds a large stone Buddha that has faced the East Sea since the 8th century. It's free and opens at 09:00 every day, with the last entry at 17:00 from November to January, 17:30 in February and October, and 18:00 from March to September, according to the grotto's website. Bus 12 goes up from Bulguksa, but only about once an hour. Look at the return time before you walk in, or take a taxi one way."
+  },
+  {
+   "t": "tour",
+   "badge": "Best without a car",
+   "name": "Gyeongju: UNESCO Sites Storytelling Small Group Tour",
+   "duration": "7 to 9 hours",
+   "url": "https://www.getyourguide.com/gyeongju-l90389/gyeongju-unesco-sites-storytelling-tour-with-local-guide-t1290673/",
+   "reasons": [
+    "Small group with a local guide",
+    "Pickup in Gyeongju or Busan",
+    "No waiting for the bus up to Seokguram"
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "Late afternoon: bus or train to Busan"
+  },
+  {
+   "t": "p",
+   "text": "Pick up your bags and go to Busan. The intercity bus is the easy choice, because the terminal is in the old town. It takes about an hour to the Busan Central Bus Terminal at Nopo, the northern end of subway Line 1. The KTX is faster, but you have to get out to Gyeongju Station first. It makes sense if your hotel is next to Busan Station."
+  },
+  {
+   "t": "h2",
+   "text": "Day 7: Busan's coast, from the sea temple to Gwangalli"
+  },
+  {
+   "t": "h3",
+   "text": "Morning: Haedong Yonggungsa"
+  },
+  {
+   "t": "img",
+   "query": "Haedong Yonggungsa|해동용궁사",
+   "alt": "Haedong Yonggungsa Temple on the rocky coast of Busan",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/27/2928427.jpg",
+   "credit": "Photo: Korea Tourism Organization / 부산관광공사"
+  },
+  {
+   "t": "p",
+   "text": "Most Korean temples hide in the mountains. Haedong Yonggungsa (해동용궁사) sits right above the waves. It's free and open from 04:30 to 19:20, with the last entry at 18:50, according to Visit Busan. Get there before 10:00, because it's crowded by late morning. Take bus 181 or 100 from Haeundae Station exit 7, or a taxi."
+  },
+  {
+   "t": "h3",
+   "text": "Afternoon: Sky Capsule and Haeundae Beach"
+  },
+  {
+   "t": "img",
+   "query": "Haeundae Beach|해운대해수욕장",
+   "alt": "Haeundae Beach and its high-rise skyline in Busan",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/74/4141574.jpg",
+   "credit": "Photo: Korea Tourism Organization / 송현우"
+  },
+  {
+   "t": "p",
+   "text": "From the temple, take a taxi to Songjeong Beach. An old coastal railway starts here, now called Haeundae Blueline Park. Ride the Beach Train to Cheongsapo, then change to the Sky Capsule, a small colorful cabin on a raised track, to Mipo at the end of Haeundae Beach. In December 2026, the official site listed ₩10,000 for a single Beach Train ride from Songjeong and ₩50,000 per capsule for two people. Book the capsule online first, since weekend slots sell out."
+  },
+  {
+   "t": "h3",
+   "text": "Evening: Gwangalli Beach"
+  },
+  {
+   "t": "img",
+   "query": "Gwangan Bridge|광안대교",
+   "alt": "Gwangan Bridge in Busan",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/43/3042943.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이수빈"
+  },
+  {
+   "t": "p",
+   "text": "For dinner, ride subway Line 2 from Haeundae to Gwangan Station, six stops, and walk down to Gwangalli (광안리), where the restaurants face the lit-up Gwangan Bridge. On Saturdays there's a free drone show over the water, at 19:00 and 21:00 from October to February and at 20:00 and 22:00 from March to September, according to the city. Wind or rain can cancel it. Not sure which beach to stay at? See <a href=\"/haeundae-or-gwangalli/\">Haeundae or Gwangalli</a>."
+  },
+  {
+   "t": "tour",
+   "badge": "Most popular day tour",
+   "name": "Busan: Day Trip to Haeundae Sky Capsule & Yonggungsa Temple",
+   "duration": "9 hours",
+   "url": "https://www.getyourguide.com/busan-l32281/busan-gamcheon-village-and-haeundae-blueline-park-tour-t557737/",
+   "reasons": [
+    "The sea temple, Blueline Park and a culture village in one day",
+    "Transport included",
+    "Good for Route B, when you have only one full day in Busan"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Day 8: Gamcheon Culture Village and the old harbor"
+  },
+  {
+   "t": "h3",
+   "text": "Morning: Gamcheon Culture Village"
+  },
+  {
+   "t": "img",
+   "query": "Gamcheon Culture Village|감천문화마을",
+   "alt": "A narrow lane of shops and lanterns in Gamcheon Culture Village, Busan",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/87/4143387.jpg",
+   "credit": "Photo: Korea Tourism Organization / 신민정"
+  },
+  {
+   "t": "p",
+   "text": "Gamcheon (감천문화마을) is a hillside of pastel houses, first settled by refugees during the Korean War. It's free, and it's also a real neighborhood, so stay on the marked lanes. Take subway Line 1 to Toseong Station, exit 6, then the small village bus Saha 1-1, Seo-gu 2 or Seo-gu 2-2, according to Visit Busan."
+  },
+  {
+   "t": "h3",
+   "text": "Lunch and afternoon: Jagalchi and Nampo"
+  },
+  {
+   "t": "img",
+   "query": "Jagalchi Market|자갈치시장",
+   "alt": "The Jagalchi Market building on the harbor in Busan",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/47/2927847.jpg",
+   "credit": "Photo: Korea Tourism Organization / 부산관광공사"
+  },
+  {
+   "t": "p",
+   "text": "Jagalchi Market (자갈치시장) is Korea's best-known fish market. Choose your seafood downstairs and have it prepared upstairs. Ask for the full price, including the table charge, before you say yes. Across the road, BIFF Square sells ssiat hotteok, a fried pancake filled with sugar and seeds. It's the snack I'd put first in Busan."
+  },
+  {
+   "t": "h3",
+   "text": "Evening: Busan Tower"
+  },
+  {
+   "t": "img",
+   "query": "Yongdusan Park|용두산공원",
+   "alt": "The view over Busan's harbor from inside Busan Tower",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/93/2952293.jpg",
+   "credit": "Photo: Korea Tourism Organization / 디자인글꼴"
+  },
+  {
+   "t": "p",
+   "text": "Escalators go up from the shopping street to Yongdusan Park, where Busan Tower looks over the harbor. Visit Busan lists the tower's hours as 10:00 to 22:00, with admission until 21:30. For more ideas, see our <a href=\"/things-to-do-in-busan/\">20 things to do in Busan</a>."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Getting around today:</strong> subway Line 1 connects Busan Station, Nampo, Jagalchi and Toseong",
+    "<strong>From Haeundae:</strong> Line 2 to Seomyeon, then Line 1. Allow about an hour",
+    "<strong>Rather have a guide?</strong> A small-group tour covers both sides of the city in one long day"
+   ]
+  },
+  {
+   "t": "tour",
+   "badge": "Best small-group tour",
+   "name": "Busan: Well-Rounded Small-Group Tour with Hotel Pickup",
+   "duration": "About 11.5 hours",
+   "url": "https://www.getyourguide.com/busan-l32281/busan-small-group-tour-with-certified-guide-t772952/",
+   "reasons": [
+    "Small group with a certified guide",
+    "Hotel pickup",
+    "Covers the coast and the old town in one long day"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Day 9: back to Seoul for a last evening"
+  },
+  {
+   "t": "img",
+   "query": "Busan Station|부산역",
+   "alt": "Busan Station, where the KTX to Seoul leaves",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/08/2928308.jpg",
+   "credit": "Photo: Korea Tourism Organization / 부산관광공사"
+  },
+  {
+   "t": "p",
+   "text": "Take a late-morning KTX from Busan Station. The fastest trains reach Seoul in 2 hours 18 minutes, and most take between 2.5 and 3 hours. Pick a seat on the train by arrival time, not departure time, because some trains make many more stops."
+  },
+  {
+   "t": "p",
+   "text": "Stay near the airport railroad tonight. Hongdae (홍대) is my choice: you can shop for gifts, have Korean barbecue and ride straight to the airport the next day. Flying out early in the morning? Sleep at the airport instead, and look at our <a href=\"/hotels-near-incheon-airport/\">hotels near Incheon Airport</a>."
+  },
+  {
+   "t": "img",
+   "query": "Gyeongui Line Forest Park|경의선숲길",
+   "alt": "The path through Gyeongui Line Forest Park near Hongdae, Seoul",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/11/2553211.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이범수"
+  },
+  {
+   "t": "h2",
+   "text": "Day 10: fly home"
+  },
+  {
+   "t": "p",
+   "text": "The airport railroad runs from Hongik University Station and Seoul Station to Incheon Airport. Be at the airport three hours before a long-haul flight. If you have an evening departure, leave your bags at the hotel and spend the morning in a cafe in Yeonnam-dong, next to Hongdae."
+  },
+  {
+   "t": "p",
+   "text": "There's a smarter way if the fare is right. Look at a multi-city ticket that lands in Seoul and leaves from Busan's Gimhae Airport. You save the train back and gain most of a day."
+  },
+  {
+   "t": "h2",
+   "text": "The Jeju option: how to change the route"
+  },
+  {
+   "t": "img",
+   "query": "Seongsan Ilchulbong|성산일출봉",
+   "alt": "Seongsan Ilchulbong, or Sunrise Peak, rising from the sea on Jeju's east coast",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/12/2390012.jpg",
+   "credit": "Photo: Korea Tourism Organization / 김지호"
+  },
+  {
+   "t": "p",
+   "text": "Jeju is Korea's volcanic island: craters, waterfalls, black rock and tangerine fields. To fit it in, leave out the DMZ and one Busan day, as in Route B above. Fly from Busan, not from Seoul. The flight takes a little over an hour, and you don't double back."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Day 7, arrive and see the south:</strong> Fly in the morning, drop your bags in Jeju City and visit Cheonjiyeon Waterfall and the food market in Seogwipo.",
+    "<strong>Day 8, the east:</strong> Climb Seongsan Ilchulbong, a crater that rises from the sea, then take the ferry to Udo Island if the weather is calm. Listings say the peak closes on the first Monday of each month, so check first.",
+    "<strong>Day 9, the west and out:</strong> Hyeopjae Beach and the O'sulloc tea fields, then an evening flight to Gimpo Airport in Seoul.",
+    "<strong>Day 10:</strong> Fly home from Incheon."
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Cheonjiyeon Waterfall|천지연폭포",
+   "alt": "Stone grandfather statues on the lit path at Cheonjiyeon Waterfall, Jeju",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/15/4156315.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이정수"
+  },
+  {
+   "t": "p",
+   "text": "Don't book the Jeju flight and your flight home on the same day. Wind and snow can stop flights from the island, and Gimpo and Incheon are two different airports. Our <a href=\"/gimpo-to-incheon-airport/\">Gimpo to Incheon guide</a> explains the transfer."
+  },
+  {
+   "t": "p",
+   "text": "Jeju has no subway, and distances are long. Rent a car if you're used to driving abroad. If not, use day tours with pickup, and read <a href=\"/where-to-stay-in-jeju-without-a-car/\">where to stay in Jeju without a car</a>."
+  },
+  {
+   "t": "tour",
+   "badge": "Best for the east",
+   "name": "Jeju: Eastern UNESCO Day Tour with Seongsan and Haenyeo",
+   "duration": "10 hours",
+   "url": "https://www.getyourguide.com/jeju-province-l32347/jeju-eastern-jeju-unesco-spots-day-tour-t608456/",
+   "reasons": [
+    "Seongsan Ilchulbong and the haenyeo women divers",
+    "Pickup available, so no car needed",
+    "Fits day 8 of Route B"
+   ]
+  },
+  {
+   "t": "tour",
+   "badge": "Best for the west and south",
+   "name": "Jeju: Western and Southern Sightseeing Day Tour",
+   "duration": "10 hours",
+   "url": "https://www.getyourguide.com/jeju-province-l32347/jeju-western-and-southern-sightseeing-day-tour-t517264/",
+   "reasons": [
+    "Beaches, waterfalls and cliffs",
+    "Pickup available",
+    "Choose it if you have a third night on the island"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Where to stay on this route"
+  },
+  {
+   "t": "p",
+   "text": "Pick hotels by transport first and by looks second. With three or four moves in 10 days, a short walk to the station or bus stop is worth more than a nicer lobby. These are the areas I'd search."
+  },
+  {
+   "t": "compare",
+   "title": "Best area to stay in each city",
+   "items": [
+    {
+     "name": "Myeongdong, Seoul",
+     "label": "Days 1 to 4",
+     "best": true,
+     "search": "Myeongdong, Seoul",
+     "specs": {
+      "Transport": "Line 4, airport bus",
+      "Nights": "4 (Route B: 3)"
+     },
+     "pros": [
+      "Walk to Namsan and street food",
+      "Easy ride to the palaces"
+     ],
+     "cons": [
+      "Crowded in the evening"
+     ],
+     "button": "See Myeongdong hotels"
+    },
+    {
+     "name": "Hwangnidan-gil, Gyeongju",
+     "label": "Day 5",
+     "search": "Hwangnidan-gil, Gyeongju",
+     "specs": {
+      "Transport": "Near the bus terminals",
+      "Nights": "1"
+     },
+     "pros": [
+      "Walk to the tombs and the pond",
+      "Hanok guesthouses"
+     ],
+     "cons": [
+      "Few big hotels"
+     ],
+     "button": "See stays near Hwangnidan-gil"
+    },
+    {
+     "name": "Haeundae, Busan",
+     "label": "Days 6 to 8",
+     "search": "Haeundae Beach, Busan",
+     "specs": {
+      "Transport": "Line 2",
+      "Nights": "3 (Route B: 2)"
+     },
+     "pros": [
+      "Beach and Sky Capsule on foot",
+      "Hotels at every price"
+     ],
+     "cons": [
+      "Far from Busan Station"
+     ],
+     "button": "See Haeundae hotels"
+    },
+    {
+     "name": "Hongdae, Seoul",
+     "label": "Day 9",
+     "search": "Hongdae, Seoul",
+     "specs": {
+      "Transport": "Airport railroad, Line 2",
+      "Nights": "1"
+     },
+     "pros": [
+      "Direct train to the airport",
+      "Late dinners and shopping"
+     ],
+     "cons": [
+      "Noisy at weekends"
+     ],
+     "button": "See Hongdae hotels"
+    }
+   ]
+  },
+  {
+   "t": "compare",
+   "title": "Good alternatives",
+   "items": [
+    {
+     "name": "Insadong, Seoul",
+     "label": "Quieter first base",
+     "best": true,
+     "search": "Insadong, Seoul",
+     "specs": {
+      "Transport": "Lines 1, 3 and 5",
+      "Best for": "Palace fans"
+     },
+     "pros": [
+      "Walk to most of day 2"
+     ],
+     "cons": [
+      "Less nightlife"
+     ],
+     "button": "See Insadong hotels"
+    },
+    {
+     "name": "Busan Station",
+     "label": "Best for early trains",
+     "search": "Busan Station, Busan",
+     "specs": {
+      "Transport": "KTX, Line 1",
+      "Best for": "Day 8 and day 9"
+     },
+     "pros": [
+      "Close to the old harbor"
+     ],
+     "cons": [
+      "Far from the beaches"
+     ],
+     "button": "See Busan Station hotels"
+    },
+    {
+     "name": "Jeju City",
+     "label": "Route B, days 7 and 8",
+     "search": "Yeon-dong, Jeju",
+     "specs": {
+      "Transport": "10 to 15 minutes to the airport by taxi",
+      "Best for": "Day tours"
+     },
+     "pros": [
+      "Most tours pick up here"
+     ],
+     "cons": [
+      "Over an hour to the best sights"
+     ],
+     "button": "See Jeju City hotels"
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "Five hotels that fit the route"
+  },
+  {
+   "t": "hotel",
+   "badge": "Seoul: days 1 to 4",
+   "booking": "l7-myeongdong-by-lotte",
+   "price": "$$",
+   "rating": "8.8",
+   "highlight": "Station and airport bus outside",
+   "area": "By Myeongdong Station Exit 9",
+   "reasons": [
+    "Airport bus 6015 stops by the hotel, which is handy on day 1",
+    "50 meters from Myeongdong Station on Line 4",
+    "Rooftop bar, and a coin laundry for the night before you go south"
+   ],
+   "name": "L7 Myeongdong by Lotte",
+   "hcid": 1446347,
+   "lat": 37.56129,
+   "lng": 126.98696,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/537971601.jpg?k=1a36f49fc4c7392977ed12064aacb00a3c105ce9e253942430cef0067ad6d409",
+   "photo_alt": "A double room at L7 Myeongdong by Lotte",
+   "agoda": "l7-myeongdong-by-lotte"
+  },
+  {
+   "t": "p",
+   "text": "For the first four nights I'd book here. Namsan is behind the hotel, and dinner on day 1 is across the road."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests rate the location very highly and often mention friendly staff. Value for money scores lowest, and there is no kettle in the room, though coffee is free in the third-floor lounge."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you want everything outside the door."
+  },
+  {
+   "t": "hotel",
+   "badge": "Gyeongju: day 5",
+   "booking": "dorandoran-guesthouse",
+   "price": "$$",
+   "rating": "9.3",
+   "highlight": "Hanok style, near Cheomseongdae",
+   "area": "Next to Cheomseongdae",
+   "reasons": [
+    "Rated 9.3 across 2,000+ reviews; location 9.8 and staff 9.7",
+    "Family rooms with private bathrooms in a hanok-style guesthouse with a garden",
+    "Breakfast made by the hosts"
+   ],
+   "name": "Dorandoran Guesthouse",
+   "hcid": 2043443,
+   "lat": 35.8361,
+   "lng": 129.21911,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/269065983.jpg?k=a8b6702e3a21b2eee6796cad76eb0cd63b351fd9a077749cd37d30125acbe9ac",
+   "photo_alt": "The garden courtyard of Dorandoran Guesthouse hanok",
+   "agoda": "https://www.agoda.com/doran-doran-guesthouse/hotel/gyeongju-si-kr.html"
+  },
+  {
+   "t": "p",
+   "text": "One night in Gyeongju should feel different from Seoul, and this family-run, hanok-style guesthouse does. Cheomseongdae is a few minutes away on foot, so the evening at the pond is easy."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests love the hosts, the breakfast and the quiet rooms. The bathrooms have almost no counter space."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for a single night close to the sights."
+  },
+  {
+   "t": "hotel",
+   "badge": "Busan: days 6 to 8",
+   "booking": "l7-haeundae-busan",
+   "price": "$$",
+   "rating": "8.9",
+   "highlight": "Rooftop pool, 3,400+ reviews",
+   "area": "Haeundae, a short walk to the beach",
+   "reasons": [
+    "Rated 8.9 across 3,400+ reviews; location 9.6, cleanliness 9.3",
+    "Rooftop pool with ocean views, gym and a bar",
+    "Lockers for luggage before check-in and after check-out"
+   ],
+   "name": "L7 Haeundae by LOTTE",
+   "hcid": 11695013,
+   "lat": 35.1601,
+   "lng": 129.16009,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/574252874.jpg?k=6f7d12a8a142de31aeb1bb5fc7a054764ea9c4be928f7073899511da39ff8968",
+   "photo_alt": "The rooftop pool with ocean views at L7 Haeundae",
+   "agoda": "https://www.agoda.com/l7-haeundae-by-lotte/hotel/busan-kr.html"
+  },
+  {
+   "t": "p",
+   "text": "This is a modern hotel a short walk from the beach, and it's well placed for the coast on day 7. The luggage lockers help if you arrive before check-in."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests praise the clean rooms, the rooftop pool and the polite staff. Value for money is its lowest score, so compare prices for your dates."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you want a pool and a beach without paying beachfront prices."
+  },
+  {
+   "t": "hotel",
+   "badge": "Busan: for early trains",
+   "booking": "asti-busan",
+   "price": "$$",
+   "rating": "8.7",
+   "highlight": "1 min walk to Busan Station, harbor views",
+   "area": "Directly opposite Busan Station",
+   "reasons": [
+    "Rated 8.7 across 1,700+ reviews; location 9.5, cleanliness and comfort 9.0",
+    "Rooftop restaurant and bar with harbor views",
+    "Buffet breakfast, gym and a 24-hour front desk"
+   ],
+   "name": "ASTI Hotel Busan Station",
+   "hcid": 3670914,
+   "lat": 35.11632,
+   "lng": 129.04168,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/202495489.jpg?k=1dea687752587eb82c5080d49c94a8656ba27a729e439cf062e011cb63bc867b",
+   "photo_alt": "ASTI Hotel Busan Station at dusk, next to Busan Station",
+   "agoda": "https://www.agoda.com/asti-hotel-busan-station/hotel/busan-kr.html"
+  },
+  {
+   "t": "p",
+   "text": "Prefer markets to beaches? Stay opposite Busan Station. Day 8 is a few stops away on Line 1, and on day 9 you walk to your train."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests like the location, the large rooms and the harbor views. Complaints are mostly about the breakfast and the pillows."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you hate carrying suitcases on the subway."
+  },
+  {
+   "t": "hotel",
+   "badge": "Jeju: Route B",
+   "booking": "lotte-city-jeju",
+   "price": "$$",
+   "rating": "8.6",
+   "highlight": "Airport drop-off and tour pickups",
+   "area": "Yeon-dong, about 7 min from the airport by car",
+   "reasons": [
+    "Airport bus 600 stops about 5 min away on foot",
+    "The hotel offers a drop-off to the airport",
+    "Many day tours pick up here"
+   ],
+   "name": "LOTTE CITY HOTEL Jeju Airport",
+   "hcid": 894485,
+   "lat": 33.49062,
+   "lng": 126.48658,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/235842067.jpg?k=469c9462e039fff032ea8a523700d69a8bab67c79c763d66d10bec1bf11b7d5b",
+   "photo_alt": "A guest room with a balcony at LOTTE CITY HOTEL Jeju Airport",
+   "agoda": "https://www.agoda.com/lotte-city-hotel-jeju/hotel/jeju-island-kr.html"
+  },
+  {
+   "t": "p",
+   "text": "For two nights without a car, this is the practical base on Jeju. Airport bus 600 stops nearby and many day tours start here."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests score the location and the comfort highly, and the rooms are large for the price. The pool area costs extra."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you plan to see the island by day tour."
+  },
+  {
+   "t": "p",
+   "text": "For more choice, see our guides to <a href=\"/hotels-in-myeongdong/\">hotels in Myeongdong</a>, <a href=\"/where-to-stay-in-gyeongju/\">where to stay in Gyeongju</a> and <a href=\"/where-to-stay-in-busan/\">where to stay in Busan</a>."
+  },
+  {
+   "t": "map",
+   "name": "South Korea",
+   "lat": 36.3,
+   "lng": 127.9,
+   "zoom": 7
+  },
+  {
+   "t": "h2",
+   "text": "What to book first"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Two or more months ahead:</strong> flights and hotels with free cancellation. Prices jump in <a href=\"/cherry-blossom-korea/\">cherry blossom season</a> and in October.",
+    "<strong>Two months ahead:</strong> KTX tickets for day 5 and day 9. For February 2027, look at Korail's notices. Trains from February 5 to 9 have their own booking period, and Korail has put sales for trains from February 19 on hold.",
+    "<strong>A few weeks ahead:</strong> the DMZ tour, and the Jeju flights if you choose Route B.",
+    "<strong>As soon as sales open:</strong> the Secret Garden and the Sky Capsule.",
+    "<strong>No booking needed:</strong> the markets, Bukchon, the sights in Gyeongju and the Busan temple."
+   ]
+  },
+  {
+   "t": "faq",
+   "title": "10 days in South Korea FAQ",
+   "items": [
+    {
+     "q": "Is 10 days enough for South Korea?",
+     "a": "Yes. Ten days cover Seoul, Gyeongju and Busan at a comfortable pace, with a day trip to the DMZ. To add Jeju, drop the DMZ and one day in Busan, or stay about three days longer."
+    },
+    {
+     "q": "How should I split 10 days between Seoul and Busan?",
+     "a": "I'd spend five nights in Seoul, counting the last one, three in Busan and one in Gyeongju. Seoul has more to see and better day trips. Busan needs two full days, one for the coast and one for the old harbor."
+    },
+    {
+     "q": "Should I go to Jeju or Busan?",
+     "a": "Choose Busan if you like cities, food markets and easy trains. Choose Jeju if you want nature and don't mind a flight and a rental car or day tours. On a first 10-day trip, I'd pick Busan."
+    },
+    {
+     "q": "Is Gyeongju worth it, or is a day trip enough?",
+     "a": "It's worth one night. A day trip from Busan shows you the main sights, but you usually miss the evening, when Wolji Pond is lit up. If you can't spare the night, take a guided day tour from Busan."
+    },
+    {
+     "q": "Do I need a car for this itinerary?",
+     "a": "No, not for Seoul, Gyeongju and Busan. Trains, buses, subways and a few taxis are enough. A car is useful only on Jeju."
+    },
+    {
+     "q": "What is the best month for 10 days in South Korea?",
+     "a": "April and October are the most popular months, with mild weather and either blossoms or fall leaves. Hotels cost more then. Winter is cold and dry but quieter, and this route still works because most sights stay open."
+    },
+    {
+     "q": "Do Americans need a visa or K-ETA for 10 days in Korea?",
+     "a": "US tourists don't need a visa for a short trip, and the K-ETA is waived until December 31, 2027. You still have to fill in an arrival card. Rules can change, so check k-eta.go.kr before you fly."
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

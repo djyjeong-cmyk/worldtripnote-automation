@@ -497,6 +497,10 @@
    "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Ryokan</th><th>Check-in</th><th>Children</th><th>Free cancellation (Mar 9 or 13)</th></tr></thead><tbody><tr><td>TSUCHIYA</td><td>15:00 to 18:00</td><td>Not accepted</td><td>Until 7 days before</td></tr><tr><td>Morizuya</td><td>15:00 to 18:30</td><td>All ages</td><td>Until 2 days before</td></tr><tr><td>Koyado Enn</td><td>15:00 to 22:00</td><td>Over 13</td><td>Until 3 days before</td></tr><tr><td>Sensui</td><td>15:00 to 17:00</td><td>Over 13</td><td>Until 7 days before</td></tr><tr><td>Mikuniya</td><td>15:00 to 18:00</td><td>All ages</td><td>Until 5 days before</td></tr><tr><td>Kobayashiya</td><td>15:00 to 18:00</td><td>From age 10</td><td>Until 14 days before</td></tr><tr><td>Shogetsutei</td><td>15:00 to 18:00</td><td>All ages</td><td>Until 14 days before</td></tr></tbody></table></figure>"
   },
   {
+   "t": "p",
+   "text": "Building a Kansai trip around it? See <a href=\"/kyoto-ryokan-with-private-onsen/\">Kyoto ryokan with a private onsen</a> and <a href=\"/osaka-hotel-with-private-onsen/\">Osaka hotels with a private onsen</a>."
+  },
+  {
    "t": "faq",
    "title": "Kinosaki ryokan with private onsen: FAQ",
    "items": [

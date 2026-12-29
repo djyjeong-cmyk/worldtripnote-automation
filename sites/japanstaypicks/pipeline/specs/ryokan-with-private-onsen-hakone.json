@@ -1,18 +1,18 @@
 {
  "site": "japanstaypicks",
  "slug": "ryokan-with-private-onsen-hakone",
- "title": "16 Best Ryokan with Private Onsen in Hakone, by Area and Budget (2027)",
+ "title": "14 Best Ryokan with Private Onsen in Hakone (2027), Real Prices",
  "type": "hotel-list",
  "category": "stay",
  "destination": "hakone",
  "keyword": "ryokan with private onsen hakone",
- "checked": "2026-12-21",
+ "checked": "2026-12-30",
  "agoda_city": "hakone-jp",
- "excerpt": "The best ryokan with private onsen in Hakone: 16 top-rated ryokan with open-air baths in Gora, Kowakudani, Hakone-Yumoto and Lake Ashi, and which room to book.",
+ "excerpt": "14 Hakone ryokan with a private onsen in the room, with real prices for two, the exact room to book, and two where the bath is not hot spring water.",
  "summary": [
-  "Gora Onsen Setsugetsuka Bettei Suiun (9.5, adults only) is the best ryokan with a private onsen in Hakone.",
-  "Gen Hakone Gora and Hakone Gora KARAKU are the best luxury picks; Mizunoto and Hakone Setsugetsuka are the best value.",
-  "Gora is the best area for a first visit; at many ryokan only rooms named \"with Open-Air Bath\" have their own onsen."
+  "Best overall: Gora Onsen Setsugetsuka Bettei Suiun (9.5, adults only), with a hot spring bath in every room.",
+  "Best value: Aura Tachibana, from $383 for two with dinner and breakfast; book the adults-only Luxury Tower.",
+  "“Open-air bath” does not always mean onsen: at Hakone Setsugetsuka and Hanaori the bath in your room is not hot spring water."
  ],
  "cta": {
   "label": "Compare ryokan in Hakone",
@@ -28,17 +28,17 @@
  "blocks": [
   {
    "t": "p",
-   "text": "<strong>The best ryokan with a private onsen in Hakone for most couples is Gora Onsen Setsugetsuka Bettei Suiun, an adults-only ryokan in Gora where every room has its own open-air bath and guests rate it 9.5.</strong> For a splurge, Gen Hakone Gora and Hakone Gora KARAKU have balcony baths with mountain views in every suite, while Hakone Kowakudani Onsen Mizunoto and Hakone Setsugetsuka are the best value rooms with a private open-air bath."
+   "text": "<strong>The best ryokan with a private onsen in Hakone for most couples is Gora Onsen Setsugetsuka Bettei Suiun, an adults-only ryokan in Gora where every room has its own open-air hot spring bath and guests rate it 9.5.</strong> For a splurge, Gen Hakone Gora and Hakone Gora KARAKU have hot spring baths on the balcony. The best value is Aura Tachibana in Hakone-Yumoto, where a room with its own hot spring bath was $383 for two with dinner and breakfast."
   },
   {
    "t": "p",
-   "text": "A room with its own hot spring bath, often called a <em>rotenburo</em> when it is outdoors, lets you soak whenever you like, together, without sharing a public bath. It is the most popular way to stay in Hakone, so rooms book out early. Below are the 16 best ryokan with private onsen baths in Hakone, all rated 8.6 or higher by guests, grouped by area, with the room type to book where only some rooms have a bath."
+   "text": "One thing most lists skip: an “open-air bath” in the room is not always an onsen. At two popular Hakone ryokan the bath on your balcony is not hot spring water, and at two others it depends on the room you book. Below are 14 ryokan with a private onsen, all rated 8.7 or higher, with the room name to look for and real prices, plus two cheaper ones where the private bath is not hot spring water."
   },
   {
    "t": "tip",
    "type": "info",
    "title": "How we chose",
-   "text": "Method note."
+   "text": "Method note. Every place here is rated 8 or higher by guests, with plenty of reviews. No place can pay to be listed. Prices change daily, so the links open live rates."
   },
   {
    "t": "picks",
@@ -62,7 +62,7 @@
     {
      "icon": "💰",
      "label": "Best value",
-     "hotel": "Hakone Kowakudani Onsen Mizunoto"
+     "hotel": "Aura Tachibana"
     },
     {
      "icon": "👨‍👩‍👧",
@@ -75,14 +75,9 @@
      "hotel": "Kinnotake Tonosawa"
     },
     {
-     "icon": "⛵",
-     "label": "Best on Lake Ashi",
-     "hotel": "Hakone Ashinoko Hanaori"
-    },
-    {
      "icon": "🪙",
-     "label": "Best on a budget",
-     "hotel": "Hakone Setsugetsuka"
+     "label": "Lower price",
+     "hotel": "Sengokuhara Shinanoki Ichinoyu"
     }
    ]
   },
@@ -96,6 +91,18 @@
   },
   {
    "t": "hotel-table"
+  },
+  {
+   "t": "h2",
+   "text": "Is the bath in your room really hot spring water?"
+  },
+  {
+   "t": "p",
+   "text": "We checked each ryokan's own site or Japanese booking pages, then looked up the cheapest room with its own bath on three dates."
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table\"><table><thead><tr><th>Ryokan</th><th>Is the bath in the room hot spring water?</th><th>Tue, Mar 9</th><th>Sat, Mar 13</th><th>Tue, May 18</th></tr></thead><tbody><tr><td>Sengokuhara Shinanoki Ichinoyu</td><td>Annex rooms: yes (Tonosawa spring). Other rooms: ask</td><td>$278</td><td>—</td><td>—</td></tr><tr><td>Aura Tachibana</td><td>Yes, in the adults-only Luxury Tower</td><td>$383</td><td>$425</td><td>$396</td></tr><tr><td>Tensui Saryo</td><td>Yes, in the adults-only annex; ask about other rooms</td><td>$535</td><td>$642</td><td>$535</td></tr><tr><td>Hakone Kowakudani Onsen Mizunoto</td><td>Only rooms named “Hot Spring Open-Air Bath”</td><td>$536</td><td>—</td><td>$525</td></tr><tr><td>Hakone Kyuan</td><td>Yes, according to its listing</td><td>$553</td><td>$651</td><td>$542</td></tr><tr><td>Yoshiike Ryokan</td><td>Yes, in rooms named “Onsen”, “Hot Spring Bath” or “Private open-Air Bath”</td><td>$615</td><td>$716</td><td>$615</td></tr><tr><td>Gora Onsen Setsugetsuka Bettei Suiun</td><td>Yes, every room</td><td>$541*</td><td>$649</td><td>$624</td></tr><tr><td>Hakone Kowakien Tenyu</td><td>Yes, every room (its own spring)</td><td>$673</td><td>$567</td><td>$707</td></tr><tr><td>Kakumeikan Matsuzakaya Honten</td><td>Yes, in rooms with an open-air bath</td><td>$738</td><td>$859</td><td>$948</td></tr><tr><td>Gyokutei</td><td>Not confirmed: ask before booking</td><td>—</td><td>$572</td><td>$587</td></tr><tr><td>Hakone Gora KARAKU</td><td>Yes, every room</td><td>$924</td><td>$859</td><td>$1,245</td></tr><tr><td>Kinnotake Tonosawa</td><td>Yes, every room</td><td>$1,052</td><td>$1,041</td><td>$796</td></tr><tr><td>Gen Hakone Gora</td><td>Yes, every room</td><td>$1,206</td><td>$1,357</td><td>$905</td></tr><tr><td>Gora Kansuiro</td><td>Yes, in rooms named “with Hot Spring Bath”</td><td>—</td><td>—</td><td>—</td></tr><tr><td>Hakone Ashinoko Hanaori</td><td><strong>No</strong> (public baths are hot spring)</td><td>$257</td><td>$440</td><td>$460</td></tr><tr><td>Hakone Setsugetsuka</td><td><strong>No</strong>, heated water (public baths are hot spring)</td><td>$365</td><td>$400</td><td>$387</td></tr></tbody></table><figcaption class=\"wp-element-caption\">Booking.com, checked December 30, 2026: one night for two adults with dinner and breakfast, taxes included, in the cheapest room with its own bath. A dash means none was on sale. * Breakfast only.</figcaption></figure>"
   },
   {
    "t": "map",
@@ -141,15 +148,15 @@
     },
     {
      "name": "Kowakudani and Ashinoyu",
-     "label": "Best for value and quiet",
+     "label": "Best for quiet",
      "search": "Kowakudani, Hakone",
      "specs": {
       "Vibe": "Quiet hillside between Miyanoshita and Lake Ashi",
-      "Ryokan": "Good-value modern ryokan",
+      "Ryokan": "Mostly modern ryokan",
       "From Tokyo": "About 2 hours by train and bus"
      },
      "pros": [
-      "Good value for a room with an open-air bath",
+      "Quieter than Gora",
       "Near Yunessun and the Open-Air Museum"
      ],
      "cons": [
@@ -356,7 +363,7 @@
   },
   {
    "t": "p",
-   "text": "Gora Kansuiro is a traditional ryokan set in a garden with streams, a short walk from Gora Station. It is the classic Japanese experience, with kaiseki dinners and some of the best service in Hakone. Only the villa and some rooms have a private hot spring bath, so book a room listed \"with Hot Spring Bath\"."
+   "text": "Gora Kansuiro is a traditional ryokan set in a garden with streams, a short walk from Gora Station. It is the classic Japanese experience, with kaiseki dinners and some of the best service in Hakone. Only the villa and some rooms have a private hot spring bath, so book a room listed \"with Hot Spring Bath\". We found no rooms on Booking.com on any of the six dates we tried from February to June 2027, so look early."
   },
   {
    "t": "p",
@@ -376,7 +383,7 @@
    "area": "Gora, next to Gora Station",
    "reasons": [
     "Rated 8.8 across 850+ reviews",
-    "Rooms with a private open-air bath (book that room type)",
+    "Hot spring bath in the adults-only Annex rooms",
     "Free foot-bath bar and free reservable private baths"
    ],
    "name": "Tensui Saryo",
@@ -393,52 +400,15 @@
   },
   {
    "t": "p",
-   "text": "Tensui Saryo is right next to Gora Station, so you can walk from the train with your luggage. Book a \"Japanese Style Room with Open-Air Bath\" to get your own outdoor bath; all guests can also use free private baths you reserve, plus a foot-bath bar. Kaiseki dinners are well reviewed."
+   "text": "Tensui Saryo is right next to Gora Station, so you can walk from the train with your luggage. For a real onsen in your room, book the adults-only Annex: the ryokan says those baths use Kiga Onsen water. The main building also has a double with a hot spring bath. For the standard \"Japanese Style Room with Open-Air Bath\", the ryokan's site does not say the water is hot spring, so ask first. All guests can reserve a free private bath and use the foot-bath bar."
   },
   {
    "t": "p",
-   "text": "<strong>The good and the not-so-good:</strong> Guests like the location, the food and the extra private baths. Wi-Fi is weak (7.1), and value scores 8.2, since the rooms with an open-air bath cost quite a bit more than the base rooms."
+   "text": "<strong>The good and the not-so-good:</strong> Guests like the location, the food and the extra private baths. Wi-Fi is weak (7.1), and value scores 8.2. An Annex room with its own bath was $535 for two with two meals on a Tuesday, against $362 for the simplest room without one."
   },
   {
    "t": "take",
    "text": "the most convenient ryokan with private baths in Gora."
-  },
-  {
-   "t": "hotel",
-   "badge": "Best on a budget",
-   "booking": "hakone-setsugetsuka",
-   "price": "$$",
-   "rating": "8.6",
-   "highlight": "Lowest price for an open-air bath",
-   "area": "Gora, 1 min walk to Gora Station",
-   "reasons": [
-    "Rated 8.6 across 1,100+ reviews",
-    "Compact doubles with a private open-air bath",
-    "Two restaurants and a sauna"
-   ],
-   "name": "Hakone Setsugetsuka",
-   "hcid": 1688365,
-   "lat": 35.24954,
-   "lng": 139.04758,
-   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/570644444.jpg?k=51f2ae39984b9ca49f31b00f2f4fa6e975105fdf9eaa294545459a32f3f71075",
-   "photo_alt": "A double room with a private open-air bath at Hakone Setsugetsuka",
-   "gallery": [
-    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/823993271.jpg?k=ab2239da5794dce373f29eab9df30b4ea98f4a871f1e6c652f70ca69d2b5ea50",
-    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/947838100.jpg?k=77b5e7c5eced72dd9f5ebb6fc6f7a424464c638d7f852edeb066013792bb00b3",
-    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/939358231.jpg?k=8383a65d8387478e2c4b72493d45ab539d63eb6e8d8d5e643b09ac5ae2c2c6f0"
-   ]
-  },
-  {
-   "t": "p",
-   "text": "Hakone Setsugetsuka is a large modern ryokan a minute from Gora Station, and its small doubles with a private open-air bath are the cheapest way to get your own hot spring bath in Gora. The rooms are compact, about 19 m², but you still get the bath, two restaurants and a sauna."
-  },
-  {
-   "t": "p",
-   "text": "<strong>The good and the not-so-good:</strong> Guests like the location and the price, and it is the best value in Gora. Value for money scores 8.0, the lowest in this guide, and the cheapest rooms are small."
-  },
-  {
-   "t": "take",
-   "text": "the best budget ryokan with a private open-air bath in Hakone."
   },
   {
    "t": "map",
@@ -461,20 +431,20 @@
   },
   {
    "t": "p",
-   "text": "Kowakudani and Kowakien sit on the hillside between Miyanoshita and Lake Ashi, with Ashinoyu further up the road. It is quieter than Gora, and the ryokan here are often better value for a room with its own open-air bath. Buses and hotel shuttles connect to the train and Lake Ashi."
+   "text": "Kowakudani and Kowakien sit on the hillside between Miyanoshita and Lake Ashi, with Ashinoyu further up the road. It is quieter than Gora, and the Hakone Open-Air Museum is close. Buses and hotel shuttles connect to the train and Lake Ashi."
   },
   {
    "t": "hotel",
-   "badge": "Best value",
+   "badge": "Near the Open-Air Museum",
    "booking": "hakone-kowakudani-onsen-mizunoto",
    "price": "$$$",
    "rating": "9.1",
-   "highlight": "Best value, 38 m² rooms with open-air bath",
+   "highlight": "Book the “Hot Spring Open-Air Bath” room",
    "area": "Kowakudani, 11 min walk to the Open-Air Museum",
    "reasons": [
     "Rated 9.1 across 1,000+ reviews",
-    "Every room is about 38 m² with a private open-air hot spring bath",
-    "Sauna, free shuttle and room service"
+    "Hot spring bath only in rooms with “Hot Spring” in the name",
+    "Sauna, free shuttle and private garden baths"
    ],
    "name": "Hakone Kowakudani Onsen Mizunoto",
    "hcid": 1548305,
@@ -490,15 +460,15 @@
   },
   {
    "t": "p",
-   "text": "Hakone Kowakudani Onsen Mizunoto has just one kind of room: a spacious Japanese-Western room of about 38 m² with its own open-air hot spring bath. That makes it one of the best-value ways to get a private onsen in Hakone. There is a sauna and a free shuttle, and the Hakone Open-Air Museum is about 11 minutes on foot."
+   "text": "Hakone Kowakudani Onsen Mizunoto sells three kinds of room, and the names look almost the same. Only the rooms called \"with Hot Spring Open-Air Bath\" have onsen water in the private bath. The rooms called just \"with Open-Air Bath\" do not: the ryokan says so on its own site. Others have no bath in the room at all. The Hakone Open-Air Museum is about 11 minutes on foot, and there are private hot spring baths in the garden."
   },
   {
    "t": "p",
-   "text": "<strong>The good and the not-so-good:</strong> Guests praise the room size, the bath and the price. Some found dinner slow and long, and the restaurant hard to find; taxis need to be booked yourself."
+   "text": "<strong>The good and the not-so-good:</strong> Guests praise the room size, the bath and the price. On our March Tuesday the hot spring room cost only $26 more than the one with plain water, so it is worth paying for. Some found dinner slow and long, and taxis need to be booked yourself."
   },
   {
    "t": "take",
-   "text": "the best-value ryokan with a private open-air onsen in Hakone."
+   "text": "worth it if you book the room with \"Hot Spring\" in its name."
   },
   {
    "t": "hotel",
@@ -564,7 +534,7 @@
   },
   {
    "t": "p",
-   "text": "Hakone Kyuan is a ryokan near Yunessun and the Hakone Museum of Art, renovated in 2017, where every room has its own hot spring bath. Staff score 9.7, and a free shuttle runs to nearby stations."
+   "text": "Hakone Kyuan is a ryokan near Yunessun and the Hakone Museum of Art, renovated in 2017. Its listing says every private bathroom has a hot spring bath; the ryokan's own site only names the source for its Kuzuryu room, so ask if this matters to you. Staff score 9.7, and a free shuttle runs to nearby stations."
   },
   {
    "t": "p",
@@ -681,7 +651,7 @@
    "area": "Yumoto, 8 min walk from Hakone-Yumoto Station",
    "reasons": [
     "Rated 9.3 across 390+ reviews; staff 9.8",
-    "Private indoor hot spring bath in each room",
+    "Private indoor bath in the room",
     "Kaiseki dinner served in your room"
    ],
    "name": "Gyokutei",
@@ -698,7 +668,7 @@
   },
   {
    "t": "p",
-   "text": "Gyokutei is a small hilltop ryokan about 8 minutes on foot from Hakone-Yumoto Station, with tatami rooms, futons and kaiseki dinners served in your room. The private hot spring baths are indoors, not open-air, which keeps them warm in winter."
+   "text": "Gyokutei is a small hilltop ryokan about 8 minutes on foot from Hakone-Yumoto Station, with tatami rooms, futons and kaiseki dinners served in your room. The baths in the rooms are indoors, not open-air. We could not confirm that they are filled with hot spring water in every room, so ask before you book if that is the point of your trip."
   },
   {
    "t": "p",
@@ -706,19 +676,19 @@
   },
   {
    "t": "take",
-   "text": "the best traditional ryokan in Hakone-Yumoto, if an indoor private bath is fine."
+   "text": "the best traditional ryokan in Hakone-Yumoto, if you care more about service than an open-air bath."
   },
   {
    "t": "hotel",
-   "badge": "Good value in Yumoto",
+   "badge": "Best value",
    "booking": "aura-tachibana",
    "price": "$$$",
    "rating": "8.9",
-   "highlight": "Adults-only Luxury Tower with open-air baths",
+   "highlight": "Adults-only Luxury Tower with hot spring baths",
    "area": "Yumoto, by the Hayakawa River",
    "reasons": [
     "Rated 8.9 across 1,000+ reviews; staff 9.6",
-    "Luxury Tower rooms have an open-air bath",
+    "Luxury Tower rooms have an open-air hot spring bath",
     "Two Japanese restaurants, sauna and shuttle"
    ],
    "name": "Aura Tachibana",
@@ -735,7 +705,7 @@
   },
   {
    "t": "p",
-   "text": "Aura Tachibana is a riverside ryokan in Hakone-Yumoto. Book the adults-only Luxury Tower to get an open-air bath in your room; the Standard Tower rooms do not have one. There are two Japanese restaurants and a sauna."
+   "text": "Aura Tachibana is a riverside ryokan in Hakone-Yumoto. Book the adults-only Luxury Tower to get an open-air hot spring bath in your room; the Standard Tower rooms do not have one. It was the lowest price we found for a room where the ryokan itself says the private bath is natural hot spring: $383 on a Tuesday in March and $425 on the Saturday, with dinner and breakfast for two. There are two Japanese restaurants and a sauna."
   },
   {
    "t": "p",
@@ -743,7 +713,7 @@
   },
   {
    "t": "take",
-   "text": "a good-value private open-air bath in Hakone-Yumoto."
+   "text": "the best-value private onsen in Hakone."
   },
   {
    "t": "hotel",
@@ -772,7 +742,7 @@
   },
   {
    "t": "p",
-   "text": "Yoshiike Ryokan is known for its huge Japanese garden with a pond, a 7-minute walk from Hakone-Yumoto Station. Only some rooms have a private hot spring bath, such as the Japanese-Modern Twin with Hot Spring Bath (adults only), so check the room name before you book."
+   "text": "Yoshiike Ryokan is known for its huge Japanese garden with a pond, a 7-minute walk from Hakone-Yumoto Station, and it has six hot spring sources of its own. Only some rooms have a private hot spring bath, such as the \"Hollywood twin room with Private Onsen\" (adults only) and the \"Family Suite with Hot Spring Bath\", so check the room name before you book."
   },
   {
    "t": "p",
@@ -799,52 +769,15 @@
   },
   {
    "t": "h2",
-   "text": "Best ryokan with private onsen at Lake Ashi and Sengokuhara"
+   "text": "Best ryokan with private onsen in Sengokuhara"
   },
   {
    "t": "p",
-   "text": "Lake Ashi is the end of the Hakone loop, with pirate ships crossing to Hakone-machi and Moto-Hakone and, on clear days, views of Mount Fuji. Sengokuhara, to the north, is a highland area of grass plains and museums."
+   "text": "Lake Ashi is the end of the Hakone loop, with pirate ships crossing to Hakone-machi and Moto-Hakone and, on clear days, views of Mount Fuji. Sengokuhara, to the north, is a highland area of grass plains and museums. On the lake itself, the best-known ryokan is Hanaori, but its private baths are not hot spring water (see below)."
   },
   {
    "t": "hotel",
-   "badge": "Best on Lake Ashi",
-   "booking": "hakone-ashinoko-hanaori",
-   "price": "$$$",
-   "rating": "9.1",
-   "highlight": "Lakefront, 2 min to the ropeway",
-   "area": "Togendai, 2 min walk to the ropeway and pirate ship",
-   "reasons": [
-    "Rated 9.1 across 3,300+ reviews",
-    "Rooms with an open-air bath (book that room type)",
-    "Lake-view terrace, buffet dinner and sauna"
-   ],
-   "name": "Hakone Ashinoko Hanaori",
-   "hcid": 2208426,
-   "lat": 35.23776,
-   "lng": 138.99751,
-   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/137124613.jpg?k=9d84a31cdede5ba041d6790e4660a676a8dbe9f36b5aac8a307b4561da72e84c",
-   "photo_alt": "Hakone Ashinoko Hanaori on the shore of Lake Ashi at Togendai",
-   "gallery": [
-    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/111921968.jpg?k=99eab3d63079e901592c53b62c67155042f2097ff4bc6e14ab433f42d860efc4",
-    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/111923771.jpg?k=31e9c5701124a721fdf499f1afb277be6c6e474409eff463a06e3c9773773c4c",
-    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/211153479.jpg?k=c8de3fe5290069b1d2146a5ce8c3cc843d2731ebcc43d902a1fff2d186b122c6"
-   ]
-  },
-  {
-   "t": "p",
-   "text": "Hakone Ashinoko Hanaori stands on the shore of Lake Ashi at Togendai, two minutes on foot from the ropeway and the pirate ship pier, which makes it the easiest stay for the classic loop. Several room types come \"with Open-Air Bath\", from casual twins to deluxe rooms; others do not, so pick one of those."
-  },
-  {
-   "t": "p",
-   "text": "<strong>The good and the not-so-good:</strong> It is the most-reviewed ryokan in this guide, and guests praise the buffet and the lake views. English is limited, the buildings can be confusing, and check-out is at 10am."
-  },
-  {
-   "t": "take",
-   "text": "the best ryokan with a private onsen on Lake Ashi."
-  },
-  {
-   "t": "hotel",
-   "badge": "Quiet escape",
+   "badge": "Lower price",
    "booking": "sengokuhara-shinanoki-ichinoyu",
    "price": "$$$",
    "rating": "8.7",
@@ -853,7 +786,7 @@
    "reasons": [
     "Rated 8.7 across 1,200+ reviews",
     "Nearly all room types have an open-air bath and a free drink",
-    "Dinner praised; quiet highland setting"
+    "Annex baths use Tonosawa hot spring water"
    ],
    "name": "Sengokuhara Shinanoki Ichinoyu",
    "hcid": 1111685,
@@ -869,7 +802,7 @@
   },
   {
    "t": "p",
-   "text": "Sengokuhara Shinanoki Ichinoyu is a quiet ryokan in Sengokuhara, two minutes from the Venetian Glass Museum, where nearly every room type has its own open-air bath and a free drink. Dinner is well reviewed and prices are fair."
+   "text": "Sengokuhara Shinanoki Ichinoyu is a quiet ryokan in Sengokuhara, two minutes from the Venetian Glass Museum, where nearly every room type has its own open-air bath and a free drink. It was the cheapest ryokan here with an open-air bath and two meals after Hanaori: $278 for two on a March Tuesday. The Annex rooms use Tonosawa hot spring water, according to its Rakuten Travel page. For the main building, ask before you book."
   },
   {
    "t": "p",
@@ -877,7 +810,89 @@
   },
   {
    "t": "take",
-   "text": "a good-value, quiet private onsen in Sengokuhara."
+   "text": "a quiet, cheaper choice in Sengokuhara; book the Annex for hot spring water."
+  },
+  {
+   "t": "h2",
+   "text": "Two cheaper ryokan where the private bath is not onsen"
+  },
+  {
+   "t": "p",
+   "text": "Both are good places to stay, and both have real hot spring water in their public baths. But their own websites say the private baths in the rooms are not hot spring, so do not pay extra expecting an onsen in your room."
+  },
+  {
+   "t": "hotel",
+   "badge": "Not hot spring in the room",
+   "booking": "hakone-ashinoko-hanaori",
+   "price": "$$$",
+   "rating": "9.1",
+   "highlight": "Lakefront; private bath is not onsen",
+   "area": "Togendai, 2 min walk to the ropeway and pirate ship",
+   "reasons": [
+    "Rated 9.1 across 3,300+ reviews",
+    "Some rooms have an open-air bath (not hot spring water)",
+    "Lake-view terrace, buffet dinner, hot spring public baths"
+   ],
+   "name": "Hakone Ashinoko Hanaori",
+   "hcid": 2208426,
+   "lat": 35.23776,
+   "lng": 138.99751,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/137124613.jpg?k=9d84a31cdede5ba041d6790e4660a676a8dbe9f36b5aac8a307b4561da72e84c",
+   "photo_alt": "Hakone Ashinoko Hanaori on the shore of Lake Ashi at Togendai",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/111921968.jpg?k=99eab3d63079e901592c53b62c67155042f2097ff4bc6e14ab433f42d860efc4",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/111923771.jpg?k=31e9c5701124a721fdf499f1afb277be6c6e474409eff463a06e3c9773773c4c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/211153479.jpg?k=c8de3fe5290069b1d2146a5ce8c3cc843d2731ebcc43d902a1fff2d186b122c6"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Hakone Ashinoko Hanaori stands on the shore of Lake Ashi at Togendai, two minutes on foot from the ropeway and the pirate ship pier, which makes it the easiest stay for the classic loop. Several room types come \"with Open-Air Bath\", but the hotel states that the baths in its guest rooms are not hot spring. The large public baths are."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> It is the most-reviewed ryokan in this guide, and guests praise the buffet and the lake views. It was also the cheapest on our March Tuesday, at $257 for two with two meals, but $440 on the Saturday. English is limited, and check-out is at 10am."
+  },
+  {
+   "t": "take",
+   "text": "the best base on Lake Ashi, but not for an onsen in your room."
+  },
+  {
+   "t": "hotel",
+   "badge": "Not hot spring in the room",
+   "booking": "hakone-setsugetsuka",
+   "price": "$$$",
+   "rating": "8.6",
+   "highlight": "Private bath is heated water, not onsen",
+   "area": "Gora, 1 min walk to Gora Station",
+   "reasons": [
+    "Rated 8.6 across 1,100+ reviews",
+    "Compact doubles with an open-air bath (heated water)",
+    "Hot spring public baths, two restaurants and a sauna"
+   ],
+   "name": "Hakone Setsugetsuka",
+   "hcid": 1688365,
+   "lat": 35.24954,
+   "lng": 139.04758,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/570644444.jpg?k=51f2ae39984b9ca49f31b00f2f4fa6e975105fdf9eaa294545459a32f3f71075",
+   "photo_alt": "A double room with a private open-air bath at Hakone Setsugetsuka",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/823993271.jpg?k=ab2239da5794dce373f29eab9df30b4ea98f4a871f1e6c652f70ca69d2b5ea50",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/947838100.jpg?k=77b5e7c5eced72dd9f5ebb6fc6f7a424464c638d7f852edeb066013792bb00b3",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/939358231.jpg?k=8383a65d8387478e2c4b72493d45ab539d63eb6e8d8d5e643b09ac5ae2c2c6f0"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Hakone Setsugetsuka is a large modern ryokan a minute from Gora Station. The small doubles have an open-air bath on the balcony, but the ryokan lists it as heated water, not hot spring. The public baths downstairs are the real onsen, with free-flowing water. The rooms are compact, about 19 m², and there are two restaurants and a sauna."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests like the location and the price: the cheapest room with a private bath was $365 for two with two meals. Value for money scores 8.0, and the cheapest rooms are small with no view."
+  },
+  {
+   "t": "take",
+   "text": "a private bath in Gora for less, as long as you do not need onsen water in it."
   },
   {
    "t": "h2",
@@ -887,11 +902,11 @@
    "t": "ul",
    "items": [
     "<strong>Couples and honeymoons:</strong> Gora Onsen Setsugetsuka Bettei Suiun, Kinnotake Tonosawa (both adults only) or Gen Hakone Gora.",
-    "<strong>Best value:</strong> Hakone Kowakudani Onsen Mizunoto or Hakone Setsugetsuka.",
+    "<strong>Best value:</strong> Aura Tachibana (Luxury Tower), or Sengokuhara Shinanoki Ichinoyu (Annex).",
     "<strong>Families with kids:</strong> Hakone Kowakien Tenyu, with buffet meals and a bath in every room.",
     "<strong>One night from Tokyo:</strong> Kinnotake Tonosawa, Gyokutei or Yoshiike Ryokan near Hakone-Yumoto.",
     "<strong>Traditional experience:</strong> Gora Kansuiro, Gyokutei or Kakumeikan Matsuzakaya Honten.",
-    "<strong>Lake Ashi and Mount Fuji:</strong> Hakone Ashinoko Hanaori at Togendai.",
+    "<strong>Lake Ashi:</strong> Hakone Ashinoko Hanaori at Togendai, if you are happy with onsen in the public baths only.",
     "<strong>Vegetarians:</strong> Kakumeikan Matsuzakaya Honten; ask any ryokan in advance."
    ]
   },
@@ -901,11 +916,11 @@
   },
   {
    "t": "p",
-   "text": "<strong>Check the room name.</strong> At many ryokan only some rooms have a private bath. Look for \"with Open-Air Bath\", \"with Hot Spring Bath\" or \"rotenburo\" in the room name. \"Private bathroom\" alone usually means a regular shower and tub, not an onsen."
+   "text": "<strong>Look for “hot spring” in the room name, not just “open-air bath”.</strong> “With Hot Spring Open-Air Bath”, “with Hot Spring Bath” or “Private Onsen” means onsen water. “With Open-Air Bath” only tells you the tub is outside. In Japanese, 温泉露天風呂 is a hot spring bath, and わかし湯 or 温泉ではございません means heated water. “Private bathroom” usually means a regular shower and tub."
   },
   {
    "t": "p",
-   "text": "<strong>Open-air or indoor?</strong> An open-air bath on a balcony or terrace gives you the view and fresh air; an indoor hot spring bath stays warmer in winter. Both use hot spring water when the listing says \"hot spring\"."
+   "text": "<strong>Does it matter?</strong> If you want privacy and a view, a heated-water bath is still lovely, and you can use the ryokan's public hot spring baths as well. If you want to soak in real onsen water in your own room, or cannot use the public baths because of a tattoo, pay for the hot spring room."
   },
   {
    "t": "p",
@@ -1002,7 +1017,7 @@
    "t": "tip",
    "type": "tip",
    "title": "Pick a weekday",
-   "text": "The same room with a private open-air bath can cost far more on a Saturday than on a Tuesday. If your dates are flexible, a weekday night in Hakone gets you a better room for the same budget."
+   "text": "At Hanaori the same kind of room was $257 on a Tuesday in March and $440 that Saturday. The gap is smaller at the luxury ryokan, and at a few there was none, so check both if your dates are flexible."
   },
   {
    "t": "p",
@@ -1014,15 +1029,19 @@
    "items": [
     {
      "q": "What is the best ryokan with a private onsen in Hakone?",
-     "a": "Gora Onsen Setsugetsuka Bettei Suiun, rated 9.5 and adults only, is our top pick; every room has an open-air bath. Gen Hakone Gora is the best luxury choice, and Hakone Kowakudani Onsen Mizunoto is the best value."
+     "a": "Gora Onsen Setsugetsuka Bettei Suiun, rated 9.5 and adults only, is our top pick; every room has an open-air bath. Gen Hakone Gora is the best luxury choice, and Aura Tachibana is the best value."
     },
     {
      "q": "Which area of Hakone is best for a ryokan stay?",
      "a": "Gora is best for most first-time visitors, because it is halfway along the Hakone loop and has the most rooms with private open-air baths. Hakone-Yumoto is best for a short trip from Tokyo."
     },
     {
+     "q": "Is every private open-air bath in Hakone an onsen?",
+     "a": "No. At Hakone Setsugetsuka and Hakone Ashinoko Hanaori, the hotels say the baths in the rooms are not hot spring water. At Mizunoto it depends on the room: only rooms named “with Hot Spring Open-Air Bath” have onsen water."
+    },
+    {
      "q": "How much does a ryokan with a private onsen in Hakone cost?",
-     "a": "Expect roughly $200 to $400 a night for two in a good-value room with an open-air bath, usually including dinner and breakfast, and $500 to over $1,000 at the top ryokan. Weekdays are much cheaper than Saturdays."
+     "a": "On three dates in spring 2027, the cheapest room with its own hot spring bath was about $383 to $540 for two at the better-value ryokan, with dinner and breakfast, and $620 to $1,360 at the top ones. Saturdays are often dearer than weekdays, but not everywhere."
     },
     {
      "q": "Can I use a private onsen with tattoos?",

@@ -1,18 +1,18 @@
 {
  "site": "japanstaypicks",
  "slug": "ryokan-with-private-onsen-hakone-zh-tw",
- "title": "箱根附私人露天溫泉旅館推薦16間｜強羅、湯本、蘆之湖分區比較【2027】",
+ "title": "箱根附私人溫泉旅館推薦14間｜兩人實際房價、哪間房是真溫泉【2027】",
  "type": "hotel-list",
  "category": "stay",
  "destination": "hakone",
  "keyword": "箱根 溫泉旅館 私人湯屋",
- "checked": "2026-12-21",
+ "checked": "2026-12-30",
  "agoda_city": "hakone-jp",
- "excerpt": "箱根房間附私人露天溫泉的旅館怎麼選？精選強羅、小涌谷、箱根湯本、蘆之湖16間評分8.6以上的溫泉旅館，並告訴你該訂哪一種房型。",
+ "excerpt": "箱根房間附私人溫泉的旅館14間：整理兩人實際房價和該訂的房型名稱，也告訴你哪兩間熱門旅館的房內露天浴池其實不是溫泉。",
  "summary": [
-  "強羅溫泉 雪月花別邸 翠雲（評分9.5，限成人）是箱根附私人溫泉的旅館第一名。",
-  "頂級首選是玄 箱根強羅（Gen Hakone Gora）和箱根強羅 佳ら久（KARAKU）；高CP值選箱根小涌谷溫泉 水之音（Mizunoto）和箱根 雪月花（Setsugetsuka）。",
-  "第一次去箱根最推薦住強羅；很多旅館只有房型名稱寫「附露天浴池」的房間才有私人溫泉。"
+  "綜合第一名：強羅溫泉 雪月花別邸 翠雲（評分9.5，限成人），每間房都有私人溫泉。",
+  "CP值最高：Aura Tachibana，兩人含晚餐和早餐US$383起，要訂限成人的Luxury Tower。",
+  "「露天浴池」不一定是溫泉：箱根 雪月花和Hanaori的房內浴池都不是溫泉水。"
  ],
  "cta": {
   "label": "比較箱根溫泉旅館",
@@ -28,17 +28,17 @@
  "blocks": [
   {
    "t": "p",
-   "text": "<strong>想在箱根住附私人溫泉的旅館，多數情侶最推薦強羅的強羅溫泉 雪月花別邸 翠雲：限成人入住，每間房都有自己的露天浴池，住客評分高達9.5。</strong>想犒賞自己，可以選每間套房陽台都有山景露天浴池的玄 箱根強羅（Gen Hakone Gora）和箱根強羅 佳ら久（KARAKU）；預算有限的話，箱根小涌谷溫泉 水之音（Mizunoto）和箱根 雪月花（Setsugetsuka）是附私人露天溫泉最划算的選擇。"
+   "text": "<strong>想在箱根住房間附私人溫泉的旅館，多數情侶最推薦強羅的強羅溫泉 雪月花別邸 翠雲：限成人入住，每間房都有自己的露天溫泉，住客評分高達9.5。</strong>想犒賞自己，可以選陽台就有溫泉的玄 箱根強羅（Gen Hakone Gora）和箱根強羅 佳ら久（KARAKU）。CP值最高的是箱根湯本的Aura Tachibana，附私人溫泉的房間兩人含晚餐和早餐US$383。"
   },
   {
    "t": "p",
-   "text": "房間附溫泉（日文叫「客室露天風呂」）代表你可以隨時泡湯、兩個人一起泡，不用和別人共用大浴場，也是住箱根最受歡迎的方式，所以房間常常很早就被訂光。以下依區域整理箱根16間附私人溫泉的旅館，每間住客評分都在8.6以上；只有部分房間附溫泉的旅館，我們也寫出該訂的房型名稱。"
+   "text": "先提醒一件很多文章沒寫的事：房間附「露天浴池」，不一定是溫泉。箱根有兩間熱門旅館，房內浴池用的不是溫泉水；另外有兩間要看你訂哪種房型。以下整理14間房內有私人溫泉、評分8.7以上的旅館，寫出該訂的房型名稱和實際房價，再加上兩間價格較低、但房內浴池不是溫泉的旅館。"
   },
   {
    "t": "tip",
    "type": "info",
    "title": "我們怎麼選",
-   "text": "Method note."
+   "text": "Method note. 每間旅館住客評分都在8分以上，評論數也夠多。沒有旅館可以付錢上榜。房價每天變動，連結會打開即時價格。"
   },
   {
    "t": "picks",
@@ -62,7 +62,7 @@
     {
      "icon": "💰",
      "label": "CP值最高",
-     "hotel": "箱根小涌谷溫泉 水之音（Mizunoto）"
+     "hotel": "Aura Tachibana"
     },
     {
      "icon": "👨‍👩‍👧",
@@ -75,14 +75,9 @@
      "hotel": "金乃竹 塔之澤"
     },
     {
-     "icon": "⛵",
-     "label": "蘆之湖畔",
-     "hotel": "箱根蘆之湖 Hanaori"
-    },
-    {
      "icon": "🪙",
-     "label": "預算有限",
-     "hotel": "箱根 雪月花（Setsugetsuka）"
+     "label": "價格較低",
+     "hotel": "仙石原 品之木 一之湯"
     }
    ]
   },
@@ -96,6 +91,18 @@
   },
   {
    "t": "hotel-table"
+  },
+  {
+   "t": "h2",
+   "text": "房間裡的浴池，真的是溫泉水嗎？"
+  },
+  {
+   "t": "p",
+   "text": "我們查了各旅館官網或日文訂房頁面，再查三個日期裡附私人浴池的最便宜房型。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table\"><table><thead><tr><th>旅館</th><th>房內浴池是溫泉水嗎？</th><th>3月9日（二）</th><th>3月13日（六）</th><th>5月18日（二）</th></tr></thead><tbody><tr><td>仙石原 品之木 一之湯</td><td>別邸：是（塔之澤溫泉）；其他房型請先詢問</td><td>US$278</td><td>—</td><td>—</td></tr><tr><td>Aura Tachibana</td><td>是，限成人的Luxury Tower</td><td>US$383</td><td>US$425</td><td>US$396</td></tr><tr><td>天翠茶寮（Tensui Saryo）</td><td>是，限成人的別館；其他房型請先詢問</td><td>US$535</td><td>US$642</td><td>US$535</td></tr><tr><td>箱根小涌谷溫泉 水之音（Mizunoto）</td><td>只有房名寫「Hot Spring Open-Air Bath」的房間</td><td>US$536</td><td>—</td><td>US$525</td></tr><tr><td>Hakone Kyuan</td><td>是（依訂房網站說明）</td><td>US$553</td><td>US$651</td><td>US$542</td></tr><tr><td>吉池旅館</td><td>是，房名有「Onsen」「Hot Spring Bath」或「Private open-Air Bath」的房間</td><td>US$615</td><td>US$716</td><td>US$615</td></tr><tr><td>強羅溫泉 雪月花別邸 翠雲</td><td>是，每間房</td><td>US$541*</td><td>US$649</td><td>US$624</td></tr><tr><td>箱根小涌園 天悠</td><td>是，每間房（自家源泉）</td><td>US$673</td><td>US$567</td><td>US$707</td></tr><tr><td>芦之湯 松坂屋本店</td><td>是，附露天浴池的房間</td><td>US$738</td><td>US$859</td><td>US$948</td></tr><tr><td>箱根湯本 玉庭（Gyokutei）</td><td>未能確認，請先詢問</td><td>—</td><td>US$572</td><td>US$587</td></tr><tr><td>箱根強羅 佳ら久（KARAKU）</td><td>是，每間房</td><td>US$924</td><td>US$859</td><td>US$1,245</td></tr><tr><td>金乃竹 塔之澤</td><td>是，每間房</td><td>US$1,052</td><td>US$1,041</td><td>US$796</td></tr><tr><td>玄 箱根強羅（Gen Hakone Gora）</td><td>是，每間房</td><td>US$1,206</td><td>US$1,357</td><td>US$905</td></tr><tr><td>強羅環翠樓（Gora Kansuiro）</td><td>是，房名寫「with Hot Spring Bath」的房間</td><td>—</td><td>—</td><td>—</td></tr><tr><td>箱根蘆之湖 Hanaori</td><td><strong>不是</strong>（大浴場是溫泉）</td><td>US$257</td><td>US$440</td><td>US$460</td></tr><tr><td>箱根 雪月花（Setsugetsuka）</td><td><strong>不是</strong>，是加熱的一般水（大浴場是溫泉）</td><td>US$365</td><td>US$400</td><td>US$387</td></tr></tbody></table><figcaption class=\"wp-element-caption\">Booking.com，2026年12月30日查詢，兩位成人一晚、含稅、含晚餐和早餐，附私人浴池的最便宜房型。— 代表當天沒有這種房間。* 只含早餐。</figcaption></figure>"
   },
   {
    "t": "map",
@@ -141,14 +148,14 @@
     },
     {
      "name": "小涌谷、芦之湯",
-     "label": "CP值高又安靜",
+     "label": "安靜",
      "specs": {
       "氛圍": "宮之下和蘆之湖之間的安靜山坡",
-      "旅館": "高CP值的新式旅館",
+      "旅館": "以新式旅館為主",
       "從東京": "搭電車和巴士約2小時"
      },
      "pros": [
-      "附露天溫泉的房間價格較實惠",
+      "比強羅安靜",
       "靠近小涌園Yunessun和雕刻之森美術館"
      ],
      "cons": [
@@ -380,7 +387,7 @@
    "area": "強羅，緊鄰強羅站",
    "reasons": [
     "850多則評論，評分8.8",
-    "有附私人露天浴池的房間（請訂該房型）",
+    "限成人的別館房間附私人溫泉",
     "免費足湯酒吧和可預約的免費私人湯屋"
    ],
    "name": "天翠茶寮（Tensui Saryo）",
@@ -398,53 +405,15 @@
   },
   {
    "t": "p",
-   "text": "天翠茶寮（Tensui Saryo）就在強羅站旁邊，下電車拉著行李就能走到。想要自己的露天浴池，請訂「Japanese Style Room with Open-Air Bath」；所有住客也能免費預約使用私人湯屋，還有足湯酒吧。懷石晚餐評價很好。"
+   "text": "天翠茶寮（Tensui Saryo）就在強羅站旁邊，下電車拉著行李就能走到。想在房內泡真正的溫泉，請訂限成人的別館（Annex），旅館官網寫明浴池用的是木賀溫泉；本館也有一種附溫泉浴池的雙人房。至於一般的「Japanese Style Room with Open-Air Bath」，官網沒有寫是溫泉水，訂房前請先詢問。所有住客都能免費預約私人湯屋，還有足湯酒吧。"
   },
   {
    "t": "p",
-   "text": "<strong>優點與缺點：</strong>住客喜歡地點、餐點和額外的私人湯屋。Wi-Fi較弱（7.1），CP值8.2，因為附露天浴池的房間比基本房貴不少。"
+   "text": "<strong>優點與缺點：</strong>住客喜歡地點、餐點和可預約的私人湯屋。不過Wi-Fi較弱（7.1），性價比8.2。別館附浴池的房間，平日兩人含兩餐US$535；沒有私人浴池的最基本房型是US$362。"
   },
   {
    "t": "take",
    "text": "強羅交通最方便的附私人溫泉旅館。"
-  },
-  {
-   "t": "hotel",
-   "badge": "預算有限",
-   "booking": "hakone-setsugetsuka",
-   "price": "$$",
-   "rating": "8.6",
-   "highlight": "附露天浴池最便宜",
-   "area": "強羅，步行1分鐘到強羅站",
-   "reasons": [
-    "1,100多則評論，評分8.6",
-    "附私人露天浴池的小雙人房",
-    "兩間餐廳和三溫暖"
-   ],
-   "name": "箱根 雪月花（Setsugetsuka）",
-   "hcid": 1688365,
-   "lat": 35.24954,
-   "lng": 139.04758,
-   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/570644444.jpg?k=51f2ae39984b9ca49f31b00f2f4fa6e975105fdf9eaa294545459a32f3f71075",
-   "photo_alt": "箱根雪月花附私人露天浴池的雙人房",
-   "gallery": [
-    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/823993271.jpg?k=ab2239da5794dce373f29eab9df30b4ea98f4a871f1e6c652f70ca69d2b5ea50",
-    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/947838100.jpg?k=77b5e7c5eced72dd9f5ebb6fc6f7a424464c638d7f852edeb066013792bb00b3",
-    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/939358231.jpg?k=8383a65d8387478e2c4b72493d45ab539d63eb6e8d8d5e643b09ac5ae2c2c6f0"
-   ],
-   "name_en": "Hakone Setsugetsuka"
-  },
-  {
-   "t": "p",
-   "text": "箱根 雪月花（Setsugetsuka）是離強羅站只要1分鐘的大型新式旅館，附私人露天浴池的小雙人房，是在強羅擁有自己溫泉最便宜的方式。房間約19平方公尺不大，但一樣有浴池，還有兩間餐廳和三溫暖。"
-  },
-  {
-   "t": "p",
-   "text": "<strong>優點與缺點：</strong>住客喜歡地點和價格，是強羅CP值最高的選擇。性價比8.0是本文最低分，最便宜的房間也比較小。"
-  },
-  {
-   "t": "take",
-   "text": "箱根附私人露天溫泉最划算的平價旅館。"
   },
   {
    "t": "map",
@@ -467,20 +436,20 @@
   },
   {
    "t": "p",
-   "text": "小涌谷和小涌園位在宮之下和蘆之湖之間的山坡上，再往上就是芦之湯。這裡比強羅安靜，附私人露天浴池的房間通常也更划算。巴士和旅館接駁車可以連接電車站和蘆之湖。"
+   "text": "小涌谷和小涌園位在宮之下和蘆之湖之間的山坡上，再往上就是芦之湯。這裡比強羅安靜，離雕刻之森美術館也近。巴士和旅館接駁車可以連接電車站和蘆之湖。"
   },
   {
    "t": "hotel",
-   "badge": "CP值最高",
+   "badge": "靠近雕刻之森美術館",
    "booking": "hakone-kowakudani-onsen-mizunoto",
    "price": "$$$",
    "rating": "9.1",
-   "highlight": "CP值最高，38㎡附露天浴池",
+   "highlight": "要訂「Hot Spring Open-Air Bath」房型",
    "area": "小涌谷，步行11分鐘到雕刻之森美術館",
    "reasons": [
     "1,000多則評論，評分9.1",
-    "每間房約38平方公尺，附私人露天溫泉",
-    "三溫暖、免費接駁車、客房服務"
+    "只有房名寫「Hot Spring」的房間是溫泉",
+    "三溫暖、免費接駁車、庭園包場湯屋"
    ],
    "name": "箱根小涌谷溫泉 水之音（Mizunoto）",
    "hcid": 1548305,
@@ -497,15 +466,15 @@
   },
   {
    "t": "p",
-   "text": "箱根小涌谷溫泉 水之音（Mizunoto）只有一種房型：約38平方公尺的寬敞和洋室，附私人露天溫泉，是箱根擁有私人溫泉最划算的方式之一。有三溫暖和免費接駁車，走到雕刻之森美術館約11分鐘。"
+   "text": "箱根小涌谷溫泉 水之音（Mizunoto）的房型名稱很像，要看仔細。只有寫「with Hot Spring Open-Air Bath」的房間，私人浴池才是溫泉水；只寫「with Open-Air Bath」的房間不是溫泉，旅館官網也有註明；還有些房間沒有私人浴池。走到雕刻之森美術館約11分鐘，庭園裡另有可以包場的溫泉浴池。"
   },
   {
    "t": "p",
-   "text": "<strong>優點與缺點：</strong>住客稱讚房間大小、浴池和價格。有人覺得晚餐上菜慢、時間長，餐廳也不好找；計程車要自己叫。"
+   "text": "<strong>優點與缺點：</strong>住客稱讚房間大小、浴池和價格。3月平日查到的價格，溫泉房只比非溫泉房貴US$26，很值得加價。有人覺得晚餐上菜慢、時間長；計程車要自己叫。"
   },
   {
    "t": "take",
-   "text": "箱根CP值最高的附私人露天溫泉旅館。"
+   "text": "訂房名有「Hot Spring」的房間才值得。"
   },
   {
    "t": "hotel",
@@ -573,7 +542,7 @@
   },
   {
    "t": "p",
-   "text": "Hakone Kyuan位在小涌園Yunessun和箱根美術館附近，2017年翻新，每間房都有私人溫泉浴池。員工評分9.7，有免費接駁車到附近車站。"
+   "text": "Hakone Kyuan是一間靠近小涌園Yunessun和箱根美術館的旅館，2017年翻新。訂房網站寫每間房的浴室都有溫泉浴池，但旅館官網只寫明九頭龍這間房的泉源，在意的話請先詢問。員工評分9.7，有免費接駁車到附近車站。"
   },
   {
    "t": "p",
@@ -692,7 +661,7 @@
    "area": "湯本，步行8分鐘到箱根湯本站",
    "reasons": [
     "390多則評論，評分9.3；員工9.8",
-    "每間房附室內私人溫泉浴池",
+    "房內有室內私人浴池",
     "懷石晚餐送到房間享用"
    ],
    "name": "箱根湯本 玉庭（Gyokutei）",
@@ -710,7 +679,7 @@
   },
   {
    "t": "p",
-   "text": "箱根湯本 玉庭（Gyokutei）是山坡上的小旅館，從箱根湯本站走路約8分鐘，榻榻米房間、睡日式床墊，懷石晚餐送到房間吃。私人溫泉浴池在室內不是露天，冬天比較不會冷。"
+   "text": "箱根湯本 玉庭（Gyokutei）是一間小旅館，位在山坡上，從箱根湯本站走路約8分鐘，有榻榻米房和和式棉被，懷石晚餐會送到房間。房內浴池在室內，不是露天。我們無法確認每間房的浴池都是溫泉水，如果這是你的重點，訂房前請先詢問。"
   },
   {
    "t": "p",
@@ -718,19 +687,19 @@
   },
   {
    "t": "take",
-   "text": "如果室內私人浴池也可以，這是箱根湯本最好的傳統旅館。"
+   "text": "箱根湯本最傳統的旅館，適合重視服務勝過露天浴池的人。"
   },
   {
    "t": "hotel",
-   "badge": "湯本高CP值",
+   "badge": "CP值最高",
    "booking": "aura-tachibana",
    "price": "$$$",
    "rating": "8.9",
-   "highlight": "限成人豪華館附露天浴池",
+   "highlight": "限成人的Luxury Tower附露天溫泉",
    "area": "湯本，早川溪畔",
    "reasons": [
     "1,000多則評論，評分8.9；員工9.6",
-    "Luxury Tower房間附露天浴池",
+    "Luxury Tower房間附露天溫泉",
     "兩間日式餐廳、三溫暖和接駁車"
    ],
    "name": "Aura Tachibana",
@@ -748,7 +717,7 @@
   },
   {
    "t": "p",
-   "text": "Aura Tachibana是箱根湯本溪畔的旅館。想要房內露天浴池，請訂限成人的Luxury Tower；Standard Tower的房間沒有。有兩間日式餐廳和三溫暖。"
+   "text": "Aura Tachibana是箱根湯本溪畔的旅館。想要房內露天溫泉，請訂限成人的Luxury Tower；Standard Tower的房間沒有。在旅館自己寫明是天然溫泉的房間裡，這是我們查到最便宜的：3月平日US$383、週六US$425，兩人含晚餐和早餐。有兩間日式餐廳和三溫暖。"
   },
   {
    "t": "p",
@@ -756,7 +725,7 @@
   },
   {
    "t": "take",
-   "text": "箱根湯本CP值高的私人露天浴池。"
+   "text": "箱根CP值最高的私人溫泉旅館。"
   },
   {
    "t": "hotel",
@@ -786,7 +755,7 @@
   },
   {
    "t": "p",
-   "text": "吉池旅館以有池塘的超大日式庭園聞名，從箱根湯本站走路7分鐘。只有部分房間附私人溫泉，例如「Japanese-Modern Twin with Hot Spring Bath」（限成人），訂房前請確認房型名稱。"
+   "text": "吉池旅館以有池塘的超大日式庭園聞名，從箱根湯本站走路7分鐘，還有6個自家源泉。只有部分房間附私人溫泉，例如「Hollywood twin room with Private Onsen」（限成人）和「Family Suite with Hot Spring Bath」，訂房前請確認房型名稱。"
   },
   {
    "t": "p",
@@ -813,53 +782,15 @@
   },
   {
    "t": "h2",
-   "text": "蘆之湖、仙石原推薦附私人溫泉旅館"
+   "text": "仙石原附私人溫泉的旅館推薦"
   },
   {
    "t": "p",
-   "text": "蘆之湖是箱根環遊路線的終點，海盜船往返箱根町和元箱根，天氣好時還能看到富士山。北邊的仙石原是有芒草原和美術館的高原地區。"
+   "text": "蘆之湖是箱根環遊路線的終點，海盜船往返箱根町和元箱根，天氣好時還能看到富士山。北邊的仙石原是有芒草原和美術館的高原地區。湖畔最有名的旅館是Hanaori，但它的房內浴池不是溫泉水（見下方說明）。"
   },
   {
    "t": "hotel",
-   "badge": "蘆之湖畔",
-   "booking": "hakone-ashinoko-hanaori",
-   "price": "$$$",
-   "rating": "9.1",
-   "highlight": "湖畔，2分鐘到空中纜車",
-   "area": "桃源台，步行2分鐘到空中纜車和海盜船",
-   "reasons": [
-    "3,300多則評論，評分9.1",
-    "有附露天浴池的房間（請訂該房型）",
-    "湖景露台、自助晚餐和三溫暖"
-   ],
-   "name": "箱根蘆之湖 Hanaori",
-   "hcid": 2208426,
-   "lat": 35.23776,
-   "lng": 138.99751,
-   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/137124613.jpg?k=9d84a31cdede5ba041d6790e4660a676a8dbe9f36b5aac8a307b4561da72e84c",
-   "photo_alt": "桃源台蘆之湖畔的箱根蘆之湖Hanaori",
-   "gallery": [
-    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/111921968.jpg?k=99eab3d63079e901592c53b62c67155042f2097ff4bc6e14ab433f42d860efc4",
-    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/111923771.jpg?k=31e9c5701124a721fdf499f1afb277be6c6e474409eff463a06e3c9773773c4c",
-    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/211153479.jpg?k=c8de3fe5290069b1d2146a5ce8c3cc843d2731ebcc43d902a1fff2d186b122c6"
-   ],
-   "name_en": "Hakone Ashinoko Hanaori"
-  },
-  {
-   "t": "p",
-   "text": "箱根蘆之湖 Hanaori位在蘆之湖畔的桃源台，走路2分鐘就到空中纜車站和海盜船碼頭，是走經典環遊路線最方便的住宿。從休閒雙人房到豪華房，好幾種房型都有「with Open-Air Bath」，其他房型沒有，請選這幾種。"
-  },
-  {
-   "t": "p",
-   "text": "<strong>優點與缺點：</strong>本文評論數最多的旅館，住客稱讚自助餐和湖景。英文溝通有限，館內動線容易迷路，退房時間是早上10點。"
-  },
-  {
-   "t": "take",
-   "text": "蘆之湖畔最推薦的附私人溫泉旅館。"
-  },
-  {
-   "t": "hotel",
-   "badge": "安靜放鬆",
+   "badge": "價格較低",
    "booking": "sengokuhara-shinanoki-ichinoyu",
    "price": "$$$",
    "rating": "8.7",
@@ -868,7 +799,7 @@
    "reasons": [
     "1,200多則評論，評分8.7",
     "幾乎所有房型都附露天浴池和一杯免費飲料",
-    "晚餐好評；安靜的高原環境"
+    "別邸的浴池是塔之澤溫泉"
    ],
    "name": "仙石原 品之木 一之湯",
    "hcid": 1111685,
@@ -885,7 +816,7 @@
   },
   {
    "t": "p",
-   "text": "仙石原 品之木 一之湯是仙石原一間安靜的旅館，距離威尼斯玻璃之森美術館2分鐘，幾乎每種房型都有私人露天浴池和一杯免費飲料。晚餐評價好，價格也合理。"
+   "text": "仙石原 品之木 一之湯是仙石原一間安靜的旅館，距離威尼斯玻璃之森美術館2分鐘，幾乎每種房型都有私人露天浴池和一杯免費飲料。3月平日兩人含兩餐US$278，在本文附露天浴池的房間裡只比Hanaori貴一點。樂天旅遊的頁面寫別邸的浴池是塔之澤溫泉；本館房間請在訂房前先詢問。"
   },
   {
    "t": "p",
@@ -893,7 +824,91 @@
   },
   {
    "t": "take",
-   "text": "仙石原安靜又划算的私人溫泉。"
+   "text": "仙石原安靜、價格較低的選擇；想泡溫泉水請訂別邸。"
+  },
+  {
+   "t": "h2",
+   "text": "兩間價格較低、但房內浴池不是溫泉的旅館"
+  },
+  {
+   "t": "p",
+   "text": "這兩間都是不錯的旅館，大浴場也是真正的溫泉。不過官網寫明房內浴池不是溫泉，所以不要為了「在房間泡溫泉」多花錢。"
+  },
+  {
+   "t": "hotel",
+   "badge": "房內不是溫泉",
+   "booking": "hakone-ashinoko-hanaori",
+   "price": "$$$",
+   "rating": "9.1",
+   "highlight": "湖畔；私人浴池不是溫泉",
+   "area": "桃源台，步行2分鐘到空中纜車和海盜船",
+   "reasons": [
+    "3,300多則評論，評分9.1",
+    "部分房間附露天浴池（不是溫泉水）",
+    "湖景露台、自助晚餐、溫泉大浴場"
+   ],
+   "name": "箱根蘆之湖 Hanaori",
+   "hcid": 2208426,
+   "lat": 35.23776,
+   "lng": 138.99751,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/137124613.jpg?k=9d84a31cdede5ba041d6790e4660a676a8dbe9f36b5aac8a307b4561da72e84c",
+   "photo_alt": "桃源台蘆之湖畔的箱根蘆之湖Hanaori",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/111921968.jpg?k=99eab3d63079e901592c53b62c67155042f2097ff4bc6e14ab433f42d860efc4",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/111923771.jpg?k=31e9c5701124a721fdf499f1afb277be6c6e474409eff463a06e3c9773773c4c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/211153479.jpg?k=c8de3fe5290069b1d2146a5ce8c3cc843d2731ebcc43d902a1fff2d186b122c6"
+   ],
+   "name_en": "Hakone Ashinoko Hanaori"
+  },
+  {
+   "t": "p",
+   "text": "箱根蘆之湖 Hanaori位在蘆之湖畔的桃源台，走路2分鐘就到空中纜車站和海盜船碼頭，是走經典環遊路線最方便的住宿。好幾種房型都有「with Open-Air Bath」，但旅館官網寫明客房浴池不是溫泉；大浴場才是溫泉。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>本文評論數最多的旅館，住客稱讚自助餐和湖景。3月平日兩人含兩餐US$257，是本文最便宜的，但同一週的週六是US$440。英文溝通有限，退房時間是早上10點。"
+  },
+  {
+   "t": "take",
+   "text": "蘆之湖畔最方便的旅館，但不適合想在房內泡溫泉的人。"
+  },
+  {
+   "t": "hotel",
+   "badge": "房內不是溫泉",
+   "booking": "hakone-setsugetsuka",
+   "price": "$$$",
+   "rating": "8.6",
+   "highlight": "私人浴池是加熱水，不是溫泉",
+   "area": "強羅，步行1分鐘到強羅站",
+   "reasons": [
+    "1,100多則評論，評分8.6",
+    "小雙人房附露天浴池（加熱的一般水）",
+    "大浴場是溫泉；兩間餐廳和三溫暖"
+   ],
+   "name": "箱根 雪月花（Setsugetsuka）",
+   "hcid": 1688365,
+   "lat": 35.24954,
+   "lng": 139.04758,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/570644444.jpg?k=51f2ae39984b9ca49f31b00f2f4fa6e975105fdf9eaa294545459a32f3f71075",
+   "photo_alt": "箱根雪月花附私人露天浴池的雙人房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/823993271.jpg?k=ab2239da5794dce373f29eab9df30b4ea98f4a871f1e6c652f70ca69d2b5ea50",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/947838100.jpg?k=77b5e7c5eced72dd9f5ebb6fc6f7a424464c638d7f852edeb066013792bb00b3",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/939358231.jpg?k=8383a65d8387478e2c4b72493d45ab539d63eb6e8d8d5e643b09ac5ae2c2c6f0"
+   ],
+   "name_en": "Hakone Setsugetsuka"
+  },
+  {
+   "t": "p",
+   "text": "箱根 雪月花（Setsugetsuka）是離強羅站只要1分鐘的大型新式旅館。小雙人房的陽台有露天浴池，但官網寫明是加熱的一般水，不是溫泉；樓下的大浴場才是源泉放流的溫泉。房間約19平方公尺，不大，有兩間餐廳和三溫暖。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客喜歡地點和價格，附私人浴池的最便宜房型兩人含兩餐US$365。性價比8.0，最便宜的房間比較小，也沒有景觀。"
+  },
+  {
+   "t": "take",
+   "text": "想在強羅用較低價格擁有私人浴池，而且不在意是不是溫泉水的人。"
   },
   {
    "t": "h2",
@@ -903,11 +918,11 @@
    "t": "ul",
    "items": [
     "<strong>情侶、蜜月：</strong>強羅溫泉 雪月花別邸 翠雲、金乃竹 塔之澤（都限成人）或玄 箱根強羅（Gen Hakone Gora）。",
-    "<strong>CP值最高：</strong>箱根小涌谷溫泉 水之音（Mizunoto）或箱根 雪月花（Setsugetsuka）。",
+    "<strong>CP值最高：</strong>Aura Tachibana（Luxury Tower），或仙石原 品之木 一之湯（別邸）。",
     "<strong>親子旅行：</strong>箱根小涌園 天悠，自助餐加上每間房都有浴池。",
     "<strong>從東京來住一晚：</strong>箱根湯本附近的金乃竹 塔之澤、箱根湯本 玉庭（Gyokutei）或吉池旅館。",
     "<strong>傳統日式體驗：</strong>強羅環翠樓（Gora Kansuiro）、箱根湯本 玉庭（Gyokutei）或芦之湯 松坂屋本店。",
-    "<strong>蘆之湖和富士山：</strong>桃源台的箱根蘆之湖 Hanaori。",
+    "<strong>蘆之湖：</strong>桃源台的箱根蘆之湖 Hanaori，適合只在大浴場泡溫泉也可以的人。",
     "<strong>吃素：</strong>芦之湯 松坂屋本店；其他旅館請事先詢問。"
    ]
   },
@@ -917,11 +932,11 @@
   },
   {
    "t": "p",
-   "text": "<strong>看清楚房型名稱。</strong>很多旅館只有部分房間有私人浴池。請找房型名稱裡有「with Open-Air Bath」、「with Hot Spring Bath」或「露天風呂」的房間。只寫「private bathroom（私人衛浴）」通常只是一般淋浴和浴缸，不是溫泉。"
+   "text": "<strong>看房名有沒有「Hot Spring」，不要只看「Open-Air Bath」。</strong>「with Hot Spring Open-Air Bath」、「with Hot Spring Bath」或「Private Onsen」才是溫泉水；「with Open-Air Bath」只代表浴池在戶外。日文寫「温泉露天風呂」是溫泉，寫「わかし湯」或「温泉ではございません」就是加熱的一般水。只寫「private bathroom（私人衛浴）」通常是一般淋浴和浴缸。"
   },
   {
    "t": "p",
-   "text": "<strong>露天還是室內？</strong>陽台或露台上的露天浴池可以看風景、吹涼風；室內溫泉浴池冬天比較暖。只要寫「hot spring」，兩種用的都是溫泉水。"
+   "text": "<strong>不是溫泉有差嗎？</strong>如果你要的是隱私和風景，加熱水的露天浴池一樣舒服，還可以去旅館的大浴場泡溫泉。如果你想在自己房裡泡真正的溫泉，或因為刺青不能用大浴場，就值得加價訂溫泉房。"
   },
   {
    "t": "p",
@@ -1021,7 +1036,7 @@
    "t": "tip",
    "type": "tip",
    "title": "選平日入住",
-   "text": "同一間附私人露天浴池的房間，週六可能比週二貴很多。日期可以彈性的話，平日住箱根，同樣的預算能住到更好的房間。"
+   "text": "以Hanaori為例，同等級的房間3月平日US$257，同一週的週六US$440。頂級旅館的差距比較小，有幾間甚至沒有差別，日期可以彈性的話，兩種都查查看。"
   },
   {
    "t": "faq",
@@ -1029,15 +1044,19 @@
    "items": [
     {
      "q": "箱根最推薦哪間附私人溫泉的旅館？",
-     "a": "評分9.5、限成人的強羅溫泉 雪月花別邸 翠雲是我們的首選，每間房都有露天浴池。頂級選玄 箱根強羅（Gen Hakone Gora），CP值最高的是箱根小涌谷溫泉 水之音（Mizunoto）。"
+     "a": "評分9.5、限成人的強羅溫泉 雪月花別邸 翠雲是我們的首選，每間房都有露天浴池。頂級選玄 箱根強羅（Gen Hakone Gora），CP值最高的是Aura Tachibana。"
     },
     {
      "q": "箱根住哪一區最好？",
      "a": "第一次去最推薦強羅，在箱根環遊路線的中間，附私人露天浴池的房間也最多。從東京來短程旅行就住箱根湯本。"
     },
     {
+     "q": "箱根的房內露天浴池都是溫泉嗎？",
+     "a": "不是。箱根 雪月花（Setsugetsuka）和箱根蘆之湖 Hanaori的官網都寫明房內浴池不是溫泉水。水之音（Mizunoto）要看房型，只有房名寫「with Hot Spring Open-Air Bath」的房間才是溫泉。"
+    },
+    {
      "q": "箱根附私人溫泉的旅館大概多少錢？",
-     "a": "高CP值的附露天浴池房間，兩人一晚大約NT$6,500～13,000，通常含晚餐和早餐；頂級旅館約NT$16,000到32,000以上。平日比週六便宜很多。"
+     "a": "我們查了2027年春天三個日期，CP值較高的旅館附私人溫泉的最便宜房型，兩人含晚餐和早餐約US$383～540；頂級旅館約US$620～1,360。週六多半比平日貴，但不是每間都這樣。"
     },
     {
      "q": "有刺青可以泡私人溫泉嗎？",

@@ -1,0 +1,963 @@
+{
+ "slug": "seoul-itinerary-5-days-zh-tw",
+ "title": "首爾5天自由行怎麼排？一天一條地鐵線，加一天近郊一日遊",
+ "type": "itinerary",
+ "category": "itineraries",
+ "destination": "seoul",
+ "keyword": "首爾5天自由行",
+ "checked": "2026-12-30",
+ "excerpt": "首爾5天自由行行程，一天走一條地鐵線：古宮、明洞、南山、聖水、弘大，中間安排DMZ、水原或南怡島一日遊，附休館日對調表和住宿區域建議。",
+ "summary": [
+  "第1、2天：搭3號線逛古宮和廣藏市場，搭4號線去國立中央博物館、明洞和南山。",
+  "第3天：近郊一日遊。第一次去選DMZ，想自己走選水原，愛拍照選南怡島。",
+  "第4、5天：2號線東邊有COEX、聖水和Seoul Sky，西邊有望遠市場和弘大。"
+ ],
+ "cta": {
+  "label": "找適合這份5天行程的飯店",
+  "search": "Myeongdong, Seoul",
+  "button": "看明洞飯店",
+  "note": "房價每天變動，請輸入日期查看。"
+ },
+ "featured": {
+  "query": "Seoul night view|서울 야경",
+  "alt": "黃昏的漢江和亮燈的大橋，遠方是南山首爾塔",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/03/4062103.jpg",
+  "credit": "Photo: Korea Tourism Organization / 정규진"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>首爾5天自由行，最簡單的排法就是跟著地鐵路線走：第1天搭3號線看古宮，第2天搭4號線去國立中央博物館、明洞和南山，第3天到近郊一日遊，第4、第5天分別走2號線的東邊和西邊。</strong>一天大概只要記一條線，也不用在城市兩頭來回跑。"
+  },
+  {
+   "t": "p",
+   "text": "一日遊放在正中間是有原因的。DMZ行程可能因為天氣或安全因素取消，排在第3天，後面還有兩天可以改期。要去哪裡呢？我會先選DMZ；喜歡自己慢慢走就選水原，想拍照就選南怡島。"
+  },
+  {
+   "t": "tip",
+   "type": "warn",
+   "title": "這三個休館日，最容易打亂行程",
+   "text": "景福宮週二休館。DMZ的參觀設施週一和平日的國定假日不開放。南山首爾塔依韓國政府新聞網站Korea.net的消息，2027年1月到3月整修休館。下面的表格會告訴你哪兩天要對調。"
+  },
+  {
+   "t": "h2",
+   "text": "首爾5天行程總覽"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table\"><table><thead><tr><th>天數</th><th>地鐵</th><th>上午</th><th>下午</th><th>晚上</th></tr></thead><tbody><tr><td><strong>第1天　老首爾</strong></td><td>3號線</td><td>景福宮</td><td>北村、仁寺洞</td><td>益善洞、廣藏市場</td></tr><tr><td><strong>第2天　市中心</strong></td><td>4號線</td><td>國立中央博物館</td><td>南大門市場、明洞</td><td>南山夕陽、DDP</td></tr><tr><td><strong>第3天　一日遊</strong></td><td>旅遊巴士或電車</td><td>DMZ、水原或南怡島</td><td>DMZ、水原或南怡島</td><td>在飯店附近輕鬆吃晚餐</td></tr><tr><td><strong>第4天　新首爾</strong></td><td>2號線東邊</td><td>奉恩寺、COEX</td><td>聖水、首爾林</td><td>石村湖、Seoul Sky</td></tr><tr><td><strong>第5天　在地首爾</strong></td><td>2號線西邊</td><td>望遠市場</td><td>漢江、弘大</td><td>延南洞，或搭機場鐵路</td></tr></tbody></table><figcaption class=\"wp-element-caption\">以完整5天計算，抵達當天不算在內。</figcaption></figure>"
+  },
+  {
+   "t": "p",
+   "text": "首爾玩5天會不會太久？不會。有名的景點3天看得完，多出來的兩天，剛好給一日遊，以及首爾人週末會去的街區。如果天數比較少，請看<a href=\"/zh-tw/seoul-itinerary/\">首爾3天行程</a>；假期更長的話，可以參考加上慶州和釜山的<a href=\"/zh-tw/south-korea-itinerary-10-days/\">韓國10天行程</a>。如果你訂的是5天4夜機票，頭尾兩天多半花在飛機上，建議優先走第1、2、4天，把第5天當成回國日。"
+  },
+  {
+   "t": "h3",
+   "text": "你星期幾開始玩？對照表一次看懂"
+  },
+  {
+   "t": "p",
+   "text": "很多5天行程都沒提到星期幾的問題。先在下面找到你的「第1天」。如果古宮和DMZ都想去，只有兩種情況需要對調。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table\"><table><thead><tr><th>第1天是</th><th>怎麼排</th></tr></thead><tbody><tr><td>週一</td><td>照原本的行程走，DMZ會在週三。</td></tr><tr><td><strong>週二</strong></td><td>第1天和第2天對調。這天古宮休館，博物館有開。</td></tr><tr><td>週三</td><td>照原本的行程走，DMZ會在週五。</td></tr><tr><td>週四</td><td>照原本的行程走，DMZ會在週六，請早點訂。</td></tr><tr><td>週五</td><td>照原本的行程走，DMZ會在週日，請早點訂。</td></tr><tr><td><strong>週六</strong></td><td>第3天和第4天對調。DMZ週一不開放，改成週二去。</td></tr><tr><td>週日</td><td>照原本的行程走，DMZ會在週二。</td></tr></tbody></table><figcaption class=\"wp-element-caption\">依景福宮週二休館、DMZ參觀設施週一不開放整理。</figcaption></figure>"
+  },
+  {
+   "t": "p",
+   "text": "韓國的假期也要注意。2027年韓國的農曆新年連假是2月6日到9日，跟台灣的春節撞在一起。國立中央博物館在初一（2月7日）休館，很多小餐廳會休息一天以上，DMZ的參觀設施在農曆初一和中秋節當天也不開放。過年期間去首爾的話，購物中心和大型景點會比小店可靠。"
+  },
+  {
+   "t": "h2",
+   "text": "出發前：交通卡怎麼選，門票要多少錢"
+  },
+  {
+   "t": "p",
+   "text": "氣候同行卡（Climate Card）是首爾的大眾運輸無限搭乘卡，玩5天剛好值得算一算。首爾市政府公布的5日券是15,000韓元（約NT$375），卡片另外3,000韓元（約NT$75）。用T-money搭地鐵一趟1,550韓元起（約NT$39），所以搭到第12趟就回本。我算了一下，這份行程不繞路大約要搭14趟。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>可以搭去機場，不能從機場搭：</strong>首爾市政府說明，可以從市區的車站搭機場鐵路，在仁川機場第一或第二航廈下車，但不能在仁川機場站進站。金浦機場站在首爾市內，所以可以使用。",
+    "<strong>儲值當天就開始算：</strong>沒辦法提前儲值，第1天早上再儲就好。",
+    "<strong>不是每種車都能搭：</strong>首爾市以外的地鐵站不適用，去水原或南怡島要另外付費，漢江巴士也不包含。",
+    "<strong>在哪裡買：</strong>首爾市政府表示，1到8號線車站內的新型交通卡販賣機有賣。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "從仁川機場進市區，還有一日遊那天，還是需要一張<a href=\"/zh-tw/t-money-card-guide/\">T-money卡</a>或<a href=\"/zh-tw/wowpass-vs-t-money/\">WOWPASS</a>。覺得帶兩張卡很麻煩，就全程用T-money，差別大約只有NT$100上下。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>景福宮：</strong>19到64歲3,000韓元（約NT$75），穿韓服免費（首爾官方旅遊網站Visit Seoul）。政府想調漲古宮門票，但2026年10月時，實施時間仍是未定。",
+    "<strong>國立中央博物館：</strong>博物館官網寫明，除了特展以外目前免費。不過2027年開始收費已列入政府預算案，出發前請再看一次官網。",
+    "<strong>Seoul Sky：</strong>韓國觀光公社列出的成人票是31,000韓元（約NT$775）。",
+    "<strong>北村、南山、奉恩寺、首爾林和漢江公園：</strong>免費。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "也就是說，市區的交通加門票，一個人大約52,000韓元（約NT$1,300）。再加上飯店、吃飯和一日遊的費用，就是整趟的預算。台幣以1韓元約NT$0.025換算，實際依當天匯率為準。"
+  },
+  {
+   "t": "h2",
+   "text": "第1天搭3號線：景福宮、北村、廣藏市場"
+  },
+  {
+   "t": "p",
+   "text": "趁第一天體力好，先逛老首爾。要用到的車站是3號線上連續的三站：景福宮、安國、鐘路3街。站和站之間，大多用走的就到。"
+  },
+  {
+   "t": "h3",
+   "text": "上午：景福宮"
+  },
+  {
+   "t": "img",
+   "query": "Hyangwonjeong|향원정",
+   "alt": "景福宮的香遠亭，後方是北岳山",
+   "url": "https://tong.visitkorea.or.kr/cms/resource/99/3487599_image2_1.jpg",
+   "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+   "photo_crop": [
+    0,
+    0,
+    0,
+    0.14
+   ]
+  },
+  {
+   "t": "p",
+   "text": "景福宮（경복궁）建於1395年，是朝鮮王朝第一座、也是最大的王宮。最好在9:00開門時就到。11月到2月17:00關門，最後入場是16:00，其他月份會開得久一點。"
+  },
+  {
+   "t": "p",
+   "text": "進去以後先走到最後面的水池和香遠亭，這時候團客都還在前面。接著再走回正門光化門，看10:00免費的守門將換崗儀式。14:00還有一場。"
+  },
+  {
+   "t": "tour",
+   "badge": "第一個早上的首選",
+   "name": "首爾：韓服租借含景福宮門票",
+   "duration": "1小時到1整天",
+   "url": "https://www.getyourguide.com/seoul-l197/seoul-hanbok-rental-with-gyeongbokgung-palace-entry-t568307/",
+   "reasons": [
+    "店家就在景福宮站附近",
+    "含髮型和置物櫃",
+    "租久一點，可以穿著韓服逛北村"
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "下午：北村和仁寺洞"
+  },
+  {
+   "t": "img",
+   "query": "Bukchon Hanok Village|북촌한옥마을",
+   "alt": "北村韓屋的瓦片屋頂，遠方是南山首爾塔",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/96/4134196.JPG",
+   "credit": "Photo: Korea Tourism Organization / 김창수"
+  },
+  {
+   "t": "p",
+   "text": "北村（북촌）就在下一站安國站，用走的也很舒服。山坡上整片都是韓屋，現在還有人住。最有名的那條街在北村路11街一帶的「紅區」，遊客只能在10:00到17:00進入，其他時間可能被鐘路區公所罰10萬韓元（約NT$2,500）。"
+  },
+  {
+   "t": "p",
+   "text": "逛完一路都是下坡。仁寺洞（인사동）有傳統茶館、毛筆店，還有一條斜坡通道串起小工藝店的Ssamziegil（쌈지길）。想買伴手禮，我會選在這裡買，因為第2天的明洞賣的多半是美妝和衣服。"
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "替換方案：把北村換成祕苑",
+   "text": "比起老房子更喜歡庭園的話，可以從安國站走到昌德宮。後面的祕苑（後苑）要在固定時間入場。Visit Seoul列出的英語場次，冬天是10:30、11:30和14:30，3月到11月多一場15:30，這天選14:30最剛好。中文場次請到官方預約網站查詢。週一休館，票很快就賣完，記得先訂。"
+  },
+  {
+   "t": "h3",
+   "text": "晚上：益善洞和廣藏市場"
+  },
+  {
+   "t": "img",
+   "query": "Ikseon-dong|익선동",
+   "alt": "從高處看益善洞低矮的韓屋屋頂",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/36/3364936.jpg",
+   "credit": "Photo: Korea Tourism Organization / 정규진"
+  },
+  {
+   "t": "p",
+   "text": "益善洞（익선동）就在鐘路3街站旁邊，窄窄的巷子裡擠滿韓屋咖啡廳和小餐廳。傍晚燈亮起來的時候，最適合來喝杯咖啡。週末人會很多。"
+  },
+  {
+   "t": "p",
+   "text": "晚餐搭1號線一站到鐘路5街，去廣藏市場（광장시장）吃。必點的是煎得酥脆的綠豆煎餅，和沾芥末醬吃的一口大小「麻藥飯捲」。挑有標價的攤位，用手指想吃的東西就能點餐。其他晚上想換地方，可以看<a href=\"/zh-tw/seoul-night-markets/\">首爾夜市攻略</a>。"
+  },
+  {
+   "t": "img",
+   "query": "Gwangjang Market|광장시장",
+   "alt": "晚上的廣藏市場，屋頂下滿是小吃攤和人潮",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/68/2540168.jpg",
+   "credit": "Photo: Korea Tourism Organization / IR 스튜디오"
+  },
+  {
+   "t": "tour",
+   "badge": "第一頓晚餐最輕鬆",
+   "name": "首爾：廣藏市場小吃徒步導覽",
+   "duration": "約3小時",
+   "url": "https://www.getyourguide.com/seoul-l197/netflix-street-food-market-of-seoul-walking-tour-t456767/",
+   "reasons": [
+    "在仁寺洞集合，和當天路線很順",
+    "當地導遊幫忙點餐，也會介紹每道菜",
+    "適合不知道該點什麼的人"
+   ]
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>到起點：</strong>3號線景福宮站。從明洞出發，搭4號線一站到忠武路，轉3號線",
+    "<strong>古宮到北村：</strong>搭一站到安國站，或走路",
+    "<strong>仁寺洞到益善洞：</strong>走路約10分鐘",
+    "<strong>益善洞到市場：</strong>1號線鐘路3街到鐘路5街，一站"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "第2天搭4號線：國立中央博物館、明洞、南山"
+  },
+  {
+   "t": "p",
+   "text": "今天沿著4號線由南往北走。從最遠的二村站開始，之後每搭一次車，就離市中心和晚餐更近一點。"
+  },
+  {
+   "t": "h3",
+   "text": "上午：國立中央博物館"
+  },
+  {
+   "t": "img",
+   "query": "National Museum of Korea|국립중앙박물관",
+   "alt": "首爾龍山的國立中央博物館",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/46/4150546.jpg",
+   "credit": "Photo: Korea Tourism Organization / 임귀빈"
+  },
+  {
+   "t": "p",
+   "text": "國立中央博物館9:30開門。館很大，挑三樣看就好：「思惟之房」裡的兩尊半跏思惟像、新羅金冠，還有高麗青瓷。博物館商店也值得留10分鐘。"
+  },
+  {
+   "t": "p",
+   "text": "平常17:30閉館，週三和週六開到21:00。如果第2天剛好是週三或週六，可以反過來走，先逛明洞，最後再去博物館。我自己偏好早上，腳還不痠，比較能好好看展。"
+  },
+  {
+   "t": "h3",
+   "text": "下午：南大門市場和明洞"
+  },
+  {
+   "t": "img",
+   "query": "Namdaemun Market|남대문시장",
+   "alt": "南大門市場的攤位和逛街人潮",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/87/2569287.jpg",
+   "credit": "Photo: Korea Tourism Organization / 라이브스튜디오"
+  },
+  {
+   "t": "p",
+   "text": "搭4號線五站到會賢站，就是南大門市場（남대문시장）。這座老批發市場賣廚具、人蔘、眼鏡，午餐也便宜，最有名的是一整排的刀削麵巷。很多店家週日休息，如果這天是週日，就直接去明洞。"
+  },
+  {
+   "t": "p",
+   "text": "明洞（명동）就在下一站，走路也只要10分鐘左右。保養品和彩妝在這裡一次買齊，飯店近的話先把東西拿回去放。小吃攤傍晚開始擺出來。"
+  },
+  {
+   "t": "img",
+   "query": "Myeongdong Cathedral|명동성당",
+   "alt": "夜晚的明洞聖堂",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/34/4135034.jpg",
+   "credit": "Photo: Korea Tourism Organization / 김형민"
+  },
+  {
+   "t": "h3",
+   "text": "晚上：南山看夕陽，再去DDP"
+  },
+  {
+   "t": "img",
+   "query": "Namsan Park|남산공원",
+   "alt": "南山纜車從車站上方經過",
+   "url": "https://tong.visitkorea.or.kr/cms/resource/47/3590447_image2_1.jpg",
+   "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+   "photo_crop": [
+    0,
+    0,
+    0,
+    0.14
+   ]
+  },
+  {
+   "t": "p",
+   "text": "南山（남산）就是明洞後面那座小山。從明洞站5號出口走到免費的斜坡電梯「南山Oreumi」，再轉搭纜車上山，也可以直接走上去。建議在日落前40分鐘左右上山。"
+  },
+  {
+   "t": "p",
+   "text": "塔本身到2027年3月底都不開放，不過Korea.net提到，塔下廣場的餐廳和咖啡廳照常營業。山上的風景不用錢。想上高樓看夜景的話，第4天會安排。"
+  },
+  {
+   "t": "p",
+   "text": "還有力氣的話，從明洞搭4號線兩站到東大門歷史文化公園站。東大門設計廣場（DDP）是建築師札哈・哈蒂設計的銀色曲線建築，天黑以後最好看。其他選擇請看<a href=\"/zh-tw/seoul-at-night/\">首爾晚上去哪玩</a>。"
+  },
+  {
+   "t": "img",
+   "query": "Dongdaemun Design Plaza|동대문디자인플라자",
+   "alt": "從高處看夜晚的東大門設計廣場和周圍街道",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/73/2540173.jpg",
+   "credit": "Photo: Korea Tourism Organization / IR 스튜디오"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>到起點：</strong>明洞站搭4號線直達二村站",
+    "<strong>博物館到南大門：</strong>4號線二村到會賢，五站",
+    "<strong>南大門到明洞：</strong>4號線一站，或走路10分鐘",
+    "<strong>明洞到DDP：</strong>4號線兩站"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "第3天：首爾近郊一日遊（DMZ、水原、南怡島）"
+  },
+  {
+   "t": "p",
+   "text": "玩5天，一日遊排一次剛剛好。排兩次的話，留給首爾的只剩三天。下面三個地方加上交通時間，都要花掉大半天到一整天。"
+  },
+  {
+   "t": "compare",
+   "title": "DMZ、水原、南怡島，怎麼選？",
+   "items": [
+    {
+     "name": "DMZ",
+     "label": "第一次去首選",
+     "best": true,
+     "url": "https://www.getyourguide.com/seoul-l197/seoul-dmz-the-3rd-tunnel-and-suspension-bridge-tour-t63309/",
+     "specs": {
+      "怎麼去": "只能跟團",
+      "時間": "7到9.5小時",
+      "不開放": "週一、平日國定假日"
+     },
+     "pros": [
+      "別的地方看不到",
+      "交通都安排好了"
+     ],
+     "cons": [
+      "要帶護照正本",
+      "可能臨時取消"
+     ],
+     "button": "看DMZ行程日期"
+    },
+    {
+     "name": "水原",
+     "label": "不想跟團就選它",
+     "url": "https://www.getyourguide.com/seoul-l197/from-seoul-day-trip-to-unesco-suwon-fortress-adventure-t63201/",
+     "specs": {
+      "怎麼去": "地鐵1號線或跟團",
+      "時間": "半天以上",
+      "週一": "可以去"
+     },
+     "pros": [
+      "便宜又自由",
+      "走在世界遺產城牆上"
+     ],
+     "cons": [
+      "多半在戶外，有上下坡"
+     ],
+     "button": "看水原行程日期"
+    },
+    {
+     "name": "南怡島",
+     "label": "適合愛拍照的人",
+     "url": "https://www.getyourguide.com/seoul-l197/seoul-nami-island-and-garden-of-morning-calm-opt-railbike-t165203/",
+     "specs": {
+      "怎麼去": "跟團，或火車加渡輪",
+      "時間": "跟團10到12小時",
+      "星期": "每天都可以"
+     },
+     "pros": [
+      "一年四季都有林蔭道",
+      "可以搭配庭園一起玩"
+     ],
+     "cons": [
+      "三個裡面最花時間"
+     ],
+     "button": "看南怡島行程日期"
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "選擇A：DMZ"
+  },
+  {
+   "t": "img",
+   "query": "Imjingak Peace Nuri Park|평화누리공원",
+   "alt": "臨津閣旁邊平和世界公園的池塘和草地",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/06/4118906.JPG",
+   "credit": "Photo: Korea Tourism Organization / 김창수"
+  },
+  {
+   "t": "p",
+   "text": "DMZ是南北韓之間的非軍事區。行程會先到臨津閣公園，接著往下走進第三隧道，再到都羅展望台，天氣好的時候可以看到邊界另一邊。"
+  },
+  {
+   "t": "p",
+   "text": "一定要帶護照正本，手機照片不行。隧道又低又陡，腰不好或有心臟病的人，這一段就別走了。半日團、有脫北者分享的團該怎麼選，我們整理在<a href=\"/zh-tw/dmz-tour-from-seoul/\">DMZ一日遊比較</a>。需要中文導遊的話，訂之前先看頁面上的導覽語言。"
+  },
+  {
+   "t": "tour",
+   "badge": "一日遊首選",
+   "name": "首爾：DMZ、第三隧道與吊橋（可加購）一日遊",
+   "duration": "7到9.5小時",
+   "url": "https://www.getyourguide.com/seoul-l197/seoul-dmz-the-3rd-tunnel-and-suspension-bridge-tour-t63309/",
+   "reasons": [
+    "一天走完臨津閣、第三隧道和都羅展望台",
+    "含門票、導遊和來回交通，不含午餐",
+    "不怕行程長的人再加吊橋"
+   ]
+  },
+  {
+   "t": "tour",
+   "badge": "想把下午留給自己",
+   "name": "首爾：退役軍官帶隊的DMZ半日遊，含脫北者問答",
+   "duration": "約6小時",
+   "url": "https://www.getyourguide.com/seoul-l197/seoul-half-day-dmz-tour-led-by-a-retired-military-officer-t515571/",
+   "reasons": [
+    "由韓國退役軍官帶隊",
+    "用比較短的時間看第三隧道和都羅展望台",
+    "晚上還能悠閒逛首爾"
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "選擇B：水原華城"
+  },
+  {
+   "t": "img",
+   "query": "Suwon Hwaseong|수원화성",
+   "alt": "黃昏時亮燈的水原華城城牆和樓閣",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/06/4133406.jpg",
+   "credit": "Photo: Korea Tourism Organization / 고요한"
+  },
+  {
+   "t": "p",
+   "text": "水原（수원）在首爾南邊，老城區外圍的城牆是聯合國教科文組織世界遺產。可以走在城牆上，在城門邊休息，最後吃水原有名的韓式炸雞。走城牆不用錢。"
+  },
+  {
+   "t": "p",
+   "text": "從首爾站搭1號線到水原站大約1小時，再轉計程車或市區公車到城牆。城裡的小王宮「華城行宮」開放時間是9:00到18:00，最後入場17:30，水原文化財團列出的成人票是2,000韓元（約NT$50）。"
+  },
+  {
+   "t": "img",
+   "query": "Hwaseong Haenggung|화성행궁",
+   "alt": "水原華城裡的華城行宮正門",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/44/4133344.jpg",
+   "credit": "Photo: Korea Tourism Organization / 고요한"
+  },
+  {
+   "t": "tour",
+   "badge": "適合世界遺產迷",
+   "name": "首爾出發：水原華城導覽",
+   "duration": "4到8小時",
+   "url": "https://www.getyourguide.com/seoul-l197/from-seoul-day-trip-to-unesco-suwon-fortress-adventure-t63201/",
+   "reasons": [
+    "導遊帶你看城牆和華城行宮",
+    "在明洞集合",
+    "有半天和全天可選"
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "選擇C：南怡島"
+  },
+  {
+   "t": "img",
+   "query": "Nami Island|남이섬",
+   "alt": "渡江前往南怡島的渡輪"
+  },
+  {
+   "t": "p",
+   "text": "南怡島（남이섬）是江上的小島，因為韓劇《冬季戀歌》和一排排高大的樹而出名。韓國觀光公社列出的門票是19,000韓元（約NT$475），含來回渡輪。船從8:00開始，9:00到18:00之間每10到20分鐘一班。"
+  },
+  {
+   "t": "p",
+   "text": "自己去也可以：搭ITX青春列車到加平站，時刻表在韓國鐵道公社（Korail）網站上查得到。不過如果還想去晨靜樹木園，大眾運輸很難串在一起，跟團會輕鬆很多。"
+  },
+  {
+   "t": "tour",
+   "badge": "適合愛拍照的人",
+   "name": "首爾：南怡島與晨靜樹木園一日遊（鐵道自行車可選）",
+   "duration": "約10到12小時",
+   "url": "https://www.getyourguide.com/seoul-l197/seoul-nami-island-and-garden-of-morning-calm-opt-railbike-t165203/",
+   "reasons": [
+    "上車地點包括弘大入口站和東大門",
+    "含南怡島門票和渡輪",
+    "冬天最後一站是樹木園的燈節"
+   ]
+  },
+  {
+   "t": "take",
+   "text": "我會選DMZ。但如果你只有週一有空，或帶著小小孩，那就去水原，因為累了隨時可以回頭。"
+  },
+  {
+   "t": "h2",
+   "text": "第4天搭2號線東邊：奉恩寺、聖水、Seoul Sky"
+  },
+  {
+   "t": "p",
+   "text": "2號線是環狀線，東邊是玻璃大樓和舊工廠改造的首爾。路上會先經過聖水，之後再繞回來，這是故意的，因為聖水的店開得晚，下午去才好逛。"
+  },
+  {
+   "t": "h3",
+   "text": "上午：奉恩寺和COEX"
+  },
+  {
+   "t": "img",
+   "query": "Bongeunsa|봉은사",
+   "alt": "奉恩寺高大的彌勒佛立像",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/38/3098338.jpg",
+   "credit": "Photo: Korea Tourism Organization / 임태원"
+  },
+  {
+   "t": "p",
+   "text": "奉恩寺（봉은사）是有一千多年歷史的佛寺，現在就在會展中心對面。早上去最安靜，參觀免費。記得放低音量，也不要拍正在拜佛的人。"
+  },
+  {
+   "t": "p",
+   "text": "過個馬路就是COEX購物中心。中間的星空圖書館有好幾層樓高的巨大書架，韓國觀光公社資料顯示免費參觀，開放時間10:30到22:00。搭手扶梯上去，才看得到全景。"
+  },
+  {
+   "t": "img",
+   "query": "Starfield Library|별마당",
+   "alt": "COEX購物中心裡星空圖書館的高大書架",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Starfield_Library_COEX_20240218.jpg/1920px-Starfield_Library_COEX_20240218.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "Photo: Sean Young (@assanges) / CC BY 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "h3",
+   "text": "下午：聖水和首爾林"
+  },
+  {
+   "t": "img",
+   "query": "Seongsu-dong cafe street|성수동 카페거리",
+   "alt": "聖水洞由紅磚工廠改造的建築",
+   "url": "https://tong.visitkorea.or.kr/cms/resource/07/4095807_image2_1.jpg",
+   "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+   "photo_crop": [
+    0,
+    0,
+    0,
+    0.14
+   ]
+  },
+  {
+   "t": "p",
+   "text": "聖水洞（성수동）以前是做鞋子的地方，現在紅磚廠房裡開滿咖啡廳、服飾店，還有韓國美妝和K-pop品牌的快閃店。快閃店幾個星期就換一輪，別為了上個月在網路上看到的那一間特地跑來。在聖水站和首爾林之間隨意走，看哪間排隊人少就進去。"
+  },
+  {
+   "t": "p",
+   "text": "首爾林（서울숲）是很大的公園，有林蔭道，也有很多可以坐下來休息的地方。天氣冷就走短一點，把時間留給咖啡廳。"
+  },
+  {
+   "t": "img",
+   "query": "Seoul Forest|서울숲",
+   "alt": "首爾林的林蔭道",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/65/3511765.jpg",
+   "credit": "Photo: Korea Tourism Organization / 서문교"
+  },
+  {
+   "t": "h3",
+   "text": "晚上：石村湖和Seoul Sky"
+  },
+  {
+   "t": "img",
+   "query": "Lotte World Tower|롯데월드타워",
+   "alt": "夕陽下的樂天世界塔和石村湖",
+   "url": "https://tong.visitkorea.or.kr/cms/resource/77/3092577_image2_1.jpg",
+   "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+   "photo_crop": [
+    0,
+    0,
+    0,
+    0.14
+   ]
+  },
+  {
+   "t": "p",
+   "text": "從聖水搭五站到蠶室。先繞石村湖走一圈，再上樂天世界塔117到123樓的Seoul Sky展望台。南山首爾塔休館期間，要訂展望台就訂這一座。"
+  },
+  {
+   "t": "p",
+   "text": "韓國觀光公社列出的時間是週日到週四10:30到22:00，週五和週六到23:00，關門前一小時停止入場。日落前一小時到，一張票就能同時看到白天和夜晚的首爾。"
+  },
+  {
+   "t": "tour",
+   "badge": "首爾最高的風景",
+   "name": "首爾：樂天世界塔Seoul Sky展望台門票",
+   "duration": "約1到2小時",
+   "url": "https://www.getyourguide.com/seoul-l197/seoul-lotte-world-tower-seoul-sky-observatory-ticket-t1129177/",
+   "reasons": [
+    "限外國旅客使用，記得帶護照",
+    "有些票不能退，訂之前先看取消規定",
+    "買票前先看天氣和空氣品質"
+   ]
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>到起點：</strong>從明洞北邊的乙支路入口站搭2號線，直達三成站",
+    "<strong>COEX到聖水：</strong>2號線三成到聖水，八站",
+    "<strong>聖水到蠶室：</strong>2號線五站",
+    "<strong>回市中心：</strong>蠶室搭2號線，不用轉車"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "第5天搭2號線西邊：望遠市場、弘大、機場鐵路"
+  },
+  {
+   "t": "p",
+   "text": "最後一天輕鬆一點。西邊有小吃、有熱鬧的街道，還有直達仁川和金浦機場的電車，就算今晚要飛也來得及。"
+  },
+  {
+   "t": "h3",
+   "text": "上午：望遠市場和漢江"
+  },
+  {
+   "t": "img",
+   "query": "Mangwon Market|망원시장",
+   "alt": "望遠市場裡掛著的燈泡和韓國國旗"
+  },
+  {
+   "t": "p",
+   "text": "望遠市場（망원시장）是有屋頂的社區市場，當地人來買菜，旅客來吃午餐。太早去有些攤位還沒開，11:00左右剛好。Visit Seoul也提醒，每家店的營業時間不一樣。可以找找韓式甜辣炸雞塊、可樂餅和年糕。"
+  },
+  {
+   "t": "p",
+   "text": "買好小吃，散步到江邊的望遠漢江公園。想像當地人一樣看著漢江吃東西，來這裡很方便。冬天江邊風很大，外套要穿暖一點。"
+  },
+  {
+   "t": "img",
+   "query": "Mangwon Hangang Park|망원한강공원",
+   "alt": "通往望遠漢江公園的通道，牆上有漢江巴士標示",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/17/4150417.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이지윤"
+  },
+  {
+   "t": "tour",
+   "badge": "最後一頓午餐",
+   "name": "首爾：望遠市場美食導覽",
+   "duration": "約2.5小時",
+   "url": "https://www.getyourguide.com/seoul-l197/seoul-mangwon-market-food-tour-cheap-eats-to-fancy-feast-t644288/",
+   "reasons": [
+    "由當地居民帶路，最多8人",
+    "在望遠站2號出口外集合",
+    "未滿15歲不能參加"
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "下午和晚上：弘大和延南洞"
+  },
+  {
+   "t": "img",
+   "query": "Hongdae street|홍대거리",
+   "alt": "弘大的購物街",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/53/2553353.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이범수"
+  },
+  {
+   "t": "p",
+   "text": "弘大（홍대）是弘益大學周邊的學生區，有人生四格照相館、古著店、角色周邊店和街頭表演。中午過後開始熱鬧，晚上更是吵吵鬧鬧。沿著舊鐵路改成的長條公園「京義線林蔭道」走，就會到延南洞，那裡有很多小咖啡廳和酒吧。"
+  },
+  {
+   "t": "img",
+   "query": "Gyeongui Line Forest Park|경의선숲길",
+   "alt": "京義線林蔭道公園的步道",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/11/2553211.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이범수"
+  },
+  {
+   "t": "p",
+   "text": "最後一頓韓式烤肉就在這裡吃。晚上要飛的話，早上先把行李寄放在飯店，吃完午餐再回去拿，從弘大入口站搭機場鐵路。從金浦飛松山的人，也是搭同一條線。去仁川機場可以先看<a href=\"/zh-tw/incheon-airport-to-seoul/\">仁川機場到首爾交通攻略</a>，搭一大早的班機就參考<a href=\"/zh-tw/hotels-near-incheon-airport/\">仁川機場附近的飯店</a>。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>到起點：</strong>乙支路入口站搭2號線到合井，轉6號線一站到望遠站",
+    "<strong>望遠到弘大：</strong>6號線到合井，轉2號線一站到弘大入口站",
+    "<strong>去機場：</strong>弘大入口站搭機場鐵路直達"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "首爾玩5天，要住哪裡？"
+  },
+  {
+   "t": "p",
+   "text": "5個晚上都住同一間就好。走這份行程，飯店最好靠近2號線、4號線或3號線。我把明洞排第一，是因為南邊有4號線、北邊有2號線。想多比較，可以看<a href=\"/zh-tw/myeongdong-or-insadong/\">明洞還是仁寺洞</a>、<a href=\"/zh-tw/myeongdong-or-hongdae/\">明洞還是弘大</a>和<a href=\"/zh-tw/myeongdong-or-dongdaemun/\">明洞還是東大門</a>。"
+  },
+  {
+   "t": "compare",
+   "title": "適合這份5天行程的住宿區域",
+   "items": [
+    {
+     "name": "明洞",
+     "label": "最適合這份行程",
+     "best": true,
+     "search": "Myeongdong, Seoul",
+     "specs": {
+      "地鐵": "4號線，2號線也不遠",
+      "直達": "第2、4天和第5天部分",
+      "機場": "機場巴士直達"
+     },
+     "pros": [
+      "兩條常用路線走路就到",
+      "很晚也有東西吃"
+     ],
+     "cons": [
+      "晚上人多"
+     ],
+     "button": "看明洞飯店"
+    },
+    {
+     "name": "仁寺洞・鐘路",
+     "label": "逛古宮最方便",
+     "search": "Insadong, Seoul",
+     "specs": {
+      "地鐵": "1、3、5號線",
+      "直達": "第1天和水原",
+      "氛圍": "安靜、有歷史感"
+     },
+     "pros": [
+      "第1天大多能走路到",
+      "1號線可以到水原"
+     ],
+     "cons": [
+      "第2、4、5天要轉車"
+     ],
+     "button": "看仁寺洞飯店"
+    },
+    {
+     "name": "弘大",
+     "label": "喜歡夜生活",
+     "search": "Hongdae, Seoul",
+     "specs": {
+      "地鐵": "2號線、機場鐵路",
+      "直達": "第4、5天",
+      "機場": "電車直達仁川和金浦"
+     },
+     "pros": [
+      "抵達和離開都輕鬆",
+      "很多一日遊在這裡上車"
+     ],
+     "cons": [
+      "離古宮比較遠"
+     ],
+     "button": "看弘大飯店"
+    },
+    {
+     "name": "東大門",
+     "label": "地鐵路線最多",
+     "search": "Dongdaemun, Seoul",
+     "specs": {
+      "地鐵": "2、4、5號線",
+      "直達": "第2、4天和第5天部分",
+      "氛圍": "馬路寬，可以逛到很晚"
+     },
+     "pros": [
+      "兩條主要路線在同一站",
+      "DDP就在門口"
+     ],
+     "cons": [
+      "巷子裡的小餐廳比較少"
+     ],
+     "button": "看東大門飯店"
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "適合這份行程的3間飯店"
+  },
+  {
+   "t": "hotel",
+   "badge": "最適合這份行程",
+   "booking": "l7-myeongdong-by-lotte",
+   "price": "$$",
+   "rating": "8.8",
+   "highlight": "地鐵站和機場巴士就在門口",
+   "area": "明洞站9號出口旁",
+   "reasons": [
+    "就在4號線明洞站旁，第2天直接搭",
+    "機場巴士6015停在飯店旁",
+    "有頂樓酒吧和投幣洗衣機，玩5天很實用"
+   ],
+   "name": "明洞樂天L7酒店",
+   "hcid": 1446347,
+   "lat": 37.56129,
+   "lng": 126.98696,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/537971601.jpg?k=1a36f49fc4c7392977ed12064aacb00a3c105ce9e253942430cef0067ad6d409",
+   "photo_alt": "明洞樂天L7酒店的客房",
+   "name_en": "L7 Myeongdong by Lotte"
+  },
+  {
+   "t": "p",
+   "text": "走這份行程，住L7明洞最省時間。第2天可以直接走去南山，地鐵站就在外面。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客給地點的分數很高，也常提到工作人員親切。不過CP值是分數最低的一項。房間沒有煮水設備，3樓休息區有免費咖啡。"
+  },
+  {
+   "t": "take",
+   "text": "第一次來首爾、希望什麼都在門口的人，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "走了一整天就想泡澡",
+   "name": "Dormy Inn EXPRESS 首爾仁寺洞",
+   "booking": "dormyinnexpressseoulinsadong",
+   "hcid": 2975174,
+   "lat": 37.57241,
+   "lng": 126.987132,
+   "price": "$",
+   "rating": "8.9",
+   "highlight": "大浴場、免費宵夜拉麵",
+   "area": "在仁寺洞和益善洞之間，走路約4分鐘到鐘路3街站",
+   "reasons": [
+    "大浴場和桑拿，讓腿好好休息",
+    "免費宵夜拉麵和迎賓飲料",
+    "靠近1、3、5號線的鐘路3街站",
+    "只接待19歲以上的成人"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/630981552.jpg?k=a9bb6ee1ff91a189382828213363de645c39b21db7c73c7096c8db3f6bd22193",
+   "photo_alt": "Dormy Inn EXPRESS 首爾仁寺洞的雙人房",
+   "agoda": "https://www.agoda.com/hotel-kuretakeso-insadong_3/hotel/seoul-kr.html",
+   "name_en": "Dormy Inn EXPRESS SEOUL Insadong"
+  },
+  {
+   "t": "p",
+   "text": "去日本玩過的人，對Dormy Inn應該不陌生：房間小小的，但有大浴場，睡前還有一碗拉麵。這趟要走很多路，我覺得很划算。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客最喜歡大浴場、拉麵和洗衣間。不過房間偏小，行李箱不太好攤開。大浴場男女分開，不穿泳衣入浴，第一次去的人先有心理準備。"
+  },
+  {
+   "t": "take",
+   "text": "適合重視泡澡多過房間大小的情侶或朋友。帶小孩不能住。"
+  },
+  {
+   "t": "hotel",
+   "badge": "搭晚班機回家最方便",
+   "booking": "l7-hongdae",
+   "price": "$$",
+   "rating": "8.7",
+   "highlight": "大馬路上，靠近機場鐵路",
+   "area": "楊花路上，弘大入口站1號出口旁",
+   "reasons": [
+    "走路幾分鐘就到機場鐵路",
+    "第4、5天搭2號線不用轉車",
+    "對面就是酒吧、商店和街頭表演"
+   ],
+   "name": "L7 弘大樂天飯店",
+   "hcid": 2924478,
+   "lat": 37.55544,
+   "lng": 126.92151,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/131113700.jpg?k=145a55aa035461ce3b301fdc192602a09bf9be1416c1920d8e0df5c82fca2375",
+   "photo_alt": "L7弘大的客房",
+   "name_en": "L7 Hongdae by Lotte Hotels"
+  },
+  {
+   "t": "p",
+   "text": "L7弘大是大馬路上的高樓飯店。第5天就在這附近玩，拿了行李，幾分鐘後就能坐上機場鐵路。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>住客喜歡景觀和地點。不過CP值分數最低。頂樓泳池從2026年10月1日起季節性關閉，別為了泳池訂這間。退房時間是11:00，前一晚玩太晚會覺得有點早。"
+  },
+  {
+   "t": "take",
+   "text": "想玩夜生活、回程又要輕鬆的人選這間。想住安靜一點，就選明洞或仁寺洞。"
+  },
+  {
+   "t": "map",
+   "name": "首爾市中心",
+   "lat": 37.5625,
+   "lng": 126.985,
+   "zoom": 12
+  },
+  {
+   "t": "h2",
+   "text": "不同季節，行程怎麼調整"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>冬天（12月到2月）：</strong>首爾常常在零度以下，比台灣冷很多。戶外景點排在中午前後，第4天的首爾林和第5天的漢江走短一點，用博物館、COEX和咖啡廳取暖。",
+    "<strong>櫻花季（4月初前後）：</strong>石村湖步道兩旁都是櫻花樹，第4天趁天還亮就去。花期可以看<a href=\"/zh-tw/cherry-blossom-korea/\">韓國櫻花攻略</a>。",
+    "<strong>夏天（7、8月）：</strong>又熱又常下大雨。9:00就出門，午餐後休息，南山和漢江等18:00以後再去。",
+    "<strong>秋天（10月中到11月中）：</strong>古宮、水原和南怡島最美的時候，也最多人。飯店和一日遊要早點訂。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "什麼時候訂什麼"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>買好機票就訂：</strong>飯店，選可以免費取消的方案。",
+    "<strong>出發前一到兩週：</strong>一日遊。週末的DMZ團最先額滿。",
+    "<strong>大約一週前：</strong>第1天改去祕苑的人，記得預約。",
+    "<strong>前一兩天：</strong>確定天氣後再訂Seoul Sky。",
+    "<strong>不用預約：</strong>景福宮、國立中央博物館常設展、市場、南山、奉恩寺和聖水。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "最後檢查行李：韓國用的是圓孔的C型和F型插座，電壓也跟台灣不同，請看<a href=\"/zh-tw/korea-power-adapter/\">韓國轉接頭指南</a>。想換掉其中幾站，可以參考依區域整理的<a href=\"/zh-tw/things-to-do-in-seoul/\">首爾景點推薦</a>。"
+  },
+  {
+   "t": "faq",
+   "title": "首爾5天自由行常見問題",
+   "items": [
+    {
+     "q": "首爾玩5天夠嗎？",
+     "a": "夠。完整的5天可以走完古宮、國立中央博物館、明洞、南山、聖水、蠶室和弘大，再加一次近郊一日遊。不可能什麼都看到，但也不用一直趕路。"
+    },
+    {
+     "q": "首爾玩5天會太久嗎？",
+     "a": "只要拿一天去DMZ、水原或南怡島，就不會太久。如果主要景點以前都去過，可以把其中兩天換成釜山，怎麼去請看<a href=\"/zh-tw/ktx-seoul-to-busan/\">首爾到釜山KTX攻略</a>。"
+    },
+    {
+     "q": "首爾近郊一日遊推薦去哪裡？",
+     "a": "第一次去選DMZ，因為自己進不去。想搭地鐵輕鬆去就選水原，想看林蔭道和拍照就選南怡島。"
+    },
+    {
+     "q": "週一可以參觀DMZ嗎？",
+     "a": "第三隧道和都羅展望台週一不開放。有些旅行社週一會改去別的展望台，但想看主要景點，請選週二到週日。"
+    },
+    {
+     "q": "玩5天，買氣候同行卡划算嗎？",
+     "a": "通常划算，但省得不多。5日券15,000韓元加卡片3,000韓元，大約搭12趟地鐵回本。去水原和南怡島不能用，也不能在仁川機場站進站。"
+    },
+    {
+     "q": "首爾5天住哪一區最好？",
+     "a": "走這份行程就住明洞。4號線和2號線都走得到，機場巴士也會停。想安靜一點選仁寺洞，喜歡夜生活、想搭機場鐵路就選弘大。詳細請看<a href=\"/zh-tw/hotels-in-myeongdong/\">明洞飯店推薦</a>。"
+    },
+    {
+     "q": "南山首爾塔現在有開嗎？",
+     "a": "2027年1月到3月整修休館。南山還是可以上去看風景；想上展望台，蠶室的Seoul Sky是最好的替代。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "zh-tw",
+ "translation_of": "seoul-itinerary-5-days"
+}

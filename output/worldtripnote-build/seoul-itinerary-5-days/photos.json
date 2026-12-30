@@ -1,0 +1,380 @@
+{
+ "hotel-l7-myeongdong-by-lotte": {
+  "file": "seoul-itinerary-5-days-hotel-l7-myeongdong-by-lotte.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/537971601.jpg?k=1a36f49fc4c7392977ed12064aacb00a3c105ce9e253942430cef0067ad6d409",
+  "alt": "A double room at L7 Myeongdong by Lotte",
+  "credit": "Photo: L7 Myeongdong by Lotte",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-dormyinnexpressseoulinsadong": {
+  "file": "seoul-itinerary-5-days-hotel-dormyinnexpressseoulinsadong.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/630981552.jpg?k=a9bb6ee1ff91a189382828213363de645c39b21db7c73c7096c8db3f6bd22193",
+  "alt": "A double room at Dormy Inn EXPRESS SEOUL Insadong",
+  "credit": "Photo: Dormy Inn EXPRESS SEOUL Insadong",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-l7-hongdae": {
+  "file": "seoul-itinerary-5-days-hotel-l7-hongdae.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/131113700.jpg?k=145a55aa035461ce3b301fdc192602a09bf9be1416c1920d8e0df5c82fca2375",
+  "alt": "A double room with a blue accent wall and desk at L7 Hongdae by Lotte Hotels",
+  "credit": "Photo: L7 Hongdae by Lotte Hotels",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "featured": {
+  "file": "seoul-itinerary-5-days-featured-4062103.webp",
+  "query": "Seoul night view|서울 야경",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/03/4062103.jpg",
+  "alt": "The Han River and a lit bridge at dusk, with N Seoul Tower on the skyline",
+  "credit": "Photo: Korea Tourism Organization / 정규진",
+  "source": "chosen",
+  "title": "The Han River and a lit bridge at dusk, with N Seoul Tower on the skyline",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-bukchon-hanok-village": {
+  "file": "seoul-itinerary-5-days-img-bukchon-hanok-village-4134196.webp",
+  "query": "Bukchon Hanok Village|북촌한옥마을",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/96/4134196.JPG",
+  "alt": "Tiled hanok roofs in Bukchon with N Seoul Tower in the distance",
+  "credit": "Photo: Korea Tourism Organization / 김창수",
+  "source": "chosen",
+  "title": "Tiled hanok roofs in Bukchon with N Seoul Tower in the distance",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-gwangjang-market": {
+  "file": "seoul-itinerary-5-days-img-gwangjang-market-2540168.webp",
+  "query": "Gwangjang Market|광장시장",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/68/2540168.jpg",
+  "alt": "Food stalls and evening crowds under the roof of Gwangjang Market",
+  "credit": "Photo: Korea Tourism Organization / IR 스튜디오",
+  "source": "chosen",
+  "title": "Food stalls and evening crowds under the roof of Gwangjang Market",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-myeongdong-cathedral": {
+  "file": "seoul-itinerary-5-days-img-myeongdong-cathedral-4135034.webp",
+  "query": "Myeongdong Cathedral|명동성당",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/34/4135034.jpg",
+  "alt": "Myeongdong Cathedral in central Seoul",
+  "credit": "Photo: Korea Tourism Organization / 김형민",
+  "source": "chosen",
+  "title": "Myeongdong Cathedral in central Seoul",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-namsan-park": {
+  "file": "seoul-itinerary-5-days-img-namsan-park-3590447-imag.webp",
+  "query": "Namsan Park|남산공원",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/47/3590447_image2_1.jpg",
+  "alt": "A Namsan cable car above its station",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+  "source": "chosen",
+  "title": "A Namsan cable car above its station",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.14
+  ]
+ },
+ "img-imjingak-peace-nuri-park": {
+  "file": "seoul-itinerary-5-days-img-imjingak-peace-nuri-park-4118906.webp",
+  "query": "Imjingak Peace Nuri Park|평화누리공원",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/06/4118906.JPG",
+  "alt": "A pond and lawns at Peace Nuri Park, next to Imjingak",
+  "credit": "Photo: Korea Tourism Organization / 김창수",
+  "source": "chosen",
+  "title": "A pond and lawns at Peace Nuri Park, next to Imjingak",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-nami-island": {
+  "file": "seoul-itinerary-5-days-img-nami-island.webp",
+  "query": "Nami Island|남이섬",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/65/3423465.jpg",
+  "alt": "The ferry to Nami Island crossing the river",
+  "credit": "Photo: Korea Tourism Organization / 김지호",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "남이섬"
+ },
+ "img-seongsu-dong-cafe-street": {
+  "file": "seoul-itinerary-5-days-img-seongsu-dong-cafe-street-4095807-imag.webp",
+  "query": "Seongsu-dong cafe street|성수동 카페거리",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/07/4095807_image2_1.jpg",
+  "alt": "Converted brick factory buildings in Seongsu-dong",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+  "source": "chosen",
+  "title": "Converted brick factory buildings in Seongsu-dong",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.14
+  ]
+ },
+ "img-seoul-forest": {
+  "file": "seoul-itinerary-5-days-img-seoul-forest-3511765.webp",
+  "query": "Seoul Forest|서울숲",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/65/3511765.jpg",
+  "alt": "Trees and paths in Seoul Forest",
+  "credit": "Photo: Korea Tourism Organization / 서문교",
+  "source": "chosen",
+  "title": "Trees and paths in Seoul Forest",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-lotte-world-tower": {
+  "file": "seoul-itinerary-5-days-img-lotte-world-tower-3092577-imag.webp",
+  "query": "Lotte World Tower|롯데월드타워",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/77/3092577_image2_1.jpg",
+  "alt": "Lotte World Tower and Seokchon Lake at sunset",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+  "source": "chosen",
+  "title": "Lotte World Tower and Seokchon Lake at sunset",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.14
+  ]
+ },
+ "img-mangwon-market": {
+  "file": "seoul-itinerary-5-days-img-mangwon-market.webp",
+  "query": "Mangwon Market|망원시장",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/68/4150368.jpg",
+  "alt": "Lamps and a Korean flag hanging inside Mangwon Market",
+  "credit": "Photo: Korea Tourism Organization / 이지윤",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "망원시장"
+ },
+ "img-hongdae-street": {
+  "file": "seoul-itinerary-5-days-img-hongdae-street-2553353.webp",
+  "query": "Hongdae street|홍대거리",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/53/2553353.jpg",
+  "alt": "A shopping street in Hongdae",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "source": "chosen",
+  "title": "A shopping street in Hongdae",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-gyeongui-line-forest-park": {
+  "file": "seoul-itinerary-5-days-img-gyeongui-line-forest-park-2553211.webp",
+  "query": "Gyeongui Line Forest Park|경의선숲길",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/11/2553211.jpg",
+  "alt": "The path through Gyeongui Line Forest Park",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "source": "chosen",
+  "title": "The path through Gyeongui Line Forest Park",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-hyangwonjeong": {
+  "file": "seoul-itinerary-5-days-img-hyangwonjeong-3487599-imag.webp",
+  "query": "Hyangwonjeong|향원정",
+  "url": "https://tong.visitkorea.or.kr/cms/resource/99/3487599_image2_1.jpg",
+  "alt": "Hyangwonjeong Pavilion at Gyeongbokgung Palace, with Bugaksan mountain behind",
+  "credit": "Photo: Korea Tourism Organization (KOGL Type1)",
+  "source": "chosen",
+  "title": "Hyangwonjeong Pavilion at Gyeongbokgung Palace, with Bugaksan mountain behind",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.14
+  ]
+ },
+ "img-ikseon-dong": {
+  "file": "seoul-itinerary-5-days-img-ikseon-dong-3364936.webp",
+  "query": "Ikseon-dong|익선동",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/36/3364936.jpg",
+  "alt": "The low hanok roofs of Ikseon-dong seen from above",
+  "credit": "Photo: Korea Tourism Organization / 정규진",
+  "source": "chosen",
+  "title": "The low hanok roofs of Ikseon-dong seen from above",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-national-museum-of-korea": {
+  "file": "seoul-itinerary-5-days-img-national-museum-of-korea-4150546.webp",
+  "query": "National Museum of Korea|국립중앙박물관",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/46/4150546.jpg",
+  "alt": "The National Museum of Korea in Yongsan, Seoul",
+  "credit": "Photo: Korea Tourism Organization / 임귀빈",
+  "source": "chosen",
+  "title": "The National Museum of Korea in Yongsan, Seoul",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-namdaemun-market": {
+  "file": "seoul-itinerary-5-days-img-namdaemun-market-2569287.webp",
+  "query": "Namdaemun Market|남대문시장",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/87/2569287.jpg",
+  "alt": "Stalls and shoppers at Namdaemun Market",
+  "credit": "Photo: Korea Tourism Organization / 라이브스튜디오",
+  "source": "chosen",
+  "title": "Stalls and shoppers at Namdaemun Market",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-dongdaemun-design-plaza": {
+  "file": "seoul-itinerary-5-days-img-dongdaemun-design-plaza-2540173.webp",
+  "query": "Dongdaemun Design Plaza|동대문디자인플라자",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/73/2540173.jpg",
+  "alt": "Dongdaemun Design Plaza and the streets around it at night, seen from above",
+  "credit": "Photo: Korea Tourism Organization / IR 스튜디오",
+  "source": "chosen",
+  "title": "Dongdaemun Design Plaza and the streets around it at night, seen from above",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-suwon-hwaseong": {
+  "file": "seoul-itinerary-5-days-img-suwon-hwaseong-4133406.webp",
+  "query": "Suwon Hwaseong|수원화성",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/06/4133406.jpg",
+  "alt": "The lit fortress wall and a pavilion at Suwon Hwaseong at dusk",
+  "credit": "Photo: Korea Tourism Organization / 고요한",
+  "source": "chosen",
+  "title": "The lit fortress wall and a pavilion at Suwon Hwaseong at dusk",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-hwaseong-haenggung": {
+  "file": "seoul-itinerary-5-days-img-hwaseong-haenggung-4133344.webp",
+  "query": "Hwaseong Haenggung|화성행궁",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/44/4133344.jpg",
+  "alt": "The main gate of Hwaseong Haenggung, the palace inside the Suwon fortress",
+  "credit": "Photo: Korea Tourism Organization / 고요한",
+  "source": "chosen",
+  "title": "The main gate of Hwaseong Haenggung, the palace inside the Suwon fortress",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-bongeunsa": {
+  "file": "seoul-itinerary-5-days-img-bongeunsa-3098338.webp",
+  "query": "Bongeunsa|봉은사",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/38/3098338.jpg",
+  "alt": "The giant standing Buddha statue at Bongeunsa Temple",
+  "credit": "Photo: Korea Tourism Organization / 임태원",
+  "source": "chosen",
+  "title": "The giant standing Buddha statue at Bongeunsa Temple",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-starfield-library": {
+  "file": "seoul-itinerary-5-days-img-starfield-library-1920px-starf.webp",
+  "query": "Starfield Library|별마당",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Starfield_Library_COEX_20240218.jpg/1920px-Starfield_Library_COEX_20240218.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "alt": "Tall bookshelves in the Starfield Library at COEX Mall",
+  "credit": "Photo: Sean Young (@assanges) / CC BY 4.0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "Tall bookshelves in the Starfield Library at COEX Mall",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-mangwon-hangang-park": {
+  "file": "seoul-itinerary-5-days-img-mangwon-hangang-park-4150417.webp",
+  "query": "Mangwon Hangang Park|망원한강공원",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/17/4150417.jpg",
+  "alt": "The walkway into Mangwon Hangang Park, with signs for the Hangang Bus",
+  "credit": "Photo: Korea Tourism Organization / 이지윤",
+  "source": "chosen",
+  "title": "The walkway into Mangwon Hangang Park, with signs for the Hangang Bus",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

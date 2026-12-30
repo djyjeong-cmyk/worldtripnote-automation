@@ -800,7 +800,13 @@
    "angle": "5 days in Seoul incl. one day trip (DMZ or Nami/Suwon), by day with subway lines",
    "volume": 320,
    "kd": "0",
-   "status": "queued"
+   "status": "published",
+   "post_ids": [
+    2037,
+    2038,
+    2039
+   ],
+   "date": "2026-12-30"
   },
   {
    "keyword": "jeju itinerary",

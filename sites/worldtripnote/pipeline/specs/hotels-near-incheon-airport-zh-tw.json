@@ -33,26 +33,32 @@
    "_price": 1
   },
   {
-   "t": "p",
-   "text": "<strong>仁川機場附近該住哪裡，取決於一個問題：你要不要入境？</strong>如果只是轉機，航廈管制區內的轉機酒店讓你不用入境就能好好睡一覺。如果是深夜抵達或清晨出發，住有免費機場接駁車的飯店，就不必半夜往返首爾。"
-  },
-  {
-   "t": "p",
-   "text": "仁川機場位於永宗島，距離首爾市中心約一小時。島上的住宿大致分四種：安檢後管制區內的轉機酒店、離第一航廈幾分鐘車程的大型飯店、海邊的度假村與新飯店，以及機場鐵路雲西站周邊的平價飯店和民宿。這篇文章分別推薦各類型的好選擇，說明從登機門到飯店怎麼走，並附上可依日期查詢的即時房價地圖。"
-  },
-  {
-   "t": "tip",
-   "type": "info",
-   "title": "我們怎麼選",
-   "text": "我們參考了每間飯店與航廈的交通方式（機場內、免費接駁或鐵路）、各大訂房網站的住客評價和價位。飯店無法付費上榜。房價每天變動，所以我們註明查詢日期，下方地圖可查即時房價。接駁車時刻可能調整，訂房前請向飯店確認。"
-  },
-  {
    "t": "picks",
    "title": "沒時間？仁川機場附近飯店首選",
    "items": [
     {
      "icon": "🏆",
-     "label": "綜合第一",
+     "label": "多數人首選",
+     "hotel": "仁川Nest酒店"
+    },
+    {
+     "icon": "💳",
+     "label": "近第二航廈，CP值最高",
+     "hotel": "仁川機場宜必思尚品大使酒店"
+    },
+    {
+     "icon": "🌙",
+     "label": "免費接駁末班車最晚",
+     "hotel": "仁川百樂達斯城凱悅酒店"
+    },
+    {
+     "icon": "🚆",
+     "label": "有免費接駁車的最低價",
+     "hotel": "仁川機場金郁金香酒店"
+    },
+    {
+     "icon": "✨",
+     "label": "五星級機場飯店首選",
      "hotel": "仁川君悅酒店"
     },
     {
@@ -61,31 +67,17 @@
      "hotel": "仁川機場第二航廈轉機酒店"
     },
     {
-     "icon": "✨",
-     "label": "最新的高級飯店",
-     "hotel": "仁川百樂達斯城凱悅酒店"
-    },
-    {
-     "icon": "🌊",
-     "label": "景觀最美",
-     "hotel": "仁川Nest酒店"
-    },
-    {
-     "icon": "💳",
-     "label": "免費接駁CP值最高",
-     "hotel": "仁川機場宜必思尚品大使酒店"
-    },
-    {
-     "icon": "🚆",
-     "label": "緊鄰車站",
-     "hotel": "仁川機場金郁金香酒店"
-    },
-    {
      "icon": "🏠",
-     "label": "平價首選",
+     "label": "平價首選（無免費接駁車）",
      "hotel": "雲西樹屋民宿"
     }
    ]
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "我們怎麼選",
+   "text": "我們參考了每間飯店與航廈的交通方式（機場內、免費接駁或鐵路）、各大訂房網站的住客評價和價位。飯店無法付費上榜。房價每天變動，所以我們註明查詢日期，下方地圖可查即時房價。接駁車時刻可能調整，訂房前請向飯店確認。"
   },
   {
    "t": "h2",
@@ -122,6 +114,18 @@
   },
   {
    "t": "h2",
+   "text": "依航班時間選有接駁車的飯店"
+  },
+  {
+   "t": "p",
+   "text": "找到你的航班時間，再從那一列挑飯店。抵達以入境和領行李60到90分鐘計算，出發以國際線起飛前3小時到機場計算。接駁車時間和上面的表格相同。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>你的航班</th><th>第一航廈</th><th>第二航廈</th></tr></thead><tbody><tr><td><strong>晚上8點左右落地</strong></td><td><a href=\"https://www.booking.com/hotel/kr/nest-incheon.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">仁川Nest酒店</a>（末班22:45）或<a href=\"https://www.booking.com/hotel/kr/best-western-premier-incheon-airport.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">仁川機場貝斯特韋斯特尊貴酒店</a>（22:10）</td><td><a href=\"https://www.booking.com/hotel/kr/ibis-styles-ambassador-incheon-airport.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">仁川機場宜必思尚品大使酒店</a>（末班22:10）或<a href=\"https://www.booking.com/hotel/kr/nest-incheon.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">仁川Nest酒店</a>（22:30）</td></tr><tr><td><strong>晚上9點半左右落地</strong></td><td><a href=\"https://www.booking.com/hotel/kr/hyatt-regency-incheon-paradise-city.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">仁川百樂達斯城凱悅酒店</a>或<a href=\"https://www.booking.com/hotel/kr/paradise-city.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">百樂達斯城</a>（末班23:10）</td><td><a href=\"https://www.booking.com/hotel/kr/hyatt-regency-incheon-paradise-city.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">仁川百樂達斯城凱悅酒店</a>（末班23:30）或<a href=\"https://www.booking.com/hotel/kr/inseupaieo-enteoteinmeonteu-rijoteu.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">INSPIRE娛樂度假村</a>（23:20）</td></tr><tr><td><strong>晚上10點後落地</strong></td><td>請準備搭計程車，<a href=\"https://www.booking.com/hotel/kr/hyatt-regency-incheon-paradise-city.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">仁川百樂達斯城凱悅酒店</a>是離機場很近的飯店之一</td><td>請準備搭計程車，<a href=\"https://www.booking.com/hotel/kr/ibis-styles-ambassador-incheon-airport.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">仁川機場宜必思尚品大使酒店</a>只要5分鐘</td></tr><tr><td><strong>早上8點前起飛</strong></td><td>搭計程車：5:00以前沒有免費接駁車</td><td>搭計程車：5:00以前沒有免費接駁車</td></tr><tr><td><strong>早上8到9點起飛</strong></td><td><a href=\"https://www.booking.com/hotel/kr/golden-tulip-incheon-airport.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">仁川機場金郁金香酒店</a>（首班5:00，需預約）或<a href=\"https://www.booking.com/hotel/kr/hyatt-regency-incheon-paradise-city.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">仁川百樂達斯城凱悅酒店</a>（5:05）</td><td><a href=\"https://www.booking.com/hotel/kr/ibis-styles-ambassador-incheon-airport.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">仁川機場宜必思尚品大使酒店</a>或<a href=\"https://www.booking.com/hotel/kr/inseupaieo-enteoteinmeonteu-rijoteu.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">INSPIRE娛樂度假村</a>（首班5:00）</td></tr><tr><td><strong>早上9點後起飛</strong></td><td><a href=\"https://www.booking.com/hotel/kr/hyatt-regency-incheon.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">仁川君悅酒店</a>（首班5:30）或<a href=\"https://www.booking.com/hotel/kr/nest-incheon.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">仁川Nest酒店</a>（6:00）</td><td><a href=\"https://www.booking.com/hotel/kr/hyatt-regency-incheon.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">仁川君悅酒店</a>（首班5:40）或<a href=\"https://www.booking.com/hotel/kr/nest-incheon.zh-tw.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\" data-wtn-partner=\"Booking.com\" data-wtn-placement=\"table\">仁川Nest酒店</a>（6:05）</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "h2",
    "text": "仁川機場附近飯店一覽"
   },
   {
@@ -143,6 +147,14 @@
   {
    "t": "h2",
    "text": "你需要哪一種機場飯店？"
+  },
+  {
+   "t": "p",
+   "text": "<strong>仁川機場附近該住哪裡，取決於一個問題：你要不要入境？</strong>如果只是轉機，航廈管制區內的轉機酒店讓你不用入境就能好好睡一覺。如果是深夜抵達或清晨出發，住有免費機場接駁車的飯店，就不必半夜往返首爾。"
+  },
+  {
+   "t": "p",
+   "text": "仁川機場位於永宗島，距離首爾市中心約一小時。島上的住宿大致分四種：安檢後管制區內的轉機酒店、離第一航廈幾分鐘車程的大型飯店、海邊的度假村與新飯店，以及機場鐵路雲西站周邊的平價飯店和民宿。這篇文章分別推薦各類型的好選擇，說明從登機門到飯店怎麼走，並附上可依日期查詢的即時房價地圖。"
   },
   {
    "t": "p",
@@ -396,7 +408,7 @@
   },
   {
    "t": "p",
-   "text": "仁川君悅酒店把機場飯店該做的事都做得很好，所以是我們的綜合第一。這是一間離第一航廈幾分鐘的五星級飯店，兩個航廈都有免費接駁車，還有室內泳池和多間餐廳。"
+   "text": "仁川君悅酒店把機場飯店該做的事都做得很好，所以是我們的五星級首選。這是一間離第一航廈幾分鐘的五星級飯店，兩個航廈都有免費接駁車，還有室內泳池和多間餐廳。"
   },
   {
    "t": "p",
@@ -870,7 +882,7 @@
   },
   {
    "t": "p",
-   "text": "還是選不出來？最穩的是仁川君悅酒店，有免費接駁又最超值的是仁川機場宜必思尚品大使酒店，完全不出機場的話就選仁川機場第二航廈轉機酒店。"
+   "text": "還是選不出來？適合多數人的是仁川Nest酒店，第二航廈附近最超值的是仁川機場宜必思尚品大使酒店，完全不出機場的話就選仁川機場第二航廈轉機酒店。"
   },
   {
    "t": "map",
@@ -880,12 +892,20 @@
   },
   {
    "t": "h2",
+   "text": "首爾市區的飯店有免費機場接駁車嗎？"
+  },
+  {
+   "t": "p",
+   "text": "最好不要指望。本文的9條免費接駁車都只到機場所在的永宗島，離首爾市中心約一小時。住市區的話，請搭機場鐵路或機場巴士，<a href=\"/zh-tw/incheon-airport-to-seoul/\">仁川機場到首爾交通指南</a>有完整比較。太晚落地的話，先住機場附近，隔天早上再進首爾比較輕鬆。"
+  },
+  {
+   "t": "h2",
    "text": "預訂仁川機場附近飯店的小提醒"
   },
   {
    "t": "ul",
    "items": [
-    "<strong>依航班時間選飯店。</strong>晚上11點後落地，就選接駁車開得晚的飯店，或準備搭計程車。早上8點前的班機，先問清楚第一班接駁車幾點。",
+    "<strong>依航班時間選飯店。</strong>晚上10點後落地，請準備搭計程車。早上8點前的班機也一樣，5:00以前沒有免費接駁車。",
     "<strong>確認航廈。</strong>看你的機票：大韓航空、韓亞航空（2026年1月14日起）和真航空在第二航廈，其他很多航空公司在第一航廈；搭其他航空請以機票上的航廈為準。兩個航廈相距好幾公里，有免費接駁巴士和鐵路相連。",
     "<strong>預留機場時間。</strong>國際線請在起飛前2.5到3小時抵達航廈，連假等旺季要更早。",
     "<strong>轉機酒店需要航班資料。</strong>準備好兩段航班號碼，並確認托運行李已直掛。",

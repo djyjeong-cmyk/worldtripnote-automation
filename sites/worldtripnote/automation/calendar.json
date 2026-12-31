@@ -834,7 +834,13 @@
    "volume": 120,
    "kd": "0",
    "cpc": "23.54",
-   "status": "queued"
+   "status": "published",
+   "post_ids": [
+    2105,
+    2106,
+    2107
+   ],
+   "date": "2027-01-01"
   },
   {
    "keyword": "things to do near seoul incheon airport",

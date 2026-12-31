@@ -1,0 +1,519 @@
+{
+ "slug": "korea-travel-insurance",
+ "title": "Korea Travel Insurance: Do You Need It and What Should It Cover?",
+ "type": "comparison",
+ "category": "essentials",
+ "destination": "korea",
+ "keyword": "korea travel insurance",
+ "checked": "2027-01-01",
+ "excerpt": "Do you need Korea travel insurance? Usually not for entry, but visitors pay their own hospital bills. What to cover, how to compare plans and how to claim.",
+ "summary": [
+  "Insurance isn't listed as an entry rule for a normal tourist trip, but visitors pay their own medical bills, often on the spot.",
+  "Put medical and evacuation cover first. Add trip cancellation if you've prepaid flights, tours or hotels you can't get back.",
+  "Compare plans on limits, exclusions and how claims are paid, not on price alone. Check your health plan and credit card first."
+ ],
+ "cta": {
+  "label": "Lower your risk: compare hotels for your dates",
+  "search": "Seoul, South Korea",
+  "button": "See Seoul hotels",
+  "note": "Check the cancellation terms before you book."
+ },
+ "featured": {
+  "query": "Bukchon Hanok Village|북촌한옥마을",
+  "alt": "Tiled hanok roofs in Bukchon, Seoul, with N Seoul Tower in the distance",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/96/4134196.JPG",
+  "credit": "Photo: Korea Tourism Organization / 김창수"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>You usually don't need Korea travel insurance to enter the country, but I'd still buy it.</strong> Short-term visitors aren't part of Korea's national health insurance, so a broken wrist or a night in the hospital is your bill. For most trips, the plan to look for has solid medical cover, emergency evacuation and, if you've prepaid a lot, trip cancellation."
+  },
+  {
+   "t": "p",
+   "text": "This guide explains what each type of cover does, which parts matter in Korea, and how to compare plans without getting lost in the small print. We don't rank insurers or show sample quotes, because your price depends on your age, home country, trip cost and dates. The facts come from government travel advice, US insurance regulators and Korean hospitals, checked on January 1, 2027."
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "Quick answer",
+   "text": "<strong>Need it to enter?</strong> Not for an ordinary visa-free holiday, as far as official entry lists show. <strong>Worth it?</strong> Yes for most people, mainly for medical bills. <strong>Can skip parts of it?</strong> Yes, if your health plan or credit card already covers you abroad in writing."
+  },
+  {
+   "t": "picks",
+   "title": "Which type of cover fits your trip?",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "Best for most first trips",
+     "name": "Comprehensive plan (trip + medical)",
+     "url": "https://content.naic.org/insurance-topics/travel-insurance",
+     "partner": "NAIC guide"
+    },
+    {
+     "icon": "🏥",
+     "label": "Best if little is prepaid",
+     "name": "Travel medical plan with evacuation",
+     "url": "https://wwwnc.cdc.gov/travel/page/insurance",
+     "partner": "CDC guide"
+    },
+    {
+     "icon": "🔁",
+     "label": "Best if your plans may change",
+     "name": "Cancel-for-any-reason add-on",
+     "url": "https://content.naic.org/insurance-topics/travel-insurance",
+     "partner": "NAIC guide"
+    },
+    {
+     "icon": "🏨",
+     "label": "Best way to risk less money",
+     "name": "Seoul hotels with flexible rates",
+     "search": "Seoul, South Korea"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Do you need Korea travel insurance to enter the country?"
+  },
+  {
+   "t": "p",
+   "text": "For a normal holiday, no rule we found asks for it. The UK government's entry page for South Korea lists a valid passport, an onward or return ticket, an arrival card and K-ETA rules. Insurance isn't on that list. Rules depend on your passport, so check your own government's page for South Korea too."
+  },
+  {
+   "t": "p",
+   "text": "There is one clear exception. The working holiday visa (H-1) does require it: Korea's Ministry of Foreign Affairs asks for health insurance valid for the whole stay, with at least ₩40,000,000 of cover. Other long-stay visas have their own rules, so ask the Korean embassy that handles your application."
+  },
+  {
+   "t": "p",
+   "text": "Not being required doesn't mean it isn't advised. The UK and Canada both tell their citizens to have travel insurance for South Korea, and Canada names medical evacuation and hospital stays as the parts to include."
+  },
+  {
+   "t": "img",
+   "query": "Incheon International Airport|인천국제공항",
+   "alt": "Planes parked at a terminal of Incheon International Airport",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/2023-01-27_Incheon_International_Airport.jpg/1920px-2023-01-27_Incheon_International_Airport.jpg",
+   "credit": "Photo: Maksym Kozlenko / CC BY-SA 4.0 via Wikimedia Commons"
+  },
+  {
+   "t": "h2",
+   "text": "What happens if you get sick or hurt in Korea?"
+  },
+  {
+   "t": "p",
+   "text": "The care is good. Canada's travel advice says Korean medical facilities meet Canadian standards, and UK advice says care is usually of a good standard but can be expensive. The money side is what catches visitors out."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>You pay at the time.</strong> Canada says payment is expected when you're treated, and that Korean medical institutions won't charge insurance companies directly. Plan to pay by card and claim later.",
+    "<strong>Some big hospitals are an exception.</strong> Asan Medical Center in Seoul says it can bill insurers it has a contract with. Severance Hospital says hospital stays can be billed directly to the insurer. Ask your insurer before you go in, if you can.",
+    "<strong>The ambulance is free.</strong> Dial 119. Seoul's Seongbuk District says the 119 ambulance costs nothing and callers can get an interpreter.",
+    "<strong>Help in English:</strong> the 1330 Korea Travel Hotline (+82-2-1330 from abroad) can help when language is the problem. VisitKorea also lists hospitals with an international clinic."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "VisitKorea's list includes Asan, Severance, Samsung Medical Center, Seoul National University Hospital and Seoul St. Mary's in Seoul, plus hospitals in Incheon, Busan and Daegu. Their international clinics keep weekday hours. At night or on a weekend, you go to the emergency room instead."
+  },
+  {
+   "t": "h2",
+   "text": "What should travel insurance for Korea cover?"
+  },
+  {
+   "t": "p",
+   "text": "\"Travel insurance\" is really several products sold together. The first two below are the ones I wouldn't skip. The rest depend on how much money you've already spent."
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Cover</th><th>What it pays for</th><th>How much it matters in Korea</th></tr></thead><tbody><tr><td><strong>Emergency medical</strong></td><td>Doctors, hospital, tests, medicine</td><td><strong>Essential.</strong> Visitors pay their own bills</td></tr><tr><td><strong>Medical evacuation</strong></td><td>Transport to a suitable hospital, or home</td><td><strong>Essential.</strong> Rarely used, very expensive</td></tr><tr><td><strong>Trip cancellation</strong></td><td>Prepaid costs if you can't go for a covered reason</td><td>Important if you've prepaid a lot</td></tr><tr><td><strong>Trip interruption and delay</strong></td><td>Extra nights, meals, a cut-short trip</td><td>Useful in typhoon season and winter</td></tr><tr><td><strong>Baggage</strong></td><td>Lost, stolen or late bags</td><td>Nice to have; your card may cover it</td></tr><tr><td><strong>Personal liability</strong></td><td>Harm or damage you cause to others</td><td>Useful with kids or active plans; not in every plan</td></tr></tbody></table><figcaption class=\"wp-element-caption\">The \"how much it matters\" column is our opinion. Definitions vary, so read the policy wording.</figcaption></figure>"
+  },
+  {
+   "t": "h3",
+   "text": "Why evacuation cover matters even with good hospitals"
+  },
+  {
+   "t": "p",
+   "text": "You're unlikely to be flown out of Seoul for better care. The bigger risk is getting home after a serious injury. The US State Department puts an air ambulance back to the United States at roughly $20,000 to $200,000, depending on where you are and your condition. It also notes that most health plans don't pay for it."
+  },
+  {
+   "t": "h3",
+   "text": "What policies often leave out"
+  },
+  {
+   "t": "p",
+   "text": "The National Association of Insurance Commissioners (NAIC), the group of US state insurance regulators, lists these common exclusions. Look for each one in the wording before you pay."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Pre-existing conditions.</strong> Some plans cover them if you buy soon after your first trip payment. Ask how many days you have.",
+    "<strong>Risky activities.</strong> Backcountry skiing and bungee jumping are typical examples.",
+    "<strong>Pandemics and political unrest.</strong> Often excluded, or covered only in part.",
+    "<strong>Pregnancy and childbirth.</strong> Ask what counts as a covered complication."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "South Korea travel insurance compared: three types of plan"
+  },
+  {
+   "t": "p",
+   "text": "Once you know what you need, most choices come down to these three. Start with how much of your trip is prepaid and non-refundable."
+  },
+  {
+   "t": "compare",
+   "title": "Three ways to insure a Korea trip",
+   "items": [
+    {
+     "name": "Comprehensive plan",
+     "label": "Best for most first trips",
+     "best": true,
+     "url": "https://content.naic.org/insurance-topics/travel-insurance",
+     "partner": "NAIC guide",
+     "specs": {
+      "Covers": "Trip costs, medical, bags",
+      "Good for": "Prepaid flights, hotels and tours",
+      "Watch": "Medical limit can be low"
+     },
+     "pros": [
+      "One policy for everything",
+      "Pays if you must cancel for a covered reason"
+     ],
+     "cons": [
+      "Costs more than medical-only",
+      "Covered reasons are a fixed list"
+     ],
+     "button": "Read the NAIC guide"
+    },
+    {
+     "name": "Travel medical plan",
+     "label": "Best if little is prepaid",
+     "url": "https://wwwnc.cdc.gov/travel/page/insurance",
+     "partner": "CDC guide",
+     "specs": {
+      "Covers": "Treatment, often evacuation",
+      "Good for": "Refundable bookings, long trips",
+      "Watch": "Little or no trip cover"
+     },
+     "pros": [
+      "Focuses on the biggest risk",
+      "Usually cheaper than a full plan"
+     ],
+     "cons": [
+      "Won't refund a cancelled trip",
+      "Evacuation may be a separate item"
+     ],
+     "button": "Read the CDC guide"
+    },
+    {
+     "name": "Cancel for any reason",
+     "label": "Best if plans may change",
+     "url": "https://content.naic.org/insurance-topics/travel-insurance",
+     "partner": "NAIC guide",
+     "specs": {
+      "Covers": "50% to 75% of trip cost",
+      "Good for": "Expensive, uncertain trips",
+      "Watch": "Deadlines to buy and cancel"
+     },
+     "pros": [
+      "You don't need a listed reason"
+     ],
+     "cons": [
+      "Can add close to 50% to the premium",
+      "You never get everything back"
+     ],
+     "button": "Check the rules"
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Those cancel-for-any-reason figures are from the NAIC. It adds that you normally have to buy within a set window, insure the full trip cost and cancel at least 48 hours before departure. If your hotels are refundable, you may not need this add-on at all."
+  },
+  {
+   "t": "img",
+   "query": "Myeongdong|명동",
+   "alt": "Shops and shoppers in Myeongdong, central Seoul"
+  },
+  {
+   "t": "h2",
+   "text": "Are you already covered?"
+  },
+  {
+   "t": "p",
+   "text": "Check this before you buy, because you may only need to fill a gap. Get the answer in writing, or save the page of your policy that says so."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>US health plans:</strong> some pay for emergencies abroad and some don't. Ask about emergency care in South Korea, out-of-network costs and evacuation.",
+    "<strong>Medicare:</strong> it usually doesn't cover care outside the US, according to Medicare.gov. Some Medigap plans include limited emergency cover for foreign travel, so check yours.",
+    "<strong>UK, Canadian and Australian travelers:</strong> don't count on your public health system in Korea. Australia's Smartraveller says you could have to pay thousands of dollars up front without insurance.",
+    "<strong>Credit cards:</strong> many travel cards include trip delay, baggage or cancellation cover, but only when you pay for the trip with that card. Medical cover is often small or missing, so read the benefits guide."
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "warn",
+   "title": "Don't count on free insurance for tourists",
+   "text": "Gyeonggi Province and Seoul launched free insurance schemes for some foreign visitors in 2025, and older articles still mention them. We couldn't confirm that either scheme is open to ordinary tourists in 2027. The Gyeonggi climate insurance in the news covers registered residents, not visitors."
+  },
+  {
+   "t": "h2",
+   "text": "How to compare Korea travel insurance plans"
+  },
+  {
+   "t": "p",
+   "text": "As a rough guide, the NAIC says travel insurance usually costs somewhere between 4% and 10% of the trip price. On a $3,000 trip, that works out to $120 to $300. It's a US rule of thumb, not a quote: age, trip length and cover level all move it."
+  },
+  {
+   "t": "p",
+   "text": "Get two or three quotes with the same dates and trip cost, then put them side by side and check these points in this order:"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>1. Medical limit.</strong> Is it high enough for surgery and a hospital stay, not just a clinic visit?",
+    "<strong>2. Evacuation limit.</strong> Compare it with the State Department range above, and check that it includes getting you home.",
+    "<strong>3. Primary or secondary.</strong> Primary cover pays first. Secondary cover makes you claim on your own health plan before it pays.",
+    "<strong>4. Direct payment.</strong> The CDC suggests a policy that pays hospitals directly and has a 24-hour physician support line.",
+    "<strong>5. Deductible.</strong> A cheap plan with a high deductible may pay nothing for a small clinic bill.",
+    "<strong>6. Your activities.</strong> Skiing, hiking, scooters and rental cars all need a clear yes.",
+    "<strong>7. Everyone's age.</strong> Limits can drop for older travelers, so check each person on the policy."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Match your cover to your Korea itinerary"
+  },
+  {
+   "t": "p",
+   "text": "A long weekend of cafes in Seoul and a week of skiing need different policies. These are the plans that most often change what you should buy."
+  },
+  {
+   "t": "h3",
+   "text": "Skiing and mountain hiking"
+  },
+  {
+   "t": "p",
+   "text": "Winter trips to Gangwon and autumn hikes in Seoraksan are popular, and both can go wrong on ice or wet rock. Check that your plan covers skiing on marked runs, snowboarding and mountain rescue. If you're planning a park trip, see <a href=\"/where-to-stay-in-sokcho-seoraksan/\">where to stay in Sokcho and Seoraksan</a>."
+  },
+  {
+   "t": "img",
+   "query": "Seoraksan National Park|설악산국립공원",
+   "alt": "The granite cliffs of Ulsanbawi in Seoraksan National Park",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/24/3474524.jpg",
+   "credit": "Photo: Korea Tourism Organization / 홍정표"
+  },
+  {
+   "t": "h3",
+   "text": "Renting a car or an e-scooter"
+  },
+  {
+   "t": "p",
+   "text": "Travel insurance isn't car insurance. Damage to the car, and harm to other people, are normally handled by the rental company's policy, so read what you're offered at the desk. UK travel advice says drivers need a 1949 international driving permit plus their home license. It also warns that you're likely to face criminal charges if you injure someone."
+  },
+  {
+   "t": "p",
+   "text": "E-scooters look harmless, but Korea has required a license and a helmet to ride one since May 2021, The Korea Times reported. If you ride without them and crash, your insurer may refuse the claim. For an island trip without driving, use our <a href=\"/where-to-stay-in-jeju-without-a-car/\">guide to Jeju without a car</a>."
+  },
+  {
+   "t": "img",
+   "query": "Seongsan Ilchulbong|성산일출봉",
+   "alt": "Seongsan Ilchulbong, the volcanic crater on the east coast of Jeju Island"
+  },
+  {
+   "t": "h3",
+   "text": "Summer and early fall trips"
+  },
+  {
+   "t": "p",
+   "text": "Typhoon season normally runs from June to November, according to UK travel advice, and storms can ground flights and ferries, especially around Jeju. Buy early. Insurers generally don't cover a storm that already had a name, or was already in the news, when you bought the policy."
+  },
+  {
+   "t": "h3",
+   "text": "Several cities in one trip"
+  },
+  {
+   "t": "p",
+   "text": "More prepaid trains, hotels and tours mean more to lose from one missed flight. Look at trip interruption and delay cover, and check how many hours late you must be before it pays. Our <a href=\"/south-korea-itinerary-10-days/\">10-day South Korea itinerary</a> shows how the bookings add up."
+  },
+  {
+   "t": "h2",
+   "text": "How to use your insurance in Korea, step by step"
+  },
+  {
+   "t": "p",
+   "text": "Claims usually fail on paperwork, not on medicine. Save your policy number and the insurer's emergency number offline before you fly."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>In an emergency, call 119 first.</strong> Phone the insurer once you're safe.",
+    "<strong>Call the insurer before you're admitted if you can.</strong> The UK advises contacting them quickly when you're referred for treatment. Ask for a guarantee of payment, the letter a hospital needs to bill them.",
+    "<strong>Bring your passport and a card with a high limit.</strong> You may have to pay in full and claim later.",
+    "<strong>Ask for the papers before you leave.</strong> Get an itemized receipt, a medical certificate in English and your prescription. Asan says to request certificates from the doctor and collect them after you pay.",
+    "<strong>For theft, get a police report.</strong> Dial 112. For delayed flights or bags, get a written statement from the airline.",
+    "<strong>Check the claim deadline.</strong> It's in the policy and can be short."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Common mistakes when buying Korea trip insurance"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Waiting until the week you fly.</strong> Cancellation cover only helps after you've bought it, and some benefits need an early purchase.",
+    "<strong>Hiding a health condition.</strong> It can void the claim you need most.",
+    "<strong>Insuring refundable bookings.</strong> Only insure the money you'd really lose.",
+    "<strong>Forgetting your medicine.</strong> UK advice is to keep it in your carry-on and bring an English prescription.",
+    "<strong>Treating the K-ETA or e-Arrival card as insurance.</strong> They're entry paperwork and cover nothing."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Book in a way that lowers your risk"
+  },
+  {
+   "t": "p",
+   "text": "The cheapest protection is a booking you can cancel. Choose a refundable hotel rate until your flights are fixed, and you'll have less to insure. These five bases suit most first trips. For more detail, see <a href=\"/hotels-in-myeongdong/\">hotels in Myeongdong</a>, <a href=\"/hotels-near-incheon-airport/\">hotels near Incheon Airport</a> and <a href=\"/where-to-stay-in-busan/\">where to stay in Busan</a>."
+  },
+  {
+   "t": "compare",
+   "title": "Good bases with plenty of hotels to choose from",
+   "items": [
+    {
+     "name": "Myeongdong, Seoul",
+     "label": "Best for first-timers",
+     "best": true,
+     "search": "Myeongdong, Seoul",
+     "specs": {
+      "Feel": "Shopping and street food",
+      "Good for": "Short first trips"
+     },
+     "pros": [
+      "Central for most sights",
+      "Wide choice of hotels"
+     ],
+     "cons": [
+      "Crowded in the evening"
+     ],
+     "button": "See Myeongdong hotels"
+    },
+    {
+     "name": "Hongdae, Seoul",
+     "label": "Best for nightlife",
+     "specs": {
+      "Feel": "Cafes, music, late nights",
+      "Good for": "Friends and solo travelers"
+     },
+     "pros": [
+      "Airport train stops here"
+     ],
+     "cons": [
+      "Noisy on weekends"
+     ],
+     "button": "See Hongdae hotels",
+     "search": "Hongdae, Seoul"
+    },
+    {
+     "name": "Near Incheon Airport",
+     "label": "Best for late or early flights",
+     "search": "Incheon International Airport",
+     "specs": {
+      "Feel": "Airport hotels and resorts",
+      "Good for": "Delays, early departures"
+     },
+     "pros": [
+      "Close to the terminals",
+      "Handy after a missed connection"
+     ],
+     "cons": [
+      "Far from central Seoul"
+     ],
+     "button": "See airport hotels"
+    },
+    {
+     "name": "Haeundae, Busan",
+     "label": "Best by the sea",
+     "search": "Haeundae, Busan",
+     "specs": {
+      "Feel": "Beach and high-rises",
+      "Good for": "A second stop after Seoul"
+     },
+     "pros": [
+      "Hotels right by the beach"
+     ],
+     "cons": [
+      "Busy in summer"
+     ],
+     "button": "See Haeundae hotels"
+    },
+    {
+     "name": "Jeju City",
+     "label": "Best for an island stop",
+     "search": "Jeju City, Jeju",
+     "specs": {
+      "Feel": "City base near the airport",
+      "Good for": "Short Jeju trips"
+     },
+     "pros": [
+      "Close to Jeju Airport"
+     ],
+     "cons": [
+      "Weather can disrupt flights"
+     ],
+     "button": "See Jeju City hotels"
+    }
+   ]
+  },
+  {
+   "t": "img",
+   "query": "Haeundae Beach|해운대해수욕장",
+   "alt": "Haeundae Beach and its high-rise skyline in Busan"
+  },
+  {
+   "t": "p",
+   "text": "Still packing? Our <a href=\"/korea-power-adapter/\">Korea power adapter guide</a> covers plugs and the power bank rules for flights."
+  },
+  {
+   "t": "faq",
+   "title": "Korea travel insurance FAQ",
+   "items": [
+    {
+     "q": "Is travel insurance mandatory for South Korea?",
+     "a": "Not for an ordinary visa-free holiday, based on the official entry requirements we checked. The working holiday visa is different: it requires health insurance with at least ₩40,000,000 of cover, according to Korea's Ministry of Foreign Affairs."
+    },
+    {
+     "q": "Is travel insurance worth it for Korea?",
+     "a": "For most people, yes. Visitors pay their own medical bills, usually at the time of treatment. Medical and evacuation cover protects you from the largest costs, even if you skip the rest."
+    },
+    {
+     "q": "Can tourists use Korean hospitals?",
+     "a": "Yes. Several large hospitals have international clinics with interpreters, listed on VisitKorea. Bring your passport and expect to pay yourself unless your insurer has arranged direct billing."
+    },
+    {
+     "q": "Does US health insurance work in South Korea?",
+     "a": "It depends on the plan. Some cover emergencies abroad, usually by paying you back later. Medicare usually doesn't pay for care outside the US. Call your insurer and ask about evacuation too."
+    },
+    {
+     "q": "How much does travel insurance for Korea cost?",
+     "a": "The NAIC says travel insurance usually costs about 4% to 10% of the trip price. Your age, trip length and cover level change it, so compare real quotes for your own dates."
+    },
+    {
+     "q": "Is an ambulance free in Korea?",
+     "a": "The public 119 ambulance is free, according to Seoul's Seongbuk District. Treatment at the hospital isn't, so you'd still get a bill for the emergency room."
+    },
+    {
+     "q": "Can I buy travel insurance after I arrive in Korea?",
+     "a": "Some insurers sell policies to people already traveling, but many don't, and there may be a waiting period. Anything that has already happened won't be covered. Buy before you leave home."
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

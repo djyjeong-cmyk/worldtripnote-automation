@@ -1,0 +1,83 @@
+{
+ "img-incheon-international-airport": {
+  "file": "korea-travel-insurance-img-incheon-international-airport-1920px-2023-.webp",
+  "query": "Incheon International Airport|인천국제공항",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/2023-01-27_Incheon_International_Airport.jpg/1920px-2023-01-27_Incheon_International_Airport.jpg",
+  "alt": "Planes parked at a terminal of Incheon International Airport",
+  "credit": "Photo: Maksym Kozlenko / CC BY-SA 4.0 via Wikimedia Commons",
+  "source": "chosen",
+  "title": "Planes parked at a terminal of Incheon International Airport",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-myeongdong": {
+  "file": "korea-travel-insurance-img-myeongdong.webp",
+  "query": "Myeongdong|명동",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/05/2997005.JPG",
+  "alt": "Shops and shoppers in Myeongdong, central Seoul",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "명동거리"
+ },
+ "img-seongsan-ilchulbong": {
+  "file": "korea-travel-insurance-img-seongsan-ilchulbong.webp",
+  "query": "Seongsan Ilchulbong|성산일출봉",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/12/2390012.jpg",
+  "alt": "Seongsan Ilchulbong, the volcanic crater on the east coast of Jeju Island",
+  "credit": "Photo: Korea Tourism Organization / 김지호",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "성산일출봉 (광치기해변)"
+ },
+ "img-haeundae-beach": {
+  "file": "korea-travel-insurance-img-haeundae-beach.webp",
+  "query": "Haeundae Beach|해운대해수욕장",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/74/4141574.jpg",
+  "alt": "Haeundae Beach and its high-rise skyline in Busan",
+  "credit": "Photo: Korea Tourism Organization / 송현우",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "해운대해수욕장"
+ },
+ "featured": {
+  "file": "korea-travel-insurance-featured-4134196.webp",
+  "query": "Bukchon Hanok Village|북촌한옥마을",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/96/4134196.JPG",
+  "alt": "Tiled hanok roofs in Bukchon, Seoul, with N Seoul Tower in the distance",
+  "credit": "Photo: Korea Tourism Organization / 김창수",
+  "source": "chosen",
+  "title": "Tiled hanok roofs in Bukchon, Seoul, with N Seoul Tower in the distance",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-seoraksan-national-park": {
+  "file": "korea-travel-insurance-img-seoraksan-national-park-3474524.webp",
+  "query": "Seoraksan National Park|설악산국립공원",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/24/3474524.jpg",
+  "alt": "The granite cliffs of Ulsanbawi in Seoraksan National Park",
+  "credit": "Photo: Korea Tourism Organization / 홍정표",
+  "source": "chosen",
+  "title": "The granite cliffs of Ulsanbawi in Seoraksan National Park",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

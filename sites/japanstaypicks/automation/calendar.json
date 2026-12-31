@@ -400,7 +400,7 @@
     "serp": "erikastravelventures, wheresjanice, luxuryhotelkyoto, selected-ryokan, Reddit; no OTA",
     "checked": "2026-12-25"
    },
-   "date": "2027-01-02",
+   "date": "2027-01-04",
    "post_ids": [
     929,
     930
@@ -420,7 +420,7 @@
     "serp": "2 blogs, Reddit, japan.travel; Tripadvisor 1",
     "checked": "2026-12-25"
    },
-   "date": "2027-01-03",
+   "date": "2027-01-07",
    "post_ids": [
     962,
     963
@@ -440,7 +440,7 @@
     "serp": "6 blogs, Reddit, Facebook; Tripadvisor 2 (forum, review)",
     "checked": "2026-12-24"
    },
-   "date": "2027-01-05",
+   "date": "2027-01-13",
    "post_ids": [
     1026,
     1027
@@ -460,7 +460,7 @@
     "serp": "6 small sites, Reddit, Facebook; Tripadvisor forum only",
     "checked": "2026-12-24"
    },
-   "date": "2027-01-06",
+   "date": "2027-01-16",
    "post_ids": [
     1058,
     1059
@@ -480,7 +480,7 @@
     "serp": "3 blogs, Reddit; Booking and Tripadvisor 1 each",
     "checked": "2026-12-24"
    },
-   "date": "2027-01-08",
+   "date": "2027-01-22",
    "post_ids": [
     1124,
     1125
@@ -499,7 +499,8 @@
     "serp": "hakone-japan.com, japan-guide, Tripadvisor, hakonenavi: hard; our Hakone posts are at 60-75",
     "checked": "2026-12-26",
     "note": "wait"
-   }
+   },
+   "needs": "HOLD: no new posts until the visibility review (~2027-01-10)"
   },
   {
    "keyword": "ryokan etiquette",
@@ -509,7 +510,8 @@
    "destination": "japan",
    "angle": "How a ryokan stay works: check-in, yukata, dinner times, onsen rules, private baths, tipping; links to ryokan guides",
    "tier": "support",
-   "status": "queued"
+   "status": "queued",
+   "needs": "HOLD: no new posts until the visibility review (~2027-01-10)"
   },
   {
    "keyword": "tokyo to kawaguchiko",
@@ -535,7 +537,7 @@
    "angle": "Best Fuji viewpoints (Chureito Pagoda, Oishi Park, ropeway), lakes, seasonal events; where to stay",
    "tier": "support",
    "status": "published",
-   "date": "2027-01-04",
+   "date": "2027-01-10",
    "post_ids": [
     993,
     994
@@ -564,7 +566,8 @@
    "destination": "hakone",
    "angle": "Why winter is onsen season: weather, Fuji views, illuminations, New Year crowds, what is closed; link ryokan guide",
    "tier": "support",
-   "status": "queued"
+   "status": "queued",
+   "needs": "HOLD: no new posts until the visibility review (~2027-01-10)"
   },
   {
    "keyword": "owakudani",
@@ -574,7 +577,8 @@
    "destination": "hakone",
    "angle": "Owakudani volcanic valley: how to get there by ropeway, black eggs, closures due to volcanic gas (official source), timing",
    "tier": "support",
-   "status": "queued"
+   "status": "queued",
+   "needs": "HOLD: no new posts until the visibility review (~2027-01-10)"
   },
   {
    "keyword": "takayama itinerary",
@@ -584,7 +588,8 @@
    "destination": "takayama",
    "angle": "2 days in Takayama + Shirakawa-go day trip; buses (official Nohi bus source); where to stay",
    "tier": "support",
-   "status": "queued"
+   "status": "queued",
+   "needs": "HOLD: no new posts until the visibility review (~2027-01-10)"
   },
   {
    "keyword": "how much does a ryokan cost",
@@ -600,7 +605,7 @@
     "serp": "Reddit #2, small sites japanryokanguide and ryokanfinder on page one",
     "checked": "2026-12-26"
    },
-   "date": "2027-01-07",
+   "date": "2027-01-19",
    "post_ids": [
     1091,
     1092
@@ -617,7 +622,6 @@
    "status": "queued",
    "needs": "chrome (Booking facts)",
    "priority": "longtail-2026-12-29",
-   "planned": "2027-01-09",
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown",
     "serp": "reddit, erikastravelventures, selected-ryokan, booking, rakuten, ryokanear, nipponstays: several small sites",
@@ -635,7 +639,6 @@
    "status": "queued",
    "needs": "chrome (Booking facts)",
    "priority": "longtail-2026-12-29",
-   "planned": "2027-01-10",
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown",
     "serp": "reddit, fujiseat, tokyostaymap, roamtokyo, nipponstays, flyertalk: small sites on page one",
@@ -653,7 +656,6 @@
    "status": "queued",
    "needs": "chrome (Booking facts)",
    "priority": "longtail-2026-12-29",
-   "planned": "2027-01-11",
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown",
     "serp": "reddit, japan.travel, japan-guide, byemyself, tokyo.how, tripbase: mixed",
@@ -671,7 +673,6 @@
    "status": "queued",
    "needs": "chrome (Booking facts)",
    "priority": "longtail-2026-12-29",
-   "planned": "2027-01-12",
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown",
     "serp": "tripadvisor, prince, apicturesquelife, ryokougirl, sealthedealtravels: blogs on page one",
@@ -689,7 +690,6 @@
    "status": "queued",
    "needs": "chrome (Booking facts)",
    "priority": "longtail-2026-12-29",
-   "planned": "2027-01-13",
    "evidence": {
     "demand": "Google autocomplete (US, en); volume unknown",
     "serp": "booking, globaltripdiaries, selected-ryokan, erikastravelventures, gethiroshima: small sites",

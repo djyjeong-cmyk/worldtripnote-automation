@@ -817,7 +817,13 @@
    "angle": "3-day Jeju itinerary (east/west/south), car vs bus, where to stay",
    "volume": 170,
    "kd": "0",
-   "status": "queued"
+   "status": "published",
+   "post_ids": [
+    2081,
+    2082,
+    2083
+   ],
+   "date": "2026-12-31"
   },
   {
    "keyword": "korea travel insurance",

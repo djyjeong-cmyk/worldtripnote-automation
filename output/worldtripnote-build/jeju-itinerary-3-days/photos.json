@@ -1,0 +1,429 @@
+{
+ "hotel-sungsan-woori-house-pension": {
+  "file": "jeju-itinerary-3-days-hotel-sungsan-woori-house-pension.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/724918823.jpg?k=674f897a2dcc12c8f8d23c6e2aaa2542aabe9ab44f0ac2a39ac7363de5b0b41e",
+  "alt": "A studio with a large bed at Sungsan Woori House Pension",
+  "credit": "Photo: Sungsan Woori House Pension",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-sungsan-woori-house-pension-g1": {
+  "file": "jeju-itinerary-3-days-hotel-sungsan-woori-house-pension-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/158775474.jpg?k=6e85e18c6bb583287e7166a4cb191639637cee4cc106d36dd09e97ee8d9cfd00",
+  "alt": "Sungsan Woori House Pension (1)",
+  "credit": "Photo: Sungsan Woori House Pension",
+  "hotel": true
+ },
+ "hotel-sungsan-woori-house-pension-g2": {
+  "file": "jeju-itinerary-3-days-hotel-sungsan-woori-house-pension-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/333632620.jpg?k=ab3615e0f24feccf660fc1de72d9a3a997cc74f6f5d7b558dc56134d676cb29d",
+  "alt": "Sungsan Woori House Pension (2)",
+  "credit": "Photo: Sungsan Woori House Pension",
+  "hotel": true
+ },
+ "hotel-sungsan-woori-house-pension-g3": {
+  "file": "jeju-itinerary-3-days-hotel-sungsan-woori-house-pension-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/674979055.jpg?k=1b7784d2906852c8ed546f4a80ceaf03ccc60609e905069be0f0cccf015beef8",
+  "alt": "Sungsan Woori House Pension (3)",
+  "credit": "Photo: Sungsan Woori House Pension",
+  "hotel": true
+ },
+ "hotel-hotelyeon": {
+  "file": "jeju-itinerary-3-days-hotel-hotelyeon.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/565112386.jpg?k=0f359479eccc23005c74b287fe04f77e396b616db03d17c39be03667fbcebf12",
+  "alt": "Breakfast basket on a balcony overlooking Seogwipo harbor at Hotel Yeon",
+  "credit": "Photo: Hotel Yeon",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-hotelyeon-g1": {
+  "file": "jeju-itinerary-3-days-hotel-hotelyeon-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/576066728.jpg?k=be743b0dc610ec11d880a3821f413071db495c522e4e402786bf6da83ae02912",
+  "alt": "Hotel Yeon (1)",
+  "credit": "Photo: Hotel Yeon",
+  "hotel": true
+ },
+ "hotel-hotelyeon-g2": {
+  "file": "jeju-itinerary-3-days-hotel-hotelyeon-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/565112553.jpg?k=30da1fb8660d9c9cef0884158fc6aff24f1a3957a787d3184fd01a4cd884e6a2",
+  "alt": "Hotel Yeon (2)",
+  "credit": "Photo: Hotel Yeon",
+  "hotel": true
+ },
+ "hotel-hotelyeon-g3": {
+  "file": "jeju-itinerary-3-days-hotel-hotelyeon-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/565112414.jpg?k=195259bb4a9e1d91b4954cad285fd06392c89232cbd0c567ed993e8ccfcfdb5c",
+  "alt": "Hotel Yeon (3)",
+  "credit": "Photo: Hotel Yeon",
+  "hotel": true
+ },
+ "hotel-parnas-hotel-jeju": {
+  "file": "jeju-itinerary-3-days-hotel-parnas-hotel-jeju.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/501438163.jpg?k=bb216f4e16a9d55cf27129c3bbc09d892fbe3fe782a2867f400a28df97177e97",
+  "alt": "Parnas Hotel Jeju from the air, above Jungmun Beach",
+  "credit": "Photo: Parnas Hotel Jeju",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-parnas-hotel-jeju-g1": {
+  "file": "jeju-itinerary-3-days-hotel-parnas-hotel-jeju-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/501438803.jpg?k=356ecda2bb5e51b5b760e1c713e304e2a72e772747f3928c2c02abc16d2331bb",
+  "alt": "Parnas Hotel Jeju (1)",
+  "credit": "Photo: Parnas Hotel Jeju",
+  "hotel": true
+ },
+ "hotel-parnas-hotel-jeju-g2": {
+  "file": "jeju-itinerary-3-days-hotel-parnas-hotel-jeju-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/501434446.jpg?k=d89833239ac58cff272ce905e0fa36d35119dfb735a92d9f924ccff0d941810d",
+  "alt": "Parnas Hotel Jeju (2)",
+  "credit": "Photo: Parnas Hotel Jeju",
+  "hotel": true
+ },
+ "hotel-parnas-hotel-jeju-g3": {
+  "file": "jeju-itinerary-3-days-hotel-parnas-hotel-jeju-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/501438847.jpg?k=0764f09c17a4e53e7c861fa8ea20d8f335ff3b6042d25aa2fef733de1c272af1",
+  "alt": "Parnas Hotel Jeju (3)",
+  "credit": "Photo: Parnas Hotel Jeju",
+  "hotel": true
+ },
+ "hotel-lotte-city-jeju": {
+  "file": "jeju-itinerary-3-days-hotel-lotte-city-jeju.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/235842067.jpg?k=469c9462e039fff032ea8a523700d69a8bab67c79c763d66d10bec1bf11b7d5b",
+  "alt": "A guest room with a balcony at LOTTE CITY HOTEL Jeju Airport",
+  "credit": "Photo: LOTTE CITY HOTEL Jeju Airport",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-lotte-city-jeju-g1": {
+  "file": "jeju-itinerary-3-days-hotel-lotte-city-jeju-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/467900645.jpg?k=aec097e39649c4789574ba0dd3f88200b7b12b36c56f7a379be46d973af7d7aa",
+  "alt": "LOTTE CITY HOTEL Jeju Airport (1)",
+  "credit": "Photo: LOTTE CITY HOTEL Jeju Airport",
+  "hotel": true
+ },
+ "hotel-lotte-city-jeju-g2": {
+  "file": "jeju-itinerary-3-days-hotel-lotte-city-jeju-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/211745533.jpg?k=dd63810fe2a420b02f5636d356d47a3068c325e7cd00373b64c0c2f8473fa7a2",
+  "alt": "LOTTE CITY HOTEL Jeju Airport (2)",
+  "credit": "Photo: LOTTE CITY HOTEL Jeju Airport",
+  "hotel": true
+ },
+ "hotel-lotte-city-jeju-g3": {
+  "file": "jeju-itinerary-3-days-hotel-lotte-city-jeju-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/211745450.jpg?k=4c1d54a8f6713a0e3d780453d93577538f06b8dbec9ed87f2eb7773506e40ea9",
+  "alt": "LOTTE CITY HOTEL Jeju Airport (3)",
+  "credit": "Photo: LOTTE CITY HOTEL Jeju Airport",
+  "hotel": true
+ },
+ "img-manjanggul-lava-tube": {
+  "file": "jeju-itinerary-3-days-img-manjanggul-lava-tube.webp",
+  "query": "Manjanggul Lava Tube|만장굴",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/03/4124303.jpg",
+  "alt": "Inside Manjanggul Lava Tube, Jeju",
+  "credit": "Photo: Korea Tourism Organization / 이정수",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "만장굴"
+ },
+ "img-seongsan-ilchulbong": {
+  "file": "jeju-itinerary-3-days-img-seongsan-ilchulbong.webp",
+  "query": "Seongsan Ilchulbong|성산일출봉",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/94/2503094.jpg",
+  "alt": "Seongsan Ilchulbong across the water at dusk, with flowers in front",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "성산일출봉"
+ },
+ "img-jeongbang-waterfall": {
+  "file": "jeju-itinerary-3-days-img-jeongbang-waterfall.webp",
+  "query": "Jeongbang Waterfall|정방폭포",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/77/4156277.jpg",
+  "alt": "Jeongbang Falls dropping to the sea in Seogwipo",
+  "credit": "Photo: Korea Tourism Organization / 이정수",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "정방폭포"
+ },
+ "img-oedolgae": {
+  "file": "jeju-itinerary-3-days-img-oedolgae.webp",
+  "query": "Oedolgae|외돌개",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/64/2785264.jpg",
+  "alt": "The cliffs around Oedolgae in Seogwipo, from above",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "외돌개"
+ },
+ "img-cheonjiyeon-falls": {
+  "file": "jeju-itinerary-3-days-img-cheonjiyeon-falls.webp",
+  "query": "Cheonjiyeon Falls|천지연폭포",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/15/4156315.jpg",
+  "alt": "The bridge on the path to Cheonjiyeon Falls, lit up at night",
+  "credit": "Photo: Korea Tourism Organization / 이정수",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "천지연폭포"
+ },
+ "img-saeyeongyo-bridge": {
+  "file": "jeju-itinerary-3-days-img-saeyeongyo-bridge.webp",
+  "query": "Saeyeongyo Bridge|새연교",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/88/2704888.jpg",
+  "alt": "Saeyeongyo Bridge at Seogwipo harbor at night",
+  "credit": "Photo: Korea Tourism Organization / 라이브스튜디오",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "새연교"
+ },
+ "img-camellia-hill": {
+  "file": "jeju-itinerary-3-days-img-camellia-hill.webp",
+  "query": "Camellia Hill|카멜리아힐",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/91/2861091.jpg",
+  "alt": "A garden path at Camellia Hill in southwest Jeju",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "카멜리아힐"
+ },
+ "img-hallim-park": {
+  "file": "jeju-itinerary-3-days-img-hallim-park.webp",
+  "query": "Hallim Park|한림공원",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/71/4178371.JPG",
+  "alt": "Cacti along a path at Hallim Park in west Jeju",
+  "credit": "Photo: Korea Tourism Organization / 김찬영",
+  "link": "",
+  "license": "KTO photo gallery (data.go.kr: no restriction)",
+  "modifiable": true,
+  "source": "kto-gallery",
+  "title": "한림공원"
+ },
+ "img-aewol-jeju": {
+  "file": "jeju-itinerary-3-days-img-aewol-jeju-3587656.webp",
+  "query": "Aewol Jeju|애월",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/56/3587656.jpg",
+  "alt": "Sunset from the Handam coast path in Aewol",
+  "credit": "Photo: Korea Tourism Organization / 김계호",
+  "source": "chosen",
+  "title": "Sunset from the Handam coast path in Aewol",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "featured": {
+  "file": "jeju-itinerary-3-days-featured-4155890.webp",
+  "query": "Seongsan Ilchulbong|성산일출봉 전경",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/90/4155890.jpg",
+  "alt": "Seongsan Ilchulbong rising behind Seongsan town in east Jeju",
+  "credit": "Photo: Korea Tourism Organization / 이정수",
+  "source": "chosen",
+  "title": "Seongsan Ilchulbong rising behind Seongsan town in east Jeju",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-hamdeok-beach": {
+  "file": "jeju-itinerary-3-days-img-hamdeok-beach-2785557.webp",
+  "query": "Hamdeok Beach|함덕해수욕장",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/57/2785557.jpg",
+  "alt": "Hamdeok Beach on the northeast coast of Jeju, from above",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "source": "chosen",
+  "title": "Hamdeok Beach on the northeast coast of Jeju, from above",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-woljeongri-beach": {
+  "file": "jeju-itinerary-3-days-img-woljeongri-beach-3364880.webp",
+  "query": "Woljeongri Beach|월정리해변",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/80/3364880.jpg",
+  "alt": "Cafes and wind turbines behind Woljeongri Beach",
+  "credit": "Photo: Korea Tourism Organization / 이정수",
+  "source": "chosen",
+  "title": "Cafes and wind turbines behind Woljeongri Beach",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-haenyeo": {
+  "file": "jeju-itinerary-3-days-img-haenyeo-2563763.webp",
+  "query": "Haenyeo|제주 해녀",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/63/2563763.jpg",
+  "alt": "Haenyeo divers in the waves, with Seongsan Ilchulbong behind them",
+  "credit": "Photo: Korea Tourism Organization / 김정선",
+  "source": "chosen",
+  "title": "Haenyeo divers in the waves, with Seongsan Ilchulbong behind them",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-seopjikoji": {
+  "file": "jeju-itinerary-3-days-img-seopjikoji-4156185.webp",
+  "query": "Seopjikoji|섭지코지",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/85/4156185.jpg",
+  "alt": "Sea rocks off the Seopjikoji headland in east Jeju",
+  "credit": "Photo: Korea Tourism Organization / 이정수",
+  "source": "chosen",
+  "title": "Sea rocks off the Seopjikoji headland in east Jeju",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-seongsan-sunrise": {
+  "file": "jeju-itinerary-3-days-img-seongsan-sunrise-4155923.webp",
+  "query": "Seongsan sunrise|성산일출봉 일출",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/23/4155923.jpg",
+  "alt": "The sun low over the sea next to Seongsan Ilchulbong",
+  "credit": "Photo: Korea Tourism Organization / 이정수",
+  "source": "chosen",
+  "title": "The sun low over the sea next to Seongsan Ilchulbong",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-seogwipo-maeil-olle-market": {
+  "file": "jeju-itinerary-3-days-img-seogwipo-maeil-olle-market-2003504.webp",
+  "query": "Seogwipo Maeil Olle Market|서귀포매일올레시장",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/04/2003504.jpg",
+  "alt": "Tteokbokki and gimbap being served at Seogwipo Maeil Olle Market",
+  "credit": "Photo: Korea Tourism Organization / 김지호",
+  "source": "chosen",
+  "title": "Tteokbokki and gimbap being served at Seogwipo Maeil Olle Market",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-jusangjeolli-cliff": {
+  "file": "jeju-itinerary-3-days-img-jusangjeolli-cliff-2588447.webp",
+  "query": "Jusangjeolli Cliff|대포주상절리",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/47/2588447.jpg",
+  "alt": "Waves at the Jusangjeolli cliffs in Jungmun, from above",
+  "credit": "Photo: Korea Tourism Organization / 라이브스튜디오",
+  "source": "chosen",
+  "title": "Waves at the Jusangjeolli cliffs in Jungmun, from above",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-osulloc-tea-museum": {
+  "file": "jeju-itinerary-3-days-img-osulloc-tea-museum-1012779.webp",
+  "query": "Osulloc Tea Museum|오설록 티뮤지엄",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/79/1012779.jpg",
+  "alt": "Green tea fields at Seogwang, by the O'sulloc Tea Museum",
+  "credit": "Photo: Korea Tourism Organization / 김지호",
+  "source": "chosen",
+  "title": "Green tea fields at Seogwang, by the O'sulloc Tea Museum",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-hyeopjae-beach": {
+  "file": "jeju-itinerary-3-days-img-hyeopjae-beach-4178457.webp",
+  "query": "Hyeopjae Beach|협재해수욕장",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/57/4178457.JPG",
+  "alt": "White sand and black lava rock at Hyeopjae Beach",
+  "credit": "Photo: Korea Tourism Organization / 김찬영",
+  "source": "chosen",
+  "title": "White sand and black lava rock at Hyeopjae Beach",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-dongmun-market-jeju": {
+  "file": "jeju-itinerary-3-days-img-dongmun-market-jeju-1808062.webp",
+  "query": "Dongmun Market Jeju|제주 동문시장",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/62/1808062.jpg",
+  "alt": "Tangerines for sale at Dongmun Market in Jeju City",
+  "credit": "Photo: Korea Tourism Organization / 이범수",
+  "source": "chosen",
+  "title": "Tangerines for sale at Dongmun Market in Jeju City",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-udo-island-jeju": {
+  "file": "jeju-itinerary-3-days-img-udo-island-jeju-2643401.webp",
+  "query": "Udo Island Jeju|우도",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/01/2643401.jpg",
+  "alt": "The white beach at Seobin Baeksa on Udo Island",
+  "credit": "Photo: Korea Tourism Organization / 김지호",
+  "source": "chosen",
+  "title": "The white beach at Seobin Baeksa on Udo Island",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

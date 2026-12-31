@@ -1,0 +1,813 @@
+{
+ "slug": "jeju-itinerary-3-days",
+ "title": "Jeju Itinerary: 3 Days Around the Island, by Car or Without One",
+ "type": "itinerary",
+ "category": "itineraries",
+ "destination": "jeju",
+ "agoda_city": "jeju-island-kr",
+ "keyword": "jeju itinerary",
+ "checked": "2026-12-31",
+ "excerpt": "A 3-day Jeju itinerary: east, south and west coasts in one loop, with drive times, closing days, entry fees, a no-car version and where to stay.",
+ "summary": [
+  "Day 1 east (Seongsan Ilchulbong, Manjanggul), day 2 south (Seogwipo's waterfalls), day 3 west (O'sulloc, Hyeopjae Beach).",
+  "Rent a car if you can. Without one, stay in Jeju City and take two day tours.",
+  "Seongsan Ilchulbong closes on the first Monday of the month and Manjanggul on the first Wednesday."
+ ],
+ "cta": {
+  "label": "Find a hotel for this route",
+  "search": "Seogwipo City, Jeju",
+  "button": "See Seogwipo hotels",
+  "note": "Prices change daily; check your dates."
+ },
+ "featured": {
+  "query": "Seongsan Ilchulbong|성산일출봉 전경",
+  "alt": "Seongsan Ilchulbong rising behind Seongsan town in east Jeju",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/90/4155890.jpg",
+  "credit": "Photo: Korea Tourism Organization / 이정수"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>The best 3-day Jeju itinerary is a clockwise loop: the east coast on day 1, the south on day 2 and the west on day 3.</strong> Rent a car if you can. Sleep one night in Seongsan and one in Seogwipo, and you never drive back the way you came."
+  },
+  {
+   "t": "p",
+   "text": "No car? Keep one hotel in Jeju City and use a day tour for the east and another for the southwest. Both versions are below, with opening hours, closing days, entry fees and the drive between stops."
+  },
+  {
+   "t": "tip",
+   "type": "warn",
+   "title": "Check two closing days first",
+   "text": "Seongsan Ilchulbong closes on the first Monday of every month, and Manjanggul Lava Tube on the first Wednesday, according to the Korea Tourism Organization. In January 2027 those are January 4 and January 6. If your day 1 is a first Monday, do the loop in reverse: west, south, east. On a first Wednesday, just swap the cave for more beach time."
+  },
+  {
+   "t": "h2",
+   "text": "Your 3-day Jeju itinerary at a glance"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table\"><table><thead><tr><th>Day</th><th>Morning</th><th>Afternoon</th><th>Evening</th><th>Sleep in</th></tr></thead><tbody><tr><td><strong>1. East</strong></td><td>Hamdeok Beach, Manjanggul</td><td>Woljeongri, haenyeo show, Seongsan Ilchulbong</td><td>Seopjikoji</td><td>Seongsan</td></tr><tr><td><strong>2. South</strong></td><td>Sunrise, then Jeongbang Falls</td><td>Olle Market, Oedolgae</td><td>Cheonjiyeon Falls, Saeyeongyo Bridge</td><td>Seogwipo</td></tr><tr><td><strong>3. West</strong></td><td>Jusangjeolli Cliffs, O'sulloc</td><td>Hyeopjae Beach, Hallim Park</td><td>Aewol sunset, Dongmun Market</td><td>Jeju City, or fly out</td></tr></tbody></table><figcaption class=\"wp-element-caption\">Three full days with a car. Two nights are enough if you land early on day 1 and fly out late on day 3.</figcaption></figure>"
+  },
+  {
+   "t": "p",
+   "text": "Jeju looks small on a map, but it isn't. The drive from the airport to Seongsan takes close to an hour, and so does the drive from Seongsan to Seogwipo. That's why this plan gives each coast its own day."
+  },
+  {
+   "t": "h3",
+   "text": "How long you'll drive each day"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table\"><table><thead><tr><th>Drive</th><th>Distance</th><th>Time without traffic</th></tr></thead><tbody><tr><td>Airport to Hamdeok Beach</td><td>20 km</td><td>About 25 min</td></tr><tr><td>Hamdeok to Manjanggul</td><td>14 km</td><td>About 20 min</td></tr><tr><td>Manjanggul to Seongsan, via Woljeongri</td><td>25 km</td><td>About 30 min</td></tr><tr><td>Seongsan to Jeongbang Falls</td><td>47 km</td><td>About 55 min</td></tr><tr><td>Olle Market to Jusangjeolli</td><td>15 km</td><td>About 20 min</td></tr><tr><td>Jusangjeolli to O'sulloc</td><td>18 km</td><td>About 25 min</td></tr><tr><td>O'sulloc to Hyeopjae Beach</td><td>13 km</td><td>About 20 min</td></tr><tr><td>Hyeopjae to Aewol</td><td>12 km</td><td>About 15 min</td></tr><tr><td>Aewol to the airport</td><td>20 km</td><td>About 25 min</td></tr></tbody></table><figcaption class=\"wp-element-caption\">Our estimates from OpenStreetMap route data. Add time for traffic near Jeju City and for photo stops.</figcaption></figure>"
+  },
+  {
+   "t": "h2",
+   "text": "Car or bus: which is better for 3 days in Jeju?"
+  },
+  {
+   "t": "p",
+   "text": "A car, for most people. The best stops are spread around the coast, there is no subway, and buses are slow between towns. With a car you can fit five or six stops into a day. By bus, two or three is realistic."
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table\"><table><thead><tr><th></th><th>Rental car</th><th>Bus</th><th>Day tour with pickup</th></tr></thead><tbody><tr><td><strong>Stops per day</strong></td><td>5 or 6</td><td>2 or 3</td><td>4 or 5</td></tr><tr><td><strong>Best for</strong></td><td>Families, couples, sunrise and sunset</td><td>Slow trips along one coast</td><td>Short trips with no license</td></tr><tr><td><strong>You need</strong></td><td>International Driving Permit</td><td>T-money card</td><td>A hotel in Jeju City</td></tr><tr><td><strong>Hotels</strong></td><td>Move each night</td><td>One base</td><td>One base</td></tr><tr><td><strong>Watch out for</strong></td><td>Parking at popular spots</td><td>Waiting times, big suitcases</td><td>Fixed stops and times</td></tr></tbody></table><figcaption class=\"wp-element-caption\">If you don't drive, I'd pick tours over buses for a trip this short.</figcaption></figure>"
+  },
+  {
+   "t": "h3",
+   "text": "What you need to rent a car"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Three documents:</strong> your International Driving Permit (IDP), your driver's license from home and your passport. A Korean government guide for visitors lists all three, and says the IDP must come from a member country of the Geneva or Vienna road traffic conventions.",
+    "<strong>Get the permit before you fly.</strong> You can't get your home country's IDP at the rental counter. US drivers can apply through AAA. Bring the paper booklet, not a photo.",
+    "<strong>Age:</strong> Visit Jeju says you must be over 21. Rental companies set their own rules on age and driving experience, so read them before you pay.",
+    "<strong>Pickup:</strong> most companies run a free shuttle from the airport to their lot. Leave plenty of time for the return trip on day 3.",
+    "<strong>Navigation:</strong> use Naver Map or KakaoMap. Google Maps is weaker for driving in Korea."
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "Can you do this route by bus?"
+  },
+  {
+   "t": "p",
+   "text": "Yes, with fewer stops. These are the lines that matter for this itinerary. We checked times and fares on December 23, 2026 for our guide to <a href=\"/where-to-stay-in-jeju-without-a-car/\">where to stay in Jeju without a car</a>, which also covers luggage rules and bus stops near hotels."
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table\"><table><thead><tr><th>From the airport to</th><th>Bus</th><th>Time</th><th>Fare</th></tr></thead><tbody><tr><td>Hamdeok Beach</td><td>101</td><td>About 50 min</td><td>₩2,000 to ₩3,000</td></tr><tr><td>Seongsan</td><td>111</td><td>About 85 min, roughly hourly</td><td>₩2,000 to ₩3,000</td></tr><tr><td>Seogwipo Bus Terminal</td><td>181 or 182</td><td>About 70 min</td><td>₩2,000 to ₩3,000</td></tr><tr><td>Jungmun</td><td>600</td><td>About 52 min</td><td>₩4,500</td></tr><tr><td>Aewol and Hyeopjae</td><td>102</td><td>Check the live time</td><td>₩2,000 to ₩3,000</td></tr></tbody></table><figcaption class=\"wp-element-caption\">Jeju kept its bus fares frozen in 2026, but local news says the province may try to raise them in 2027.</figcaption></figure>"
+  },
+  {
+   "t": "p",
+   "text": "Pay with a T-money card and tap when you get on and off. Our <a href=\"/t-money-card-guide/\">T-money guide</a> shows where to buy one. City buses take suitcases up to about 20 inches, so with a large case, use airport bus 600 or a taxi."
+  },
+  {
+   "t": "h2",
+   "text": "Day 1: East Jeju, from Hamdeok to Seongsan"
+  },
+  {
+   "t": "p",
+   "text": "Day 1 has the island's most famous sight, so start early. Pick up the car, drive east along the coast and aim to reach Seongsan before 14:00."
+  },
+  {
+   "t": "h3",
+   "text": "Morning: Hamdeok Beach and Manjanggul Lava Tube"
+  },
+  {
+   "t": "img",
+   "query": "Hamdeok Beach|함덕해수욕장",
+   "alt": "Hamdeok Beach on the northeast coast of Jeju, from above",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/57/2785557.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이범수"
+  },
+  {
+   "t": "p",
+   "text": "Hamdeok (함덕) is the easiest first stop: pale sand, shallow turquoise water and cafes, about 25 minutes from the airport. Give it 30 to 40 minutes. If your flight lands after 10:00, skip it and go straight to the cave."
+  },
+  {
+   "t": "img",
+   "query": "Manjanggul Lava Tube|만장굴",
+   "alt": "Inside Manjanggul Lava Tube, Jeju"
+  },
+  {
+   "t": "p",
+   "text": "Manjanggul (만장굴) is a tunnel made by flowing lava, and it's part of Jeju's UNESCO World Heritage site. It reopened on May 30, 2026 after about two and a half years of safety work. You walk roughly 1 km to a lava column 7.6 meters tall, then come back the same way."
+  },
+  {
+   "t": "p",
+   "text": "It's open from 09:00 to 18:00, with last entry at 17:00, and closed on the first Wednesday of the month. Korean news reports put the adult ticket at ₩4,000. The cave stays at about 15°C (59°F) all year, so bring a light jacket even in August, and wear shoes with grip."
+  },
+  {
+   "t": "h3",
+   "text": "Lunch: Woljeongri Beach"
+  },
+  {
+   "t": "img",
+   "query": "Woljeongri Beach|월정리해변",
+   "alt": "Cafes and wind turbines behind Woljeongri Beach",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/80/3364880.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이정수"
+  },
+  {
+   "t": "p",
+   "text": "Woljeongri (월정리) is seven minutes from the cave. White wind turbines stand in the sea, and a row of cafes looks out over the water. It's a good place for lunch: look for abalone rice in a hot stone pot, or a bowl of seafood noodles."
+  },
+  {
+   "t": "h3",
+   "text": "Afternoon: haenyeo and Seongsan Ilchulbong"
+  },
+  {
+   "t": "img",
+   "query": "Haenyeo|제주 해녀",
+   "alt": "Haenyeo divers in the waves, with Seongsan Ilchulbong behind them",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/63/2563763.jpg",
+   "credit": "Photo: Korea Tourism Organization / 김정선"
+  },
+  {
+   "t": "p",
+   "text": "Haenyeo (해녀) are Jeju's women divers, who collect shellfish without air tanks. Many are grandmothers. At Seongsan they give a short performance once a day at 14:00, according to VisitKorea. It depends on the weather, so treat it as a bonus and call +82-64-783-0959 if it matters to you."
+  },
+  {
+   "t": "img",
+   "query": "Seongsan Ilchulbong|성산일출봉",
+   "alt": "Seongsan Ilchulbong across the water at dusk, with flowers in front"
+  },
+  {
+   "t": "p",
+   "text": "Then climb Seongsan Ilchulbong (성산일출봉), also called Sunrise Peak. It's a volcanic crater that rises straight out of the sea. The path is short but steep, with a lot of stairs, so allow about an hour for the trip up and down."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Hours:</strong> 06:00 to 18:00 from November to February; 05:00 to 19:00 in March, April, September and October; 04:30 to 20:00 from May to August. Ticket sales stop one hour before closing.",
+    "<strong>Ticket:</strong> ₩5,000 for adults and ₩2,500 for children and teenagers. The lower trail by the sea is free.",
+    "<strong>Closed:</strong> the first Monday of the month, or the next day if that Monday is a public holiday.",
+    "<strong>Parking:</strong> free, according to the Korea Tourism Organization."
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "Evening: Seopjikoji"
+  },
+  {
+   "t": "img",
+   "query": "Seopjikoji|섭지코지",
+   "alt": "Sea rocks off the Seopjikoji headland in east Jeju",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/85/4156185.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이정수"
+  },
+  {
+   "t": "p",
+   "text": "Seopjikoji (섭지코지) is a headland ten minutes south, with an easy path along dark cliffs and a view back to the crater. It's free and always open. Go for the last hour of light. In early January the sun sets at about 17:35, so don't linger too long over lunch."
+  },
+  {
+   "t": "p",
+   "text": "Eat dinner in Seongsan town and go to bed early, because tomorrow can start with the sunrise. Restaurants here close earlier than in the city."
+  },
+  {
+   "t": "tour",
+   "badge": "Best for day 1 without a car",
+   "name": "Jeju: Eastern UNESCO Day Tour with Seongsan and Haenyeo",
+   "duration": "About 10 hours",
+   "url": "https://www.getyourguide.com/jeju-province-l32347/jeju-eastern-jeju-unesco-spots-day-tour-t608456/",
+   "reasons": [
+    "Covers the highlights of day 1 with a guide",
+    "Pickup available, so a Jeju City hotel works well",
+    "The most-reviewed Jeju tour on GetYourGuide"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Day 2: South Jeju, waterfalls and Seogwipo"
+  },
+  {
+   "t": "p",
+   "text": "Day 2 is about water. Today's stops are all close together in Seogwipo (서귀포), the port city in the south, so there's little driving after the morning."
+  },
+  {
+   "t": "h3",
+   "text": "Early morning: sunrise at Seongsan (optional)"
+  },
+  {
+   "t": "img",
+   "query": "Seongsan sunrise|성산일출봉 일출",
+   "alt": "The sun low over the sea next to Seongsan Ilchulbong",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/23/4155923.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이정수"
+  },
+  {
+   "t": "p",
+   "text": "The gate at Seongsan Ilchulbong opens before sunrise. In early January the sun comes up at around 07:35, and you can enter from 06:00. You need a new ticket if you also went up yesterday. If the sky is cloudy, stay in bed. I'd decide that morning, after one look out of the window."
+  },
+  {
+   "t": "h3",
+   "text": "Morning: Jeongbang Falls"
+  },
+  {
+   "t": "img",
+   "query": "Jeongbang Waterfall|정방폭포",
+   "alt": "Jeongbang Falls dropping to the sea in Seogwipo"
+  },
+  {
+   "t": "p",
+   "text": "Drive about 55 minutes along the coast to Jeongbang Falls (정방폭포), where the water drops almost straight into the sea. A staircase goes down to the rocks, and you'll feel the spray. It opens from 09:00 to 17:30, and an adult ticket is ₩2,000. Allow 40 minutes."
+  },
+  {
+   "t": "h3",
+   "text": "Lunch: Seogwipo Maeil Olle Market"
+  },
+  {
+   "t": "img",
+   "query": "Seogwipo Maeil Olle Market|서귀포매일올레시장",
+   "alt": "Tteokbokki and gimbap being served at Seogwipo Maeil Olle Market",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/04/2003504.jpg",
+   "credit": "Photo: Korea Tourism Organization / 김지호"
+  },
+  {
+   "t": "p",
+   "text": "Seogwipo Maeil Olle Market (서귀포매일올레시장) is a covered market two minutes away by car. Come hungry and share small plates: black pork skewers, tangerine juice, fried chicken with garlic and fresh fish. In winter, look for hallabong, a sweet citrus fruit with a bump on top."
+  },
+  {
+   "t": "h3",
+   "text": "Afternoon: Oedolgae"
+  },
+  {
+   "t": "img",
+   "query": "Oedolgae|외돌개",
+   "alt": "The cliffs around Oedolgae in Seogwipo, from above"
+  },
+  {
+   "t": "p",
+   "text": "Oedolgae (외돌개) is a tall, thin rock that stands alone in the sea. You can see it in five minutes, but the reason to come is the clifftop path, part of the Jeju Olle walking trail. Walk for as long as you like and turn around. It's free, and best seen before sunset."
+  },
+  {
+   "t": "p",
+   "text": "Prefer to rest? This is the afternoon to check in early and use the pool. A loop like this one needs a slow hour somewhere."
+  },
+  {
+   "t": "h3",
+   "text": "Evening: Cheonjiyeon Falls and Saeyeongyo Bridge"
+  },
+  {
+   "t": "img",
+   "query": "Cheonjiyeon Falls|천지연폭포",
+   "alt": "The bridge on the path to Cheonjiyeon Falls, lit up at night"
+  },
+  {
+   "t": "p",
+   "text": "Save Cheonjiyeon Falls (천지연폭포) for after dinner. It stays open until 22:00, with last entry at 21:20, and lights line the path through the trees. The walk is flat and short, so it suits children and tired legs. An adult ticket is ₩2,000."
+  },
+  {
+   "t": "img",
+   "query": "Saeyeongyo Bridge|새연교",
+   "alt": "Saeyeongyo Bridge at Seogwipo harbor at night"
+  },
+  {
+   "t": "p",
+   "text": "From the same harbor, Saeyeongyo (새연교) crosses to a small island with a walking path. The bridge is free and shaped like the sail of an old fishing boat. In 2026 the city held free music and fireworks here on Friday and Saturday evenings from late April to October. Ask your hotel if it's back for your dates."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Seongsan to Jeongbang Falls:</strong> 47 km, about 55 minutes by car, or bus 201 along the coast if you have half a day",
+    "<strong>Jeongbang Falls to the market:</strong> about 2 minutes by car",
+    "<strong>Market to Oedolgae and Cheonjiyeon Falls:</strong> 5 to 10 minutes by car or taxi",
+    "<strong>Don't confuse the names:</strong> Cheonjiyeon is in Seogwipo; Cheonjeyeon is a different waterfall in Jungmun, open from 09:00 with last entry at 17:10"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Day 3: West Jeju, tea fields and Hyeopjae Beach"
+  },
+  {
+   "t": "p",
+   "text": "The west is softer: green tea, white sand and sunset cafes. It also ends close to the airport, which is why it comes last."
+  },
+  {
+   "t": "h3",
+   "text": "Morning: Jusangjeolli Cliffs"
+  },
+  {
+   "t": "img",
+   "query": "Jusangjeolli Cliff|대포주상절리",
+   "alt": "Waves at the Jusangjeolli cliffs in Jungmun, from above",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/47/2588447.jpg",
+   "credit": "Photo: Korea Tourism Organization / 라이브스튜디오"
+  },
+  {
+   "t": "p",
+   "text": "Start at Jusangjeolli (대포주상절리), where cooling lava split into tall six-sided columns. Waves break against them, and on a windy day the spray flies high. It opens at 09:00 and closes at 17:30. Adults pay ₩2,000, and parking for a normal car is another ₩2,000. Half an hour is enough."
+  },
+  {
+   "t": "h3",
+   "text": "Late morning: O'sulloc or Camellia Hill"
+  },
+  {
+   "t": "img",
+   "query": "Osulloc Tea Museum|오설록 티뮤지엄",
+   "alt": "Green tea fields at Seogwang, by the O'sulloc Tea Museum",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/79/1012779.jpg",
+   "credit": "Photo: Korea Tourism Organization / 김지호"
+  },
+  {
+   "t": "p",
+   "text": "O'sulloc Tea Museum (오설록) sits beside wide rows of green tea. Entry is free, and most people come for the fields, green tea ice cream and roll cake. It's open from 09:00 to 18:00 in winter and until 19:00 in summer. Go before noon, because the cafe line grows with the tour buses."
+  },
+  {
+   "t": "img",
+   "query": "Camellia Hill|카멜리아힐",
+   "alt": "A garden path at Camellia Hill in southwest Jeju"
+  },
+  {
+   "t": "p",
+   "text": "From late fall to early spring, I'd consider Camellia Hill (카멜리아힐) instead, or as well. It's a large garden with many kinds of camellia, and it lies on the way from Jungmun to O'sulloc. It opens at 08:30, with last entry at 17:00 in winter and 17:30 from March, and costs ₩12,000 for adults."
+  },
+  {
+   "t": "h3",
+   "text": "Afternoon: Hyeopjae Beach and Hallim Park"
+  },
+  {
+   "t": "img",
+   "query": "Hyeopjae Beach|협재해수욕장",
+   "alt": "White sand and black lava rock at Hyeopjae Beach",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/57/4178457.JPG",
+   "credit": "Photo: Korea Tourism Organization / 김찬영"
+  },
+  {
+   "t": "p",
+   "text": "Hyeopjae (협재) has the color people hope for when they picture Jeju: clear, light green water over white sand, with little Biyangdo island in front. It's free and always open. You won't swim in January, but the view is just as good, and lunch by the window is warmer."
+  },
+  {
+   "t": "img",
+   "query": "Hallim Park|한림공원",
+   "alt": "Cacti along a path at Hallim Park in west Jeju"
+  },
+  {
+   "t": "p",
+   "text": "Hallim Park (한림공원) is across the road, with palm trees, gardens and two lava caves. It's the best rainy-day stop on this side. Adults pay ₩15,000. Closing time moves with the sun: 16:30 from November to January, 17:00 in spring and fall, and 17:30 from June to August. Skip it if you've had enough of caves."
+  },
+  {
+   "t": "h3",
+   "text": "Evening: Aewol sunset, then Dongmun Market"
+  },
+  {
+   "t": "img",
+   "query": "Aewol Jeju|애월",
+   "alt": "Sunset from the Handam coast path in Aewol",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/56/3587656.jpg",
+   "credit": "Photo: Korea Tourism Organization / 김계호"
+  },
+  {
+   "t": "p",
+   "text": "Aewol (애월) is Jeju's cafe coast, 15 minutes north. Choose a cafe that faces west, order something warm and watch the sun go down. The airport is about 25 minutes from here."
+  },
+  {
+   "t": "img",
+   "query": "Dongmun Market Jeju|제주 동문시장",
+   "alt": "Tangerines for sale at Dongmun Market in Jeju City",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/62/1808062.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이범수"
+  },
+  {
+   "t": "p",
+   "text": "Not flying until tomorrow? Have dinner at Dongmun Market (동문시장) in Jeju City. Most shops are open from about 08:00 to 21:00, and a Jeju travel site lists the night market food stalls from 18:00 to midnight between November and April, and from 19:00 in the warmer months. It's also the place for tangerine chocolate and other gifts."
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "Flying out on day 3?",
+   "text": "Book a flight after 20:00 if you want the Aewol sunset in winter. In summer the sun sets much later, so have an afternoon coffee there instead. Leave time to fill up, return the car and take the shuttle back to the terminal."
+  },
+  {
+   "t": "tour",
+   "badge": "Best for the southwest without a car",
+   "name": "Jeju: Western and Southern Sightseeing Day Tour",
+   "duration": "About 10 hours",
+   "url": "https://www.getyourguide.com/jeju-province-l32347/jeju-western-and-southern-sightseeing-day-tour-t517264/",
+   "reasons": [
+    "Combines the south and west coasts in one day",
+    "Pickup available",
+    "Take it the day after the east tour and you've circled the island"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Jeju itinerary without a car: the easy version"
+  },
+  {
+   "t": "p",
+   "text": "If nobody in your group drives, don't copy the loop by bus. Sleep in Jeju City for every night, let two tours cover the far coasts and keep one day for yourself."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Day 1, east:</strong> join a day tour to Seongsan and the east coast. Your guide watches the clock, so all you do is walk.",
+    "<strong>Day 2, south and west:</strong> take the second tour, then eat at Dongmun Market in the evening.",
+    "<strong>Day 3, on your own:</strong> ride bus 101 to Hamdeok Beach in the morning, or bus 102 toward Aewol and Hyeopjae. Be back in the city three hours before your flight."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Traveling as a family, or with parents who don't like buses? A private taxi tour costs more, but you choose the stops, and you could follow day 1 of this plan exactly."
+  },
+  {
+   "t": "tour",
+   "badge": "Best for families and small groups",
+   "name": "Jeju: Private Taxi Tour with an English-Speaking Driver Guide",
+   "duration": "About 8 hours",
+   "url": "https://www.getyourguide.com/jeju-island-l247946/jeju-private-taxi-tour-with-english-speaking-guide-driver-t1093482/",
+   "reasons": [
+    "Your own car and driver for up to four people",
+    "Pick your stops and your pace",
+    "No license, parking or navigation to think about"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Where to stay on this Jeju route"
+  },
+  {
+   "t": "p",
+   "text": "With a car, sleep in Seongsan on night 1 and in Seogwipo or Jungmun on night 2. Add a third night in Jeju City if you fly early the next morning. Without a car, stay in Jeju City the whole time. For more hotels in every price range, see <a href=\"/where-to-stay-in-jeju/\">where to stay in Jeju</a>."
+  },
+  {
+   "t": "compare",
+   "title": "Best areas to stay for 3 days in Jeju",
+   "items": [
+    {
+     "name": "Seongsan",
+     "label": "Best for night 1",
+     "best": true,
+     "search": "Seongsan Ilchulbong, Jeju",
+     "specs": {
+      "Fits": "End of day 1",
+      "Best for": "Sunrise and the east coast",
+      "From the airport": "About 1 hour by car"
+     },
+     "pros": [
+      "Walk to Sunrise Peak",
+      "Small, good-value places to stay"
+     ],
+     "cons": [
+      "Quiet after dinner"
+     ],
+     "button": "See Seongsan hotels"
+    },
+    {
+     "name": "Seogwipo",
+     "label": "Best for night 2",
+     "search": "Seogwipo City, Jeju",
+     "specs": {
+      "Fits": "End of day 2",
+      "Best for": "Waterfalls and the market",
+      "From the airport": "About 1 hour by car"
+     },
+     "pros": [
+      "Close to every stop on day 2",
+      "Food market for dinner"
+     ],
+     "cons": [
+      "Hills between the harbor and the center"
+     ],
+     "button": "See Seogwipo hotels"
+    },
+    {
+     "name": "Jungmun",
+     "label": "Best for a resort night",
+     "search": "Jungmun Tourist Complex, Jeju",
+     "specs": {
+      "Fits": "End of day 2",
+      "Best for": "Pools and a beach",
+      "From the airport": "About 50 min by car"
+     },
+     "pros": [
+      "The island's big resorts",
+      "Minutes from Jusangjeolli on day 3"
+     ],
+     "cons": [
+      "Few cheap rooms"
+     ],
+     "button": "See Jungmun hotels"
+    },
+    {
+     "name": "Jeju City",
+     "label": "Best without a car",
+     "search": "Yeon-dong, Jeju",
+     "specs": {
+      "Fits": "Every night, or the last one",
+      "Best for": "Tours and early flights",
+      "From the airport": "10 to 15 min by taxi"
+     },
+     "pros": [
+      "Tour pickups and most buses",
+      "Restaurants open late"
+     ],
+     "cons": [
+      "Far from the famous sights"
+     ],
+     "button": "See Jeju City hotels"
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "Four hotels that fit this route"
+  },
+  {
+   "t": "p",
+   "text": "Guest scores are from Booking.com, checked between December 20 and 23, 2026. Tap a name for the price on your dates."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best for night 1",
+   "booking": "sungsan-woori-house-pension",
+   "price": "$",
+   "rating": "9.3",
+   "highlight": "Homemade breakfast included",
+   "area": "Seongsan town, about 8 min walk to Sunrise Peak",
+   "reasons": [
+    "About 8 minutes on foot to the Sunrise Peak ticket office",
+    "Homemade breakfast included in the rate we checked",
+    "Studio with a kitchenette, a double bed and futons"
+   ],
+   "name": "Sungsan Woori House Pension",
+   "hcid": 2003713,
+   "lat": 33.466017,
+   "lng": 126.934749,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/724918823.jpg?k=674f897a2dcc12c8f8d23c6e2aaa2542aabe9ab44f0ac2a39ac7363de5b0b41e",
+   "photo_alt": "A studio with a large bed at Sungsan Woori House Pension",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/158775474.jpg?k=6e85e18c6bb583287e7166a4cb191639637cee4cc106d36dd09e97ee8d9cfd00",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/333632620.jpg?k=ab3615e0f24feccf660fc1de72d9a3a997cc74f6f5d7b558dc56134d676cb29d",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/674979055.jpg?k=1b7784d2906852c8ed546f4a80ceaf03ccc60609e905069be0f0cccf015beef8"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "A pension is a small Korean guesthouse with private rooms. This one puts you close enough to walk to the sunrise and still come back for breakfast."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests give the hosts 9.8 and keep mentioning the breakfast. The room is simple, and check-in ends at 22:30, so tell them when you'll arrive."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if the sunrise is on your list."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best for night 2",
+   "booking": "hotelyeon",
+   "price": "$$",
+   "rating": "9.3",
+   "highlight": "Highest rated: staff 9.7, harbor views",
+   "area": "On the hill above Seogwipo harbor",
+   "reasons": [
+    "Harbor views, and a balcony in the sea-view double",
+    "Breakfast basket brought to your room",
+    "Just over 10 minutes on foot to Cheonjiyeon Falls"
+   ],
+   "name": "Hotel Yeon",
+   "hcid": 12033382,
+   "lat": 33.24399,
+   "lng": 126.56215,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/565112386.jpg?k=0f359479eccc23005c74b287fe04f77e396b616db03d17c39be03667fbcebf12",
+   "photo_alt": "Breakfast basket on a balcony overlooking Seogwipo harbor at Hotel Yeon",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/576066728.jpg?k=be743b0dc610ec11d880a3821f413071db495c522e4e402786bf6da83ae02912",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/565112553.jpg?k=30da1fb8660d9c9cef0884158fc6aff24f1a3957a787d3184fd01a4cd884e6a2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/565112414.jpg?k=195259bb4a9e1d91b4954cad285fd06392c89232cbd0c567ed993e8ccfcfdb5c"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Hotel Yeon sits on the hill above Seogwipo harbor, so you can see the falls and the bridge in the evening without moving the car."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Staff score 9.7 and comfort 9.5. There's no pool or restaurant, the walk up from the harbor is steep, and children aged 3 and over pay as adults."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for a couple who want a view more than a pool."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best resort for night 2",
+   "booking": "parnas-hotel-jeju",
+   "price": "$$$$",
+   "rating": "9.1",
+   "highlight": "Beachfront, cleanliness 9.5",
+   "area": "Jungmun, short walk to Jungmun Beach",
+   "reasons": [
+    "Rated 9.1 across 700+ reviews; cleanliness and comfort 9.5",
+    "Indoor and outdoor pools, spa and seven restaurants",
+    "Private terrace in every room, sea or mountain views"
+   ],
+   "name": "Parnas Hotel Jeju",
+   "hcid": 855838,
+   "lat": 33.24494,
+   "lng": 126.40575,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/501438163.jpg?k=bb216f4e16a9d55cf27129c3bbc09d892fbe3fe782a2867f400a28df97177e97",
+   "photo_alt": "Parnas Hotel Jeju from the air, above Jungmun Beach",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/501438803.jpg?k=356ecda2bb5e51b5b760e1c713e304e2a72e772747f3928c2c02abc16d2331bb",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/501434446.jpg?k=d89833239ac58cff272ce905e0fa36d35119dfb735a92d9f924ccff0d941810d",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/501438847.jpg?k=0764f09c17a4e53e7c861fa8ea20d8f335ff3b6042d25aa2fef733de1c272af1"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "If this trip is a treat, spend night 2 in Jungmun instead. Parnas is a few minutes on foot from the beach and a short drive from Jusangjeolli, the first stop of day 3."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests rate cleanliness and comfort 9.5 and love the pools and the breakfast. It's one of the most expensive hotels on the island, and value for money is its lowest score at 8.4."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you'd happily drop a stop for an afternoon by the pool."
+  },
+  {
+   "t": "hotel",
+   "badge": "Best without a car",
+   "booking": "lotte-city-jeju",
+   "price": "$$",
+   "rating": "8.6",
+   "highlight": "Airport drop-off and tour pickups",
+   "area": "Yeon-dong, about 7 min from the airport by car",
+   "reasons": [
+    "Airport bus 600 stops about 5 min away on foot",
+    "The hotel offers a drop-off to the airport",
+    "Many day tours pick up here"
+   ],
+   "name": "LOTTE CITY HOTEL Jeju Airport",
+   "hcid": 894485,
+   "lat": 33.49062,
+   "lng": 126.48658,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/235842067.jpg?k=469c9462e039fff032ea8a523700d69a8bab67c79c763d66d10bec1bf11b7d5b",
+   "photo_alt": "A guest room with a balcony at LOTTE CITY HOTEL Jeju Airport",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/467900645.jpg?k=aec097e39649c4789574ba0dd3f88200b7b12b36c56f7a379be46d973af7d7aa",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/211745533.jpg?k=dd63810fe2a420b02f5636d356d47a3068c325e7cd00373b64c0c2f8473fa7a2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/211745450.jpg?k=4c1d54a8f6713a0e3d780453d93577538f06b8dbec9ed87f2eb7773506e40ea9"
+   ],
+   "agoda": "lotte-city-hotel-jeju"
+  },
+  {
+   "t": "p",
+   "text": "This is the easy base for the tour version: many day tours pick up here, and there are plenty of restaurants around it."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> The location scores 9.2, and the rooms are large for the price at 30 square meters. The pool area costs extra."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you don't drive, or for a last night before an early flight."
+  },
+  {
+   "t": "map",
+   "name": "Jeju",
+   "lat": 33.38,
+   "lng": 126.56,
+   "zoom": 10
+  },
+  {
+   "t": "h2",
+   "text": "How much do the sights cost?"
+  },
+  {
+   "t": "p",
+   "text": "Less than you might think. These are adult prices, from the Korea Tourism Organization's listings unless we say otherwise."
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table\"><table><thead><tr><th>Sight</th><th>Adult</th><th>Hours to remember</th></tr></thead><tbody><tr><td>Manjanggul Lava Tube</td><td>₩4,000 (news reports)</td><td>Last entry 17:00</td></tr><tr><td>Seongsan Ilchulbong</td><td>₩5,000</td><td>Tickets until 17:00 in winter</td></tr><tr><td>Jeongbang Falls</td><td>₩2,000</td><td>09:00 to 17:30</td></tr><tr><td>Cheonjiyeon Falls</td><td>₩2,000</td><td>Last entry 21:20</td></tr><tr><td>Jusangjeolli Cliffs</td><td>₩2,000, plus parking</td><td>09:00 to 17:30</td></tr><tr><td>Camellia Hill</td><td>₩12,000</td><td>Last entry 17:00 in winter</td></tr><tr><td>Hallim Park</td><td>₩15,000</td><td>Closes 16:30 from November to January</td></tr><tr><td>Beaches, Seopjikoji, Oedolgae, O'sulloc</td><td>Free</td><td>O'sulloc closes at 18:00 in winter</td></tr></tbody></table><figcaption class=\"wp-element-caption\">As of December 2026. The first five sights together cost ₩15,000 per adult.</figcaption></figure>"
+  },
+  {
+   "t": "h2",
+   "text": "Swaps: Udo, Hallasan and what to do in the rain"
+  },
+  {
+   "t": "img",
+   "query": "Udo Island Jeju|우도",
+   "alt": "The white beach at Seobin Baeksa on Udo Island",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/01/2643401.jpg",
+   "credit": "Photo: Korea Tourism Organization / 김지호"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Udo Island (우도):</strong> replace Hamdeok and Manjanggul with a ferry trip from Seongsan. Leave the car at the port. Most rental cars can't go to Udo, and Korean newspapers report that the ban now runs until July 2029.",
+    "<strong>Hallasan (한라산):</strong> the hike to the top of Korea's highest mountain takes a full day, and you must reserve the Seongpanak and Gwaneumsa trails online. Give up day 2 for it, or add a fourth day.",
+    "<strong>Rain:</strong> Manjanggul, O'sulloc and the caves at Hallim Park still work. Move the beaches to the dry day.",
+    "<strong>Strong wind:</strong> ferries and the haenyeo show may stop, and flights can be delayed. Don't plan an international connection for the same evening."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "What about a fourth day? I'd use it for Udo. It fits between day 1 and day 2, and you keep the same hotel in Seongsan."
+  },
+  {
+   "t": "h2",
+   "text": "When to go, and what to book first"
+  },
+  {
+   "t": "p",
+   "text": "April, May, October and November have the most comfortable weather for this route. Yellow canola flowers bloom in spring, and camellias and tangerines brighten the winter. July and August are for swimming, with higher prices and a chance of typhoons that lasts into September."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>First: flights.</strong> Seoul Gimpo to Jeju takes about an hour, and flights leave all day. Most Seoul flights use Gimpo, not Incheon, so read <a href=\"/gimpo-to-incheon-airport/\">how to get from Gimpo to Incheon Airport</a> if you connect.",
+    "<strong>Second: the car.</strong> Reserve it with full insurance as soon as you have flights, especially for weekends and holidays.",
+    "<strong>Third: hotels.</strong> Choose free cancellation, so you can switch the loop if the forecast changes. Around Lunar New Year (February 6 to 9, 2027) rooms fill up early.",
+    "<strong>Fourth: tours.</strong> Book the east tour for your first full day, so you can move it if the weather is bad.",
+    "<strong>Early flight from Seoul?</strong> Sleep near Gimpo Airport the night before, so you don't cross the city at dawn."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Is Jeju one part of a longer trip? Our <a href=\"/south-korea-itinerary-10-days/\">10-day South Korea itinerary</a> and <a href=\"/seoul-itinerary/\">Seoul itinerary</a> show how the days fit together."
+  },
+  {
+   "t": "faq",
+   "title": "Jeju itinerary FAQ",
+   "items": [
+    {
+     "q": "Is 3 days enough for Jeju?",
+     "a": "Yes, for the highlights. Give one day each to the east, south and west. Add a fourth day for Udo Island or a hike on Hallasan."
+    },
+    {
+     "q": "How many days do you need in Jeju?",
+     "a": "Three to four full days. With only two, do the east and the south, and leave the west for next time."
+    },
+    {
+     "q": "Do you need a car in Jeju?",
+     "a": "No, but it helps a lot. Without one, stay in Jeju City and join two day tours, one to the east and one to the south and west. Buses work well for one coast at a time."
+    },
+    {
+     "q": "Can foreigners rent a car in Jeju?",
+     "a": "Yes, with an International Driving Permit from a Geneva or Vienna convention country, your license from home and your passport. Permits from mainland China don't work. Age limits depend on the rental company."
+    },
+    {
+     "q": "Is it better to stay in Jeju City or Seogwipo?",
+     "a": "For this loop, Seogwipo on night 2, because the waterfalls and the market are close. Choose Jeju City if you don't drive or have an early flight."
+    },
+    {
+     "q": "Which side of Jeju is better, east or west?",
+     "a": "East for a first visit, because of Seongsan Ilchulbong and the lava tube. West for beaches, cafes and sunsets. If you only have one day, I'd go east."
+    },
+    {
+     "q": "Is Manjanggul Cave open now?",
+     "a": "Yes. It reopened on May 30, 2026. It's open from 09:00 to 18:00, with last entry at 17:00, and closes on the first Wednesday of each month."
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

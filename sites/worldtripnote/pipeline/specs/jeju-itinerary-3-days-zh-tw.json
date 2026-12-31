@@ -1,0 +1,819 @@
+{
+ "slug": "jeju-itinerary-3-days-zh-tw",
+ "title": "濟州島行程怎麼排？3天環島自由行路線，自駕、不開車都適用",
+ "type": "itinerary",
+ "category": "itineraries",
+ "destination": "jeju",
+ "agoda_city": "jeju-island-kr",
+ "keyword": "濟州島行程",
+ "checked": "2026-12-31",
+ "excerpt": "濟州島3天自由行行程：東部、南部、西部一天一區，附車程、公休日、門票、台灣駕照租車說明、不開車的玩法和住宿區域建議。",
+ "summary": [
+  "第1天東部（城山日出峰、萬丈窟），第2天南部（西歸浦瀑布），第3天西部（O'sulloc、挾才海灘）。",
+  "可以的話就租車。不開車就住濟州市，參加兩個一日遊。",
+  "城山日出峰每月第一個週一休息，萬丈窟每月第一個週三休息。"
+ ],
+ "cta": {
+  "label": "找適合這條路線的飯店",
+  "search": "Seogwipo City, Jeju",
+  "button": "看西歸浦飯店",
+  "note": "房價每天變動，請輸入日期查看。"
+ },
+ "featured": {
+  "query": "Seongsan Ilchulbong|성산일출봉 전경",
+  "alt": "濟州島東部，聳立在城山鎮後方的城山日出峰",
+  "url": "https://tong.visitkorea.or.kr/cms2/website/90/4155890.jpg",
+  "credit": "Photo: Korea Tourism Organization / 이정수"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>濟州島3天行程，最順的走法是順時針繞一圈：第1天東部、第2天南部、第3天西部。</strong>可以的話就租車。第一晚住城山，第二晚住西歸浦，完全不用走回頭路。"
+  },
+  {
+   "t": "p",
+   "text": "不開車也沒問題：住在濟州市不換飯店，東部和西南部各參加一個一日遊。這篇把兩種走法都排好了，附上營業時間、公休日、門票和景點之間的車程。"
+  },
+  {
+   "t": "tip",
+   "type": "warn",
+   "title": "先看兩個公休日",
+   "text": "根據韓國觀光公社，城山日出峰每月第一個週一休息，萬丈窟每月第一個週三休息。2027年1月就是4日和6日。如果第1天剛好是第一個週一，就反過來走：西、南、東。如果是第一個週三，把洞窟換成多一點海灘時間就好。"
+  },
+  {
+   "t": "h2",
+   "text": "濟州島3天行程總覽"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table\"><table><thead><tr><th>天數</th><th>上午</th><th>下午</th><th>傍晚到晚上</th><th>住宿</th></tr></thead><tbody><tr><td><strong>第1天：東部</strong></td><td>咸德海灘、萬丈窟</td><td>月汀里、海女表演、城山日出峰</td><td>涉地可支</td><td>城山</td></tr><tr><td><strong>第2天：南部</strong></td><td>看日出、正房瀑布</td><td>偶來市場、獨立岩</td><td>天地淵瀑布、新緣橋</td><td>西歸浦</td></tr><tr><td><strong>第3天：西部</strong></td><td>柱狀節理、O'sulloc</td><td>挾才海灘、翰林公園</td><td>涯月夕陽、東門市場</td><td>濟州市，或直接回家</td></tr></tbody></table><figcaption class=\"wp-element-caption\">以開車玩滿3天計算。如果第1天一早抵達、第3天晚上才飛，住2晚就夠。</figcaption></figure>"
+  },
+  {
+   "t": "p",
+   "text": "濟州島在地圖上看起來不大，其實很大。從機場開到城山要將近1小時，從城山到西歸浦也差不多。所以這份行程一天只玩一邊海岸。每天大約排5個景點，累了就少去1個，不會影響後面的路線。"
+  },
+  {
+   "t": "h3",
+   "text": "每天要開多久的車？"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table\"><table><thead><tr><th>路段</th><th>距離</th><th>不塞車的時間</th></tr></thead><tbody><tr><td>機場到咸德海灘</td><td>20公里</td><td>約25分鐘</td></tr><tr><td>咸德到萬丈窟</td><td>14公里</td><td>約20分鐘</td></tr><tr><td>萬丈窟經月汀里到城山</td><td>25公里</td><td>約30分鐘</td></tr><tr><td>城山到正房瀑布</td><td>47公里</td><td>約55分鐘</td></tr><tr><td>偶來市場到柱狀節理</td><td>15公里</td><td>約20分鐘</td></tr><tr><td>柱狀節理到O'sulloc</td><td>18公里</td><td>約25分鐘</td></tr><tr><td>O'sulloc到挾才海灘</td><td>13公里</td><td>約20分鐘</td></tr><tr><td>挾才到涯月</td><td>12公里</td><td>約15分鐘</td></tr><tr><td>涯月到機場</td><td>20公里</td><td>約25分鐘</td></tr></tbody></table><figcaption class=\"wp-element-caption\">依OpenStreetMap路線資料估算。濟州市附近容易塞車，也請加上停車拍照的時間。</figcaption></figure>"
+  },
+  {
+   "t": "h2",
+   "text": "濟州島3天，租車好還是搭公車好？"
+  },
+  {
+   "t": "p",
+   "text": "大多數人適合租車。景點分散在海岸各處，島上沒有地鐵，鎮和鎮之間的公車又慢。開車一天能去5到6個景點，搭公車大概只能去2到3個。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table\"><table><thead><tr><th></th><th>租車</th><th>公車</th><th>有接送的一日遊</th></tr></thead><tbody><tr><td><strong>一天能去幾個景點</strong></td><td>5到6個</td><td>2到3個</td><td>4到5個</td></tr><tr><td><strong>適合誰</strong></td><td>家庭、情侶、想看日出和夕陽的人</td><td>想慢慢玩一段海岸的人</td><td>天數少又不開車的人</td></tr><tr><td><strong>要準備</strong></td><td>國際駕照</td><td>T-money卡</td><td>濟州市的飯店</td></tr><tr><td><strong>住宿</strong></td><td>每晚換地方</td><td>住同一間</td><td>住同一間</td></tr><tr><td><strong>要注意</strong></td><td>熱門景點的停車位</td><td>等車時間、大行李箱</td><td>景點和時間固定</td></tr></tbody></table><figcaption class=\"wp-element-caption\">只有3天又不開車的話，我會選一日遊，不選公車。</figcaption></figure>"
+  },
+  {
+   "t": "h3",
+   "text": "台灣人在濟州島租車要準備什麼？"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>三份證件：</strong>台灣核發的國際駕照、台灣駕照正本和護照。台灣和韓國在2022年2月簽了國際駕照相互承認備忘錄，外交部說明，短期去韓國旅遊的國人可以用有效的國際駕照開自用小客車。",
+    "<strong>出發前先辦好。</strong>國際駕照要在台灣的監理所、站申請，到了韓國就來不及了。請帶正本，不要只帶照片。",
+    "<strong>先問租車公司：</strong>有些業者的英文說明只寫日內瓦或維也納公約國家，沒寫到台灣。付款前，先請對方用文字確認接受台灣的國際駕照。",
+    "<strong>年齡：</strong>濟州觀光公社的Visit Jeju網站寫，要超過21歲才能租車。駕駛年資等條件每家不同。",
+    "<strong>取車和導航：</strong>多數公司有免費接駁車，從機場載你到營業所。導航請用NAVER Map或KakaoMap，Google地圖在韓國開車不太好用。"
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "這條路線可以搭公車玩嗎？"
+  },
+  {
+   "t": "p",
+   "text": "可以，但要少去幾個景點。下面是這份行程用得到的路線。時間和票價是我們在2026年12月23日為<a href=\"/zh-tw/where-to-stay-in-jeju-without-a-car/\">濟州島不開車住哪裡</a>查的，那篇也有行李規定和飯店附近的站牌。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table\"><table><thead><tr><th>從機場到</th><th>公車</th><th>時間</th><th>票價</th></tr></thead><tbody><tr><td>咸德海灘</td><td>101</td><td>約50分鐘</td><td>2,000到3,000韓元</td></tr><tr><td>城山</td><td>111</td><td>約85分鐘，大約1小時1班</td><td>2,000到3,000韓元</td></tr><tr><td>西歸浦巴士總站</td><td>181、182</td><td>約70分鐘</td><td>2,000到3,000韓元</td></tr><tr><td>中文</td><td>600</td><td>約52分鐘</td><td>4,500韓元（約NT$110）</td></tr><tr><td>涯月、挾才</td><td>102</td><td>請看當天即時時刻</td><td>2,000到3,000韓元</td></tr></tbody></table><figcaption class=\"wp-element-caption\">2,000到3,000韓元約NT$50到75。2026年公車票價沒有調漲，但當地媒體說，濟州可能在2027年再次推動漲價。</figcaption></figure>"
+  },
+  {
+   "t": "p",
+   "text": "付錢用T-money卡，上車和下車都要刷。哪裡買、怎麼儲值，請看<a href=\"/zh-tw/t-money-card-guide/\">T-money卡攻略</a>。市內公車只能帶大約20吋以下的行李箱，行李比較大的話，請搭機場巴士600號或計程車。"
+  },
+  {
+   "t": "h2",
+   "text": "第1天：濟州島東部，從咸德到城山"
+  },
+  {
+   "t": "p",
+   "text": "第1天會去島上最有名的城山日出峰，所以要早點出發。取車後沿著海岸往東開，目標是14:00前到城山。"
+  },
+  {
+   "t": "h3",
+   "text": "上午：咸德海灘和萬丈窟"
+  },
+  {
+   "t": "img",
+   "query": "Hamdeok Beach|함덕해수욕장",
+   "alt": "從空中看濟州島東北部的咸德海灘",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/57/2785557.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이범수"
+  },
+  {
+   "t": "p",
+   "text": "咸德（함덕）離機場約25分鐘車程，有淺色沙灘、又淺又藍的海水和咖啡店，很適合當第一站。停30到40分鐘就好。如果班機10:00以後才到，就跳過這裡，直接去洞窟。"
+  },
+  {
+   "t": "img",
+   "query": "Manjanggul Lava Tube|만장굴",
+   "alt": "濟州島萬丈窟的內部"
+  },
+  {
+   "t": "p",
+   "text": "萬丈窟（만장굴）是熔岩流過後留下的隧道，也是濟州世界自然遺產的一部分。經過大約2年半的安全工程，2026年5月30日重新開放。走大約1公里，會看到一根高7.6公尺的熔岩石柱，再走原路回來。"
+  },
+  {
+   "t": "p",
+   "text": "開放時間是09:00到18:00，17:00前要入場，每月第一個週三休息。韓國媒體報導，成人票4,000韓元（約NT$100）。洞裡全年大約15度，夏天也要帶一件薄外套，並穿防滑的鞋子。"
+  },
+  {
+   "t": "h3",
+   "text": "午餐：月汀里海灘"
+  },
+  {
+   "t": "img",
+   "query": "Woljeongri Beach|월정리해변",
+   "alt": "月汀里海灘後方的咖啡店和風力發電機",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/80/3364880.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이정수"
+  },
+  {
+   "t": "p",
+   "text": "月汀里（월정리）離洞窟大約7分鐘車程。海上立著白色風車，一整排咖啡店面對大海。這裡很適合吃午餐，可以找找石鍋鮑魚飯，或海鮮湯麵。"
+  },
+  {
+   "t": "h3",
+   "text": "下午：海女表演和城山日出峰"
+  },
+  {
+   "t": "img",
+   "query": "Haenyeo|제주 해녀",
+   "alt": "海女在海浪中工作，後方是城山日出峰",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/63/2563763.jpg",
+   "credit": "Photo: Korea Tourism Organization / 김정선"
+  },
+  {
+   "t": "p",
+   "text": "海女（해녀）是濟州島的女性潛水員，不背氧氣瓶就下海採貝類，很多人已經是阿嬤了。VisitKorea寫，城山每天14:00有一場短短的表演。表演會看天氣取消，看到就當作賺到；真的很想看，當天先打+82-64-783-0959問一下。"
+  },
+  {
+   "t": "img",
+   "query": "Seongsan Ilchulbong|성산일출봉",
+   "alt": "黃昏時隔著海看城山日出峰，前方開著花"
+  },
+  {
+   "t": "p",
+   "text": "接著爬城山日出峰（성산일출봉），一座從海面直接升起的火山口。路不長，但是很陡，樓梯也多，上下來回抓1小時左右。站在上面可以看到綠色的火山口、城山鎮和對面的牛島。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>時間：</strong>11月到2月06:00到18:00；3、4、9、10月05:00到19:00；5月到8月04:30到20:00。關門前1小時停止售票。",
+    "<strong>門票：</strong>成人5,000韓元（約NT$125），兒童和青少年2,500韓元（約NT$65）。海邊的下層步道免費。",
+    "<strong>公休：</strong>每月第一個週一，遇到國定假日就改成隔天休息。",
+    "<strong>停車：</strong>韓國觀光公社的資料寫免費。"
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "傍晚：涉地可支"
+  },
+  {
+   "t": "img",
+   "query": "Seopjikoji|섭지코지",
+   "alt": "濟州島東部涉地可支岬角外的海中岩石",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/85/4156185.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이정수"
+  },
+  {
+   "t": "p",
+   "text": "涉地可支（섭지코지）是城山南邊約10分鐘車程的岬角。沿著黑色懸崖有好走的步道，還能回頭看日出峰。免費，隨時都能進去，最適合日落前1小時來。1月初的日落大約是17:35，午餐別吃太久。"
+  },
+  {
+   "t": "p",
+   "text": "晚餐在城山鎮上吃，早點睡，因為隔天可以從看日出開始。這裡的餐廳比市區早關門。"
+  },
+  {
+   "t": "tour",
+   "badge": "第1天不開車就選這個",
+   "name": "濟州島：城山與海女東部世界遺產一日遊",
+   "duration": "約10小時",
+   "url": "https://www.getyourguide.com/jeju-province-l32347/jeju-eastern-jeju-unesco-spots-day-tour-t608456/",
+   "reasons": [
+    "有導遊帶你走第1天的主要景點",
+    "有接送，住濟州市很方便",
+    "GetYourGuide上評論最多的濟州島行程"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "第2天：濟州島南部，瀑布和西歸浦"
+  },
+  {
+   "t": "p",
+   "text": "第2天的主題是水。今天的景點都集中在南部的港口城市西歸浦（서귀포），早上那段路開完，之後就不太需要開車。"
+  },
+  {
+   "t": "h3",
+   "text": "清晨：在城山看日出（可選）"
+  },
+  {
+   "t": "img",
+   "query": "Seongsan sunrise|성산일출봉 일출",
+   "alt": "太陽低掛在城山日出峰旁的海面上",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/23/4155923.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이정수"
+  },
+  {
+   "t": "p",
+   "text": "城山日出峰在日出前就開門。1月初的日出大約是07:35，06:00就能進去。前一天爬過的話，還是要再買一次票。如果雲很多，就繼續睡吧。我會早上先看一眼窗外再決定。"
+  },
+  {
+   "t": "h3",
+   "text": "上午：正房瀑布"
+  },
+  {
+   "t": "img",
+   "query": "Jeongbang Waterfall|정방폭포",
+   "alt": "西歸浦海邊的正房瀑布"
+  },
+  {
+   "t": "p",
+   "text": "從城山開車約55分鐘。正房瀑布（정방폭포）的水幾乎直接落進海裡。走樓梯下到岩石區，就能感覺到水花。開放時間09:00到17:30，成人2,000韓元（約NT$50），停留40分鐘就夠。"
+  },
+  {
+   "t": "h3",
+   "text": "午餐：西歸浦每日偶來市場"
+  },
+  {
+   "t": "img",
+   "query": "Seogwipo Maeil Olle Market|서귀포매일올레시장",
+   "alt": "西歸浦每日偶來市場的攤販正在盛辣炒年糕和海苔飯捲",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/04/2003504.jpg",
+   "credit": "Photo: Korea Tourism Organization / 김지호"
+  },
+  {
+   "t": "p",
+   "text": "西歸浦每日偶來市場（서귀포매일올레시장）是有屋頂的市場，離瀑布約2分鐘車程。空著肚子來，多點幾樣一起分著吃：黑豬肉串、橘子汁、蒜味炸雞和新鮮的魚。冬天記得找漢拏峰，一種頂端凸起來的甜橘子。"
+  },
+  {
+   "t": "h3",
+   "text": "下午：獨立岩"
+  },
+  {
+   "t": "img",
+   "query": "Oedolgae|외돌개",
+   "alt": "從空中看西歸浦獨立岩一帶的懸崖"
+  },
+  {
+   "t": "p",
+   "text": "獨立岩（외돌개）是一根獨自站在海裡的細長岩石。看石頭只要5分鐘，真正值得來的是懸崖上的步道，它是濟州偶來小路的一段。想走多遠就走多遠，再走回來。免費，建議日落前來。"
+  },
+  {
+   "t": "p",
+   "text": "想休息的話，今天下午就早點入住，去泳池放鬆一下。環島行程裡，總要留1小時什麼都不做。"
+  },
+  {
+   "t": "h3",
+   "text": "晚上：天地淵瀑布和新緣橋"
+  },
+  {
+   "t": "img",
+   "query": "Cheonjiyeon Falls|천지연폭포",
+   "alt": "通往天地淵瀑布的橋，晚上亮著燈"
+  },
+  {
+   "t": "p",
+   "text": "天地淵瀑布（천지연폭포）留到晚餐後再去。它開到22:00，21:20前要入場，樹林裡的步道會點燈。路又平又短，帶小孩或腳痠的人都走得動。成人2,000韓元（約NT$50）。"
+  },
+  {
+   "t": "img",
+   "query": "Saeyeongyo Bridge|새연교",
+   "alt": "夜晚西歸浦港的新緣橋"
+  },
+  {
+   "t": "p",
+   "text": "從同一個港口，可以走新緣橋（새연교）到一座有步道的小島。橋是免費的，形狀像老漁船的帆。2026年4月底到10月，每週五、六晚上有免費的音樂表演和煙火。你去的時候還有沒有，可以問問飯店。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>城山到正房瀑布：</strong>47公里，開車約55分鐘；如果有半天時間，也能搭沿海的201號公車",
+    "<strong>正房瀑布到市場：</strong>開車約2分鐘",
+    "<strong>市場到獨立岩、天地淵瀑布：</strong>開車或搭計程車5到10分鐘",
+    "<strong>名字別搞混：</strong>天地淵在西歸浦，天帝淵是中文的另一座瀑布，09:00開門，17:10前要入場"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "第3天：濟州島西部，茶園和挾才海灘"
+  },
+  {
+   "t": "p",
+   "text": "西部的風景比較柔和：綠色茶園、白色沙灘，還有看夕陽的咖啡店。這邊離機場也近，所以排在最後一天。"
+  },
+  {
+   "t": "h3",
+   "text": "早上：大浦柱狀節理"
+  },
+  {
+   "t": "img",
+   "query": "Jusangjeolli Cliff|대포주상절리",
+   "alt": "從空中看海浪打在中文的柱狀節理懸崖上",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/47/2588447.jpg",
+   "credit": "Photo: Korea Tourism Organization / 라이브스튜디오"
+  },
+  {
+   "t": "p",
+   "text": "大浦柱狀節理（대포주상절리）是熔岩冷卻後裂成的六角形石柱。風大的時候，浪花會噴得很高。09:00到17:30開放，成人2,000韓元（約NT$50），一般小客車停車費另外2,000韓元。停留半小時就夠。"
+  },
+  {
+   "t": "h3",
+   "text": "接近中午：O'sulloc或山茶花之丘"
+  },
+  {
+   "t": "img",
+   "query": "Osulloc Tea Museum|오설록 티뮤지엄",
+   "alt": "O'sulloc茶博物館旁的西廣茶園",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/79/1012779.jpg",
+   "credit": "Photo: Korea Tourism Organization / 김지호"
+  },
+  {
+   "t": "p",
+   "text": "O'sulloc茶博物館（오설록）旁邊就是一大片綠茶園。入場免費，大家多半是來看茶園、吃抹茶冰淇淋和蛋糕捲。冬天09:00到18:00，夏天開到19:00。中午前去比較好，遊覽車一到，咖啡廳就會大排長龍。"
+  },
+  {
+   "t": "img",
+   "query": "Camellia Hill|카멜리아힐",
+   "alt": "濟州島西南部山茶花之丘的庭園小路"
+  },
+  {
+   "t": "p",
+   "text": "從晚秋到初春，可以改去山茶花之丘（카멜리아힐），兩個都去也行。這座大庭園種了很多品種的山茶花，就在中文到O'sulloc的路上。08:30開門，冬天17:00前入場，3月起到17:30，成人12,000韓元（約NT$300）。"
+  },
+  {
+   "t": "h3",
+   "text": "下午：挾才海灘和翰林公園"
+  },
+  {
+   "t": "img",
+   "query": "Hyeopjae Beach|협재해수욕장",
+   "alt": "挾才海灘的白沙和黑色熔岩",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/57/4178457.JPG",
+   "credit": "Photo: Korea Tourism Organization / 김찬영"
+  },
+  {
+   "t": "p",
+   "text": "挾才（협재）就是大家想像中濟州島的海：白沙上是清澈的淺綠色海水，前面還有小小的飛揚島。免費，隨時都能去。1月不能下水，但風景一樣好，坐在窗邊吃熱騰騰的午餐也很舒服。"
+  },
+  {
+   "t": "img",
+   "query": "Hallim Park|한림공원",
+   "alt": "濟州島西部翰林公園裡，小路旁的仙人掌"
+  },
+  {
+   "t": "p",
+   "text": "翰林公園（한림공원）就在對面，有棕櫚樹、庭園和兩個熔岩洞窟，是西部最好的雨天備案。成人15,000韓元（約NT$375）。關門時間跟著季節變：11月到1月16:30，春秋17:00，6月到8月17:30。看夠洞窟的人可以跳過。"
+  },
+  {
+   "t": "h3",
+   "text": "傍晚到晚上：涯月夕陽和東門市場"
+  },
+  {
+   "t": "img",
+   "query": "Aewol Jeju|애월",
+   "alt": "從涯月漢潭海岸步道看到的夕陽",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/56/3587656.jpg",
+   "credit": "Photo: Korea Tourism Organization / 김계호"
+  },
+  {
+   "t": "p",
+   "text": "涯月（애월）是濟州島的咖啡海岸，從挾才往北約15分鐘。選一間朝西的咖啡店，點杯熱飲，等太陽下山。從這裡到機場約25分鐘。"
+  },
+  {
+   "t": "img",
+   "query": "Dongmun Market Jeju|제주 동문시장",
+   "alt": "濟州市東門市場賣的橘子",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/62/1808062.jpg",
+   "credit": "Photo: Korea Tourism Organization / 이범수"
+  },
+  {
+   "t": "p",
+   "text": "隔天才飛的話，晚餐去濟州市的東門市場（동문시장）。大部分店家約08:00到21:00營業。有濟州旅遊網站寫，夜市小吃攤11月到4月從18:00開始，天氣暖的月份從19:00開始，都到24:00。橘子巧克力等伴手禮也可以在這裡買。"
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "第3天就要飛回家？",
+   "text": "冬天想看涯月夕陽，班機最好選20:00以後。夏天太陽很晚才下山，改成下午喝咖啡比較實際。加油、還車、搭接駁車回航廈都要時間，國際線也要提早到機場。如果回台灣的直飛班機在白天，就把西部景點減到2個。"
+  },
+  {
+   "t": "tour",
+   "badge": "不開車玩西南部",
+   "name": "濟州島：西部和南部觀光一日遊",
+   "duration": "約10小時",
+   "url": "https://www.getyourguide.com/jeju-province-l32347/jeju-western-and-southern-sightseeing-day-tour-t517264/",
+   "reasons": [
+    "一天玩南部和西部海岸",
+    "有接送",
+    "排在東部行程的隔天，就等於繞了島一圈"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "濟州島不開車行程：最輕鬆的玩法"
+  },
+  {
+   "t": "p",
+   "text": "如果沒有人要開車，不必硬用公車走同一條環島路線。每晚都住濟州市，遠的海岸交給兩個一日遊，留一天自己玩。不用拖著行李換飯店，天氣不好時，也比較容易把行程對調。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>第1天，東部：</strong>參加城山和東海岸一日遊。時間交給導遊管，你只要跟著走。",
+    "<strong>第2天，南部和西部：</strong>參加另一個一日遊，晚上去東門市場吃飯。",
+    "<strong>第3天，自己玩：</strong>早上搭101號公車去咸德海灘，或搭102號往涯月、挾才。起飛前3小時回到市區。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "帶小孩，或爸媽不喜歡搭公車？包車比較貴，但景點可以自己選，也能照著這篇的第1天走。"
+  },
+  {
+   "t": "tour",
+   "badge": "適合家庭和小團體",
+   "name": "濟州島：英語司機導遊包車一日遊",
+   "duration": "約8小時",
+   "url": "https://www.getyourguide.com/jeju-island-l247946/jeju-private-taxi-tour-with-english-speaking-guide-driver-t1093482/",
+   "reasons": [
+    "最多4人，專屬車和司機",
+    "景點和步調自己決定",
+    "不用煩惱駕照、停車和導航"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "這份濟州島行程要住哪裡？"
+  },
+  {
+   "t": "p",
+   "text": "開車的話，第1晚住城山，第2晚住西歸浦或中文。如果隔天早上很早飛，第3晚就住濟州市。不開車就全程住濟州市。想看更多不同價位的飯店，請看<a href=\"/zh-tw/where-to-stay-in-jeju/\">濟州島住宿推薦</a>。"
+  },
+  {
+   "t": "compare",
+   "title": "濟州島3天行程的住宿區域比較",
+   "items": [
+    {
+     "name": "城山",
+     "label": "第1晚首選",
+     "best": true,
+     "search": "Seongsan Ilchulbong, Jeju",
+     "specs": {
+      "適合": "第1天晚上",
+      "最適合誰": "看日出、玩東海岸",
+      "離機場": "開車約1小時"
+     },
+     "pros": [
+      "走路就能到日出峰",
+      "小型平價住宿多"
+     ],
+     "cons": [
+      "晚餐後很安靜"
+     ],
+     "button": "看城山飯店"
+    },
+    {
+     "name": "西歸浦",
+     "label": "第2晚首選",
+     "search": "Seogwipo City, Jeju",
+     "specs": {
+      "適合": "第2天晚上",
+      "最適合誰": "看瀑布、逛市場",
+      "離機場": "開車約1小時"
+     },
+     "pros": [
+      "第2天的景點都很近",
+      "晚餐可以吃市場"
+     ],
+     "cons": [
+      "港口到市中心有坡"
+     ],
+     "button": "看西歸浦飯店"
+    },
+    {
+     "name": "中文",
+     "label": "想住度假村",
+     "search": "Jungmun Tourist Complex, Jeju",
+     "specs": {
+      "適合": "第2天晚上",
+      "最適合誰": "泳池和海灘",
+      "離機場": "開車約50分鐘"
+     },
+     "pros": [
+      "島上的大型度假村都在這裡",
+      "第3天到柱狀節理很快"
+     ],
+     "cons": [
+      "便宜的房間很少"
+     ],
+     "button": "看中文飯店"
+    },
+    {
+     "name": "濟州市",
+     "label": "不開車首選",
+     "search": "Yeon-dong, Jeju",
+     "specs": {
+      "適合": "每一晚，或最後一晚",
+      "最適合誰": "跟團、搭早班機",
+      "離機場": "搭計程車10到15分鐘"
+     },
+     "pros": [
+      "一日遊接送和多數公車都在這裡",
+      "餐廳開得晚"
+     ],
+     "cons": [
+      "離有名的景點比較遠"
+     ],
+     "button": "看濟州市飯店"
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "適合這條路線的4間飯店"
+  },
+  {
+   "t": "p",
+   "text": "住客評分來自Booking.com，查詢時間是2026年12月20日到23日。點飯店名稱，就能看你那幾天的房價。"
+  },
+  {
+   "t": "hotel",
+   "badge": "第1晚首選",
+   "booking": "sungsan-woori-house-pension",
+   "price": "$",
+   "rating": "9.3",
+   "highlight": "附手作早餐",
+   "area": "城山鎮上，走路約8分鐘到日出峰",
+   "reasons": [
+    "走路約8分鐘到日出峰售票處",
+    "我們查到的房價含手作早餐",
+    "套房有簡易廚房、一張雙人床和地鋪"
+   ],
+   "name": "城山Woori House民宿（Sungsan Woori House）",
+   "hcid": 2003713,
+   "lat": 33.466017,
+   "lng": 126.934749,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/724918823.jpg?k=674f897a2dcc12c8f8d23c6e2aaa2542aabe9ab44f0ac2a39ac7363de5b0b41e",
+   "photo_alt": "城山Woori House民宿裡有大床的套房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/158775474.jpg?k=6e85e18c6bb583287e7166a4cb191639637cee4cc106d36dd09e97ee8d9cfd00",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/333632620.jpg?k=ab3615e0f24feccf660fc1de72d9a3a997cc74f6f5d7b558dc56134d676cb29d",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/674979055.jpg?k=1b7784d2906852c8ed546f4a80ceaf03ccc60609e905069be0f0cccf015beef8"
+   ],
+   "name_en": "Sungsan Woori House Pension"
+  },
+  {
+   "t": "p",
+   "text": "韓國的「Pension」是有獨立房間的小民宿。住這裡可以走路去看日出，再回來吃早餐。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>住客給民宿主人9.8分，也常提到早餐。房間很簡單，入住只到22:30，請先告訴對方幾點到。"
+  },
+  {
+   "t": "take",
+   "text": "想看日出的人就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "第2晚首選",
+   "booking": "hotelyeon",
+   "price": "$$",
+   "rating": "9.3",
+   "highlight": "評分高，看得到港口",
+   "area": "西歸浦港上方的山坡",
+   "reasons": [
+    "看得到港口，海景雙人房有陽台",
+    "早餐會裝在籃子裡送到房間",
+    "走路10分鐘多一點到天地淵瀑布"
+   ],
+   "name": "Yeon飯店（Hotel Yeon）",
+   "hcid": 12033382,
+   "lat": 33.24399,
+   "lng": 126.56215,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/565112386.jpg?k=0f359479eccc23005c74b287fe04f77e396b616db03d17c39be03667fbcebf12",
+   "photo_alt": "Yeon飯店陽台上的早餐籃和西歸浦港",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/576066728.jpg?k=be743b0dc610ec11d880a3821f413071db495c522e4e402786bf6da83ae02912",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/565112553.jpg?k=30da1fb8660d9c9cef0884158fc6aff24f1a3957a787d3184fd01a4cd884e6a2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/565112414.jpg?k=195259bb4a9e1d91b4954cad285fd06392c89232cbd0c567ed993e8ccfcfdb5c"
+   ],
+   "name_en": "Hotel Yeon"
+  },
+  {
+   "t": "p",
+   "text": "它就在西歸浦港上方的山坡上，晚上不用開車，走路就能去看瀑布和橋。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>員工9.7分，舒適度9.5分。沒有泳池和餐廳，從港口走上來很陡，3歲以上的小孩算成人價。"
+  },
+  {
+   "t": "take",
+   "text": "適合比起泳池、更想要好風景的情侶。"
+  },
+  {
+   "t": "hotel",
+   "badge": "第2晚想住度假村",
+   "booking": "parnas-hotel-jeju",
+   "price": "$$$$",
+   "rating": "9.1",
+   "highlight": "靠近海灘，清潔9.5分",
+   "area": "中文，走一小段路到中文海灘",
+   "reasons": [
+    "700多則評論，評分9.1；清潔和舒適度9.5分",
+    "有室內外泳池、水療和7間餐廳",
+    "每間房都有自己的露台，看海或看山"
+   ],
+   "name": "濟州帕納斯飯店（Parnas Hotel Jeju）",
+   "hcid": 855838,
+   "lat": 33.24494,
+   "lng": 126.40575,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/501438163.jpg?k=bb216f4e16a9d55cf27129c3bbc09d892fbe3fe782a2867f400a28df97177e97",
+   "photo_alt": "從空中看中文海灘上方的濟州帕納斯飯店",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/501438803.jpg?k=356ecda2bb5e51b5b760e1c713e304e2a72e772747f3928c2c02abc16d2331bb",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/501434446.jpg?k=d89833239ac58cff272ce905e0fa36d35119dfb735a92d9f924ccff0d941810d",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/501438847.jpg?k=0764f09c17a4e53e7c861fa8ea20d8f335ff3b6042d25aa2fef733de1c272af1"
+   ],
+   "name_en": "Parnas Hotel Jeju"
+  },
+  {
+   "t": "p",
+   "text": "如果這趟想犒賞自己，第2晚就改住中文。走路幾分鐘到海灘，開車一下子就到第3天的第一站柱狀節理。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>清潔和舒適度都是9.5分，住客很喜歡泳池和早餐。它是島上最貴的飯店之一，最低的分數是CP值8.4分。"
+  },
+  {
+   "t": "take",
+   "text": "願意少去一個景點、在泳池邊待一下午的人，就訂這間。"
+  },
+  {
+   "t": "hotel",
+   "badge": "不開車首選",
+   "booking": "lotte-city-jeju",
+   "price": "$$",
+   "rating": "8.6",
+   "highlight": "送機服務，一日遊接送點",
+   "area": "蓮洞，開車約7分鐘到機場",
+   "reasons": [
+    "走路約5分鐘到機場巴士600號站牌",
+    "飯店有送機服務",
+    "很多一日遊在這裡接人"
+   ],
+   "name": "濟州機場樂天城市飯店",
+   "hcid": 894485,
+   "lat": 33.49062,
+   "lng": 126.48658,
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/235842067.jpg?k=469c9462e039fff032ea8a523700d69a8bab67c79c763d66d10bec1bf11b7d5b",
+   "photo_alt": "濟州機場樂天城市飯店有陽台的客房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/467900645.jpg?k=aec097e39649c4789574ba0dd3f88200b7b12b36c56f7a379be46d973af7d7aa",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/211745533.jpg?k=dd63810fe2a420b02f5636d356d47a3068c325e7cd00373b64c0c2f8473fa7a2",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/211745450.jpg?k=4c1d54a8f6713a0e3d780453d93577538f06b8dbec9ed87f2eb7773506e40ea9"
+   ],
+   "agoda": "lotte-city-hotel-jeju",
+   "name_en": "LOTTE CITY HOTEL Jeju Airport"
+  },
+  {
+   "t": "p",
+   "text": "跟團玩的話，這裡最方便：很多一日遊會來接人，附近餐廳也多。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點和缺點：</strong>地點9.2分。房間有30平方公尺，以這個價位來說算大。泳池區要另外收費。"
+  },
+  {
+   "t": "take",
+   "text": "適合不開車的人，或搭早班機前的最後一晚。"
+  },
+  {
+   "t": "map",
+   "name": "濟州島",
+   "lat": 33.38,
+   "lng": 126.56,
+   "zoom": 10
+  },
+  {
+   "t": "h2",
+   "text": "景點門票要花多少錢？"
+  },
+  {
+   "t": "p",
+   "text": "比想像中便宜。以下是成人票價，沒有特別註明的，都來自韓國觀光公社的資料。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table\"><table><thead><tr><th>景點</th><th>成人</th><th>要記住的時間</th></tr></thead><tbody><tr><td>萬丈窟</td><td>4,000韓元（約NT$100，媒體報導）</td><td>17:00前入場</td></tr><tr><td>城山日出峰</td><td>5,000韓元（約NT$125）</td><td>冬天售票到17:00</td></tr><tr><td>正房瀑布</td><td>2,000韓元（約NT$50）</td><td>09:00到17:30</td></tr><tr><td>天地淵瀑布</td><td>2,000韓元（約NT$50）</td><td>21:20前入場</td></tr><tr><td>柱狀節理</td><td>2,000韓元（約NT$50），停車另計</td><td>09:00到17:30</td></tr><tr><td>山茶花之丘</td><td>12,000韓元（約NT$300）</td><td>冬天17:00前入場</td></tr><tr><td>翰林公園</td><td>15,000韓元（約NT$375）</td><td>11月到1月16:30關門</td></tr><tr><td>海灘、涉地可支、獨立岩、O'sulloc</td><td>免費</td><td>O'sulloc冬天18:00關門</td></tr></tbody></table><figcaption class=\"wp-element-caption\">2026年12月的資料。前5個景點加起來，成人每人15,000韓元（約NT$375）。台幣是概算。</figcaption></figure>"
+  },
+  {
+   "t": "h2",
+   "text": "可以替換的行程：牛島、漢拏山和雨天備案"
+  },
+  {
+   "t": "img",
+   "query": "Udo Island Jeju|우도",
+   "alt": "牛島西濱白沙的白色海灘",
+   "url": "https://tong.visitkorea.or.kr/cms2/website/01/2643401.jpg",
+   "credit": "Photo: Korea Tourism Organization / 김지호"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>牛島（우도）：</strong>把咸德和萬丈窟換成從城山搭船去牛島，車子停在港口。大部分租來的車都不能上島，韓國報紙說這項限制已經延長到2029年7月。",
+    "<strong>漢拏山（한라산）：</strong>爬到韓國最高峰的山頂要一整天，城板岳和觀音寺兩條路線都要先上網預約。可以拿第2天來換，或多加1天。",
+    "<strong>下雨：</strong>萬丈窟、O'sulloc和翰林公園的洞窟都還能去，海灘留到不下雨那天。",
+    "<strong>風很大：</strong>渡輪和海女表演可能會停，班機也可能延誤。同一天晚上不要排國際線轉機。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "如果有第4天，我會拿來去牛島。排在第1天和第2天中間，城山的住宿也不用換。"
+  },
+  {
+   "t": "h2",
+   "text": "什麼時候去？先訂什麼？"
+  },
+  {
+   "t": "p",
+   "text": "4月、5月、10月和11月的天氣最舒服，最適合這條路線。春天有黃色油菜花，冬天有山茶花和橘子。7、8月可以玩水，但是房價比較高，到9月都可能遇到颱風。冬天的濟州島風很大，體感比氣溫更冷，請帶防風外套和手套。想在連假或暑假去，請早點訂。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>第一：機票。</strong>台灣可以直飛濟州島。台灣虎航有從桃園、台中、高雄出發的航線，桃園還有其他航空公司，但是冬季班次會變，請以航空公司官網為準。時間不合的話，可以先飛首爾，再從金浦機場飛濟州，大約1小時。落地仁川的人，請看<a href=\"/zh-tw/gimpo-to-incheon-airport/\">金浦機場和仁川機場怎麼移動</a>。",
+    "<strong>第二：租車。</strong>機票確定就訂，並加買完整保險，週末和連假更要早。",
+    "<strong>第三：飯店。</strong>選可以免費取消的房價，天氣變了就能改方向。農曆新年期間（2027年2月6日到9日）很快就會客滿。",
+    "<strong>第四：一日遊。</strong>把東部行程排在第一個整天，天氣不好還能往後改。",
+    "<strong>從首爾搭早班機：</strong>前一晚住在金浦機場附近，就不用天還沒亮就橫越市區。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "濟州島只是整趟旅行的一段嗎？<a href=\"/zh-tw/south-korea-itinerary-10-days/\">韓國10天行程</a>和<a href=\"/zh-tw/seoul-itinerary/\">首爾行程</a>可以幫你把天數接起來。"
+  },
+  {
+   "t": "faq",
+   "title": "濟州島行程常見問題",
+   "items": [
+    {
+     "q": "濟州島玩3天夠嗎？",
+     "a": "主要景點夠了。東部、南部、西部各排一天。想去牛島或爬漢拏山，就再加1天。"
+    },
+    {
+     "q": "濟州島要玩幾天最好？",
+     "a": "3到4個整天最剛好。如果只有2天，先玩東部和南部，西部留到下次。"
+    },
+    {
+     "q": "去濟州島一定要租車嗎？",
+     "a": "不一定，但有車方便很多。不開車就住濟州市，參加東部和西南部兩個一日遊。一天只玩一段海岸的話，搭公車也可以。"
+    },
+    {
+     "q": "台灣駕照可以在濟州島租車嗎？",
+     "a": "只有台灣駕照不行，要同時帶台灣核發的國際駕照、台灣駕照正本和護照。台灣和韓國從2022年起互相承認國際駕照，但各家租車公司的規定不同，付款前請先確認。"
+    },
+    {
+     "q": "住濟州市好還是西歸浦好？",
+     "a": "走這條環島路線，第2晚住西歸浦，離瀑布和市場都近。不開車或搭早班機的人，住濟州市比較方便。"
+    },
+    {
+     "q": "濟州島東部和西部哪邊比較好玩？",
+     "a": "第一次去選東部，因為有城山日出峰和萬丈窟。喜歡海灘、咖啡店和夕陽就選西部。只有一天的話，我會去東部。"
+    },
+    {
+     "q": "萬丈窟現在有開嗎？",
+     "a": "有。2026年5月30日重新開放，時間是09:00到18:00，17:00前入場，每月第一個週三休息。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ],
+ "lang": "zh-tw",
+ "translation_of": "jeju-itinerary-3-days"
+}

@@ -851,7 +851,8 @@
    "volume": 90,
    "kd": "0",
    "cpc": "0.66",
-   "status": "queued"
+   "status": "queued",
+   "needs": "HOLD: one post a day from 2027-01-02 (owner, 2027-01-01)"
   },
   {
    "keyword": "insadong hotels seoul",
@@ -962,7 +963,8 @@
    "angle": "Seoul weather month by month (KMA climate normals), what to pack, best time to visit, festivals by season",
    "volume": 40500,
    "kd": "9",
-   "status": "queued"
+   "status": "queued",
+   "needs": "HOLD: one post a day from 2027-01-02 (owner, 2027-01-01)"
   },
   {
    "keyword": "things to do in south korea",
@@ -973,7 +975,8 @@
    "angle": "Best things to do across Korea by region (Seoul, Busan, Jeju, Gyeongju, DMZ); how to fit them into a trip",
    "volume": 6600,
    "kd": "0",
-   "status": "queued"
+   "status": "queued",
+   "needs": "HOLD: one post a day from 2027-01-02 (owner, 2027-01-01)"
   },
   {
    "keyword": "itinerary for south korea",
@@ -984,7 +987,8 @@
    "volume": 890,
    "kd": "0",
    "cpc": "4.17",
-   "status": "queued"
+   "status": "queued",
+   "needs": "HOLD: one post a day from 2027-01-02 (owner, 2027-01-01)"
   },
   {
    "keyword": "things to do in jeju island korea",
@@ -995,11 +999,125 @@
    "volume": 1900,
    "kd": "0",
    "cpc": "1",
-   "status": "queued"
+   "status": "queued",
+   "needs": "HOLD: one post a day from 2027-01-02 (owner, 2027-01-01)"
+  },
+  {
+   "keyword": "ski resorts near seoul",
+   "slug": "ski-resorts-near-seoul",
+   "type": "comparison",
+   "category": "tour",
+   "destination": "korea",
+   "angle": "Season peak (Jan 1,900). Small blogs rank 1, 3, 4. Day tours from Seoul + places to stay",
+   "volume": 880,
+   "kd": "0",
+   "status": "queued",
+   "needs": "hand-made, planned 2027-01-03",
+   "tier": "money",
+   "priority": "quickwins-2027-01-01"
+  },
+  {
+   "keyword": "onsen in korea",
+   "slug": "onsen-in-korea",
+   "type": "list",
+   "category": "stay",
+   "destination": "korea",
+   "angle": "Real hot spring towns and hotels; ja 韓国 温泉 1,600/mo; link seoul-hotel-with-onsen once live Jan 10",
+   "volume": 590,
+   "kd": "0",
+   "status": "queued",
+   "needs": "hand-made, planned 2027-01-06",
+   "tier": "money",
+   "priority": "quickwins-2027-01-01"
+  },
+  {
+   "keyword": "seoul to gyeongju",
+   "slug": "seoul-to-gyeongju",
+   "type": "how-to",
+   "category": "transport",
+   "destination": "korea",
+   "angle": "Also Busan to Gyeongju (2,400); link to Gyeongju hotel posts",
+   "volume": 3600,
+   "kd": "0",
+   "status": "queued",
+   "needs": "hand-made, planned 2027-01-11",
+   "tier": "money",
+   "priority": "quickwins-2027-01-01"
+  },
+  {
+   "keyword": "hanok stay jeonju",
+   "slug": "hanok-stay-jeonju",
+   "type": "hotel-list",
+   "category": "stay",
+   "destination": "korea",
+   "angle": "Two travel blogs rank 1-2; cpc 3.41",
+   "volume": 320,
+   "kd": "0",
+   "status": "queued",
+   "needs": "hand-made, planned 2027-01-13",
+   "tier": "money",
+   "priority": "quickwins-2027-01-01"
+  },
+  {
+   "keyword": "incheon airport sleeping",
+   "slug": "incheon-airport-overnight",
+   "type": "how-to",
+   "category": "transport",
+   "destination": "incheon",
+   "angle": "Spa 880, shower 880, sleeping 260; link to airport hotels",
+   "volume": 260,
+   "kd": "0",
+   "status": "queued",
+   "needs": "hand-made, planned 2027-01-15",
+   "tier": "money",
+   "priority": "quickwins-2027-01-01"
+  },
+  {
+   "keyword": "jeju or busan",
+   "slug": "jeju-or-busan",
+   "type": "comparison",
+   "category": "stay",
+   "destination": "korea",
+   "angle": "Blogs rank 2 and 5; link to both stay guides",
+   "volume": 720,
+   "kd": "0",
+   "status": "queued",
+   "needs": "hand-made, planned 2027-01-17",
+   "tier": "money",
+   "priority": "quickwins-2027-01-01"
+  },
+  {
+   "keyword": "seoul to sokcho bus",
+   "slug": "seoul-to-sokcho-bus",
+   "type": "how-to",
+   "category": "transport",
+   "destination": "korea",
+   "angle": "Link to Sokcho stay guide",
+   "volume": 1000,
+   "kd": "0",
+   "status": "queued",
+   "needs": "hand-made, planned 2027-01-19",
+   "tier": "money",
+   "priority": "quickwins-2027-01-01"
+  },
+  {
+   "keyword": "seoul to jeonju",
+   "slug": "seoul-to-jeonju",
+   "type": "how-to",
+   "category": "transport",
+   "destination": "korea",
+   "angle": "Link to Jeonju stay guide",
+   "volume": 1600,
+   "kd": "0",
+   "status": "queued",
+   "needs": "hand-made, planned 2027-01-21",
+   "tier": "money",
+   "priority": "quickwins-2027-01-01"
   }
  ],
  "_strategy": "2026-12-19 money-first: hotel-area, luxury/budget, and tour (GYG/Klook) posts before essentials/itineraries; each ships en+ja+zh-tw. Long-tail hotel+place queries rank top 15 within a week (GSC). Refresh old posts after ~30 posts.",
  "_strategy_conversion": "2026-12-19: hotel posts now use photo strips + photo picks (theme 2.6.0). New posts: high-intent long-tail first (luxury hotels Seoul, hotels near COEX, hotels with pool, hotel A vs B), reuse collected Booking data.",
  "_strategy_longtail": "2026-12-22 (user): win long-tail booking queries first. Gate for every money post: (1) demand signal, (2) page 1 has blogs/forums, not only OTAs, (3) leads to a booking; record it in \"evidence\". Winnable: \"A or B to stay\", \"ryokan with private onsen in <smaller town>\", \"without a car\". Skip: \"hotels near X\", \"hotels in terminal 2\", COEX (OTA-only page 1). Tattoo pages for Kusatsu/Beppu are held by specialist sites: cover tattoos inside the lists instead. Checked 2026-12-24 and skipped: Seoul jacuzzi, KSPO Dome (OTA-only page 1), Han River view (1 blog). Also skipped: Busan ocean view, Jeju resort for kids (OTAs and hotel sites).",
- "_strategy_luxury": "2026-12-25: luxury long-tail check (research/luxury-autocomplete-2026-12-25.json). Skipped, page 1 is OTA or hotel sites: Seoul jacuzzi, Jeju pool villa, honeymoon hotel Seoul, Korea hot spring hotel, Han River view."
+ "_strategy_luxury": "2026-12-25: luxury long-tail check (research/luxury-autocomplete-2026-12-25.json). Skipped, page 1 is OTA or hotel sites: Seoul jacuzzi, Jeju pool villa, honeymoon hotel Seoul, Korea hot spring hotel, Han River view.",
+ "_strategy_pace": "2027-01-01 (owner): about one new English post a day. Cloud auto posts on HOLD; quickwins-2027-01-01 posts go out on their planned dates. Improve at most one old post a day, never change URLs. Review ~2027-01-10."
 }

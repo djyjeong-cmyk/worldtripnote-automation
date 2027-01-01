@@ -1,0 +1,589 @@
+{
+ "slug": "onsen-in-korea-ja",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "korea",
+ "checked": "2027-01-01",
+ "year": 2027,
+ "title": "韓国の温泉ホテル5選｜本物の温泉だけ！釜山・ソウル近郊の料金と行き方【2027年】",
+ "keyword": "韓国 温泉",
+ "excerpt": "韓国の温泉なら釜山と温陽がおすすめ。本物の温泉が楽しめるホテル5軒と日帰り温泉を、料金、タトゥーの決まり、ソウルからの行き方まで紹介します。",
+ "summary": [
+  "総合のおすすめは、海雲台の海を見下ろす露天温泉があるパラダイスホテル釜山（評価9.0）。197ドルから。",
+  "ソウル近郊なら温陽温泉のラグラス ホテル＆スパ（評価8.7）。客室のお風呂が温泉で、朝食つき68ドルから。",
+  "日帰りなら釜山の虚心庁が平日15,000ウォン。ただしタトゥーのある方は入れません。"
+ ],
+ "cta": {
+  "label": "温泉ホテルの空室を確認",
+  "search": "Paradise Hotel Busan",
+  "button": "パラダイスホテル釜山を見る",
+  "note": "平日がお得です。土曜日は7割以上高くなります。"
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/116642053.jpg?k=aa846ff353c6ed30d5ccba7b61dce68092a1c595cdaf6ce323cd476bb9b9c6d4",
+  "alt": "松の木に囲まれ、海を見下ろすパラダイスホテル釜山の露天温泉",
+  "credit": "Photo: Paradise Hotel Busan"
+ },
+ "lang": "ja",
+ "translation_of": "onsen-in-korea",
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>韓国にも本物の温泉があります。泊まるなら一番のおすすめは、海雲台ビーチを見下ろす露天温泉がある、パラダイスホテル釜山（評価9.0）です。</strong>ソウルに泊まっている方は、電車で約1時間半の温陽（オニャン）温泉へ。ラグラス ホテル＆スパ（評価8.7）なら、客室のお風呂の蛇口から温泉が出ます。"
+  },
+  {
+   "t": "p",
+   "text": "ただし、日本の温泉旅館をそのまま期待すると、少し違います。韓国の温泉街は素朴で、どこか昭和の雰囲気です。「スパ」と名のつくホテルの多くは、普通のお湯を使っています。そこでこの記事では、ホテル、予約ページ、または観光案内が温泉だと書いている場所だけを選びました。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "選び方",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "時間がない人へ：韓国のおすすめ温泉ホテル",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "総合1位、海が見える露天",
+     "hotel": "パラダイスホテル釜山（Paradise Hotel Busan）"
+    },
+    {
+     "icon": "♨️",
+     "label": "大浴場ならここ",
+     "hotel": "ホテル農心（Nongshim Hotel）"
+    },
+    {
+     "icon": "🚆",
+     "label": "ソウルから近い",
+     "hotel": "ラグラス ホテル＆スパ（Laglas Hotel & Spa）"
+    },
+    {
+     "icon": "🛁",
+     "label": "温泉街で客室風呂",
+     "hotel": "水安堡温泉ヒーリングホテル（Suanbo Hot Spring Healing Hotel）"
+    },
+    {
+     "icon": "💰",
+     "label": "一番安い",
+     "hotel": "水安堡サイパン温泉ホテル（Suanbo Saipan Hot Spring Hotel）"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "迷ったらここ",
+   "text": "釜山へ行くなら、平日にパラダイスホテル釜山で1泊。ソウル滞在の方や、タトゥーのある方は温陽のラグラスへ。客室のお風呂なので、ほかの人と一緒になりません。"
+  },
+  {
+   "t": "h2",
+   "text": "韓国の温泉ホテル5軒を一覧で比較"
+  },
+  {
+   "t": "p",
+   "text": "釜山に2軒、ソウル近郊に1軒、山あいの小さな温泉街・水安堡（スアンボ）に2軒です。名前をタップすると、旅行日の料金を確認できます。"
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "韓国",
+   "hotels": "all",
+   "lat": 36.1,
+   "lng": 128.1,
+   "zoom": "7",
+   "height": "460",
+   "lead": "温陽と水安堡はソウルの南、残りの2軒は釜山にあります："
+  },
+  {
+   "t": "h2",
+   "text": "客室のお風呂も本物の温泉？"
+  },
+  {
+   "t": "p",
+   "text": "ここが一番大事なところです。「温泉ホテル」には、客室のお風呂が温泉のホテルと、館内や隣の施設で入るホテルの2種類があります。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>ホテル</th><th>入る場所</th><th>温泉だと書いているのは</th><th>タトゥー</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\">パラダイスホテル釜山</span></td><td>共用の露天スパ（宿泊者専用）</td><td>観光案内に「海水温泉」と記載</td><td>事前にホテルへ確認</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">ホテル農心</span></td><td>隣の大浴場</td><td>施設の公式サイト</td><td>入場不可</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">ラグラス ホテル＆スパ</span></td><td>客室のお風呂</td><td>ホテル（全客室）</td><td>個室なので問題なし</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">水安堡温泉ヒーリングホテル</span></td><td>客室のお風呂</td><td>複数の宿泊者の口コミ</td><td>個室なので問題なし</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">水安堡サイパン温泉ホテル</span></td><td>客室のお風呂</td><td>Booking.comのページ（全客室）</td><td>個室なので問題なし</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "h2",
+   "text": "韓国で一番おすすめの温泉ホテル"
+  },
+  {
+   "t": "hotel",
+   "badge": "総合1位",
+   "name": "パラダイスホテル釜山（Paradise Hotel Busan）",
+   "name_en": "Paradise Hotel Busan",
+   "booking": "paradise-busan",
+   "hcid": 263153,
+   "lat": 35.160174,
+   "lng": 129.164366,
+   "price": "$$$",
+   "rating": "9.0",
+   "highlight": "口コミ704件。快適さ9.3、立地9.6",
+   "area": "釜山・海雲台ビーチの目の前",
+   "reasons": [
+    "露天温泉スパ「シメール」",
+    "海に向かう約40℃のお湯",
+    "宿泊者だけが利用可",
+    "客室は33㎡から"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/33959835.jpg?k=5dcc64bbbe57f19084d859ac28b0da4d98baa9112dd1dee6053886b1b0a5d09f",
+   "photo_alt": "夕暮れの海と松の木に囲まれた、パラダイスホテル釜山の露天スパ",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/116642053.jpg?k=aa846ff353c6ed30d5ccba7b61dce68092a1c595cdaf6ce323cd476bb9b9c6d4",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/92178621.jpg?k=b10316be651041791a1e113b76e567eb65e37d73d6f5afa756c4a1816b7af6b0",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/92178378.jpg?k=63352f81420aa5d0370c197c02d521ff2eb550894ad511a445fcc406f9439870"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "肩までお湯につかり、顔には冷たい海風。目の前は海です。4階のスパ「シメール（Cimer）」には、約40℃のお湯が2つ、ラベンダー風呂、インフィニティプールがあります。韓国で「絶景の露天風呂」に一番近いのは、ここだと思います。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>良い点・気になる点：</strong>スパ、ビーチへの近さ、スタッフが好評です。一方、コスパは8.3で、朝食は49ドルの追加です。スパは8時から21時50分までの4部制で、1泊につき1回。毎月第4水曜日は休みです。シメールの利用がつく料金とつかない料金があるので、予約の前に内容を確かめましょう。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>おすすめの部屋：</strong>本館の「Deluxe Double Room with City View」。1月の火曜日は197ドルでした。海が見える部屋は262ドルです。海はスパから見えるので、私なら65ドルを節約します。水着、帽子、サンダルを持っていきましょう。客室のスリッパでは入れません。"
+  },
+  {
+   "t": "take",
+   "text": "平日に行けて、海辺で特別な1泊を過ごしたい方におすすめです。"
+  },
+  {
+   "t": "h2",
+   "text": "大浴場が好きなら、虚心庁とつながるホテル"
+  },
+  {
+   "t": "hotel",
+   "badge": "大浴場ならここ",
+   "name": "ホテル農心（Nongshim Hotel）",
+   "name_en": "Nongshim Hotel",
+   "booking": "nongshim",
+   "hcid": 252541,
+   "lat": 35.219887,
+   "lng": 129.082222,
+   "price": "$$",
+   "rating": "7.9",
+   "highlight": "口コミ101件。快適さ8.8、スタッフ8.7",
+   "area": "釜山の昔からの温泉街、温泉場（オンチョンジャン）",
+   "reasons": [
+    "虚心庁と直結",
+    "宿泊者は入浴が半額の特典",
+    "オンドルの部屋もある",
+    "駐車場無料"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/89378592.jpg?k=9317725d09b187a97a92ef00c094d0322c3f2a9b20c98a3054ec0f3e04ed6358",
+   "photo_alt": "ホテル農心の隣、虚心庁のガラスのドームの下に広がる大浴場",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/266795994.jpg?k=cc64b4be98869e4978f8f509ad32d5ec7b207ebae3e9e06b6d018a1a27e57732",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/10511889.jpg?k=7e4b75d4602701e29f4947b867536bcf3c1ad45c6dc417653af1ad5f6a25762c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/13663642.jpg?k=ab5d6a2148331cc4f38048b04febfd23dbccd3d7f68dade67d26f57b014450b7"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "虚心庁（ホシムチョン）は、韓国の温泉らしさを味わえる場所です。ガラスのドームの下に大きな丸い湯船があり、湯気に光が差し込みます。まわりには38℃から45℃までのお風呂、洞窟風呂、露天風呂。部屋から上着なしで行けるのも、冬にはうれしいところです。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>良い点・気になる点：</strong>「何より温泉が最高でした」という日本の方の口コミもあります。一方、客室は古さを感じ、周りにはお酒の店が多めです。海雲台ビーチは市内の反対側にあります。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>おすすめの部屋：</strong>56㎡の「Korean-Style Double Room」。2月の平日は145ドルからで、半分の広さのツインと同じ値段です。テラスに木の湯船がついた「スパ」の部屋も少しあります。Booking.comには見当たらず、ホテルの公式サイトに載っていました。"
+  },
+  {
+   "t": "img",
+   "query": "nong-terrace",
+   "alt": "ホテル農心のスパルーム、テラスにある木の湯船",
+   "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/525034282.jpg?k=86f5bad355fb75df24ac5867e9e3aadb84fd6b6a27c7f308fed0551e9df4578a",
+   "credit": "Photo: Nongshim Hotel"
+  },
+  {
+   "t": "take",
+   "text": "ビーチよりお風呂が大事で、タトゥーのない方におすすめです。"
+  },
+  {
+   "t": "h2",
+   "text": "ソウルから一番行きやすい温泉ホテル"
+  },
+  {
+   "t": "hotel",
+   "badge": "ソウル近郊ならここ",
+   "name": "ラグラス ホテル＆スパ（Laglas Hotel & Spa）",
+   "name_en": "Laglas Hotel & Spa",
+   "booking": "rageuraseu-asanjeom",
+   "hcid": 12841487,
+   "lat": 36.781393,
+   "lng": 127.006505,
+   "price": "$",
+   "rating": "8.7",
+   "highlight": "口コミ49件。快適さ9.1、スタッフ8.8",
+   "area": "牙山市の温陽、温陽温泉駅から徒歩約5分",
+   "reasons": [
+    "全客室のお風呂が温泉",
+    "朝食つき",
+    "洗濯機と乾燥機",
+    "ジムとラウンジ"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/929776375.jpg?k=47c1ef062d72ac45ac0f2085536b2c2d26fb94983e9c00a4c671b6871634a413",
+   "photo_alt": "温陽のラグラス ホテル＆スパ、椅子のある明るいダブルルーム",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/929776613.jpg?k=37b7f584c7c9b98130cab6ab6ef8fae0a0b783e29a832b34077b447b39cf9eba",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/929775503.jpg?k=8fe183347e4f4ef497e9af2a3ee587c004fa0b672f0b7dad84aeca93a83cae5d",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/929776819.jpg?k=9007dd99537a1124d1fcba2cb55366d0df1dd68cdd6b820102a82cbc061a8a51"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "温陽は、記録に残る韓国で一番古い温泉です。昔の王様も、目や肌の治療に通いました。今は市場のある普通の街です。電車を降りて5分歩き、お風呂にお湯をためるだけ。王様と同じ温泉を、ひとりじめできます。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>良い点・気になる点：</strong>温泉の質、広い浴室、寝心地のよいベッドが好評です。朝食はトースト、シリアル、袋ラーメンと簡単で、日本のビジネスホテルに慣れた方には物足りないかもしれません。英語はあまり通じないので、翻訳アプリを用意しましょう。チェックインは20歳からです。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>おすすめの部屋：</strong>30㎡の「Deluxe Double Room with Bath」か「Twin Room with Bath」。平日83ドル、土曜日105ドルです。68ドルのスタンダードは17㎡と小さめです。"
+  },
+  {
+   "t": "take",
+   "text": "ソウル旅行に温泉を1泊足したい方におすすめ。近くて、個室で、安い。この3つがそろいます。"
+  },
+  {
+   "t": "h2",
+   "text": "温泉街で、客室のお風呂にゆっくり入るなら"
+  },
+  {
+   "t": "hotel",
+   "badge": "温泉街の客室風呂",
+   "name": "水安堡温泉ヒーリングホテル（Suanbo Hot Spring Healing Hotel）",
+   "name_en": "Suanbo Hot Spring Healing Hotel",
+   "booking": "suanboonceonhilringhotel-cungjusi2",
+   "hcid": 11014137,
+   "lat": 36.847626,
+   "lng": 127.991284,
+   "price": "$",
+   "rating": "7.6",
+   "highlight": "口コミ132件。立地8.6、清潔さ8.5",
+   "area": "忠州市・水安堡の中心",
+   "reasons": [
+    "全室バスタブつき",
+    "客室は28㎡から",
+    "バスローブあり",
+    "少し英語が通じる"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/503506614.jpg?k=6a021b239d0f5fd93b760ab729d7abb70dc9942483bb6c1e89303c7919018d7a",
+   "photo_alt": "水安堡温泉ヒーリングホテルの広いダブルルーム",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/503511061.jpg?k=87b84038391ae5572be10c3f7a751015b1ef05ede2078d680c3bb6fbb44a42e1",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/503510978.jpg?k=f47d8b86183399ad18fa3ecc7afc62683d2f3c0d310b08e5eeec1b233daf7d1f",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/503509736.jpg?k=cdc79477a7ce4df1ea06d8c9363c0c6ac52952fd10b2cf94b1c9d64248de7303"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "水安堡は、53℃の温泉が湧く山あいの小さな街です。ソウルから釜山まで自転車で走る人たちに、このホテルは人気があります。一日走ったあと、部屋のお風呂に1時間つかる。その気持ちよさは、自転車に乗らなくてもわかります。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>良い点・気になる点：</strong>清潔で広い部屋と、1階のチキン店が好評です。一方、お湯が熱くなるまで数分かかります。チェックインの機械に手間取った人もいました。平日の朝早くに開いているカフェは少なめです。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>おすすめの部屋：</strong>広さなら「Superior Twin Room」。「Standard Double Room」は58ドル、無料キャンセルつきは64ドルです。1〜3月の土曜日を6日分調べましたが、どの日も空室はありませんでした。平日に行きましょう。"
+  },
+  {
+   "t": "take",
+   "text": "静かな山の空気と、自分だけの長風呂がほしい方におすすめです。"
+  },
+  {
+   "t": "h2",
+   "text": "一番安い温泉ホテル"
+  },
+  {
+   "t": "hotel",
+   "badge": "一番安い",
+   "name": "水安堡サイパン温泉ホテル（Suanbo Saipan Hot Spring Hotel）",
+   "name_en": "Suanbo Saipan Hot Spring Hotel",
+   "booking": "suanbo-saipan-hot-spring-hotel",
+   "hcid": 1159345,
+   "lat": 36.846392,
+   "lng": 127.98795,
+   "price": "$",
+   "rating": "7.3",
+   "highlight": "口コミ129件。スタッフ9.2、立地9.0",
+   "area": "水安堡の中心、楽泉湯（ナクチョンタン）の向かい",
+   "reasons": [
+    "全客室に温泉",
+    "簡単な朝食つき",
+    "向かいの浴場の割引券",
+    "チェックアウトは正午"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/57302112.jpg?k=0d8e92865894ac170dce10649717612aff9148617e66e6151a41624c2753d2b4",
+   "photo_alt": "水安堡サイパン温泉ホテルのシンプルなダブルルーム",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/57302104.jpg?k=c9f1e33ad077aa5c310b3672f3210d51701e6012f88e8913d91277702df93d3c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/161211957.jpg?k=64e883592b24ecf831137397a371cd4c94f45ee6352eefe766837c954d4a1958",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/57471467.jpg?k=124d3fdeb99f6377d0118fb7e34f207841453e9c20419a4b8f596acc0363d80f"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "建物は古いですが、オーナーの親切さがそれを補っています。バスの時間を調べてくれて、向かいの浴場の割引券をくれて、朝はトーストと卵が並びます。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>良い点・気になる点：</strong>スタッフの9.2は、この記事で一番高い点数です。ただし設備は6.8。浴室は傷みがあり、布団は薄めです。15分待ってもぬるいお湯しか出なかった、という口コミもありました。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>おすすめの部屋：</strong>「Double Room」。39ドル、無料キャンセルつきは41ドルです。腰が気になる方は、布団の部屋ではなくベッドの部屋を選びましょう。浴場は現金がなくて入れなかった人がいるので、少し用意しておくと安心です。"
+  },
+  {
+   "t": "take",
+   "text": "きれいなロビーより、40ドルで本物の温泉、という方におすすめです。"
+  },
+  {
+   "t": "h2",
+   "text": "旅館のような宿なら、ユウォンジェ"
+  },
+  {
+   "t": "p",
+   "text": "庭と静かな部屋、自分だけの露天風呂。そんな宿を探しているなら、水安堡の<strong>ユウォンジェ（Youonejae）</strong>を見てみましょう。全16室に、専用の庭と温泉の露天風呂がついています。前日までに予約すれば、水安堡温泉駅まで迎えに来てくれます。"
+  },
+  {
+   "t": "p",
+   "text": "Booking.comには見当たらず、予約は公式サイト（英語あり）からです。今の料金は確認できませんでした。ここで紹介した水安堡のほかの2軒より、かなり高いと考えておきましょう。"
+  },
+  {
+   "t": "h2",
+   "text": "日帰りで入れる韓国の温泉"
+  },
+  {
+   "t": "p",
+   "text": "泊まらなくても温泉は楽しめます。2027年1月1日に確認した大人料金です。"
+  },
+  {
+   "t": "img",
+   "query": "nong-dome",
+   "alt": "釜山・虚心庁の、噴水がある丸い温泉",
+   "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/10511889.jpg?k=7e4b75d4602701e29f4947b867536bcf3c1ad45c6dc417653af1ad5f6a25762c",
+   "credit": "Photo: Nongshim Hotel"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>施設</th><th>大人料金</th><th>営業時間</th><th>ポイント</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>スパランド</strong>（釜山）</span></td><td>28,000ウォン</td><td>8:00〜23:00（入場は22:00まで）</td><td>4時間まで。地下1,000mの温泉</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>虚心庁</strong>（釜山）</span></td><td>平日15,000ウォン、土日祝18,000ウォン</td><td>5:30〜22:00（入場は21:30まで）</td><td>4時間まで。タトゥー不可</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>パラダイススパ道高</strong>（牙山）</span></td><td>温泉のみ13,000ウォン、プール込み平日51,000・土日59,000ウォン</td><td>温泉8:00〜20:00、土日は21:00まで</td><td>屋外プールもある。料金は3月1日まで</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>新泉湯</strong>（温陽）</span></td><td>10,000ウォン*</td><td>5:00〜18:00*</td><td>地元の人の銭湯。お湯は約50℃</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "<em>*新泉湯の料金と時間は、2026年2月のコリアタイムズの記事によるものです。虚心庁の時間は韓国観光公社の案内で確認しました。</em>"
+  },
+  {
+   "t": "tour",
+   "badge": "初めてならここ",
+   "name": "スパランド センタムシティ 入場券（釜山）",
+   "duration": "最大4時間",
+   "rating": "Klookで4.7、口コミ約2,400件",
+   "url": "https://www.klook.com/en-US/activity/33180-spa-land-centum-city-ticket-busan/",
+   "reasons": [
+    "本物の温泉と13種類のチムジルバン",
+    "館内着で過ごす男女共用エリアもある",
+    "海雲台から近い"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "初めての韓国の温泉なら、スパランドが一番気軽です。お風呂は男女別ですが、チムジルバンで合流できるので、カップルでも一緒に過ごせます。入場は小学生から。タトゥーのある方は断られることがあるので、買う前に確認しましょう。"
+  },
+  {
+   "t": "p",
+   "text": "子ども連れなら道高（トゴ）へ。流れるプールと波のプールがあり、冬も営業しています。お風呂だけでいいなら、プール込みの券は必要ありません。"
+  },
+  {
+   "t": "h2",
+   "text": "韓国の温泉への行き方"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>ソウルから温陽：</strong>龍山駅から温陽温泉駅まで、列車で約1時間半、約10,400ウォン。地下鉄1号線でも乗り換えなしで行けます。安いですが、時間はもっとかかります。",
+    "<strong>ソウルから道高：</strong>龍山駅から道高温泉駅まで、ムグンファ号で約1時間半。駅からバスで5分です。",
+    "<strong>ソウルから水安堡：</strong>板橋（パンギョ）駅から水安堡温泉駅まで、KTXで1時間20分、15,000ウォン。2027年1月1日の時刻表では1日4本だけで、始発は8:22、最終は20:56。帰りの最終は19:08でした。",
+    "<strong>水安堡温泉駅から温泉街：</strong>車で約5分、歩くと20〜30分です。",
+    "<strong>釜山：</strong>虚心庁は地下鉄1号線の温泉場駅から歩けます。パラダイスホテルは2号線の海雲台駅を使います。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "板橋駅はソウルの南にあり、江南駅から新盆唐線で約15分です。KTXの座席と料金は<a href=\"/ja/ktx-economy-vs-first-class/\">KTXの一般室と特室の違い</a>で説明しています。"
+  },
+  {
+   "t": "h2",
+   "text": "無料の足湯と、温泉のあとの楽しみ方"
+  },
+  {
+   "t": "p",
+   "text": "知らない人の前で裸になるのは苦手、という方には足湯があります。水安堡と釜山の東莱（トンネ）には、無料の屋外足湯があります。小さなタオルを持っていきましょう。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>場所</th><th>料金</th><th>時間</th><th>休み</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>水安堡温泉の足湯通り</strong></span></td><td>無料</td><td>12〜2月は12:00〜17:00、3〜11月は12:00〜20:00</td><td>月曜日。冬は火曜日も休み</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>東莱温泉の屋外足湯</strong>（虚心庁の近く）</span></td><td>無料</td><td>10:00〜17:00</td><td>月・火曜日、1月1日、旧正月、秋夕</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>外岩（ウェアム）民俗村</strong>（温陽のある牙山市）</span></td><td>2,000ウォン</td><td>冬9:00〜17:00、夏9:00〜18:00</td><td>年中無休。月曜日は一部の施設が休み</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "<em>韓国観光公社の情報です（2027年1月1日確認）。寒い日は時間が変わることがあります。</em>"
+  },
+  {
+   "t": "h3",
+   "text": "ソウルから温陽へ、1泊2日の過ごし方"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>1日目の午前：</strong>龍山駅から列車で温陽温泉駅へ。約1時間半です。ホテルに荷物を預けられるか、先に聞いておきましょう。",
+    "<strong>1日目の午後：</strong>外岩民俗村へ。約500年続く村で、今も人が暮らしています。わらぶき屋根と石垣の道をゆっくり歩けます。冬は17時までなので、早めに出発しましょう。",
+    "<strong>1日目の夜：</strong>市場の近くの食堂で夕食を食べ、部屋のお風呂に温泉をためます。寝る前にもう一度入れるのが、客室温泉のいいところです。",
+    "<strong>2日目の朝：</strong>地元の人の銭湯、新泉湯で朝風呂。朝食のあと、昼前の列車でソウルへ戻れます。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "水安堡へ行くなら、水曜から金曜がおすすめです。足湯が開いていて、ホテルも土曜日より空いています。朝8:22の列車に乗り、帰りは19:08の最終に間に合えば、日帰りもできます。"
+  },
+  {
+   "t": "h2",
+   "text": "温泉で使える韓国語"
+  },
+  {
+   "t": "p",
+   "text": "温陽や水安堡では、英語も日本語もあまり通じません。次の言葉を画面で見せれば、だいたいのことは伝わります。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>日本語</th><th>韓国語</th><th>読み方</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\">温泉</span></td><td>온천</td><td>オンチョン</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">大浴場、銭湯</span></td><td>대중탕</td><td>テジュンタン</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">男湯・女湯</span></td><td>남탕・여탕</td><td>ナムタン・ヨタン</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">あかすり</span></td><td>세신</td><td>セシン</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">タオルはありますか？</span></td><td>수건 있어요?</td><td>スゴン イッソヨ？</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">タトゥーがあっても入れますか？</span></td><td>문신이 있어도 들어갈 수 있어요?</td><td>ムンシニ イッソド トゥロガル ス イッソヨ？</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">お部屋のお湯は温泉ですか？</span></td><td>객실 물이 온천수예요?</td><td>ケクシル ムリ オンチョンスエヨ？</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "最後の質問は、この記事にないホテルを予約するときにも役立ちます。「スパ」や「温泉」という名前だけでは、客室のお湯が温泉かどうかわからないからです。予約サイトのメッセージで、先に聞いておきましょう。"
+  },
+  {
+   "t": "h2",
+   "text": "韓国の温泉ホテルはいくら？"
+  },
+  {
+   "t": "p",
+   "text": "大人2名、税込みの最安料金です（Booking.com、2027年1月1日時点）。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>ホテル</th><th>1/26（火）</th><th>2/23（火）</th><th>2/20（土）</th><th>3/20（土）</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\">パラダイスホテル釜山</span></td><td>197ドル</td><td>203ドル</td><td>342ドル</td><td>349ドル</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">ホテル農心</span></td><td>158ドル</td><td>145ドル</td><td>196ドル</td><td>169ドル</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">ラグラス ホテル＆スパ</span></td><td>68ドル</td><td>68ドル</td><td>90ドル</td><td>90ドル</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">水安堡温泉ヒーリングホテル</span></td><td>58ドル</td><td>58ドル</td><td>満室</td><td>満室</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">水安堡サイパン温泉ホテル</span></td><td>39ドル</td><td>39ドル</td><td>41ドル</td><td>41ドル</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "パラダイスホテルは、同じ温泉でも土曜日は約140ドル高くなります。日程を選べるなら、釜山は日曜から木曜に泊まりましょう。2027年2月6〜9日の旧正月は、韓国の家族旅行と重なるので避けるのがおすすめです。"
+  },
+  {
+   "t": "h2",
+   "text": "予約の前に確認したい5つのこと"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>客室の温泉か、共用の温泉か。</strong>温陽と水安堡の3軒は客室のお風呂です。釜山の2軒は、水着で入るスパか、裸で入る大浴場です。同じ「温泉ホテル」でも、過ごし方がまったく違います。",
+    "<strong>温泉の利用料が宿泊料金に入っているか。</strong>パラダイスホテル釜山は、シメールつきのプランとつかないプランが並んで表示されます。安いほうを選んだら温泉は別だった、ということがないように、プランの説明を最後まで読みましょう。",
+    "<strong>休みの日ではないか。</strong>シメールは毎月第4水曜日が休みです。足湯は月曜日と、冬は火曜日も休みです。平日に行く方ほど気をつけましょう。",
+    "<strong>お湯をためる時間。</strong>水安堡では、熱いお湯が出るまで時間がかかったという口コミがあります。ぬるいと感じたら、しばらく出したままにして、それでも変わらなければ早めにフロントへ伝えましょう。",
+    "<strong>帰りの列車。</strong>水安堡からソウル方面の最終は19:08です。本数が少ないので、行きの切符と一緒に帰りも買っておくと安心です。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "部屋で使うものは、日本の旅館ほどそろっていません。お茶菓子や浴衣がそろっているとは限らないので、楽な部屋着、保湿クリーム、飲み物を持っていくと快適です。冬は空気が乾いているので、湯上がりの保湿は忘れずに。"
+  },
+  {
+   "t": "h2",
+   "text": "日本の温泉と何が違う？"
+  },
+  {
+   "t": "img",
+   "query": "cimer",
+   "alt": "夕方のシメール。松の木と階段に囲まれた温かいプール",
+   "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/33959837.jpg?k=7291666422c18b1a590476f3ec3dd7d0c65c43e2893f286ea8412270b393bc69",
+   "credit": "Photo: Paradise Hotel Busan"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>大浴場の入り方は、ほぼ同じです。</strong>男女別で、裸で入り、先に体を洗います。",
+    "<strong>シメールや道高のプールは水着です。</strong>男女共用なので、忘れずに持っていきましょう。",
+    "<strong>あかすりを試しましょう。</strong>韓国語でセシンといい、多くの浴場で追加料金で受けられます。",
+    "<strong>タトゥーの決まりは施設ごとに違います。</strong>虚心庁ははっきり禁止です。心配なら客室のお風呂が温泉のホテルを選びましょう。",
+    "<strong>チムジルバンは温泉ではありません。</strong>仮眠もできるサウナのことです。温泉を使う施設もありますが、多くは違います。",
+    "<strong>夕食はつきません。</strong>旅館のような会席料理はなく、街の食堂で食べます。そのぶん宿代は安めです。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "あなたに合う韓国の温泉は？"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>こんな人</th><th>おすすめ</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\">カップルの特別な旅行</span></td><td><a href=\"https://www.booking.com/hotel/kr/paradise-busan.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\">パラダイスホテル釜山</a></td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">ソウルで1泊だけ空いている</span></td><td><a href=\"https://www.booking.com/hotel/kr/rageuraseu-asanjeom.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\">ラグラス ホテル＆スパ</a></td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">タトゥーがある</span></td><td>ラグラス ホテル＆スパか<a href=\"https://www.booking.com/hotel/kr/suanboonceonhilringhotel-cungjusi2.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\">水安堡温泉ヒーリングホテル</a></td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">大浴場が好き</span></td><td><a href=\"https://www.booking.com/hotel/kr/nongshim.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\">ホテル農心</a></td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">子ども連れ</span></td><td>パラダイススパ道高（日帰り）</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">とにかく安く</span></td><td><a href=\"https://www.booking.com/hotel/kr/suanbo-saipan-hot-spring-hotel.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\">水安堡サイパン温泉ホテル</a></td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">旅館のような宿</span></td><td>ユウォンジェ</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "釜山のエリア選びは<a href=\"/ja/where-to-stay-in-busan/\">釜山のホテルはどこがいい？</a>、雪も楽しみたい方は<a href=\"/ja/ski-resorts-near-seoul/\">ソウル近郊のスキー場</a>をご覧ください。"
+  },
+  {
+   "t": "faq",
+   "title": "韓国の温泉 よくある質問",
+   "items": [
+    {
+     "q": "韓国に温泉はありますか？",
+     "a": "あります。韓国語ではオンチョン（温泉）といいます。温陽、道高、水安堡、徳山のほか、釜山の東莱と海雲台が有名です。"
+    },
+    {
+     "q": "ソウルから一番近い温泉はどこですか？",
+     "a": "客室で温泉に入れるホテルなら、龍山駅から列車で約1時間半の温陽が便利です。ソウル市内や近郊にも、素朴な温泉の銭湯があります。"
+    },
+    {
+     "q": "釜山に温泉はありますか？",
+     "a": "あります。虚心庁とスパランドは天然温泉で、日帰りで入れます。パラダイスホテル釜山には宿泊者専用の露天温泉があります。"
+    },
+    {
+     "q": "タトゥーがあっても入れますか？",
+     "a": "虚心庁は入れません。ほかの施設も決まりが違うので、先に確認しましょう。温陽のラグラスのように、客室のお風呂が温泉のホテルなら安心です。"
+    },
+    {
+     "q": "貸切や部屋つきの温泉はありますか？",
+     "a": "あります。ラグラスと水安堡の2軒は客室のお風呂が温泉です。ユウォンジェは全室に庭と露天風呂がついています。"
+    },
+    {
+     "q": "カップルや家族で一緒に入れますか？",
+     "a": "大浴場は男女別なので、一緒には入れません。一緒に楽しむなら、客室のお風呂が温泉のラグラスや水安堡のホテル、または水着で入るシメールや道高のプールを選びましょう。スパランドは、お風呂は別々ですが、館内着で過ごすチムジルバンで合流できます。友だち同士や、異性の子どもを連れた家族旅行でも、客室のお風呂なら気をつかわずに済みます。"
+    },
+    {
+     "q": "水着は必要ですか？",
+     "a": "大浴場では着ません。パラダイススパ道高のプールやシメールなど、男女共用の場所では必要です。"
+    },
+    {
+     "q": "おすすめの時期はいつですか？",
+     "a": "12月から2月の平日です。空気が冷たく露天が気持ちよく、宿代も土曜日より安くなります。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

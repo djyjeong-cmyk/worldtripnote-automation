@@ -1030,10 +1030,15 @@
    "angle": "Real hot spring towns and hotels; ja 韓国 温泉 1,600/mo; link seoul-hotel-with-onsen once live Jan 10",
    "volume": 590,
    "kd": "0",
-   "status": "queued",
-   "needs": "hand-made, planned 2027-01-06",
+   "status": "published",
    "tier": "money",
-   "priority": "quickwins-2027-01-01"
+   "priority": "quickwins-2027-01-01",
+   "date": "2027-01-06",
+   "post_ids": [
+    2168,
+    2170,
+    2169
+   ]
   },
   {
    "keyword": "seoul to gyeongju",

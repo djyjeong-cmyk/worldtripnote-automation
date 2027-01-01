@@ -1,0 +1,589 @@
+{
+ "slug": "onsen-in-korea-zh-tw",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "korea",
+ "checked": "2027-01-01",
+ "year": 2027,
+ "title": "韓國溫泉飯店推薦5間：只選真溫泉，釜山、首爾近郊價格與交通【2027】",
+ "keyword": "韓國 溫泉",
+ "excerpt": "韓國有溫泉嗎？有！精選5間使用真溫泉的飯店，US$39起，再整理釜山與首爾近郊的一日溫泉、票價、刺青規定和交通方式。",
+ "summary": [
+  "整體首選：釜山百樂達斯飯店（評分9.0），戶外溫泉看得到海雲台的海，US$197起。",
+  "離首爾最方便：溫陽的Laglas Hotel & Spa（評分8.7），客房浴缸就是溫泉水，含早餐US$68起。",
+  "只想泡幾個小時：釜山虛心廳平日15,000韓元，但有刺青的客人不能進場。"
+ ],
+ "cta": {
+  "label": "查溫泉飯店的空房",
+  "search": "Paradise Hotel Busan",
+  "button": "看釜山百樂達斯飯店",
+  "note": "平日去最划算，週六會貴七成以上。"
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/116642053.jpg?k=aa846ff353c6ed30d5ccba7b61dce68092a1c595cdaf6ce323cd476bb9b9c6d4",
+  "alt": "釜山百樂達斯飯店松樹環繞、俯瞰大海的戶外溫泉池",
+  "credit": "Photo: Paradise Hotel Busan"
+ },
+ "lang": "zh-tw",
+ "translation_of": "onsen-in-korea",
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>韓國有真正的溫泉。最推薦住的是釜山百樂達斯飯店（評分9.0），戶外溫泉池正對海雲台的海。</strong>如果你住首爾，就去溫陽，搭火車大約一個半小時。那裡的Laglas Hotel & Spa（評分8.7），客房浴室的水龍頭流出來的就是溫泉水。"
+  },
+  {
+   "t": "p",
+   "text": "不過，別期待每個地方都像日本溫泉旅館。韓國的溫泉小鎮大多樸素，有點老派；很多叫「Spa」的飯店，用的其實是一般熱水。所以這篇只選飯店、訂房頁面或觀光單位寫明是溫泉的地方。"
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "我們怎麼選",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "沒時間看完？韓國溫泉飯店首選",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "整體首選，看得到海",
+     "hotel": "釜山百樂達斯飯店（Paradise Hotel Busan）"
+    },
+    {
+     "icon": "♨️",
+     "label": "大浴場首選",
+     "hotel": "農心飯店（Nongshim Hotel）"
+    },
+    {
+     "icon": "🚆",
+     "label": "離首爾最方便",
+     "hotel": "Laglas Hotel & Spa（溫陽）"
+    },
+    {
+     "icon": "🛁",
+     "label": "溫泉小鎮的客房浴缸",
+     "hotel": "水安堡溫泉療癒飯店（Suanbo Hot Spring Healing Hotel）"
+    },
+    {
+     "icon": "💰",
+     "label": "最便宜",
+     "hotel": "水安堡塞班溫泉飯店（Suanbo Saipan Hot Spring Hotel）"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "還在猶豫？訂這間",
+   "text": "本來就要去釜山，平日在釜山百樂達斯飯店住一晚。住首爾或身上有刺青，就選溫陽的Laglas，在自己房間泡，不用和別人一起。"
+  },
+  {
+   "t": "h2",
+   "text": "韓國5間溫泉飯店比較"
+  },
+  {
+   "t": "p",
+   "text": "兩間在釜山，一間在首爾近郊，兩間在山裡的溫泉小鎮水安堡。點飯店名稱，就能看你那幾天的價格。"
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "韓國",
+   "hotels": "all",
+   "lat": 36.1,
+   "lng": 128.1,
+   "zoom": "7",
+   "height": "460",
+   "lead": "溫陽和水安堡在首爾南邊，另外兩間在釜山："
+  },
+  {
+   "t": "h2",
+   "text": "哪些飯店的客房就有真溫泉？"
+  },
+  {
+   "t": "p",
+   "text": "這是最重要的問題。韓國的「溫泉飯店」有兩種：一種是客房浴缸就有溫泉，另一種是在館內或隔壁的設施泡。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>飯店</th><th>在哪裡泡</th><th>誰說是溫泉水</th><th>有刺青</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\">釜山百樂達斯飯店</span></td><td>共用戶外Spa，只限住客</td><td>觀光介紹寫明是海水溫泉</td><td>請先問飯店</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">農心飯店</span></td><td>隔壁的大浴場</td><td>浴場官網</td><td>不能進場</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Laglas Hotel & Spa</span></td><td>客房浴缸</td><td>飯店，全部客房</td><td>自己泡，沒問題</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">水安堡溫泉療癒飯店</span></td><td>客房浴缸</td><td>多位住客的評價</td><td>自己泡，沒問題</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">水安堡塞班溫泉飯店</span></td><td>客房浴缸</td><td>Booking.com頁面，全部客房</td><td>自己泡，沒問題</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "h2",
+   "text": "韓國溫泉飯店整體首選"
+  },
+  {
+   "t": "hotel",
+   "badge": "整體首選",
+   "name": "釜山百樂達斯飯店（Paradise Hotel Busan）",
+   "name_en": "Paradise Hotel Busan",
+   "booking": "paradise-busan",
+   "hcid": 263153,
+   "lat": 35.160174,
+   "lng": 129.164366,
+   "price": "$$$",
+   "rating": "9.0",
+   "highlight": "704則評價；舒適度9.3，地點9.6",
+   "area": "釜山海雲台海灘前",
+   "reasons": [
+    "戶外溫泉Spa「Cimer」",
+    "約40°C的池子面向大海",
+    "只有住客能用",
+    "客房33㎡起"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/33959835.jpg?k=5dcc64bbbe57f19084d859ac28b0da4d98baa9112dd1dee6053886b1b0a5d09f",
+   "photo_alt": "夕陽下被松樹圍繞的釜山百樂達斯飯店戶外溫泉池",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/116642053.jpg?k=aa846ff353c6ed30d5ccba7b61dce68092a1c595cdaf6ce323cd476bb9b9c6d4",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/92178621.jpg?k=b10316be651041791a1e113b76e567eb65e37d73d6f5afa756c4a1816b7af6b0",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/92178378.jpg?k=63352f81420aa5d0370c197c02d521ff2eb550894ad511a445fcc406f9439870"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "熱水泡到肩膀，冷風吹在臉上，眼前就是海。四樓的Cimer有兩個約40°C的熱水池、一個薰衣草池，還有無邊際泳池。很多人想像中的「看海泡湯」，在韓國最接近的就是這裡。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>客人最愛Spa、走出門就是海灘，還有親切的員工。但性價比只有8.3，早餐要加US$49。Spa從8:00到21:50分成四個時段，每晚只能用一次，每月第四個週三休息。有些房價包含Cimer，有些沒有，付款前要看清楚。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>本館的「Deluxe Double Room with City View」，一月的週二US$197；海景房是US$262。反正泡湯時就看得到海，我會省下這US$65。記得帶泳衣、泳帽和自己的拖鞋，客房拖鞋不能穿進去。"
+  },
+  {
+   "t": "take",
+   "text": "想在海邊過特別的一晚，而且平日能去的人，訂這間。"
+  },
+  {
+   "t": "h2",
+   "text": "大浴場首選：和虛心廳相連的飯店"
+  },
+  {
+   "t": "hotel",
+   "badge": "大浴場首選",
+   "name": "農心飯店（Nongshim Hotel）",
+   "name_en": "Nongshim Hotel",
+   "booking": "nongshim",
+   "hcid": 252541,
+   "lat": 35.219887,
+   "lng": 129.082222,
+   "price": "$$",
+   "rating": "7.9",
+   "highlight": "101則評價；舒適度8.8，員工8.7",
+   "area": "釜山的老溫泉區「溫泉場」",
+   "reasons": [
+    "和虛心廳相連",
+    "住客泡湯有半價優惠",
+    "有韓式地暖房",
+    "免費停車"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/89378592.jpg?k=9317725d09b187a97a92ef00c094d0322c3f2a9b20c98a3054ec0f3e04ed6358",
+   "photo_alt": "農心飯店隔壁虛心廳玻璃圓頂下的大溫泉池",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/266795994.jpg?k=cc64b4be98869e4978f8f509ad32d5ec7b207ebae3e9e06b6d018a1a27e57732",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/10511889.jpg?k=7e4b75d4602701e29f4947b867536bcf3c1ad45c6dc417653af1ad5f6a25762c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/13663642.jpg?k=ab5d6a2148331cc4f38048b04febfd23dbccd3d7f68dade67d26f57b014450b7"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "虛心廳最能看出韓國溫泉的樣子：玻璃圓頂下有一個很大的圓形池，陽光照在熱氣上。旁邊還有38°C到45°C的各種池子、洞窟池和露天池。從房間走過去，不用穿外套。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>客人說這是釜山最好的溫泉，泡完皮膚滑滑的。但客房看起來比較舊，附近酒吧也多。海雲台海灘在市區的另一邊。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>56㎡的「Korean-Style Double Room」，二月平日US$145起，和只有一半大的雙床房同價。飯店還有幾間Spa房，陽台上有木製浴池。Booking.com上沒看到，是在飯店官網找到的。"
+  },
+  {
+   "t": "img",
+   "query": "nong-terrace",
+   "alt": "農心飯店Spa房陽台上的木製浴池",
+   "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/525034282.jpg?k=86f5bad355fb75df24ac5867e9e3aadb84fd6b6a27c7f308fed0551e9df4578a",
+   "credit": "Photo: Nongshim Hotel"
+  },
+  {
+   "t": "take",
+   "text": "比起海灘更在乎泡湯，而且沒有刺青的人，訂這間。"
+  },
+  {
+   "t": "h2",
+   "text": "離首爾最方便的溫泉飯店"
+  },
+  {
+   "t": "hotel",
+   "badge": "首爾近郊首選",
+   "name": "Laglas Hotel & Spa（溫陽）",
+   "name_en": "Laglas Hotel & Spa",
+   "booking": "rageuraseu-asanjeom",
+   "hcid": 12841487,
+   "lat": 36.781393,
+   "lng": 127.006505,
+   "price": "$",
+   "rating": "8.7",
+   "highlight": "49則評價；舒適度9.1，員工8.8",
+   "area": "牙山市溫陽，走到溫陽溫泉站約5分鐘",
+   "reasons": [
+    "每間客房都有溫泉水",
+    "含早餐",
+    "有洗衣機和烘衣機",
+    "健身房和休息區"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/929776375.jpg?k=47c1ef062d72ac45ac0f2085536b2c2d26fb94983e9c00a4c671b6871634a413",
+   "photo_alt": "溫陽Laglas Hotel & Spa有扶手椅的明亮雙人房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/929776613.jpg?k=37b7f584c7c9b98130cab6ab6ef8fae0a0b783e29a832b34077b447b39cf9eba",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/929775503.jpg?k=8fe183347e4f4ef497e9af2a3ee587c004fa0b672f0b7dad84aeca93a83cae5d",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/929776819.jpg?k=9007dd99537a1124d1fcba2cb55366d0df1dd68cdd6b820102a82cbc061a8a51"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "溫陽是韓國有記錄以來最古老的溫泉，以前國王會來這裡治眼睛和皮膚。現在它是一座有市場的普通小城。下車走五分鐘，放一缸熱水，就是同一種溫泉，而且整缸都是你的。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>客人稱讚溫泉水質、寬敞的浴室和舒服的床。但早餐很簡單，只有吐司、麥片和泡麵。員工不太會說英文，準備好翻譯App。滿20歲才能辦理入住。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>30㎡的「Deluxe Double Room with Bath」或「Twin Room with Bath」，平日US$83，週六US$105。US$68的標準房只有17㎡。"
+  },
+  {
+   "t": "take",
+   "text": "想在首爾行程裡加一晚溫泉，訂這間最輕鬆：近、隱私、便宜。"
+  },
+  {
+   "t": "h2",
+   "text": "溫泉小鎮裡，在客房慢慢泡"
+  },
+  {
+   "t": "hotel",
+   "badge": "溫泉小鎮首選",
+   "name": "水安堡溫泉療癒飯店（Suanbo Hot Spring Healing Hotel）",
+   "name_en": "Suanbo Hot Spring Healing Hotel",
+   "booking": "suanboonceonhilringhotel-cungjusi2",
+   "hcid": 11014137,
+   "lat": 36.847626,
+   "lng": 127.991284,
+   "price": "$",
+   "rating": "7.6",
+   "highlight": "132則評價；地點8.6，清潔度8.5",
+   "area": "忠州市水安堡中心",
+   "reasons": [
+    "每間都有浴缸",
+    "客房28㎡起",
+    "提供浴袍",
+    "員工會一點英文"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/503506614.jpg?k=6a021b239d0f5fd93b760ab729d7abb70dc9942483bb6c1e89303c7919018d7a",
+   "photo_alt": "水安堡溫泉療癒飯店寬敞的雙人房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/503511061.jpg?k=87b84038391ae5572be10c3f7a751015b1ef05ede2078d680c3bb6fbb44a42e1",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/503510978.jpg?k=f47d8b86183399ad18fa3ecc7afc62683d2f3c0d310b08e5eeec1b233daf7d1f",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/503509736.jpg?k=cdc79477a7ce4df1ea06d8c9363c0c6ac52952fd10b2cf94b1c9d64248de7303"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "水安堡是山裡的小鎮，地下湧出53°C的溫泉。從首爾騎單車到釜山的人很愛這間飯店，理由只有一個：騎了一整天，回房間放滿浴缸，一個小時都不想動。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>客人喜歡乾淨寬敞的房間，還有樓下的炸雞店。但熱水要放幾分鐘才會熱。有人用自助入住機花了不少時間，平日一早也很少有咖啡廳開門。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>想要寬敞選「Superior Twin Room」。「Standard Double Room」US$58，可免費取消的US$64。我們查了一到三月的六個週六，全都沒有空房，所以請平日去。"
+  },
+  {
+   "t": "take",
+   "text": "想要安靜、山裡的空氣，還有關起門來好好泡的人，訂這間。"
+  },
+  {
+   "t": "h2",
+   "text": "韓國最便宜的溫泉飯店"
+  },
+  {
+   "t": "hotel",
+   "badge": "最便宜",
+   "name": "水安堡塞班溫泉飯店（Suanbo Saipan Hot Spring Hotel）",
+   "name_en": "Suanbo Saipan Hot Spring Hotel",
+   "booking": "suanbo-saipan-hot-spring-hotel",
+   "hcid": 1159345,
+   "lat": 36.846392,
+   "lng": 127.98795,
+   "price": "$",
+   "rating": "7.3",
+   "highlight": "129則評價；員工9.2，地點9.0",
+   "area": "水安堡中心，樂泉湯對面",
+   "reasons": [
+    "全部客房有溫泉水",
+    "含簡單早餐",
+    "對面浴場有折扣",
+    "中午12點退房"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/57302112.jpg?k=0d8e92865894ac170dce10649717612aff9148617e66e6151a41624c2753d2b4",
+   "photo_alt": "水安堡塞班溫泉飯店簡單的雙人房",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/57302104.jpg?k=c9f1e33ad077aa5c310b3672f3210d51701e6012f88e8913d91277702df93d3c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/161211957.jpg?k=64e883592b24ecf831137397a371cd4c94f45ee6352eefe766837c954d4a1958",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/57471467.jpg?k=124d3fdeb99f6377d0118fb7e34f207841453e9c20419a4b8f596acc0363d80f"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "房子舊，但老闆很用心。他會幫你查公車時間、給你對面浴場的折扣券，早上還準備吐司和雞蛋。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>優點與缺點：</strong>員工9.2分，是這篇最高的。但設施只有6.8分：浴室老舊，地鋪很薄，也有人等了15分鐘，水還是溫溫的。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>推薦房型：</strong>「Double Room」，US$39，可免費取消的US$41。腰不好就選有床的房間，不要選韓式地鋪房。去浴場記得帶現金，有住客因為沒帶現金而進不去。"
+  },
+  {
+   "t": "take",
+   "text": "覺得US$40能泡真溫泉比漂亮大廳更重要的人，訂這間。"
+  },
+  {
+   "t": "h2",
+   "text": "最像日本溫泉旅館的：Youonejae"
+  },
+  {
+   "t": "p",
+   "text": "想要庭院、安靜的房間和自己的露天風呂，就看看水安堡的<strong>Youonejae（유원재）</strong>。全館只有16間房，每間都有私人庭院和戶外溫泉池。前一天先預約，飯店會到水安堡溫泉站接你。"
+  },
+  {
+   "t": "p",
+   "text": "我們在Booking.com上沒找到，要在官網訂房，有英文版。目前的價格我們無法確認，但請先有心理準備，會比這裡另外兩間水安堡飯店貴很多。"
+  },
+  {
+   "t": "h2",
+   "text": "不過夜也能泡的韓國溫泉"
+  },
+  {
+   "t": "p",
+   "text": "以下是大人票價，2027年1月1日查詢。"
+  },
+  {
+   "t": "img",
+   "query": "nong-dome",
+   "alt": "釜山虛心廳有噴泉的圓形溫泉池",
+   "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/10511889.jpg?k=7e4b75d4602701e29f4947b867536bcf3c1ad45c6dc417653af1ad5f6a25762c",
+   "credit": "Photo: Nongshim Hotel"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>地點</th><th>大人票價</th><th>營業時間</th><th>小提醒</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>Spa Land</strong>（釜山）</span></td><td>28,000韓元</td><td>8:00～23:00，22:00前入場</td><td>最多4小時；地下1,000公尺的溫泉</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>虛心廳</strong>（釜山）</span></td><td>平日15,000韓元，週末假日18,000韓元</td><td>5:30～22:00，21:30前入場</td><td>最多4小時；禁止刺青</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>Paradise Spa道高</strong>（牙山）</span></td><td>只泡湯13,000韓元；含泳池平日51,000、週末59,000韓元</td><td>浴場8:00～20:00，週末到21:00</td><td>有戶外泳池；票價到3月1日</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>新泉湯</strong>（溫陽）</span></td><td>10,000韓元*</td><td>5:00～18:00*</td><td>在地人的澡堂，水溫約50°C</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "<em>*新泉湯的票價和時間來自2026年2月《韓國時報》的報導。虛心廳的時間來自韓國觀光公社。</em>"
+  },
+  {
+   "t": "tour",
+   "badge": "第一次最推薦",
+   "name": "釜山Spa Land Centum City門票",
+   "duration": "最多4小時",
+   "rating": "Klook評分4.7，約2,400則評價",
+   "url": "https://www.klook.com/en-US/activity/33180-spa-land-centum-city-ticket-busan/",
+   "reasons": [
+    "真溫泉加13種汗蒸房",
+    "有穿館內服的男女共用區",
+    "離海雲台近"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "第一次泡韓國溫泉，Spa Land最容易上手。只有浴池分男女，汗蒸區大家可以一起待，情侶也適合。小學生以上才能進場。有刺青可能會被拒絕，買票前先問清楚。"
+  },
+  {
+   "t": "p",
+   "text": "帶小孩就去道高，有漂漂河和造浪池，冬天也開。如果只想泡熱水，不必買含泳池的票。"
+  },
+  {
+   "t": "h2",
+   "text": "韓國溫泉怎麼去？"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>首爾到溫陽：</strong>從龍山站搭火車到溫陽溫泉站，約1.5小時，約10,400韓元。地鐵1號線也能直達，比較便宜，但更花時間。",
+    "<strong>首爾到道高：</strong>從龍山站搭無窮花號到道高溫泉站，約1.5小時，再搭5分鐘公車。",
+    "<strong>首爾到水安堡：</strong>從板橋站（Pangyo）搭KTX到水安堡溫泉站，1小時20分，15,000韓元。2027年1月1日的時刻表一天只有4班，首班8:22，末班20:56，回程末班19:08。",
+    "<strong>水安堡溫泉站到鎮上：</strong>開車約5分鐘，走路20～30分鐘。",
+    "<strong>釜山：</strong>虛心廳從地鐵1號線溫泉場站走得到；百樂達斯飯店搭2號線到海雲台站。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "板橋在首爾南邊，從江南站搭新盆唐線約15分鐘。KTX的座位和票價，請看<a href=\"/zh-tw/ktx-economy-vs-first-class/\">KTX普通室和特室比較</a>。"
+  },
+  {
+   "t": "h2",
+   "text": "免費足湯和泡湯後的行程"
+  },
+  {
+   "t": "p",
+   "text": "不想在陌生人面前脫光？那就先泡腳。水安堡和釜山東萊都有免費的戶外足湯，捲起褲管就能坐下。記得帶一條小毛巾。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>地點</th><th>費用</th><th>時間</th><th>休息日</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>水安堡溫泉足湯步道</strong></span></td><td>免費</td><td>12～2月12:00～17:00；3～11月12:00～20:00</td><td>週一；冬天週二也休</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>東萊溫泉戶外足湯</strong>（虛心廳附近）</span></td><td>免費</td><td>10:00～17:00</td><td>週一、週二、1月1日、農曆新年、中秋</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>外岩民俗村</strong>（溫陽所在的牙山市）</span></td><td>2,000韓元</td><td>冬天9:00～17:00，夏天9:00～18:00</td><td>全年開放，週一部分設施休息</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "<em>資料來自韓國觀光公社，2027年1月1日查詢。天氣太冷時，時間可能會變。</em>"
+  },
+  {
+   "t": "h3",
+   "text": "從首爾出發：溫陽兩天一夜怎麼玩"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>第一天上午：</strong>從龍山站搭火車到溫陽溫泉站，約1.5小時。先問飯店能不能寄放行李。",
+    "<strong>第一天下午：</strong>去外岩民俗村。這個村子有大約500年歷史，現在還有人住，可以慢慢走過茅草屋和石牆小路。冬天只開到17:00，要早點出發。",
+    "<strong>第一天晚上：</strong>在市場附近吃晚餐，回房間放一缸溫泉水。睡前還能再泡一次，這就是客房溫泉的好處。",
+    "<strong>第二天早上：</strong>去在地人的澡堂新泉湯泡晨湯，吃完早餐，中午前就能搭車回首爾。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "去水安堡的話，選週三到週五最好：足湯有開，房間也比週六好訂。搭早上8:22的車去，趕上19:08的末班車回來，當天來回也可以。"
+  },
+  {
+   "t": "h2",
+   "text": "泡溫泉用得到的韓文"
+  },
+  {
+   "t": "p",
+   "text": "在溫陽和水安堡，英文和中文都不太通。把下面的韓文給工作人員看，大部分的事都能解決。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>中文</th><th>韓文</th><th>唸法</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\">溫泉</span></td><td>온천</td><td>on-cheon</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">大浴場、澡堂</span></td><td>대중탕</td><td>dae-jung-tang</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">男湯、女湯</span></td><td>남탕、여탕</td><td>nam-tang、yeo-tang</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">搓澡</span></td><td>세신</td><td>se-sin</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">有毛巾嗎？</span></td><td>수건 있어요?</td><td>su-geon i-sseo-yo</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">有刺青可以進去嗎？</span></td><td>문신이 있어도 들어갈 수 있어요?</td><td>mun-sin-i i-sseo-do deu-reo-gal su i-sseo-yo</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">客房的水是溫泉水嗎？</span></td><td>객실 물이 온천수예요?</td><td>gaek-sil mu-ri on-cheon-su-ye-yo</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "最後一句，訂這篇以外的飯店時也很好用。名字有「Spa」或「溫泉」，不代表客房的水就是溫泉。訂房前，先用訂房網站的訊息功能問清楚。"
+  },
+  {
+   "t": "h2",
+   "text": "韓國溫泉飯店要多少錢？"
+  },
+  {
+   "t": "p",
+   "text": "兩位大人、含稅的最低房價（Booking.com，2027年1月1日查詢）。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>飯店</th><th>1/26（二）</th><th>2/23（二）</th><th>2/20（六）</th><th>3/20（六）</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\">釜山百樂達斯飯店</span></td><td>US$197</td><td>US$203</td><td>US$342</td><td>US$349</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">農心飯店</span></td><td>US$158</td><td>US$145</td><td>US$196</td><td>US$169</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Laglas Hotel & Spa</span></td><td>US$68</td><td>US$68</td><td>US$90</td><td>US$90</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">水安堡溫泉療癒飯店</span></td><td>US$58</td><td>US$58</td><td>客滿</td><td>客滿</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">水安堡塞班溫泉飯店</span></td><td>US$39</td><td>US$39</td><td>US$41</td><td>US$41</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "看看百樂達斯飯店：同一個溫泉，週六貴了大約US$140。日期有彈性的話，釜山就排週日到週四。2027年2月6日到9日是農曆新年，韓國家庭都在旅行，最好避開。"
+  },
+  {
+   "t": "h2",
+   "text": "訂房前先確認這5件事"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>溫泉在客房，還是大家一起泡？</strong>溫陽和水安堡的三間都在客房浴缸泡。釜山的兩間，一間要穿泳衣，一間是脫光的大浴場。",
+    "<strong>房價有沒有包含溫泉？</strong>釜山百樂達斯飯店會同時列出含Cimer和不含Cimer的方案，選便宜的之前，先把說明看完。",
+    "<strong>那天有沒有開？</strong>Cimer每月第四個週三休息；水安堡足湯週一休，冬天週二也休。",
+    "<strong>熱水要等多久？</strong>水安堡有住客說要放一陣子才會熱。放了很久還是不熱，就早點告訴櫃檯。",
+    "<strong>回程的火車。</strong>從水安堡回首爾方向的末班車是19:08，班次很少，最好和去程一起買。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "別期待像日本溫泉旅館一樣，備好浴衣和茶點。自己帶舒服的衣服、乳液和喝的，會更自在。韓國冬天很乾，泡完記得擦乳液。"
+  },
+  {
+   "t": "h2",
+   "text": "韓國溫泉和日本有什麼不同？"
+  },
+  {
+   "t": "img",
+   "query": "cimer",
+   "alt": "傍晚的Cimer，松樹和階梯圍繞的溫水池",
+   "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/33959837.jpg?k=7291666422c18b1a590476f3ec3dd7d0c65c43e2893f286ea8412270b393bc69",
+   "credit": "Photo: Paradise Hotel Busan"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>大浴場要脫光，</strong>男女分開，和日本一樣。Cimer和道高的泳池是男女共用，要穿泳衣。",
+    "<strong>先洗澡再進池子。</strong>坐在淋浴區，用肥皂洗乾淨。",
+    "<strong>試試搓澡。</strong>韓文叫「세신」，很多浴場都有，要另外付費。",
+    "<strong>刺青：</strong>虛心廳明文禁止，其他地方規定不同。住客房有溫泉的飯店就不用擔心。",
+    "<strong>汗蒸幕不等於溫泉。</strong>那是可以過夜休息的三溫暖，有些用溫泉水，大多不是。",
+    "<strong>房價不含晚餐。</strong>日本溫泉旅館常附會席料理，韓國要自己到街上吃，也因此便宜很多。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "哪個韓國溫泉適合你？"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>你是</th><th>推薦</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\">情侶的特別旅行</span></td><td><a href=\"https://www.booking.com/hotel/kr/paradise-busan.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\">釜山百樂達斯飯店</a></td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">住首爾，只有一晚空檔</span></td><td><a href=\"https://www.booking.com/hotel/kr/rageuraseu-asanjeom.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\">Laglas Hotel & Spa</a></td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">有刺青</span></td><td>Laglas Hotel & Spa或<a href=\"https://www.booking.com/hotel/kr/suanboonceonhilringhotel-cungjusi2.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\">水安堡溫泉療癒飯店</a></td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">喜歡大浴場</span></td><td><a href=\"https://www.booking.com/hotel/kr/nongshim.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\">農心飯店</a></td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">帶小孩</span></td><td>Paradise Spa道高，當天來回</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">預算有限</span></td><td><a href=\"https://www.booking.com/hotel/kr/suanbo-saipan-hot-spring-hotel.html\" target=\"_blank\" rel=\"sponsored nofollow noopener\">水安堡塞班溫泉飯店</a></td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">想找溫泉旅館</span></td><td>Youonejae</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "釜山住哪一區，請看<a href=\"/zh-tw/where-to-stay-in-busan/\">釜山住宿推薦</a>。想順便玩雪，可以看<a href=\"/zh-tw/ski-resorts-near-seoul/\">首爾近郊滑雪場</a>。"
+  },
+  {
+   "t": "faq",
+   "title": "韓國溫泉常見問題",
+   "items": [
+    {
+     "q": "韓國有溫泉嗎？",
+     "a": "有，韓文叫온천（oncheon）。有名的有溫陽、道高、水安堡、德山，還有釜山的東萊和海雲台。"
+    },
+    {
+     "q": "離首爾最近的溫泉在哪裡？",
+     "a": "想在客房泡溫泉，溫陽最方便，從龍山站搭火車約1.5小時。首爾市區和近郊也有樸素的溫泉澡堂。"
+    },
+    {
+     "q": "釜山有溫泉嗎？",
+     "a": "有。虛心廳和Spa Land都是天然溫泉，可以買票當天去。釜山百樂達斯飯店有住客專用的戶外溫泉。"
+    },
+    {
+     "q": "有刺青可以泡韓國溫泉嗎？",
+     "a": "虛心廳不行。其他地方規定不同，請先詢問。最安心的是客房有溫泉水的飯店，例如溫陽的Laglas。"
+    },
+    {
+     "q": "韓國有私人湯屋或客房溫泉嗎？",
+     "a": "有。Laglas和水安堡的兩間飯店，都是在自己的浴室泡。Youonejae每間房都有庭院和露天溫泉池。"
+    },
+    {
+     "q": "情侶或家人可以一起泡嗎？",
+     "a": "大浴場男女分開，不能一起泡。想一起泡，就選客房有溫泉的Laglas或水安堡的飯店，或穿泳衣的Cimer和道高泳池。Spa Land可以在汗蒸區會合。"
+    },
+    {
+     "q": "要穿泳衣嗎？",
+     "a": "大浴場不穿。Paradise Spa道高的泳池和Cimer是男女共用，需要泳衣。"
+    },
+    {
+     "q": "什麼時候去最好？",
+     "a": "12月到2月的平日。天氣冷，泡戶外溫泉最舒服，房價也比週六便宜。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

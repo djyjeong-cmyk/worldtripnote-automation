@@ -1,0 +1,536 @@
+{
+ "slug": "onsen-in-korea",
+ "type": "hotel-list",
+ "category": "stay",
+ "destination": "korea",
+ "checked": "2027-01-01",
+ "year": 2027,
+ "title": "Onsen in Korea: 5 Hotels With Real Hot Spring Water (2027)",
+ "keyword": "onsen in korea",
+ "excerpt": "Is there an onsen in Korea? Yes, called oncheon. Five hotels with real hot spring water, from $39, plus day baths, prices, tattoo rules and how to get there.",
+ "summary": [
+  "Best overall: Paradise Hotel Busan (9.0), with an outdoor hot spring spa above Haeundae Beach. From $197.",
+  "Closest to Seoul: Laglas Hotel & Spa in Onyang (8.7). Spring water runs into the bath in your room, from $68 with breakfast.",
+  "Only want a few hours? Heosimcheong in Busan costs ₩15,000 on weekdays, but guests with tattoos are not allowed."
+ ],
+ "cta": {
+  "label": "Check the hot spring hotels for your dates",
+  "search": "Paradise Hotel Busan",
+  "button": "See Paradise Hotel Busan",
+  "note": "Go on a weekday: Saturdays there cost over 70% more."
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/116642053.jpg?k=aa846ff353c6ed30d5ccba7b61dce68092a1c595cdaf6ce323cd476bb9b9c6d4",
+  "alt": "Outdoor hot spring pools among pine trees above the sea at Paradise Hotel Busan",
+  "credit": "Photo: Paradise Hotel Busan"
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>Yes, you can find an onsen in Korea. It is called <em>oncheon</em> (온천), and the best one to sleep at is Paradise Hotel Busan (9.0), where outdoor hot spring pools look over Haeundae Beach.</strong> If you are staying in Seoul, go to Onyang instead. It is about an hour and a half by train, and at Laglas Hotel & Spa (8.7) the spring water comes out of the tap in your own bathroom."
+  },
+  {
+   "t": "p",
+   "text": "Do not expect a Japanese ryokan at every stop. Most Korean hot spring towns are simple and a little old-fashioned, and most hotels called \"spa\" use normal hot water. So this list has only places where the hotel, the booking page or an official tourism page says the water is from a spring."
+  },
+  {
+   "t": "tip",
+   "type": "info",
+   "title": "How we chose",
+   "text": "Method note."
+  },
+  {
+   "t": "picks",
+   "title": "Short on time? The best onsen hotels in Korea",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "Best overall, with a sea view",
+     "hotel": "Paradise Hotel Busan"
+    },
+    {
+     "icon": "♨️",
+     "label": "Best big bathhouse",
+     "hotel": "Nongshim Hotel"
+    },
+    {
+     "icon": "🚆",
+     "label": "Best near Seoul",
+     "hotel": "Laglas Hotel & Spa"
+    },
+    {
+     "icon": "🛁",
+     "label": "Best private bath in a spring town",
+     "hotel": "Suanbo Hot Spring Healing Hotel"
+    },
+    {
+     "icon": "💰",
+     "label": "Best cheap hotel",
+     "hotel": "Suanbo Saipan Hot Spring Hotel"
+    }
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "Not sure? Book this",
+   "text": "Going to Busan anyway? Stay one weeknight at Paradise Hotel Busan. Staying in Seoul, or have a tattoo? Take Laglas in Onyang, because the bath in your room is only yours."
+  },
+  {
+   "t": "h2",
+   "text": "5 onsen hotels in Korea at a glance"
+  },
+  {
+   "t": "p",
+   "text": "Two are in Busan, one is near Seoul and two are in Suanbo, a small spring town in the mountains. Tap a name to see the price for your dates."
+  },
+  {
+   "t": "hotel-table"
+  },
+  {
+   "t": "map",
+   "name": "South Korea",
+   "hotels": "all",
+   "lat": 36.1,
+   "lng": 128.1,
+   "zoom": "7",
+   "height": "460",
+   "lead": "Onyang and Suanbo are south of Seoul, and the other two are in Busan:"
+  },
+  {
+   "t": "h2",
+   "text": "Which hotels have real hot spring water in the room?"
+  },
+  {
+   "t": "p",
+   "text": "This is the question that matters, because \"hot spring hotel\" can mean two things: a bath in your room, or a shared spa in the building."
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Hotel</th><th>Where you bathe</th><th>Who says it is spring water</th><th>With a tattoo</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\">Paradise Hotel Busan</span></td><td>Shared outdoor spa, hotel guests only</td><td>The tourism listing calls it a seawater hot spring</td><td>Ask the hotel first</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Nongshim Hotel</span></td><td>Large bathhouse next door</td><td>The bathhouse itself</td><td>Not allowed</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Laglas Hotel & Spa</span></td><td>Bath in your room</td><td>The hotel: all rooms</td><td>No problem, it is private</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Suanbo Hot Spring Healing Hotel</span></td><td>Bath in your room</td><td>Several guests in their reviews</td><td>No problem, it is private</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Suanbo Saipan Hot Spring Hotel</span></td><td>Bath in your room</td><td>Its Booking.com page: all rooms</td><td>No problem, it is private</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "h2",
+   "text": "Best onsen hotel in Korea overall"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best overall",
+   "name": "Paradise Hotel Busan",
+   "name_en": "Paradise Hotel Busan",
+   "booking": "paradise-busan",
+   "hcid": 263153,
+   "lat": 35.160174,
+   "lng": 129.164366,
+   "price": "$$$",
+   "rating": "9.0",
+   "highlight": "704 reviews; comfort 9.3, location 9.6",
+   "area": "On Haeundae Beach, Busan",
+   "reasons": [
+    "Outdoor hot spring spa called Cimer",
+    "Pools at about 40°C facing the sea",
+    "Only for hotel guests",
+    "Rooms from 33 m²"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/33959835.jpg?k=5dcc64bbbe57f19084d859ac28b0da4d98baa9112dd1dee6053886b1b0a5d09f",
+   "photo_alt": "Outdoor spa pools and pine trees above the sea at sunset, Paradise Hotel Busan",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/116642053.jpg?k=aa846ff353c6ed30d5ccba7b61dce68092a1c595cdaf6ce323cd476bb9b9c6d4",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/92178621.jpg?k=b10316be651041791a1e113b76e567eb65e37d73d6f5afa756c4a1816b7af6b0",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/92178378.jpg?k=63352f81420aa5d0370c197c02d521ff2eb550894ad511a445fcc406f9439870"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Warm water up to your shoulders, cold wind on your face, and the sea right in front of you. Cimer, the spa on the fourth floor, has two hot pools of about 40°C, a lavender pool and an infinity pool. It is the closest thing in Korea to the picture most people have in mind when they search for an onsen."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests love the spa, the beach at the door and the staff. However, value for money scores only 8.3, and breakfast is $49. The spa runs in four sessions from 8:00 to 21:50, one visit per night, and it closes on the fourth Wednesday of the month. Some rates include Cimer and others do not, so read the rate before you pay."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Deluxe Double Room with City View\" in the main building, $197 on a Tuesday in January. The sea view room was $262. Since you see the sea from the spa, I would save the $65. Bring a swimsuit, a cap and your own slippers, because room slippers are not allowed there."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if you want one special night by the water, and you can go on a weekday."
+  },
+  {
+   "t": "h2",
+   "text": "Best big bathhouse, connected to your hotel"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best bathhouse",
+   "name": "Nongshim Hotel",
+   "name_en": "Nongshim Hotel",
+   "booking": "nongshim",
+   "hcid": 252541,
+   "lat": 35.219887,
+   "lng": 129.082222,
+   "price": "$$",
+   "rating": "7.9",
+   "highlight": "101 reviews; comfort 8.8, staff 8.7",
+   "area": "Oncheonjang, the old spring district of Busan",
+   "reasons": [
+    "Connected to Heosimcheong bathhouse",
+    "Half-price bath offer for guests",
+    "Korean-style floor-heated rooms",
+    "Free parking"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/89378592.jpg?k=9317725d09b187a97a92ef00c094d0322c3f2a9b20c98a3054ec0f3e04ed6358",
+   "photo_alt": "The glass dome above the large hot spring bath at Heosimcheong, next to Nongshim Hotel",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/266795994.jpg?k=cc64b4be98869e4978f8f509ad32d5ec7b207ebae3e9e06b6d018a1a27e57732",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/10511889.jpg?k=7e4b75d4602701e29f4947b867536bcf3c1ad45c6dc417653af1ad5f6a25762c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/13663642.jpg?k=ab5d6a2148331cc4f38048b04febfd23dbccd3d7f68dade67d26f57b014450b7"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Heosimcheong is what a Korean hot spring really looks like: a huge round bath under a glass dome, with daylight falling on the steam. Around it are smaller baths, from 38°C to 45°C, a cave bath and an open-air bath. You can go from your room to the water without putting on a coat."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests call the bath the best in Busan, and one says their skin felt smooth afterwards. However, the rooms look dated and the streets around the hotel have many bars. Haeundae Beach is on the other side of the city."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Korean-Style Double Room\", 56 m², from $145 on a weekday in February. That is twice the size of the twin room for the same price. The hotel also has a few Spa rooms with a wooden tub on the terrace. We found them on the hotel's own website, not on Booking.com."
+  },
+  {
+   "t": "img",
+   "query": "nong-terrace",
+   "alt": "A wooden tub on the private terrace of a Spa room at Nongshim Hotel in Busan",
+   "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/525034282.jpg?k=86f5bad355fb75df24ac5867e9e3aadb84fd6b6a27c7f308fed0551e9df4578a",
+   "credit": "Photo: Nongshim Hotel"
+  },
+  {
+   "t": "take",
+   "text": "the one to book if the bath matters more to you than the beach, and you have no tattoos."
+  },
+  {
+   "t": "h2",
+   "text": "Best onsen hotel near Seoul"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best near Seoul",
+   "name": "Laglas Hotel & Spa",
+   "name_en": "Laglas Hotel & Spa",
+   "booking": "rageuraseu-asanjeom",
+   "hcid": 12841487,
+   "lat": 36.781393,
+   "lng": 127.006505,
+   "price": "$",
+   "rating": "8.7",
+   "highlight": "49 reviews; comfort 9.1, staff 8.8",
+   "area": "Onyang, Asan, about 5 min walk to Onyangoncheon Station",
+   "reasons": [
+    "Spring water in every room",
+    "Breakfast included",
+    "Washing machine and dryer",
+    "Gym and lounge"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/929776375.jpg?k=47c1ef062d72ac45ac0f2085536b2c2d26fb94983e9c00a4c671b6871634a413",
+   "photo_alt": "A bright double room with armchairs at Laglas Hotel & Spa in Onyang",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/929776613.jpg?k=37b7f584c7c9b98130cab6ab6ef8fae0a0b783e29a832b34077b447b39cf9eba",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/929775503.jpg?k=8fe183347e4f4ef497e9af2a3ee587c004fa0b672f0b7dad84aeca93a83cae5d",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/929776819.jpg?k=9007dd99537a1124d1fcba2cb55366d0df1dd68cdd6b820102a82cbc061a8a51"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Onyang is the oldest recorded hot spring in Korea, and kings came here for their eyes and their skin. Today it is a normal town with a market. You get off the train, walk five minutes, and run a bath with the same water. Nobody else is in it."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests praise the spring water, the big bathrooms and the comfortable beds. However, breakfast is basic: toast, cereal and instant ramen. Little English is spoken, so keep a translation app ready. You must be 20 to check in."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Deluxe Double Room with Bath\" or \"Twin Room with Bath\", 30 m², $83 on a weekday and $105 on a Saturday. The $68 standard room has only 17 m²."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for a first hot spring night from Seoul. It is easy, private and cheap."
+  },
+  {
+   "t": "h2",
+   "text": "Best private bath in a hot spring town"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best private bath",
+   "name": "Suanbo Hot Spring Healing Hotel",
+   "name_en": "Suanbo Hot Spring Healing Hotel",
+   "booking": "suanboonceonhilringhotel-cungjusi2",
+   "hcid": 11014137,
+   "lat": 36.847626,
+   "lng": 127.991284,
+   "price": "$",
+   "rating": "7.6",
+   "highlight": "132 reviews; location 8.6, cleanliness 8.5",
+   "area": "Center of Suanbo, Chungju",
+   "reasons": [
+    "Bath in every room",
+    "Rooms from 28 m²",
+    "Bathrobes",
+    "Staff who speak some English"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/503506614.jpg?k=6a021b239d0f5fd93b760ab729d7abb70dc9942483bb6c1e89303c7919018d7a",
+   "photo_alt": "A spacious double room with a bench at Suanbo Hot Spring Healing Hotel",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/503511061.jpg?k=87b84038391ae5572be10c3f7a751015b1ef05ede2078d680c3bb6fbb44a42e1",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/503510978.jpg?k=f47d8b86183399ad18fa3ecc7afc62683d2f3c0d310b08e5eeec1b233daf7d1f",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/503509736.jpg?k=cdc79477a7ce4df1ea06d8c9363c0c6ac52952fd10b2cf94b1c9d64248de7303"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Suanbo is a village in the hills where the water comes up at 53°C. Cyclists on the Seoul to Busan route love this hotel for one reason: after a long day, they fill the tub in their room and do not move for an hour."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> Guests like the clean, large rooms and the chicken restaurant downstairs. However, the spring water needs a few minutes to run hot. One guest had trouble with the check-in screen, and few cafes open early on weekdays."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Superior Twin Room\" or \"Superior Triple Room\" if you want more space; the \"Standard Double Room\" is $58, or $64 with free cancellation. We saw no free rooms on the six Saturdays we checked from January to March, so come on a weekday."
+  },
+  {
+   "t": "take",
+   "text": "the one to book for quiet, mountain air and a long bath with the door closed."
+  },
+  {
+   "t": "h2",
+   "text": "Best cheap onsen hotel in Korea"
+  },
+  {
+   "t": "hotel",
+   "badge": "Best cheap hotel",
+   "name": "Suanbo Saipan Hot Spring Hotel",
+   "name_en": "Suanbo Saipan Hot Spring Hotel",
+   "booking": "suanbo-saipan-hot-spring-hotel",
+   "hcid": 1159345,
+   "lat": 36.846392,
+   "lng": 127.98795,
+   "price": "$",
+   "rating": "7.3",
+   "highlight": "129 reviews; staff 9.2, location 9.0",
+   "area": "Center of Suanbo, across from Nakcheontang bathhouse",
+   "reasons": [
+    "Spring water in all rooms",
+    "Simple breakfast included",
+    "Discount at the bathhouse",
+    "Check-out at noon"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/57302112.jpg?k=0d8e92865894ac170dce10649717612aff9148617e66e6151a41624c2753d2b4",
+   "photo_alt": "A simple double room at Suanbo Saipan Hot Spring Hotel",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/57302104.jpg?k=c9f1e33ad077aa5c310b3672f3210d51701e6012f88e8913d91277702df93d3c",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/161211957.jpg?k=64e883592b24ecf831137397a371cd4c94f45ee6352eefe766837c954d4a1958",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/57471467.jpg?k=124d3fdeb99f6377d0118fb7e34f207841453e9c20419a4b8f596acc0363d80f"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "This one is old, and the owner makes up for it. He helps with bus times, hands out discount cards for the bathhouse across the street, and puts toast and eggs on the table in the morning."
+  },
+  {
+   "t": "p",
+   "text": "<strong>The good and the not-so-good:</strong> The staff score of 9.2 is the best on this page. However, facilities score only 6.8. The bathrooms are worn, the floor mattresses are thin, and one guest waited 15 minutes and still had lukewarm water."
+  },
+  {
+   "t": "p",
+   "text": "<strong>Room to book:</strong> the \"Double Room\", $39, or $41 with free cancellation. Choose a bed, not the Korean-style room, if you have a sensitive back. Take some cash for the bathhouse: one guest could not get in without it."
+  },
+  {
+   "t": "take",
+   "text": "the one to book if $40 and real spring water sound better to you than a nice lobby."
+  },
+  {
+   "t": "h2",
+   "text": "The one that feels like a ryokan: Youonejae"
+  },
+  {
+   "t": "p",
+   "text": "If you dream of a garden, a quiet room and your own open-air bath, look at <strong>Youonejae</strong> in Suanbo. It has only 16 rooms, and every one has a private garden and an outdoor hot spring bath. It also picks guests up at Suanbo Oncheon Station if you reserve the ride the day before."
+  },
+  {
+   "t": "p",
+   "text": "We did not find it on Booking.com, so you reserve on the hotel's own website, which has an English version. We could not confirm the current price. Expect it to cost far more than the other Suanbo hotels here."
+  },
+  {
+   "t": "h2",
+   "text": "Hot springs in Korea you can visit for a few hours"
+  },
+  {
+   "t": "p",
+   "text": "You do not need to stay the night. These are the official adult prices, checked on January 1, 2027."
+  },
+  {
+   "t": "img",
+   "query": "nong-dome",
+   "alt": "The round hot spring bath with a fountain at Heosimcheong in Busan",
+   "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/10511889.jpg?k=7e4b75d4602701e29f4947b867536bcf3c1ad45c6dc417653af1ad5f6a25762c",
+   "credit": "Photo: Nongshim Hotel"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Place</th><th>Adult price</th><th>Hours</th><th>Good to know</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>Spa Land</strong>, Busan</span></td><td>₩28,000</td><td>8:00 to 23:00, last entry 22:00</td><td>4 hours; spring water from 1,000 m down</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>Heosimcheong</strong>, Busan</span></td><td>₩15,000, weekends ₩18,000</td><td>5:30 to 22:00, last entry 21:30</td><td>4 hours; no tattoos</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>Paradise Spa Dogo</strong>, Asan</span></td><td>Bath only ₩13,000; with pools ₩51,000, weekends ₩59,000</td><td>Bath 8:00 to 20:00, weekends to 21:00</td><td>Water park with outdoor pools; prices until March 1</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>Sincheontang</strong>, Onyang</span></td><td>₩10,000*</td><td>5:00 to 18:00*</td><td>Local bathhouse, water at about 50°C</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "<em>*Sincheontang's price and hours come from a Korea Times article of February 2026. The Heosimcheong hours come from the national tourism site.</em>"
+  },
+  {
+   "t": "tour",
+   "badge": "Best for a first visit",
+   "name": "Spa Land Centum City ticket, Busan",
+   "duration": "Up to 4 hours",
+   "rating": "4.7 on Klook, about 2,400 reviews",
+   "url": "https://www.klook.com/en-US/activity/33180-spa-land-centum-city-ticket-busan/",
+   "reasons": [
+    "Real spring water and 13 heated rooms",
+    "Mixed areas in spa clothes, so couples can sit together",
+    "Close to Haeundae"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Spa Land is the easiest first time. Only the baths are separate for men and women, and everybody meets again in the warm rooms. Children can enter from elementary school age. Guests with tattoos may be refused, so ask before you buy."
+  },
+  {
+   "t": "p",
+   "text": "With children, take Dogo. It has a lazy river and a wave pool, and it stays open all winter. There is no reason to pay for the pools if you only want the hot bath."
+  },
+  {
+   "t": "h2",
+   "text": "How to get to the hot spring towns"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>Onyang, from Seoul:</strong> a regular train from Yongsan Station to Onyangoncheon takes about 1.5 hours and costs around ₩10,400. Subway Line 1 also goes there without a change. It is cheaper but slower.",
+    "<strong>Dogo, from Seoul:</strong> a Mugunghwa train from Yongsan to Dogo Oncheon takes about 1.5 hours. From there it is 5 minutes by bus.",
+    "<strong>Suanbo, from Seoul:</strong> KTX from Pangyo Station to Suanbo Oncheon, 1 hour 20 minutes, ₩15,000. There were only four trains a day on January 1, the first at 8:22 and the last at 20:56. The last train back left at 19:08.",
+    "<strong>From Suanbo Oncheon Station to the village:</strong> about 5 minutes by car, or 20 to 30 minutes on foot.",
+    "<strong>Busan:</strong> Heosimcheong is a short walk from Oncheonjang Station on Line 1. For Paradise Hotel, use Haeundae Station on Line 2."
+   ]
+  },
+  {
+   "t": "p",
+   "text": "Pangyo is south of Seoul, so add about 15 minutes on the Shinbundang Line from Gangnam. For seats and fares on fast trains, see <a href=\"/ktx-economy-vs-first-class/\">KTX economy vs first class</a>."
+  },
+  {
+   "t": "h2",
+   "text": "Free foot baths and things to do nearby"
+  },
+  {
+   "t": "p",
+   "text": "Not ready to undress in front of strangers? Two hot spring towns have free outdoor foot baths. Roll up your trousers and sit down. Bring a small towel."
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Place</th><th>Cost</th><th>Open</th><th>Closed</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>Suanbo foot bath path</strong></span></td><td>Free</td><td>December to February 12 to 5 pm; March to November 12 to 8 pm</td><td>Mondays, and Tuesdays too in winter</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>Dongnae outdoor foot bath</strong>, near Heosimcheong in Busan</span></td><td>Free</td><td>10 am to 5 pm</td><td>Mondays, Tuesdays, January 1, Seollal and Chuseok</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>Oeam Folk Village</strong>, Asan (near Onyang)</span></td><td>₩2,000</td><td>9 am to 5 pm in winter, 6 pm in summer</td><td>Open all year, but some buildings close on Mondays</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "<em>Source: Korea Tourism Organization listings, read on January 1, 2027. Hours can change in cold weather.</em>"
+  },
+  {
+   "t": "p",
+   "text": "With one free night in Seoul, I would do this: take a morning train to Onyang, walk around Oeam Folk Village, and be back at Laglas before dark for a long bath. Going to Suanbo? Pick Wednesday to Friday, so the foot bath is open and the hotels are cheaper."
+  },
+  {
+   "t": "h2",
+   "text": "What does a hot spring hotel in Korea cost?"
+  },
+  {
+   "t": "p",
+   "text": "These are the cheapest rooms for two adults on Booking.com, taxes included, checked on January 1, 2027."
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>Hotel</th><th>Tue, Jan 26</th><th>Tue, Feb 23</th><th>Sat, Feb 20</th><th>Sat, Mar 20</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\">Paradise Hotel Busan</span></td><td>$197</td><td>$203</td><td>$342</td><td>$349</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Nongshim Hotel</span></td><td>$158</td><td>$145</td><td>$196</td><td>$169</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Laglas Hotel & Spa</span></td><td>$68</td><td>$68</td><td>$90</td><td>$90</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Suanbo Hot Spring Healing Hotel</span></td><td>$58</td><td>$58</td><td>Full</td><td>Full</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Suanbo Saipan Hot Spring Hotel</span></td><td>$39</td><td>$39</td><td>$41</td><td>$41</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "Look at Paradise Hotel: the same spa costs about $140 more on a Saturday. If your dates are flexible, put your Busan nights from Sunday to Thursday. Avoid the Lunar New Year holiday, February 6 to 9 in 2027, when Korean families travel."
+  },
+  {
+   "t": "h2",
+   "text": "Onsen or oncheon: what is different in Korea?"
+  },
+  {
+   "t": "img",
+   "query": "cimer",
+   "alt": "Steps, pine trees and warm pools at the Cimer outdoor spa in the evening",
+   "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/33959837.jpg?k=7291666422c18b1a590476f3ec3dd7d0c65c43e2893f286ea8412270b393bc69",
+   "credit": "Photo: Paradise Hotel Busan"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>You bathe naked in a bathhouse,</strong> men and women separately, as in Japan. Water parks and hotel spas like Cimer are mixed, and there you need swimwear.",
+    "<strong>Wash before you go in.</strong> Sit at a shower and use soap first.",
+    "<strong>Try the scrub.</strong> In many bathhouses, someone will scrub your whole body for an extra fee. It is called <em>seshin</em>. Expect it to be firm.",
+    "<strong>Tattoos:</strong> Heosimcheong says no, clearly. Other places decide at the desk. A bath in your room solves it.",
+    "<strong>A jjimjilbang is not an onsen.</strong> It is a sauna with warm rooms where you can sleep. Some use spring water, most do not.",
+    "<strong>Rooms do not come with dinner.</strong> In Japan, a hot spring night often includes a long meal. In Korea you eat in town, and it costs much less."
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "Which hot spring in Korea is right for you?"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>You are</th><th>Go to</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\">A couple on a special trip</span></td><td>Paradise Hotel Busan</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">In Seoul with one free night</span></td><td>Laglas Hotel & Spa</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Traveling with a tattoo</span></td><td>Laglas Hotel & Spa or Suanbo Hot Spring Healing Hotel</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Someone who loves big baths</span></td><td>Nongshim Hotel</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">With children</span></td><td>Paradise Spa Dogo, for the day</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">On a small budget</span></td><td>Suanbo Saipan Hot Spring Hotel</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">Looking for a ryokan</span></td><td>Youonejae</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "Still planning the rest? See <a href=\"/where-to-stay-in-busan/\">where to stay in Busan</a>, or combine a bath with snow at the <a href=\"/ski-resorts-near-seoul/\">ski resorts near Seoul</a>."
+  },
+  {
+   "t": "faq",
+   "title": "Onsen in Korea: FAQ",
+   "items": [
+    {
+     "q": "Does Korea have onsen?",
+     "a": "Yes. Natural hot springs are called oncheon in Korean. Well-known areas are Onyang, Dogo, Suanbo and Deoksan, and Dongnae and Haeundae in Busan."
+    },
+    {
+     "q": "Where is the closest onsen to Seoul?",
+     "a": "For a hotel with spring water in the room, Onyang is the easiest: about 1.5 hours by train from Yongsan. There are also simple hot spring bathhouses in and around Seoul."
+    },
+    {
+     "q": "Is there an onsen in Busan?",
+     "a": "Yes. Heosimcheong and Spa Land both use natural spring water and sell day tickets. Paradise Hotel Busan has an outdoor hot spring spa for its guests."
+    },
+    {
+     "q": "Can I go to a Korean hot spring with a tattoo?",
+     "a": "Not at Heosimcheong, which bans tattoos. Rules differ elsewhere, so ask first. The safe choice is a hotel with spring water in the room, such as Laglas in Onyang."
+    },
+    {
+     "q": "Are there private onsen in Korea?",
+     "a": "Yes. At Laglas and the two Suanbo hotels, you bathe in your own bathroom. At Youonejae, every room has its own garden with an open-air bath."
+    },
+    {
+     "q": "Do you wear a swimsuit in a Korean hot spring?",
+     "a": "Not in a bathhouse. You do need one in mixed places such as Paradise Spa Dogo and the Cimer spa."
+    },
+    {
+     "q": "When is the best time to go?",
+     "a": "December to February, on a weekday. The air is cold, outdoor pools steam, and rooms cost less than on Saturdays."
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

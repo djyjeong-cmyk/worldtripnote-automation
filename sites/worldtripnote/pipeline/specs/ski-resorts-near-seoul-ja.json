@@ -1,0 +1,622 @@
+{
+ "slug": "ski-resorts-near-seoul-ja",
+ "type": "comparison",
+ "category": "tour",
+ "destination": "korea",
+ "checked": "2027-01-01",
+ "year": 2027,
+ "title": "ソウル近郊のスキー場おすすめ6選【2027年】料金・行き方・日帰りツアー",
+ "keyword": "韓国 スキー場 ソウル",
+ "excerpt": "ソウルから日帰りできるスキー場を比較。リフト券とレンタルの料金、電車やシャトルでの行き方、ナイター、初心者向けツアー、ゲレンデ前の宿まで紹介します。",
+ "summary": [
+  "車なしならエリシアン江村。地下鉄の駅から無料バスで約5分、初めてのスキーにも向いています。",
+  "広さとナイターならビバルディパーク。ソウルからのシャトルは片道10,000ウォン、帰りの最終は17時です。",
+  "本格的に滑るなら、平昌五輪の会場だった龍平リゾートへ。片道約2時間半なので1泊がおすすめです。"
+ ],
+ "cta": {
+  "label": "ソウル発の日帰りスキーツアーを予約",
+  "partner": "Klook",
+  "url": "https://www.klook.com/en-US/activity/118469-elysian-ski-snowboard-day-tour-from-seoul/",
+  "button": "空き状況を見る",
+  "note": "送迎・用具・初心者レッスンをまとめて予約できます。土曜日は早めに埋まります。"
+ },
+ "featured": {
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/943793999.jpg?k=a55eb1396af96803af6827dddef2184c900ecfef1eee5a72530ecff8337be924",
+  "alt": "雪におおわれたエリシアン江村スキー場を空から見た景色",
+  "credit": "Photo: Elysian Gangchon Resort"
+ },
+ "lang": "ja",
+ "translation_of": "ski-resorts-near-seoul",
+ "blocks": [
+  {
+   "t": "p",
+   "text": "<strong>ソウル近郊のスキー場でいちばんおすすめなのは、エリシアン江村（カンチョン）です。車がなくても行きやすく、10本あるコースのうち8本が初級・中級向けだからです。</strong>広いゲレンデやナイターを楽しみたい方はビバルディパーク、半日だけ滑りたい方は昆池岩（コンジアム）か芝山（チサン）、上級者で1泊できる方は龍平（ヨンピョン）を選びましょう。"
+  },
+  {
+   "t": "p",
+   "text": "スキーが初めてなら、日帰りツアーがいちばん楽です。フルパッケージなら、送迎バス、スキー板、ウェア、リフト券、初心者レッスンを一度に予約できます。韓国語のレンタル用紙に悩む心配もありません。"
+  },
+  {
+   "t": "picks",
+   "title": "時間がない人へ：ソウル発スキーのおすすめ",
+   "items": [
+    {
+     "icon": "🏆",
+     "label": "初めてのスキーに",
+     "name": "エリシアン江村 スキー・スノボ・そりツアー",
+     "url": "https://www.klook.com/en-US/activity/118469-elysian-ski-snowboard-day-tour-from-seoul/"
+    },
+    {
+     "icon": "🧊",
+     "label": "写真も撮りたい人に",
+     "name": "エリシアン江村＋オビ氷の谷ツアー",
+     "url": "https://www.getyourguide.com/seoul-l197/seoul-elysian-gangchon-winter-ski-with-eobi-ice-valley-tour-t186048/"
+    },
+    {
+     "icon": "🎿",
+     "label": "広いゲレンデなら",
+     "name": "ビバルディパーク＋オビ氷の谷ツアー",
+     "url": "https://www.getyourguide.com/seoul-l197/seoul-vivaldi-park-winter-ski-with-eobi-ice-valley-day-tour-t804685/"
+    },
+    {
+     "icon": "🏔️",
+     "label": "本格的な雪山なら",
+     "name": "龍平リゾート日帰りツアー",
+     "url": "https://www.getyourguide.com/seoul-l197/yongpyong-ski-full-day-tour-or-shuttle-from-seoul-t393446/"
+    },
+    {
+     "icon": "🛏️",
+     "label": "ゲレンデ前に泊まるなら",
+     "hotel": "ビバルディパーク（VivaldiPark）"
+    },
+    {
+     "icon": "🚆",
+     "label": "車なしで泊まるなら",
+     "hotel": "エリシアン江村リゾート"
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "ソウル近郊のスキー場6か所を比較"
+  },
+  {
+   "t": "p",
+   "text": "ソウルのすぐ近くが2か所、日帰りしやすいのが2か所、泊まりがけ向きが2か所です。2026〜27年シーズンの情報をまとめました。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>スキー場</th><th>ソウルから</th><th>車なしの行き方</th><th>こんな人に</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>エリシアン江村</strong></span></td><td>清凉里駅から地下鉄で約70分</td><td>駅から無料バス</td><td>初心者、車なし</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>ビバルディパーク</strong></span></td><td>バスで約1時間半〜2時間</td><td>シャトル、片道10,000ウォン</td><td>ナイター、家族、雪遊び</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>昆池岩リゾート</strong></span></td><td>蚕室からシャトルで40〜50分</td><td>シャトル、前日までに予約</td><td>半日だけ、混雑が苦手な人</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>芝山フォレスト</strong></span></td><td>車で約1時間</td><td>市庁駅・総合運動場駅からシャトル</td><td>夕方から滑りたい人</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>龍平リゾート</strong></span></td><td>約2時間半</td><td>外国人向けシャトル、またはKTX珍富駅</td><td>上級者、雪山に1泊</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\"><strong>フェニックスパーク</strong></span></td><td>約2時間以上</td><td>外国人向けシャトル、またはKTX平昌駅</td><td>スノーボード、ゲレンデビューの宿</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "img",
+   "query": "ely-slopes",
+   "alt": "雪におおわれたエリシアン江村のゲレンデ",
+   "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/943794015.jpg?k=78fe7406ea0f9b6fdce802e6b6666711e23d8409cd8752153bcc7c96b0a3a16b",
+   "credit": "Photo: Elysian Gangchon Resort"
+  },
+  {
+   "t": "h2",
+   "text": "ソウル近郊でスキーをする費用は？"
+  },
+  {
+   "t": "p",
+   "text": "自分で手配する場合、リフト券、スキー板、ウェア、ヘルメットを合わせて、大人1人およそ90,000〜160,000ウォン（約11,000〜20,000円）が目安です。下の表は、2027年1月1日に各スキー場の公式サイトで確認した大人1人の定価です。"
+  },
+  {
+   "t": "html",
+   "html": "<figure class=\"wp-block-table wtn-policy-table\"><table><thead><tr><th>スキー場</th><th>リフト券（平日）</th><th>リフト券（週末）</th><th>スキー・スノボのレンタル</th></tr></thead><tbody><tr><td><span style=\"display:inline-block;min-width:6.5em\">エリシアン江村</span></td><td>4時間 75,000ウォン</td><td>91,000ウォン</td><td>33,000ウォン（4時間まで）</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">芝山フォレスト</span></td><td>4時間 77,000ウォン</td><td>94,000ウォン</td><td>32,000ウォン（4時間）</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">昆池岩リゾート</span></td><td>4時間 81,000ウォン</td><td>96,000ウォン</td><td>36,000〜39,000ウォン</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">龍平リゾート</span></td><td>4時間 79,000ウォン</td><td>公式サイトで確認</td><td>44,000ウォン（4時間）</td></tr><tr><td><span style=\"display:inline-block;min-width:6.5em\">ビバルディパーク※</span></td><td>5時間 75,000ウォン</td><td>91,000ウォン</td><td>ネットのセット券がお得</td></tr></tbody></table></figure>"
+  },
+  {
+   "t": "p",
+   "text": "<em>※ビバルディパークの料金は公式サイトではなく、2026年12月に確認された韓国の案内記事によるものです。フェニックスパークは料金を確認できなかったため、表に入れていません。</em>"
+  },
+  {
+   "t": "p",
+   "text": "<strong>定価で買う必要はほとんどありません。</strong>覚えておきたい割引は次の3つです。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>エリシアン江村：</strong>2月28日まで、現地で買うとリフト25%、レンタル30%引き。特急「ITX青春」の乗車券を見せると、リフト40%、レンタル50%引きになります。乗車券は1人1枚必要です。",
+    "<strong>ビバルディパーク：</strong>行く前にネットで買いましょう。同じ案内記事では、平日5時間券が37,000ウォンと、窓口のほぼ半額でした。",
+    "<strong>芝山フォレスト：</strong>平日18時30分から、リフト35%、レンタル30%引き。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "たとえば平日のエリシアン江村で電車割引を使うと、4時間のリフト券が45,000ウォン、スキー板が16,500ウォンです。割引前のウェア25,000ウォンとヘルメット5,000ウォンを足しても、合計は約91,500ウォン（約11,000円）。これに電車代がかかります。"
+  },
+  {
+   "t": "tip",
+   "type": "tip",
+   "title": "持っていくもの",
+   "text": "手袋、ゴーグル、厚手の靴下。板、ブーツ、ウェアは借りられますが、エリシアン江村にゴーグルのレンタルはありません。ヘルメットは着用が必須なので、一緒に借りましょう。"
+  },
+  {
+   "t": "h2",
+   "text": "エリシアン江村：車なしならここ"
+  },
+  {
+   "t": "img",
+   "query": "ely-snow",
+   "alt": "雪景色のエリシアン江村リゾートと谷",
+   "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/943794000.jpg?k=97f3d811a74fd851d8df601a63625dac86bf4c0590a10900185ffe826c19109a",
+   "credit": "Photo: Elysian Gangchon Resort"
+  },
+  {
+   "t": "p",
+   "text": "エリシアン江村は「駅が敷地内にある韓国唯一のスキー場」とうたっています。最寄りは京春線の白楊里（ペギャンニ）駅で、T-moneyカードだけで行けます（<a href=\"/ja/t-money-card-guide/\">T-moneyの使い方</a>）。朝食のあとにソウルを出ても、昼前には滑り始められます。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>地下鉄：</strong>京春線で清凉里駅から白楊里駅まで約70分、約2,650ウォン。",
+    "<strong>特急ITX青春：</strong>速くて全席指定です。加平駅か江村駅で降りて、京春線で白楊里駅へ。割引に使うので、乗車券は捨てないでください。",
+    "<strong>駅から：</strong>無料バスでゲレンデまで約5分。7時40分から約20分間隔で、昼と夕方に短い休みがあります。2月20日までは、スキーハウス発の最終が23時47分です。",
+    "<strong>コース：</strong>全10本、うち8本が初級・中級向け。",
+    "<strong>整備の休憩：</strong>17時〜18時30分。15時半から4時間券を使い始めると損をします。"
+   ]
+  },
+  {
+   "t": "tip",
+   "type": "warn",
+   "title": "ソウルからの「無料バス」は今季ありません",
+   "text": "古い記事には「ソウルから無料バス」とありますが、今シーズンは有料です。予約が6人に満たないと運休することもあると公式サイトに書かれています。地下鉄のほうが確実です。"
+  },
+  {
+   "t": "p",
+   "text": "弱点は規模です。上手な人なら午前中で一通り滑れてしまいますし、1月初めの時点では全コースが開いていませんでした。個人レッスンも2時間半で320,000ウォンからと高めです。教わりたいなら、グループレッスンつきの日帰りツアーのほうがずっとお得です。"
+  },
+  {
+   "t": "take",
+   "text": "初めての雪遊びなら、私はここを選びます。もしスキーが合わなくても、そり場があり、帰りの電車もすぐそばです。"
+  },
+  {
+   "t": "tour",
+   "badge": "初心者におすすめ",
+   "name": "エリシアン江村 スキー・スノーボード・そり日帰りツアー",
+   "duration": "約12時間",
+   "rating": "Klookで4.8、口コミ約3,800件",
+   "url": "https://www.klook.com/en-US/activity/118469-elysian-ski-snowboard-day-tour-from-seoul/",
+   "reasons": [
+    "英語・中国語を話すスタッフが同行",
+    "用具の使い方、止まり方、安全な転び方を教わるレッスン",
+    "旅行保険つき"
+   ],
+   "alt_url": "https://www.getyourguide.com/seoul-l197/seoul-elysian-gangchon-winter-ski-with-eobi-ice-valley-tour-t186048/",
+   "alt_button": "GetYourGuideで比べる"
+  },
+  {
+   "t": "p",
+   "text": "GetYourGuideのツアー（4.7、口コミ38件）は、氷の壁で知られるオビ氷の谷にも寄ります。スキー、スノーボード、そり、観光リフト、バスだけ、と1人ずつ違うプランを選べるのが便利です。スキープランは7歳以上、自由時間は17時までです。"
+  },
+  {
+   "t": "h2",
+   "text": "ビバルディパーク：ナイターと家族旅行ならここ"
+  },
+  {
+   "t": "img",
+   "query": "viv-gondola",
+   "alt": "ビバルディパークの赤いゴンドラの下を滑るスキーヤー",
+   "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/406268439.jpg?k=1f701446c9a4a675a1da5b3e6ae5e66ceab75e2f70104e45ba571a2246632ccf",
+   "credit": "Photo: Sono Felice Vivaldi Park"
+  },
+  {
+   "t": "p",
+   "text": "日帰り圏内でいちばん大きなスキー場です。営業は9時から翌3時まで（月曜の夜は23時まで）。滑らない人には、雪遊び専門の「スノーウィランド」があります。レストランやお店はゲレンデ横の地下街にあるので、寒い外で待たずにすみます。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>シャトル：</strong>大人は片道10,000ウォン、子ども8,000ウォン。弘大入口、東大門歴史文化公園、総合運動場などから、3月1日まで運行します。",
+    "<strong>予約は前日16時まで。</strong>当日は空席があるときだけ、1,000ウォン高くなります。",
+    "<strong>帰り：</strong>13時と17時発です。ナイターはそのあとに始まるので、滑りたい人は泊まりましょう。",
+    "<strong>スノーウィランド：</strong>9〜18時。金・土曜と祝前日は20時まで。"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "ひとつ注意があります。12月は暖かさのため、約1週間ゲレンデが閉まりました。その後コースは増え、1月1日にはクラシックコースも開いています。スノーウィランドは年末年始の時点で一部の遊具だけでした。予約した日ではなく、行く当日に営業コースを確かめてください。"
+  },
+  {
+   "t": "take",
+   "text": "1泊するなら行く価値があります。午後に滑り、夕食をとって、ライトの下でもう一度。日帰りだと、5時間ほど滑るために長くバスに乗ることになります。"
+  },
+  {
+   "t": "tour",
+   "badge": "広いゲレンデなら",
+   "name": "ビバルディパーク スキー＋オビ氷の谷 日帰りツアー",
+   "duration": "11.5〜13時間",
+   "rating": "GetYourGuideで4.8、口コミ18件",
+   "url": "https://www.getyourguide.com/seoul-l197/seoul-vivaldi-park-winter-ski-with-eobi-ice-valley-day-tour-t804685/",
+   "reasons": [
+    "弘大入口・明洞・東大門から乗車",
+    "スキー、スノーボード、スノーウィランド、バスのみから選択",
+    "スキーとスノーボードのプランは1時間のグループレッスンつき"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "昆池岩・芝山：ソウルからいちばん近いスキー場"
+  },
+  {
+   "t": "p",
+   "text": "どちらもソウルの南にあり、1時間ほどで着きます。規模は小さめですが、半日滑って夕食はソウルで、という過ごし方ができます。"
+  },
+  {
+   "t": "h3",
+   "text": "昆池岩リゾート"
+  },
+  {
+   "t": "p",
+   "text": "滑る人の数を制限しているので、ゲレンデが比較的ゆったりしています。リフト券は滑り始めてから2・4・6時間の時間制。遅く着いても損をしません。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>シャトル：</strong>蚕室駅4番出口から40〜50分。2月14日までは毎日8時30分と15時30分発、帰りは14時と22時発です。週末は増便があります。",
+    "<strong>予約は前日18時まで。</strong>",
+    "<strong>ポイント：</strong>定員があるので、リフト券は行く前にネットで買いましょう。"
+   ]
+  },
+  {
+   "t": "h3",
+   "text": "芝山フォレストリゾート"
+  },
+  {
+   "t": "p",
+   "text": "コース7本、リフト5基で、仕事帰りに滑る地元の人にも人気です。1月1日は9時〜翌2時の営業で、17時〜18時30分は休憩でした。今シーズンはそり場がないので、小さな子ども連れには向きません。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>シャトル：</strong>市庁駅2番出口と総合運動場駅1番出口から。時刻は公式サイトで確認してください。",
+    "<strong>安い時間：</strong>平日18時30分以降。"
+   ]
+  },
+  {
+   "t": "tour",
+   "badge": "短めの日程なら",
+   "name": "芝山フォレスト スキー日帰りツアー・シャトル",
+   "duration": "約8時間",
+   "rating": "GetYourGuideで4.9、口コミ10件",
+   "url": "https://www.getyourguide.com/seoul-l197/from-seoul-jisan-forest-resort-ski-full-day-tour-or-shuttle-t159185/",
+   "reasons": [
+    "ソウル中心部のほとんどのホテルに送迎",
+    "フルパッケージは用具、ウェア、半日リフト券、2時間レッスン込み",
+    "基本プランはリフト券とウェアが別なので、内容をよく確認"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "龍平・フェニックスパーク：本格的な雪山は1泊で"
+  },
+  {
+   "t": "img",
+   "query": "phoenix-snow",
+   "alt": "雪のゲレンデのふもとに建つフェニックスホテル平昌",
+   "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/933151170.jpg?k=9344e4bb5ac8c671fb08d294e3acb0442911f117a5d0011d68d10694f946b7bc",
+   "credit": "Photo: Phoenix Hotel Pyeongchang"
+  },
+  {
+   "t": "p",
+   "text": "どちらも2018年冬季五輪が開かれた平昌（ピョンチャン）にあります。標高が高くて寒いため、ソウル近郊より雪の状態に期待できます。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>龍平リゾート</strong>は五輪でスラロームと大回転の会場になりました。コースは28本と、この記事でいちばん多いスキー場です。英語サイトや外国人向けの窓口があり、Ikon Passも使えます。営業は8時30分〜22時、16時30分〜18時は休憩です。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>フェニックスパーク</strong>は五輪のスノーボードとフリースタイルスキーの会場です。今シーズンは11月に開きました。ホテルはゲレンデの真正面にあります。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>外国人向けシャトル：</strong>どちらもソウルから出ています。龍平行きは弘大周辺、明洞または東大門周辺、総合運動場に止まります。事前にネットで予約しましょう。",
+    "<strong>KTX：</strong>龍平は珍富駅、フェニックスパークは平昌駅。駅からはバスかタクシーです。",
+    "<strong>仁川空港から直行：</strong>龍平には2月12日まで空港バスがあります。"
+   ]
+  },
+  {
+   "t": "tour",
+   "badge": "本格的な雪山なら",
+   "name": "ソウル発 龍平リゾート スキー日帰りツアー",
+   "duration": "約10時間",
+   "rating": "GetYourGuideで5.0、口コミ51件",
+   "url": "https://www.getyourguide.com/seoul-l197/yongpyong-ski-full-day-tour-or-shuttle-from-seoul-t393446/",
+   "reasons": [
+    "ソウル中心部のホテルに送迎",
+    "フルプランは用具、ウェア、半日リフト券、2時間レッスン込み",
+    "現地滞在は約5時間、移動は片道2時間半"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "日程に余裕があれば、海辺の束草や雪岳山と組み合わせるのもおすすめです（<a href=\"/ja/where-to-stay-in-sokcho-seoraksan/\">束草のホテル選び</a>）。"
+  },
+  {
+   "t": "h2",
+   "text": "ゲレンデのすぐ近くに泊まれるホテル"
+  },
+  {
+   "t": "p",
+   "text": "料金は2027年1月19〜22日の平日、大人2人1室の目安です。週末は高くなり、先に埋まります。"
+  },
+  {
+   "t": "hotel",
+   "badge": "車なしならここ",
+   "name": "エリシアン江村リゾート",
+   "name_en": "Elysian Gangchon Resort",
+   "booking": "elysian-gangchon",
+   "hcid": 1843656,
+   "lat": 37.82212,
+   "lng": 127.58979,
+   "price": "$$",
+   "rating": "8.0",
+   "highlight": "駅から無料バス",
+   "access": "スキー場の敷地内",
+   "area": "エリシアン江村、春川",
+   "reasons": [
+    "キッチン、リビング、バルコニーつき",
+    "1階にコンビニ",
+    "白楊里駅まで無料バス"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/936954409.jpg?k=f70ebfe4d6722ec91f13cda466fb401a80bc64ed39d65eceff0526af4ee7cf04",
+   "photo_alt": "エリシアン江村リゾートの明るいツインの寝室",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/936954410.jpg?k=3385313378cb804f968759034d8e93ffcadd0f19fb1605706c4357f6d39d1ff8",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/936954424.jpg?k=47c25ce0f6bcc42fee07f3097f0e31f26f734db6eaa6f0700040fb78a0048047",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/952805593.jpg?k=9539ca3a548413b342af94136996922b660515ccd48e8b34a4c51f52cabde799"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "149ドルから。寝室とリビングが分かれたマンションのような造りで、友人同士や家族でもゆったり過ごせます。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>良い点・気になる点：</strong>ゲレンデまで歩いてすぐの近さ、清潔な部屋、24時間営業のコンビニが好評です。一方、2軒のレストランは営業時間が短く、フロントで英語が通じにくかったという声もあります。"
+  },
+  {
+   "t": "take",
+   "text": "電車で来て、半日ずつ2回滑る旅にぴったりです。夜に滑る前に、1階で軽食を買っておきましょう。"
+  },
+  {
+   "t": "hotel",
+   "badge": "ゲレンデ前ならここ",
+   "name": "ビバルディパーク（VivaldiPark）",
+   "name_en": "VivaldiPark",
+   "booking": "deopakeuhotel-the-park",
+   "hcid": 3776623,
+   "lat": 37.64663,
+   "lng": 127.68133,
+   "price": "$$",
+   "rating": "8.3",
+   "highlight": "ゲレンデは道の向かい",
+   "access": "スキー場の敷地内",
+   "area": "ビバルディパーク、洪川",
+   "reasons": [
+    "ゲレンデとスノーウィランドの近く",
+    "地下街にレストランが集まる",
+    "キッチンつき、なしを選べる"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/469259266.jpg?k=cde09db4045d213cb7bf62ad6c0aa00cbf93b932dfb31b113161ec21be2e69ac",
+   "photo_alt": "ゲレンデが見えるビバルディパークの2ベッドルーム",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/469256507.jpg?k=cd4fba128fcc886457836222d8542d2f50164273a3c692bb26c52bedf1271cd0",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/245480629.jpg?k=59bae35d5f25bdf910876fe804225402c275d005f2d65186b6ade917dc670ba8",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/173925099.jpg?k=1f32d31d3bbd1e9b3cf736fb6bc478cca01b13df514bb04a0430c970f6036fd4"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "147ドルから。部屋はソノベルの各タワーに分かれています。B棟は、スノーウィランドとスキー場の入口の真向かいという口コミがあります。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>良い点・気になる点：</strong>立地のよさ、レストランの多さ、ゲレンデの見える部屋が好評です。一方、館内にコインランドリーがなく、暖房を自分で調節しにくいという声があります。"
+  },
+  {
+   "t": "take",
+   "text": "ナイターを滑るならいちばん楽な宿です。キッチンなしのホテルらしい部屋がよければ、D棟を選びましょう。"
+  },
+  {
+   "t": "hotel",
+   "badge": "家族ならここ",
+   "name": "ソノ フェリーチェ ビバルディパーク",
+   "name_en": "Sono Felice Vivaldi Park",
+   "booking": "sono-felice-vivaldi-park",
+   "hcid": 7105764,
+   "lat": 37.64663,
+   "lng": 127.68133,
+   "price": "$$$",
+   "rating": "8.8",
+   "highlight": "広いスイート、評価も最高",
+   "access": "ゲレンデまで無料シャトル",
+   "area": "ビバルディパーク、洪川",
+   "reasons": [
+    "134㎡、寝室2つのスイート",
+    "この記事でいちばん高い評価",
+    "スタッフの評価9.0"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/469274603.jpg?k=7f9b07b187adad7d70d093f17f465d68ecced11e89a2915caca940602b965982",
+   "photo_alt": "山が見えるソノ フェリーチェ ビバルディパークの明るいリビング",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/469274610.jpg?k=ab3a65e1be7e4144ec43f17f05ba4f5bfa4b6f35e83a2a8f04757c75f648fac9",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/504558446.jpg?k=bff1f69bf8787a8060fa9c01d3aec77405ae4d61c5f49f120250ca5c7c57c42a",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/287871373.jpg?k=6343d115cf0863ec1ce17686db1e6b193652f223563e8527fe1e6bc848d4e22c"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "218ドルから。全室スイートで、小さめのシルバータイプでも寝室2つ、浴室2つです。2組で泊まれば、ホテルを2部屋とるより1人あたりが安くなることもあります。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>良い点・気になる点：</strong>広さ、静かさ、スタッフの対応が好評です。一方、ゲレンデへは無料の小型バスに乗る必要があり、すぐ満席になります。一部の寝具は布団で、薄いと感じた人もいます。"
+  },
+  {
+   "t": "take",
+   "text": "グループや子ども連れに向いています。部屋を出てすぐ滑りたい人には、別の宿をおすすめします。"
+  },
+  {
+   "t": "hotel",
+   "badge": "上級者ならここ",
+   "name": "モナ龍平ホテル",
+   "name_en": "Mona YongPyong Hotel",
+   "booking": "yongpyong-resort-dragon-valley",
+   "hcid": 1645567,
+   "lat": 37.64548,
+   "lng": 128.6806,
+   "price": "$$",
+   "rating": "7.9",
+   "highlight": "リフトまで歩いてすぐ",
+   "access": "スキー場の敷地内",
+   "area": "龍平リゾート、平昌",
+   "reasons": [
+    "ゲレンデまで数歩",
+    "屋内プール、スパ、ジム",
+    "立地の評価9.0"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/931742417.jpg?k=b0fd071a87243f24af6b9516e88bf05a3ebb7ceb12b5395e985dad13bc0ba915",
+   "photo_alt": "ダブルとシングルのベッドがあるモナ龍平ホテルの部屋",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/931741262.jpg?k=eaefcd109cda277f9f8a6e45195289eca78ed64d39c1edde0042a892860a6fdf",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/931742420.jpg?k=249c1e5144e3da1f2cbdfcb2a6cca43cb4030038b90382ea40a39012519f1995",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/931742426.jpg?k=8c0c6bb212862ba87a50964e409950bb73c9c74d500fd792db77de83a774fbdd"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "148ドルから。長く「ドラゴンバレーホテル」の名で知られてきた宿で、五輪コースのふもとにあります。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>良い点・気になる点：</strong>立地と親切なスタッフを理由に、毎年通う人もいます。一方、外観は古めで、ベッドは硬め。滞在中に使えない施設があったという声もあります。"
+  },
+  {
+   "t": "take",
+   "text": "できれば2泊を。往復5時間かけて1日だけでは、もったいなく感じるはずです。"
+  },
+  {
+   "t": "hotel",
+   "badge": "景色ならここ",
+   "name": "フェニックスホテル平昌",
+   "name_en": "Phoenix Hotel Pyeongchang",
+   "booking": "phoenix-park-the-pyeongchang-gun",
+   "hcid": 5063175,
+   "lat": 37.57817,
+   "lng": 128.33046,
+   "price": "$$$",
+   "rating": "7.9",
+   "highlight": "ゲレンデが見える部屋",
+   "access": "スキー場の敷地内",
+   "area": "フェニックスパーク、平昌",
+   "reasons": [
+    "ゲレンデビューのツイン",
+    "レストラン3軒とサウナ",
+    "スキー場の目の前"
+   ],
+   "photo": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/933213878.jpg?k=8d4969b6f6dc384d9d4a0447f8b99c4af625f36618e36f00860c87acd8fbc86f",
+   "photo_alt": "窓からゲレンデが見えるフェニックスホテル平昌の部屋",
+   "gallery": [
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/933151170.jpg?k=9344e4bb5ac8c671fb08d294e3acb0442911f117a5d0011d68d10694f946b7bc",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/198352330.jpg?k=9dc45b6b08c5a47112866e35d53fd98de9d5a1e776b48cb7b6e9dc6a1b0cf720",
+    "https://cf.bstatic.com/xdata/images/hotel/max1024x768/782938781.jpg?k=6b28b613851ffe7fa8f9c67c036025b616b0b5e88237edbe4064d9af1f5bcfd1"
+   ]
+  },
+  {
+   "t": "p",
+   "text": "220ドルから。「Superior Twin Room with Slope View」を選べば、ベッドから雪の様子がわかります。"
+  },
+  {
+   "t": "p",
+   "text": "<strong>良い点・気になる点：</strong>景色、朝食、ゲレンデの近さが好評です。一方、コスパの評価は7.4と低めで、部屋の掃除は頼んだときだけです。"
+  },
+  {
+   "t": "take",
+   "text": "景色で選ぶ宿です。料金を重視するなら、モナ龍平ホテルのほうが安いことが多いです。"
+  },
+  {
+   "t": "p",
+   "text": "日帰りだけなら、ツアーの乗り場の近くに泊まると朝が楽です。多くのツアーは弘大入口、明洞、東大門から出ます（<a href=\"/ja/myeongdong-or-hongdae/\">明洞と弘大、どっちに泊まる？</a>）。"
+  },
+  {
+   "t": "h2",
+   "text": "いつ行く？古い記事で注意したいスキー場"
+  },
+  {
+   "t": "img",
+   "query": "viv-snow",
+   "alt": "晴れた日のビバルディパークの雪と松の木",
+   "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/406268430.jpg?k=e964b39bb34cd966846f7286a7c7eba8bf236170ccb63ac9bfcef4f3929a9a26",
+   "credit": "Photo: Sono Felice Vivaldi Park"
+  },
+  {
+   "t": "p",
+   "text": "<strong>雪の心配がいちばん少ないのは、1月中旬から2月中旬です。</strong>ソウル近郊のスキー場は人工雪が中心です。今シーズンは暖かい雨の日が続き、オープンが遅れたところもありました。多くは3月初めごろに閉まります。"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>おすすめの曜日：</strong>火〜木曜。週末の昼ごろは、レンタル用具がなくなることがあります。",
+    "<strong>避けたい日：</strong>韓国の旧正月連休（2027年は2月6〜9日）。",
+    "<strong>もう滑れないスキー場：</strong>ベアーズタウン、スターヒル、陽智パイン。現地の案内記事によると、スキー場としては営業していません。"
+   ]
+  },
+  {
+   "t": "h2",
+   "text": "タイプ別：どのスキー場を選ぶ？"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<strong>初めてのスキー：</strong>エリシアン江村の日帰りツアー。",
+    "<strong>車なし、ツアーなし：</strong>地下鉄でエリシアン江村。",
+    "<strong>雪遊びがしたい子ども連れ：</strong>ビバルディパークのスノーウィランド。",
+    "<strong>ナイター：</strong>ビバルディパークに1泊。",
+    "<strong>半日だけ：</strong>蚕室から昆池岩。",
+    "<strong>上級者：</strong>龍平リゾートに2泊。"
+   ]
+  },
+  {
+   "t": "faq",
+   "title": "ソウル近郊のスキー：よくある質問",
+   "items": [
+    {
+     "q": "ソウルからいちばん近いスキー場は？",
+     "a": "昆池岩と芝山です。昆池岩へは、蚕室駅からシャトルで40〜50分です。"
+    },
+    {
+     "q": "ソウルから日帰りでスキーはできますか？",
+     "a": "できます。エリシアン江村、昆池岩、芝山、ビバルディパークは日帰り向きです。龍平も可能ですが、往復の移動に約5時間かかります。"
+    },
+    {
+     "q": "初心者におすすめのスキー場は？",
+     "a": "エリシアン江村です。10本のうち8本が初級・中級コースで、グループレッスンつきの日帰りツアーもあります。日本語対応かどうかは、予約ページで確認してください。"
+    },
+    {
+     "q": "スキーウェアは借りられますか？",
+     "a": "借りられます。上下で約20,000〜30,000ウォンです。手袋とゴーグルは持っていくと安心です。"
+    },
+    {
+     "q": "シーズンはいつからいつまで？",
+     "a": "11月末か12月から3月初めごろまでです。ビバルディパークは2027年3月1日までの予定ですが、天気で変わります。"
+    },
+    {
+     "q": "滑らずに雪遊びだけでもいい？",
+     "a": "大丈夫です。エリシアン江村のそり場は3時間で平日30,000ウォン、週末35,000ウォン。ビバルディパークにはもっと広いスノーウィランドがあります。"
+    },
+    {
+     "q": "予約は必要ですか？",
+     "a": "シャトルは前日までに、土曜日のツアーや宿はできるだけ早めに予約しましょう。地下鉄で行くエリシアン江村なら、移動の予約はいりません。"
+    }
+   ]
+  },
+  {
+   "t": "toolkit"
+  }
+ ]
+}

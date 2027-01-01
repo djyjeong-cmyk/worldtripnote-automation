@@ -1,0 +1,262 @@
+{
+ "hotel-elysian-gangchon": {
+  "file": "ski-resorts-near-seoul-hotel-elysian-gangchon.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/936954409.jpg?k=f70ebfe4d6722ec91f13cda466fb401a80bc64ed39d65eceff0526af4ee7cf04",
+  "alt": "A bright twin bedroom at Elysian Gangchon Resort",
+  "credit": "Photo: Elysian Gangchon Resort",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-elysian-gangchon-g1": {
+  "file": "ski-resorts-near-seoul-hotel-elysian-gangchon-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/936954410.jpg?k=3385313378cb804f968759034d8e93ffcadd0f19fb1605706c4357f6d39d1ff8",
+  "alt": "Elysian Gangchon Resort (1)",
+  "credit": "Photo: Elysian Gangchon Resort",
+  "hotel": true
+ },
+ "hotel-elysian-gangchon-g2": {
+  "file": "ski-resorts-near-seoul-hotel-elysian-gangchon-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/936954424.jpg?k=47c25ce0f6bcc42fee07f3097f0e31f26f734db6eaa6f0700040fb78a0048047",
+  "alt": "Elysian Gangchon Resort (2)",
+  "credit": "Photo: Elysian Gangchon Resort",
+  "hotel": true
+ },
+ "hotel-elysian-gangchon-g3": {
+  "file": "ski-resorts-near-seoul-hotel-elysian-gangchon-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/952805593.jpg?k=9539ca3a548413b342af94136996922b660515ccd48e8b34a4c51f52cabde799",
+  "alt": "Elysian Gangchon Resort (3)",
+  "credit": "Photo: Elysian Gangchon Resort",
+  "hotel": true
+ },
+ "hotel-deopakeuhotel-the-park": {
+  "file": "ski-resorts-near-seoul-hotel-deopakeuhotel-the-park.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/469259266.jpg?k=cde09db4045d213cb7bf62ad6c0aa00cbf93b932dfb31b113161ec21be2e69ac",
+  "alt": "A two-bed room with a slope view at VivaldiPark in Hongcheon",
+  "credit": "Photo: VivaldiPark",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-deopakeuhotel-the-park-g1": {
+  "file": "ski-resorts-near-seoul-hotel-deopakeuhotel-the-park-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/469256507.jpg?k=cd4fba128fcc886457836222d8542d2f50164273a3c692bb26c52bedf1271cd0",
+  "alt": "VivaldiPark (1)",
+  "credit": "Photo: VivaldiPark",
+  "hotel": true
+ },
+ "hotel-deopakeuhotel-the-park-g2": {
+  "file": "ski-resorts-near-seoul-hotel-deopakeuhotel-the-park-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/245480629.jpg?k=59bae35d5f25bdf910876fe804225402c275d005f2d65186b6ade917dc670ba8",
+  "alt": "VivaldiPark (2)",
+  "credit": "Photo: VivaldiPark",
+  "hotel": true
+ },
+ "hotel-deopakeuhotel-the-park-g3": {
+  "file": "ski-resorts-near-seoul-hotel-deopakeuhotel-the-park-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/173925099.jpg?k=1f32d31d3bbd1e9b3cf736fb6bc478cca01b13df514bb04a0430c970f6036fd4",
+  "alt": "VivaldiPark (3)",
+  "credit": "Photo: VivaldiPark",
+  "hotel": true
+ },
+ "hotel-sono-felice-vivaldi-park": {
+  "file": "ski-resorts-near-seoul-hotel-sono-felice-vivaldi-park.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/469274603.jpg?k=7f9b07b187adad7d70d093f17f465d68ecced11e89a2915caca940602b965982",
+  "alt": "A sunny living room with a mountain view at Sono Felice Vivaldi Park",
+  "credit": "Photo: Sono Felice Vivaldi Park",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-sono-felice-vivaldi-park-g1": {
+  "file": "ski-resorts-near-seoul-hotel-sono-felice-vivaldi-park-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/469274610.jpg?k=ab3a65e1be7e4144ec43f17f05ba4f5bfa4b6f35e83a2a8f04757c75f648fac9",
+  "alt": "Sono Felice Vivaldi Park (1)",
+  "credit": "Photo: Sono Felice Vivaldi Park",
+  "hotel": true
+ },
+ "hotel-sono-felice-vivaldi-park-g2": {
+  "file": "ski-resorts-near-seoul-hotel-sono-felice-vivaldi-park-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/504558446.jpg?k=bff1f69bf8787a8060fa9c01d3aec77405ae4d61c5f49f120250ca5c7c57c42a",
+  "alt": "Sono Felice Vivaldi Park (2)",
+  "credit": "Photo: Sono Felice Vivaldi Park",
+  "hotel": true
+ },
+ "hotel-sono-felice-vivaldi-park-g3": {
+  "file": "ski-resorts-near-seoul-hotel-sono-felice-vivaldi-park-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/287871373.jpg?k=6343d115cf0863ec1ce17686db1e6b193652f223563e8527fe1e6bc848d4e22c",
+  "alt": "Sono Felice Vivaldi Park (3)",
+  "credit": "Photo: Sono Felice Vivaldi Park",
+  "hotel": true
+ },
+ "hotel-yongpyong-resort-dragon-valley": {
+  "file": "ski-resorts-near-seoul-hotel-yongpyong-resort-dragon-valley.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/931742417.jpg?k=b0fd071a87243f24af6b9516e88bf05a3ebb7ceb12b5395e985dad13bc0ba915",
+  "alt": "A family room with a double and a single bed at Mona YongPyong Hotel",
+  "credit": "Photo: Mona YongPyong Hotel",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-yongpyong-resort-dragon-valley-g1": {
+  "file": "ski-resorts-near-seoul-hotel-yongpyong-resort-dragon-valley-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/931741262.jpg?k=eaefcd109cda277f9f8a6e45195289eca78ed64d39c1edde0042a892860a6fdf",
+  "alt": "Mona YongPyong Hotel (1)",
+  "credit": "Photo: Mona YongPyong Hotel",
+  "hotel": true
+ },
+ "hotel-yongpyong-resort-dragon-valley-g2": {
+  "file": "ski-resorts-near-seoul-hotel-yongpyong-resort-dragon-valley-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/931742420.jpg?k=249c1e5144e3da1f2cbdfcb2a6cca43cb4030038b90382ea40a39012519f1995",
+  "alt": "Mona YongPyong Hotel (2)",
+  "credit": "Photo: Mona YongPyong Hotel",
+  "hotel": true
+ },
+ "hotel-yongpyong-resort-dragon-valley-g3": {
+  "file": "ski-resorts-near-seoul-hotel-yongpyong-resort-dragon-valley-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/931742426.jpg?k=8c0c6bb212862ba87a50964e409950bb73c9c74d500fd792db77de83a774fbdd",
+  "alt": "Mona YongPyong Hotel (3)",
+  "credit": "Photo: Mona YongPyong Hotel",
+  "hotel": true
+ },
+ "hotel-phoenix-park-the-pyeongchang-gun": {
+  "file": "ski-resorts-near-seoul-hotel-phoenix-park-the-pyeongchang-gun.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/933213878.jpg?k=8d4969b6f6dc384d9d4a0447f8b99c4af625f36618e36f00860c87acd8fbc86f",
+  "alt": "A slope-view room with a window seat at Phoenix Hotel Pyeongchang",
+  "credit": "Photo: Phoenix Hotel Pyeongchang",
+  "hotel": true,
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "hotel-phoenix-park-the-pyeongchang-gun-g1": {
+  "file": "ski-resorts-near-seoul-hotel-phoenix-park-the-pyeongchang-gun-g1.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/933151170.jpg?k=9344e4bb5ac8c671fb08d294e3acb0442911f117a5d0011d68d10694f946b7bc",
+  "alt": "Phoenix Hotel Pyeongchang (1)",
+  "credit": "Photo: Phoenix Hotel Pyeongchang",
+  "hotel": true
+ },
+ "hotel-phoenix-park-the-pyeongchang-gun-g2": {
+  "file": "ski-resorts-near-seoul-hotel-phoenix-park-the-pyeongchang-gun-g2.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/198352330.jpg?k=9dc45b6b08c5a47112866e35d53fd98de9d5a1e776b48cb7b6e9dc6a1b0cf720",
+  "alt": "Phoenix Hotel Pyeongchang (2)",
+  "credit": "Photo: Phoenix Hotel Pyeongchang",
+  "hotel": true
+ },
+ "hotel-phoenix-park-the-pyeongchang-gun-g3": {
+  "file": "ski-resorts-near-seoul-hotel-phoenix-park-the-pyeongchang-gun-g3.webp",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/782938781.jpg?k=6b28b613851ffe7fa8f9c67c036025b616b0b5e88237edbe4064d9af1f5bcfd1",
+  "alt": "Phoenix Hotel Pyeongchang (3)",
+  "credit": "Photo: Phoenix Hotel Pyeongchang",
+  "hotel": true
+ },
+ "featured": {
+  "file": "ski-resorts-near-seoul-featured-943793999.webp",
+  "query": "",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/943793999.jpg?k=a55eb1396af96803af6827dddef2184c900ecfef1eee5a72530ecff8337be924",
+  "alt": "Snow-covered slopes of Elysian Gangchon ski resort from the air",
+  "credit": "Photo: Elysian Gangchon Resort",
+  "source": "chosen",
+  "title": "Snow-covered slopes of Elysian Gangchon ski resort from the air",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-ely-slopes": {
+  "file": "ski-resorts-near-seoul-img-ely-slopes-943794015.webp",
+  "query": "ely-slopes",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/943794015.jpg?k=78fe7406ea0f9b6fdce802e6b6666711e23d8409cd8752153bcc7c96b0a3a16b",
+  "alt": "The three main ski slopes of Elysian Gangchon covered in snow",
+  "credit": "Photo: Elysian Gangchon Resort",
+  "source": "chosen",
+  "title": "The three main ski slopes of Elysian Gangchon covered in snow",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-ely-snow": {
+  "file": "ski-resorts-near-seoul-img-ely-snow-943794000.webp",
+  "query": "ely-snow",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/943794000.jpg?k=97f3d811a74fd851d8df601a63625dac86bf4c0590a10900185ffe826c19109a",
+  "alt": "Elysian Gangchon Resort and its snowy valley in winter",
+  "credit": "Photo: Elysian Gangchon Resort",
+  "source": "chosen",
+  "title": "Elysian Gangchon Resort and its snowy valley in winter",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-viv-gondola": {
+  "file": "ski-resorts-near-seoul-img-viv-gondola-406268439.webp",
+  "query": "viv-gondola",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/406268439.jpg?k=1f701446c9a4a675a1da5b3e6ae5e66ceab75e2f70104e45ba571a2246632ccf",
+  "alt": "A skier below the red gondola at Vivaldi Park",
+  "credit": "Photo: Sono Felice Vivaldi Park",
+  "source": "chosen",
+  "title": "A skier below the red gondola at Vivaldi Park",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-phoenix-snow": {
+  "file": "ski-resorts-near-seoul-img-phoenix-snow-933151170.webp",
+  "query": "phoenix-snow",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/933151170.jpg?k=9344e4bb5ac8c671fb08d294e3acb0442911f117a5d0011d68d10694f946b7bc",
+  "alt": "Phoenix Hotel Pyeongchang at the foot of the snowy slopes",
+  "credit": "Photo: Phoenix Hotel Pyeongchang",
+  "source": "chosen",
+  "title": "Phoenix Hotel Pyeongchang at the foot of the snowy slopes",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "img-viv-snow": {
+  "file": "ski-resorts-near-seoul-img-viv-snow-406268430.webp",
+  "query": "viv-snow",
+  "url": "https://cf.bstatic.com/xdata/images/hotel/max2048x2048/406268430.jpg?k=e964b39bb34cd966846f7286a7c7eba8bf236170ccb63ac9bfcef4f3929a9a26",
+  "alt": "Bright snow and a pine tree at Vivaldi Park on a clear day",
+  "credit": "Photo: Sono Felice Vivaldi Park",
+  "source": "chosen",
+  "title": "Bright snow and a pine tree at Vivaldi Park on a clear day",
+  "crop": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

@@ -284,7 +284,7 @@
    "reasons": [
     "Rated 9.3 across 2,480+ reviews; comfort and cleanliness 9.6",
     "Adults only (13+), with lounge access and tea time",
-    "Some rooms with a private hot spring bath and lake view"
+    "Some rooms with a private lake-view bath (heated water, not hot spring)"
    ],
    "name": "Rakuyu",
    "hcid": 538924,
@@ -300,7 +300,7 @@
   },
   {
    "t": "p",
-   "text": "Rakuyu is a small, adults-only hotel on the hillside above the east end of the lake, with only around 25 rooms, big windows over the water and natural hot spring baths. Rates include lounge access, and the free shuttle runs from Kawaguchiko Station. Rooms with a private bath are the ones guests talk about most."
+   "text": "Rakuyu is a small, adults-only hotel on the hillside above the east end of the lake, with only around 25 rooms, big windows over the water and natural hot spring baths. Rates include lounge access, and the free shuttle runs from Kawaguchiko Station. Rooms with a private bath are the ones guests talk about most, but the hotel says the water in those room baths is not hot spring water. The onsen is in the shared baths."
   },
   {
    "t": "p",
@@ -337,7 +337,7 @@
   },
   {
    "t": "p",
-   "text": "Kasuitei Ooya is a traditional hot spring hotel on the lakeshore next door to Konanso. The annex suites have panoramic lake views, some rooms come with a private open-air bath, and the private family baths can be reserved for 50 minutes for a fee. The cheapest rooms share a bathroom and have no view, so check the room name."
+   "text": "Kasuitei Ooya is a traditional hot spring hotel on the lakeshore next door to Konanso. The annex suites have panoramic lake views, some rooms come with a private open-air bath (filled with Mt. Fuji water, not hot spring water), and the private family baths can be reserved for 50 minutes for a fee. The cheapest rooms share a bathroom and have no view, so check the room name."
   },
   {
    "t": "p",
@@ -545,7 +545,7 @@
   },
   {
    "t": "p",
-   "text": "Maruei is a traditional ryokan right on the lake, about 15 minutes by bus from Kawaguchiko Station, with a free shuttle. Book the \"Japanese Style Room with Open-Air Bath with Lake Side\" for a wooden tub on your balcony over the water. Dinner is a seasonal kaiseki meal, and the rooftop has a clear view of Mt. Fuji on a fine day."
+   "text": "Maruei is a traditional ryokan right on the lake, about 15 minutes by bus from Kawaguchiko Station, with a free shuttle. Book the \"Japanese Style Room with Open-Air Bath with Lake Side\" for a wooden tub on your balcony over the water. The ryokan says this room bath is heated Mt. Fuji spring water, not onsen; the hot spring is in the shared baths. Dinner is a seasonal kaiseki meal, and the rooftop has a clear view of Mt. Fuji on a fine day."
   },
   {
    "t": "p",
@@ -863,7 +863,7 @@
     },
     {
      "q": "Which Kawaguchiko ryokan have a private onsen?",
-     "a": "Fuji Onsenji Yumedono has one in every room. Konanso, Maruei, Kasuitei Ooya, Fuji Lake Hotel and Lakeland Hotel Mizunosato have some rooms with a private open-air bath; book a room with \"Open-Air Bath\" in its name."
+     "a": "Fuji Onsenji Yumedono has one in every room. Konanso and Fuji Lake Hotel have some rooms with an open-air bath filled with hot spring water; book a room with \"Open-Air Bath\" in its name."
     },
     {
      "q": "When is Mt. Fuji most visible from Kawaguchiko?",

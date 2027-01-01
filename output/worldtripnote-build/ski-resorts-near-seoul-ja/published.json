@@ -1,0 +1,162 @@
+{
+ "media": {
+  "hotel-elysian-gangchon": {
+   "id": 2111,
+   "src": "https://worldtripnote.com/wp-content/uploads/2027/01/ski-resorts-near-seoul-hotel-elysian-gangchon.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-elysian-gangchon-g1": {
+   "id": 2112,
+   "src": "https://worldtripnote.com/wp-content/uploads/2027/01/ski-resorts-near-seoul-hotel-elysian-gangchon-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-elysian-gangchon-g2": {
+   "id": 2113,
+   "src": "https://worldtripnote.com/wp-content/uploads/2027/01/ski-resorts-near-seoul-hotel-elysian-gangchon-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-elysian-gangchon-g3": {
+   "id": 2114,
+   "src": "https://worldtripnote.com/wp-content/uploads/2027/01/ski-resorts-near-seoul-hotel-elysian-gangchon-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-deopakeuhotel-the-park": {
+   "id": 2115,
+   "src": "https://worldtripnote.com/wp-content/uploads/2027/01/ski-resorts-near-seoul-hotel-deopakeuhotel-the-park.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-deopakeuhotel-the-park-g1": {
+   "id": 2116,
+   "src": "https://worldtripnote.com/wp-content/uploads/2027/01/ski-resorts-near-seoul-hotel-deopakeuhotel-the-park-g1.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-deopakeuhotel-the-park-g2": {
+   "id": 2117,
+   "src": "https://worldtripnote.com/wp-content/uploads/2027/01/ski-resorts-near-seoul-hotel-deopakeuhotel-the-park-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-deopakeuhotel-the-park-g3": {
+   "id": 2118,
+   "src": "https://worldtripnote.com/wp-content/uploads/2027/01/ski-resorts-near-seoul-hotel-deopakeuhotel-the-park-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-sono-felice-vivaldi-park": {
+   "id": 2119,
+   "src": "https://worldtripnote.com/wp-content/uploads/2027/01/ski-resorts-near-seoul-hotel-sono-felice-vivaldi-park.webp",
+   "w": 2048,
+   "h": 1536
+  },
+  "hotel-sono-felice-vivaldi-park-g1": {
+   "id": 2120,
+   "src": "https://worldtripnote.com/wp-content/uploads/2027/01/ski-resorts-near-seoul-hotel-sono-felice-vivaldi-park-g1.webp",
+   "w": 900,
+   "h": 675
+  },
+  "hotel-sono-felice-vivaldi-park-g2": {
+   "id": 2121,
+   "src": "https://worldtripnote.com/wp-content/uploads/2027/01/ski-resorts-near-seoul-hotel-sono-felice-vivaldi-park-g2.webp",
+   "w": 900,
+   "h": 505
+  },
+  "hotel-sono-felice-vivaldi-park-g3": {
+   "id": 2122,
+   "src": "https://worldtripnote.com/wp-content/uploads/2027/01/ski-resorts-near-seoul-hotel-sono-felice-vivaldi-park-g3.webp",
+   "w": 900,
+   "h": 436
+  },
+  "hotel-yongpyong-resort-dragon-valley": {
+   "id": 2123,
+   "src": "https://worldtripnote.com/wp-content/uploads/2027/01/ski-resorts-near-seoul-hotel-yongpyong-resort-dragon-valley.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "hotel-yongpyong-resort-dragon-valley-g1": {
+   "id": 2124,
+   "src": "https://worldtripnote.com/wp-content/uploads/2027/01/ski-resorts-near-seoul-hotel-yongpyong-resort-dragon-valley-g1.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-yongpyong-resort-dragon-valley-g2": {
+   "id": 2125,
+   "src": "https://worldtripnote.com/wp-content/uploads/2027/01/ski-resorts-near-seoul-hotel-yongpyong-resort-dragon-valley-g2.webp",
+   "w": 900,
+   "h": 600
+  },
+  "hotel-yongpyong-resort-dragon-valley-g3": {
+   "id": 2126,
+   "src": "https://worldtripnote.com/wp-content/uploads/2027/01/ski-resorts-near-seoul-hotel-yongpyong-resort-dragon-valley-g3.webp",
+   "w": 512,
+   "h": 768
+  },
+  "hotel-phoenix-park-the-pyeongchang-gun": {
+   "id": 2127,
+   "src": "https://worldtripnote.com/wp-content/uploads/2027/01/ski-resorts-near-seoul-hotel-phoenix-park-the-pyeongchang-gun.webp",
+   "w": 500,
+   "h": 333
+  },
+  "hotel-phoenix-park-the-pyeongchang-gun-g1": {
+   "id": 2128,
+   "src": "https://worldtripnote.com/wp-content/uploads/2027/01/ski-resorts-near-seoul-hotel-phoenix-park-the-pyeongchang-gun-g1.webp",
+   "w": 900,
+   "h": 589
+  },
+  "hotel-phoenix-park-the-pyeongchang-gun-g2": {
+   "id": 2129,
+   "src": "https://worldtripnote.com/wp-content/uploads/2027/01/ski-resorts-near-seoul-hotel-phoenix-park-the-pyeongchang-gun-g2.webp",
+   "w": 900,
+   "h": 599
+  },
+  "hotel-phoenix-park-the-pyeongchang-gun-g3": {
+   "id": 2130,
+   "src": "https://worldtripnote.com/wp-content/uploads/2027/01/ski-resorts-near-seoul-hotel-phoenix-park-the-pyeongchang-gun-g3.webp",
+   "w": 900,
+   "h": 600
+  },
+  "featured": {
+   "id": 2131,
+   "src": "https://worldtripnote.com/wp-content/uploads/2027/01/ski-resorts-near-seoul-featured-943793999.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "img-ely-slopes": {
+   "id": 2132,
+   "src": "https://worldtripnote.com/wp-content/uploads/2027/01/ski-resorts-near-seoul-img-ely-slopes-943794015.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "img-ely-snow": {
+   "id": 2133,
+   "src": "https://worldtripnote.com/wp-content/uploads/2027/01/ski-resorts-near-seoul-img-ely-snow-943794000.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "img-viv-gondola": {
+   "id": 2134,
+   "src": "https://worldtripnote.com/wp-content/uploads/2027/01/ski-resorts-near-seoul-img-viv-gondola-406268439.webp",
+   "w": 2048,
+   "h": 1365
+  },
+  "img-phoenix-snow": {
+   "id": 2135,
+   "src": "https://worldtripnote.com/wp-content/uploads/2027/01/ski-resorts-near-seoul-img-phoenix-snow-933151170.webp",
+   "w": 2048,
+   "h": 1341
+  },
+  "img-viv-snow": {
+   "id": 2136,
+   "src": "https://worldtripnote.com/wp-content/uploads/2027/01/ski-resorts-near-seoul-img-viv-snow-406268430.webp",
+   "w": 2048,
+   "h": 1365
+  }
+ },
+ "translation_of_id": 2137,
+ "post_id": 2138
+}

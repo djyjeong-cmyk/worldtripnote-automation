@@ -1011,10 +1011,15 @@
    "angle": "Season peak (Jan 1,900). Small blogs rank 1, 3, 4. Day tours from Seoul + places to stay",
    "volume": 880,
    "kd": "0",
-   "status": "queued",
-   "needs": "hand-made, planned 2027-01-03",
+   "status": "published",
    "tier": "money",
-   "priority": "quickwins-2027-01-01"
+   "priority": "quickwins-2027-01-01",
+   "date": "2027-01-03",
+   "post_ids": [
+    2137,
+    2138,
+    2139
+   ]
   },
   {
    "keyword": "onsen in korea",
